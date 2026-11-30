@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://open-agent-lake.vercel.app/reliefmesh_command",
  "name": "ReliefMesh Command",
- "checkedAt": "2026-11-30T18:27:46.611Z",
+ "checkedAt": "2026-11-30T18:54:06.801Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -49,7 +49,7 @@
   {
    "fingerprint": "sha256-8d76791308426fec88a12fa4d2d078283c93ff1a00a7eb32932b2891978a00a2",
    "firstSeen": "2026-11-30T16:29:45.473Z",
-   "lastSeen": "2026-11-30T18:27:46.611Z"
+   "lastSeen": "2026-11-30T18:54:06.801Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pritahi.github.io/open-agent-trust-badge/trust_check",
  "name": "Open Agent Trust Badge",
- "checkedAt": "2026-11-30T18:27:52.814Z",
+ "checkedAt": "2026-11-30T18:54:12.951Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-6b1abffc70b30a024839e5ee198ce880fb16a0c2408590f1714e32e97ec82bf0",
    "firstSeen": "2026-11-30T16:29:52.223Z",
-   "lastSeen": "2026-11-30T18:27:52.814Z"
+   "lastSeen": "2026-11-30T18:54:12.951Z"
   }
  ],
  "changedRecently": false,

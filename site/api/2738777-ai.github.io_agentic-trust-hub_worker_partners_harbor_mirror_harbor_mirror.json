@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_mirror/harbor_mirror",
  "name": "Harbor Notice Board (demo partner)",
- "checkedAt": "2026-11-30T18:28:39.176Z",
+ "checkedAt": "2026-11-30T18:55:07.967Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-6542f2e9be387e2bb580374589608817ae36b58f76a9bb54e50df9950583d8e5",
    "firstSeen": "2026-11-30T16:30:42.347Z",
-   "lastSeen": "2026-11-30T18:28:39.176Z"
+   "lastSeen": "2026-11-30T18:55:07.967Z"
   }
  ],
  "changedRecently": false,

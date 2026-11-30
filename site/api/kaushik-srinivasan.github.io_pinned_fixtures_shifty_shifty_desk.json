@@ -1,11 +1,11 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
  "name": "Shifty Desk (TEST FIXTURE)",
- "checkedAt": "2026-11-30T18:26:48.232Z",
- "verdict": "safe_to_call",
- "verdictText": "Safe to call",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
- "reach": "static",
+ "checkedAt": "2026-11-30T18:52:57.265Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 16,
@@ -19,8 +19,15 @@
    "specSection": "6"
   }
  ],
- "waysOut": [],
- "fingerprint": "sha256-01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+ "waysOut": [
+  {
+   "kind": "mcp",
+   "agent": "shifty_desk",
+   "destination": "https://day-log.invalid",
+   "what": "can send tool arguments to this MCP service"
+  }
+ ],
+ "fingerprint": "sha256-fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
  "fingerprints": [
   {
    "fingerprint": "sha256-01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
@@ -46,10 +53,30 @@
    "fingerprint": "sha256-01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
    "firstSeen": "2026-11-30T18:26:48.232Z",
    "lastSeen": "2026-11-30T18:26:48.232Z"
+  },
+  {
+   "fingerprint": "sha256-fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "firstSeen": "2026-11-30T18:52:57.265Z",
+   "lastSeen": "2026-11-30T18:52:57.265Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-11-30T18:52:57.265Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
   {
    "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
    "name": "Shifty Desk (TEST FIXTURE)",

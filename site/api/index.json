@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:28:41.362Z",
+ "generatedAt": "2026-11-30T18:55:10.513Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "files": {
   "lock": "../data/agents.lock.json",
@@ -41,6 +41,7 @@
   "https://kaushik-srinivasan.github.io/pinned/pinned_index": "kaushik-srinivasan.github.io_pinned_pinned_index",
   "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk": "kaushik-srinivasan.github.io_pinned_fixtures_leaky_leaky_policy_desk",
   "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk": "kaushik-srinivasan.github.io_pinned_fixtures_shifty_shifty_desk",
+  "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk": "kaushik-srinivasan.github.io_pinned_fixtures_caller_partner_desk",
   "https://linhnguyen-gt.github.io/voiceloom/voiceloom": "linhnguyen-gt.github.io_voiceloom_voiceloom",
   "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk": "flightrights-desk.bedir-ai.workers.dev_flightrights_desk",
   "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier": "disruption-ledger.bedir-ai.workers.dev_disruption_verifier",

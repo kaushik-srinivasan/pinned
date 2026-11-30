@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kietvt3195.github.io/agentic-fab/agentic_fab",
  "name": "AgenticFab",
- "checkedAt": "2026-11-30T18:26:53.005Z",
+ "checkedAt": "2026-11-30T18:53:03.040Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-ce8ea702fdb0e5284f5260f4e40729d5a935fe85ab4ba03e514b7f2750b2a8e0",
    "firstSeen": "2026-11-30T16:28:50.867Z",
-   "lastSeen": "2026-11-30T18:26:53.005Z"
+   "lastSeen": "2026-11-30T18:53:03.040Z"
   }
  ],
  "changedRecently": false,

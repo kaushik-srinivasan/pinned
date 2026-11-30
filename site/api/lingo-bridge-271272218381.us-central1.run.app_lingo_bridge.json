@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge",
  "name": "Lingo Bridge",
- "checkedAt": "2026-11-30T18:27:01.953Z",
+ "checkedAt": "2026-11-30T18:53:11.283Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-633fb5ae9ccefe27869929d05c8a08638f612c3f24cd0754d6431745690f5c24",
    "firstSeen": "2026-11-30T16:28:44.195Z",
-   "lastSeen": "2026-11-30T18:27:01.953Z"
+   "lastSeen": "2026-11-30T18:53:11.283Z"
   }
  ],
  "changedRecently": false,
