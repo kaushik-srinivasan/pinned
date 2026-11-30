@@ -1,0 +1,19 @@
+name: Pinned lock check
+description: Fail the job when an agent network in your agents.lock.json no longer matches its locked fingerprint.
+branding:
+  icon: lock
+  color: blue
+inputs:
+  lockfile:
+    description: Path to the lock file (network URL to "sha256-<hex>").
+    required: false
+    default: agents.lock.json
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22
+    - name: Check locked agent networks
+      shell: bash
+      run: node "${{ github.action_path }}/tools/check-lock.mjs" "${{ inputs.lockfile }}"

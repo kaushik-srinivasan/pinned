@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://furkanorbeyi.github.io/para/clausemesh",
+ "name": "clausemesh",
+ "checkedAt": "2026-11-30T16:30:34.382Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-05f6946fa49a240731373234b3465e989ff341899cb6e65bc27847ca234342f9",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-05f6946fa49a240731373234b3465e989ff341899cb6e65bc27847ca234342f9",
+   "firstSeen": "2026-11-30T16:30:34.382Z",
+   "lastSeen": "2026-11-30T16:30:34.382Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/furkanorbeyi.github.io_para_clausemesh.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk",
+ "name": "FlightRights Desk",
+ "checkedAt": "2026-11-30T16:28:53.736Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The front agent declares an input schema",
+   "result": "warn",
+   "detail": "The front agent has no function.parameters.",
+   "specSection": "2.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "passenger_advocate",
+   "destination": "https://disruption-ledger.bedir-ai.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://flightrights-desk.bedir-ai.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-4faefcda5b5f5b6807042b531f180c8776354decd26c16a8ac3d838568c69d23",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4faefcda5b5f5b6807042b531f180c8776354decd26c16a8ac3d838568c69d23",
+   "firstSeen": "2026-11-30T16:28:53.736Z",
+   "lastSeen": "2026-11-30T16:28:53.736Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/flightrights-desk.bedir-ai.workers.dev_flightrights_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

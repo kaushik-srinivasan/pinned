@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://retrofit.thecreativetoken.com/retrofit_conformance",
+ "name": "Retrofit assistant",
+ "checkedAt": "2026-11-30T16:28:56.942Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "fail",
+   "detail": "Named but not in allowed_peers: https://demo-denied.thecreativetoken.com.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "conformance_guide",
+   "destination": "https://demo-harbor.thecreativetoken.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "conformance_guide",
+   "destination": "https://demo-harbor.thecreativetoken.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "conformance_guide",
+   "destination": "https://demo-harbor.thecreativetoken.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "conformance_guide",
+   "destination": "https://demo-denied.thecreativetoken.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://retrofit.thecreativetoken.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-4bfb601c3d02d5d14b0cbd938397fcd5f37430f7ab82609575b7d9f4d03a8fb2",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4bfb601c3d02d5d14b0cbd938397fcd5f37430f7ab82609575b7d9f4d03a8fb2",
+   "firstSeen": "2026-11-30T16:28:56.942Z",
+   "lastSeen": "2026-11-30T16:28:56.942Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/retrofit.thecreativetoken.com_retrofit_conformance.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

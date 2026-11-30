@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://belleflykids.com/lunasstorygarden/lunas_story_garden",
+ "name": "Luna's Story Garden",
+ "checkedAt": "2026-11-30T16:30:35.690Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "luna_storyteller",
+   "destination": "https://belleflykids.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://belleflykids.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-975e0d8ef1c4df37f52e4e8ee223c33e5fb62d55a99e1ab389fb2f0afc7f4d37",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-975e0d8ef1c4df37f52e4e8ee223c33e5fb62d55a99e1ab389fb2f0afc7f4d37",
+   "firstSeen": "2026-11-30T16:30:35.690Z",
+   "lastSeen": "2026-11-30T16:30:35.690Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/belleflykids.com_lunasstorygarden_lunas_story_garden.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

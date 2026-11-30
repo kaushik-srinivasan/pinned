@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://endpoint-primer.pages.dev/endpoint_primer",
+ "name": "Endpoint Primer",
+ "checkedAt": "2026-11-30T16:28:50.154Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://endpoint-primer.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f926b5a366bdeddd14c069fb66c62fd3a86752cea58562b6b714cf6f3cf5be7c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f926b5a366bdeddd14c069fb66c62fd3a86752cea58562b6b714cf6f3cf5be7c",
+   "firstSeen": "2026-11-30T16:28:50.154Z",
+   "lastSeen": "2026-11-30T16:28:50.154Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/endpoint-primer.pages.dev_endpoint_primer.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

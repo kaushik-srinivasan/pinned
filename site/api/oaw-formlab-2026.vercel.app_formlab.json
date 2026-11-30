@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://oaw-formlab-2026.vercel.app/formlab",
+ "name": "FormLab",
+ "checkedAt": "2026-11-30T16:29:32.238Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "formlab_assistant",
+   "destination": "https://oaw-accessrelay-2026.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://oaw-formlab-2026.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1eff7b72da63204f56498d007c4b0722e08f9105e841336023b17b5993f26f4f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1eff7b72da63204f56498d007c4b0722e08f9105e841336023b17b5993f26f4f",
+   "firstSeen": "2026-11-30T16:29:32.238Z",
+   "lastSeen": "2026-11-30T16:29:32.238Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/oaw-formlab-2026.vercel.app_formlab.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

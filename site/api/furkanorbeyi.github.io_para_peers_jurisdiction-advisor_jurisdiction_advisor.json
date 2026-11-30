@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://furkanorbeyi.github.io/para/peers/jurisdiction-advisor/jurisdiction_advisor",
+ "name": "jurisdiction_advisor",
+ "checkedAt": "2026-11-30T16:30:22.138Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The front agent declares an input schema",
+   "result": "warn",
+   "detail": "The front agent has no function.parameters.",
+   "specSection": "2.1"
+  },
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-c62a790aa4c46cb2fec74462dbe85e778e1e8aa41d33ec9a1b3fcd4cfddfd06e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c62a790aa4c46cb2fec74462dbe85e778e1e8aa41d33ec9a1b3fcd4cfddfd06e",
+   "firstSeen": "2026-11-30T16:30:22.138Z",
+   "lastSeen": "2026-11-30T16:30:22.138Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/furkanorbeyi.github.io_para_peers_jurisdiction-advisor_jurisdiction_advisor.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

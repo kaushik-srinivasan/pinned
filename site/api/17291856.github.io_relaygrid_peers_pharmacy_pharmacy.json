@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://17291856.github.io/relaygrid/peers/pharmacy/pharmacy",
+ "name": "pharmacy",
+ "checkedAt": "2026-11-30T16:30:18.784Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 13,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "coldchain_pharmacist_agent names check_cold_chain_stock; coldchain_pharmacist_agent names hold_cold_chain_kit; coldchain_pharmacist_agent names release_cold_chain_kit",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "coldchain_pharmacist_agent",
+   "destination": "check_cold_chain_stock",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "coldchain_pharmacist_agent",
+   "destination": "hold_cold_chain_kit",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "coldchain_pharmacist_agent",
+   "destination": "release_cold_chain_kit",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://17291856.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-8a15e9b77715b10f7345382178feb729288a1bb6754dc687dc441cde8b2734a6",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-8a15e9b77715b10f7345382178feb729288a1bb6754dc687dc441cde8b2734a6",
+   "firstSeen": "2026-11-30T16:30:18.784Z",
+   "lastSeen": "2026-11-30T16:30:18.784Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/17291856.github.io_relaygrid_peers_pharmacy_pharmacy.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

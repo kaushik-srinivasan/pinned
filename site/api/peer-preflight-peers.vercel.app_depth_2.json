@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://peer-preflight-peers.vercel.app/depth_2",
+ "name": "Foundation Lab / Peer collection",
+ "checkedAt": "2026-11-30T16:29:19.322Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "depth_2",
+   "destination": "https://peer-preflight-peers.vercel.app",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-4a3b889620df0cb3844e91813e782166888fbc1cdffdc01aebe5151dd9b6373c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4a3b889620df0cb3844e91813e782166888fbc1cdffdc01aebe5151dd9b6373c",
+   "firstSeen": "2026-11-30T16:29:19.322Z",
+   "lastSeen": "2026-11-30T16:29:19.322Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/peer-preflight-peers.vercel.app_depth_2.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

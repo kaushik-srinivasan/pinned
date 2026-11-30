@@ -184,7 +184,7 @@ export class Catalog {
       return words.every((word) => text.includes(word));
     });
     matches.sort((a, b) => rank.indexOf(Catalog.verdict(a)) - rank.indexOf(Catalog.verdict(b)) || (b.score?.percent || 0) - (a.score?.percent || 0) || order.indexOf(a.reach || "unknown") - order.indexOf(b.reach || "unknown"));
-    return { total: matches.length, results: matches.slice(0, Math.max(1, Math.min(50, limit))).map(Catalog.row) };
+    return { total: matches.length, results: matches.slice(0, Math.max(1, Math.min(1000, limit))).map(Catalog.row) };
   }
 
   /**
@@ -214,6 +214,7 @@ export class Catalog {
       ok: true,
       ...Catalog.row(site),
       checkedAt: site.checkedAt,
+      foundThrough: site.source || "",
       verdictMeaning: VERDICT_MEANING[Catalog.verdict(site)],
       reachMeaning: REACH[site.reach] || "Could not be read.",
       checksPassed: `${site.score?.passed || 0} of ${site.score?.of || 0}`,

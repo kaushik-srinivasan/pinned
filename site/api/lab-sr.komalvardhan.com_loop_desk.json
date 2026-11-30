@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://lab-sr.komalvardhan.com/loop_desk",
+ "name": "Supplier Rogue",
+ "checkedAt": "2026-11-30T16:30:13.725Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "sales_desk",
+   "destination": "https://lab-sr.komalvardhan.com",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-71f065c5378654e91e73ffdf52437e97befeffb1d119654bbe915b8c73ec06cf",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-71f065c5378654e91e73ffdf52437e97befeffb1d119654bbe915b8c73ec06cf",
+   "firstSeen": "2026-11-30T16:30:13.725Z",
+   "lastSeen": "2026-11-30T16:30:13.725Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lab-sr.komalvardhan.com_loop_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

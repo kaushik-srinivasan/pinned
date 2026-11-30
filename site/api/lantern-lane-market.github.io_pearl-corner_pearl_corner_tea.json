@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://lantern-lane-market.github.io/pearl-corner/pearl_corner_tea",
+ "name": "Pearl Corner Assistant",
+ "checkedAt": "2026-11-30T16:29:06.604Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lantern-lane-market.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f38de26758e91f1bb43944516134c34d9d54c7515b5e36caee011f4e7cbbed43",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f38de26758e91f1bb43944516134c34d9d54c7515b5e36caee011f4e7cbbed43",
+   "firstSeen": "2026-11-30T16:29:06.604Z",
+   "lastSeen": "2026-11-30T16:29:06.604Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lantern-lane-market.github.io_pearl-corner_pearl_corner_tea.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

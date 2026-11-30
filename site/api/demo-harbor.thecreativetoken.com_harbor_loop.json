@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_loop",
+ "name": "Harbor tours demo",
+ "checkedAt": "2026-11-30T16:29:40.132Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "loop_guide",
+   "destination": "https://retrofit.thecreativetoken.com",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-0ed981deaaf15c22e7a7773d60f0b982d7dc26e2123ac8b0b1b27edc988d27c0",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0ed981deaaf15c22e7a7773d60f0b982d7dc26e2123ac8b0b1b27edc988d27c0",
+   "firstSeen": "2026-11-30T16:29:40.132Z",
+   "lastSeen": "2026-11-30T16:29:40.132Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/demo-harbor.thecreativetoken.com_harbor_loop.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

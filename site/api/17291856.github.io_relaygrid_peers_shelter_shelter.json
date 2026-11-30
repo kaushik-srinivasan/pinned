@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://17291856.github.io/relaygrid/peers/shelter/shelter",
+ "name": "shelter",
+ "checkedAt": "2026-11-30T16:30:19.210Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 13,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "shelter_intake_agent names check_shelter_capacity; shelter_intake_agent names reserve_medical_bay; shelter_intake_agent names release_medical_bay",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "shelter_intake_agent",
+   "destination": "check_shelter_capacity",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "shelter_intake_agent",
+   "destination": "reserve_medical_bay",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "shelter_intake_agent",
+   "destination": "release_medical_bay",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://17291856.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f66f18a2cf48b417aaee8a31b60af441fb725cc70d22e21fddf9d8009844a5d6",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f66f18a2cf48b417aaee8a31b60af441fb725cc70d22e21fddf9d8009844a5d6",
+   "firstSeen": "2026-11-30T16:30:19.210Z",
+   "lastSeen": "2026-11-30T16:30:19.210Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/17291856.github.io_relaygrid_peers_shelter_shelter.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

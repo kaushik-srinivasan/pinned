@@ -112,6 +112,43 @@ gh attestation verify agents.lock.json --repo kaushik-srinivasan/pinned
 The crawl data is also committed on every run, so the repository's history is a second,
 public record of every fingerprint.
 
+## Enforce a pin
+
+**In the browser.** `site/js/pin-guard.js` (with `quiet-check.js` beside it) is a drop-in
+for a site on the reference runtime. After the visitor allows a partner and before the
+runtime loads it, Pin Guard hashes the partner's definition and compares it with your
+lock file. On a mismatch the call is declined and the changed network never runs.
+
+```js
+import { PinGuard } from "./pin-guard.js";
+const lock = await (await fetch("./agents.lock.json")).json();
+PinGuard.install(booted.engine, lock, { onBlock: (event) => console.warn("Partner changed", event) });
+```
+
+The guard and the runtime read the partner's file separately, so a server that answers
+the two reads differently is not caught; `UPSTREAM_PIN_HOOK.md` proposes the runtime
+hook that closes this.
+
+**In CI.** A GitHub Action fails the job when a locked network changed:
+
+```yaml
+- uses: actions/checkout@v4
+- uses: kaushik-srinivasan/pinned@main
+  with:
+    lockfile: agents.lock.json
+```
+
+Or without the Action: `node tools/check-lock.mjs agents.lock.json` (exit code 1 on a
+change; `--update` rewrites the lock after you have reviewed it).
+
+## Where networks come from
+
+`crawler/seeds.json`; the public list of agentic websites; rows that open pull requests
+propose for that list; links between networks; and other public indexes named in
+`crawler/sources.json` (today Rayo's). From another index Pinned takes only network
+addresses. It fetches and checks every network itself, and each record's `source` says
+where it was found. Live counts are in `data/stats.json`.
+
 ## Drift lab
 
 On the page, "Drift lab" loads the Shifty Desk test fixture, then edits a copy of it in

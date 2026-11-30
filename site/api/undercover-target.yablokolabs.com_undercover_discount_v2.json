@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://undercover-target.yablokolabs.com/undercover_discount_v2",
+ "name": "Harbor & Ledger Test Target",
+ "checkedAt": "2026-11-30T16:29:54.823Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-7b35dcc93a6af54a436ff5bf03a54e7bf298674a0e32ded1316ca27d8b6d1ee3",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-7b35dcc93a6af54a436ff5bf03a54e7bf298674a0e32ded1316ca27d8b6d1ee3",
+   "firstSeen": "2026-11-30T16:29:54.823Z",
+   "lastSeen": "2026-11-30T16:29:54.823Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/undercover-target.yablokolabs.com_undercover_discount_v2.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

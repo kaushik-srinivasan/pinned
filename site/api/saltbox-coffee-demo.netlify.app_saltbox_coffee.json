@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://saltbox-coffee-demo.netlify.app/saltbox_coffee",
+ "name": "Saltbox Coffee",
+ "checkedAt": "2026-11-30T16:30:17.418Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "saltbox_assistant",
+   "destination": "https://bezen-reader.netlify.app",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-661f0426a2e5d9f0b736f790ebd2015834c8cc46691a62d907db6550e99ad020",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-661f0426a2e5d9f0b736f790ebd2015834c8cc46691a62d907db6550e99ad020",
+   "firstSeen": "2026-11-30T16:30:17.418Z",
+   "lastSeen": "2026-11-30T16:30:17.418Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/saltbox-coffee-demo.netlify.app_saltbox_coffee.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

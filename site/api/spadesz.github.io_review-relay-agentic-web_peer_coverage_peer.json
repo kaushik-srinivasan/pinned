@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://spadesz.github.io/review-relay-agentic-web/peer/coverage_peer",
+ "name": "Review Relay peer",
+ "checkedAt": "2026-11-30T16:29:52.796Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-ce9749c98dae661e942a27412afdee121c6119f6fde343a5013352fbeda7a94a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ce9749c98dae661e942a27412afdee121c6119f6fde343a5013352fbeda7a94a",
+   "firstSeen": "2026-11-30T16:29:52.796Z",
+   "lastSeen": "2026-11-30T16:29:52.796Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/spadesz.github.io_review-relay-agentic-web_peer_coverage_peer.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

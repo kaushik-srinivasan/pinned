@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://workgraph-nine.vercel.app/workgraph",
+ "name": "WorkGraph Assistant",
+ "checkedAt": "2026-11-30T16:29:36.080Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://workgraph-nine.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-c2ded7fb77bfbc739eccede1fad6a539e387134dba02902f06215afdd18c0127",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c2ded7fb77bfbc739eccede1fad6a539e387134dba02902f06215afdd18c0127",
+   "firstSeen": "2026-11-30T16:29:36.080Z",
+   "lastSeen": "2026-11-30T16:29:36.080Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/workgraph-nine.vercel.app_workgraph.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

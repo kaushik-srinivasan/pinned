@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_invalid",
+ "name": "Harbor tours demo",
+ "checkedAt": "2026-11-30T16:29:39.579Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "harbor_guide names missing_specialist",
+   "specSection": "3.1"
+  },
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "harbor_guide",
+   "destination": "missing_specialist",
+   "what": "names a tool or link that is not an agent in this network"
+  }
+ ],
+ "fingerprint": "sha256-815f9508bd49c005c6d40986e28e46e2899d4fdc81f96b09d46304e7404c4c5d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-815f9508bd49c005c6d40986e28e46e2899d4fdc81f96b09d46304e7404c4c5d",
+   "firstSeen": "2026-11-30T16:29:39.579Z",
+   "lastSeen": "2026-11-30T16:29:39.579Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/demo-harbor.thecreativetoken.com_harbor_invalid.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

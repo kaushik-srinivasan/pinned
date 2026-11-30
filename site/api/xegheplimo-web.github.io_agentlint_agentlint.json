@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://xegheplimo-web.github.io/agentlint/agentlint",
+ "name": "🐴 AgentLint",
+ "checkedAt": "2026-11-30T16:29:36.666Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://xegheplimo-web.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-78ba6cebd63c927f8f79fcf10bd4a66c9e3b68616e81f60a83188f2c19a23a05",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-78ba6cebd63c927f8f79fcf10bd4a66c9e3b68616e81f60a83188f2c19a23a05",
+   "firstSeen": "2026-11-30T16:29:36.666Z",
+   "lastSeen": "2026-11-30T16:29:36.666Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/xegheplimo-web.github.io_agentlint_agentlint.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://yablokolabs.com/yabloko_site_guide",
+ "name": "Yabloko Labs",
+ "checkedAt": "2026-11-30T16:29:56.656Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
+   "firstSeen": "2026-11-30T16:29:56.656Z",
+   "lastSeen": "2026-11-30T16:29:56.656Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/yablokolabs.com_yabloko_site_guide.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

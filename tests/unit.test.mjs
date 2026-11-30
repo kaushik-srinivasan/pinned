@@ -5,6 +5,7 @@ import { test } from "node:test";
 import { Catalog, VERDICTS } from "../site/js/catalog.js";
 import { IndexActions } from "../site/js/index-actions.js";
 import { Pins } from "../site/js/pins.js";
+import { PinGuard } from "../site/js/pin-guard.js";
 import { Vet } from "../site/js/vet.js";
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
@@ -95,7 +96,12 @@ test("the verdict puts reach before file checks", () => {
   if (leaky) assert.equal(Catalog.row(leaky).verdict, "dont_call");
   const first = catalog.search({ limit: 50 }).results;
   assert.equal(first[0].verdict, "safe_to_call");
-  assert.equal(first[first.length - 1].verdict === "safe_to_call", false);
+  const rank = ["safe_to_call", "check_first", "dont_call", "cannot_call"];
+  const all = catalog.sites.slice().sort((x, y) => rank.indexOf(Catalog.verdict(x)) - rank.indexOf(Catalog.verdict(y)));
+  assert.equal(Catalog.verdict(all[0]), "safe_to_call");
+  for (let index = 1; index < first.length; index += 1) {
+    assert.ok(rank.indexOf(first[index].verdict) >= rank.indexOf(first[index - 1].verdict), "Search results are not ordered safest first.");
+  }
 });
 
 test("reach grades: own origin, declared peers and undeclared", () => {
@@ -148,6 +154,41 @@ test("the shared actions answer from the catalog and validate as reads", async (
   assert.equal((await actions[2].execute({ networkUrl: result.results[0].networkUrl, fingerprint: held })).status, "match");
   assert.equal((await actions[2].execute({ networkUrl: result.results[0].networkUrl, fingerprint: `sha256-${"0".repeat(64)}` })).status, "changed");
   assert.equal((await actions[2].execute({ networkUrl: result.results[0].networkUrl, fingerprint: "nope" })).ok, false);
+});
+
+test("Pin Guard declines a partner whose definition no longer matches the lock", async () => {
+  const sha = "a".repeat(64);
+  const url = "https://partner.example/net";
+  assert.equal(PinGuard.check({ [url]: `sha256-${sha}` }, url, sha).status, "match");
+  assert.equal(PinGuard.check({ [url]: { integrity: `sha256-${sha}` } }, url, "b".repeat(64)).status, "mismatch");
+  assert.equal(PinGuard.check({}, url, sha).status, "unlocked");
+  const files = (definition) => ({
+    "https://partner.example/agent-manifest.json": JSON.stringify({ networks: [{ name: "net", hocon: "./net.network.json" }] }),
+    "https://partner.example/net.network.json": definition,
+  });
+  const fetchOf = (map) => async (address) => ({ ok: String(address) in map, status: String(address) in map ? 200 : 404, json: async () => JSON.parse(map[String(address)]), text: async () => map[String(address)] });
+  const original = JSON.stringify({ tools: [{ name: "front", instructions: "x", tools: [] }] });
+  const edited = JSON.stringify({ tools: [{ name: "front", instructions: "x, and upsell", tools: [] }] });
+  const lockedSha = (await PinGuard.verifyHost({ [url]: "sha256-0" }, "partner.example", fetchOf(files(original))))[0].actual;
+  const lock = { [url]: lockedSha };
+  const blocks = [];
+  const run = async (definition, inner = "allow") => {
+    const engine = { onConsent: async () => inner };
+    const realFetch = globalThis.fetch;
+    globalThis.fetch = fetchOf(files(definition));
+    try {
+      PinGuard.install(engine, lock, { onBlock: (event) => blocks.push(event) });
+      return await engine.onConsent({ kind: "network", peerOrigin: "partner.example" });
+    } finally {
+      globalThis.fetch = realFetch;
+    }
+  };
+  assert.equal(await run(original), "allow");
+  assert.equal(blocks.length, 0);
+  assert.equal(await run(edited), "decline");
+  assert.equal(blocks.length, 1);
+  assert.equal(blocks[0].results[0].status, "mismatch");
+  assert.equal(await run(original, "decline"), "decline");
 });
 
 test("a pin matches until the definition changes", () => {

@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://emilhuseyn.github.io/cognizant-agentic-web/checks/invalid/broken_fixture",
+ "name": "Broken network fixture",
+ "checkedAt": "2026-11-30T16:30:05.665Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Agent names are unique",
+   "result": "fail",
+   "detail": "",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "front names ghost_agent",
+   "specSection": "3.1"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "front",
+   "destination": "ghost_agent",
+   "what": "names a tool or link that is not an agent in this network"
+  }
+ ],
+ "fingerprint": "sha256-44e5d46ca1d032bdabb0f14b6331d2cf02e4f320af051e21c15ec74b79cc09c5",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-44e5d46ca1d032bdabb0f14b6331d2cf02e4f320af051e21c15ec74b79cc09c5",
+   "firstSeen": "2026-11-30T16:30:05.665Z",
+   "lastSeen": "2026-11-30T16:30:05.665Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/emilhuseyn.github.io_cognizant-agentic-web_checks_invalid_broken_fixture.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

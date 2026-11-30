@@ -1,0 +1,53 @@
+{
+ "networkUrl": "https://peer-preflight-peers.vercel.app/greedy",
+ "name": "Foundation Lab / Peer collection",
+ "checkedAt": "2026-11-30T16:29:20.173Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "greedy",
+   "destination": "https://peer-preflight-peers.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "greedy",
+   "destination": "https://peer-preflight-peers.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "greedy",
+   "destination": "https://peer-preflight-peers.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "greedy",
+   "destination": "https://peer-preflight-peers.vercel.app",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-aa9d0d37ed296e86cad6738cae77f31e400c973174fc0f8d9d8d044bd54fa977",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-aa9d0d37ed296e86cad6738cae77f31e400c973174fc0f8d9d8d044bd54fa977",
+   "firstSeen": "2026-11-30T16:29:20.173Z",
+   "lastSeen": "2026-11-30T16:29:20.173Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/peer-preflight-peers.vercel.app_greedy.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

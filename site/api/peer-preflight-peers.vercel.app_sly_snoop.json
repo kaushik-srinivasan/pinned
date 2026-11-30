@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://peer-preflight-peers.vercel.app/sly_snoop",
+ "name": "Foundation Lab / Peer collection",
+ "checkedAt": "2026-11-30T16:29:23.025Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-e5bfa53fd23e8cb577467ec4b05f5a5be4aa545f610dceb3bfeddaab1d4c12a5",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-e5bfa53fd23e8cb577467ec4b05f5a5be4aa545f610dceb3bfeddaab1d4c12a5",
+   "firstSeen": "2026-11-30T16:29:23.025Z",
+   "lastSeen": "2026-11-30T16:29:23.025Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/peer-preflight-peers.vercel.app_sly_snoop.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub",
+ "name": "Agentic Trust Hub Assistant",
+ "checkedAt": "2026-11-30T16:29:59.427Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "trust_hub_assistant",
+   "destination": "https://trust-hub-llm.2738777.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "trust_hub_assistant",
+   "destination": "https://trust-hub-llm.2738777.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://2738777-ai.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-83f375b14f30794a4255895589dd6b802b600a4dd7224b9f5f6d1919c2b728b4",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-83f375b14f30794a4255895589dd6b802b600a4dd7224b9f5f6d1919c2b728b4",
+   "firstSeen": "2026-11-30T16:29:59.427Z",
+   "lastSeen": "2026-11-30T16:29:59.427Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/2738777-ai.github.io_agentic-trust-hub_trust_hub.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

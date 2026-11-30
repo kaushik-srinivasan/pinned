@@ -1,0 +1,29 @@
+{
+ "networkUrl": "https://thoth.elghaly.dev/agent/thoth_assistant",
+ "name": "Thoth Assistant",
+ "checkedAt": "2026-11-30T16:30:39.206Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
+ "fileChecks": {
+  "passed": 6,
+  "of": 7
+ },
+ "problems": [
+  {
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "The definition could not be read as JSON.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": null,
+ "fingerprints": [],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/thoth.elghaly.dev_agent_thoth_assistant.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

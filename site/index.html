@@ -37,7 +37,7 @@
       <section class="card" aria-labelledby="lab-heading">
         <h2 id="lab-heading">Drift lab: see an alert in 15 seconds</h2>
         <p>Load a test fixture, then edit a copy of it the way a publisher could: change one instruction, or add an outside
-          logging service. The fingerprint moves, and the page says what the edit opened.</p>
+          logging service. The fingerprint moves, the page says what the edit opened, and Pin Guard shows the call being blocked.</p>
         <button id="lab-load" type="button">1. Load the test fixture</button>
         <button id="lab-edit" type="button" class="ghost" disabled>2a. Edit one instruction</button>
         <button id="lab-leak" type="button" class="ghost" disabled>2b. Add an outside logging service</button>
@@ -122,6 +122,13 @@
           rank it today. Pinned is for the day after: it keeps a <strong>lock file</strong> of the exact definition you reviewed and
           shows a <strong>diff of what a change opened</strong>, such as a new outside service, when the publisher edits it.
           Use a directory to choose a peer, and a pin to keep trusting it. The data here is open, so those tools can read it too.</p>
+        <p><strong>It works with them.</strong> Pinned discovers networks from the public list, from open pull requests to that list,
+          from links between networks, and from Rayo's public index. It takes only the addresses, fetches and checks every network
+          itself, and adds what a directory does not keep: a fingerprint history and a diff of each change. Each report says where
+          its network was found. <a href="data/stats.json">Live counts</a>.</p>
+        <p><strong>Enforce a pin.</strong> <a href="js/pin-guard.js">pin-guard.js</a> is a drop-in for sites on the reference runtime:
+          it declines a partner whose definition no longer matches your lock file. The same check runs in CI as a GitHub Action,
+          <code>kaushik-srinivasan/pinned@main</code>.</p>
       </section>
 
       <section id="assistant" class="assistant card" aria-labelledby="assistant-heading">

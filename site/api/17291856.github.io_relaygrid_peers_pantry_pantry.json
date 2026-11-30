@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://17291856.github.io/relaygrid/peers/pantry/pantry",
+ "name": "pantry",
+ "checkedAt": "2026-11-30T16:30:18.267Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 13,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "pantry_supply_agent names check_pantry_packs; pantry_supply_agent names reserve_relief_pack; pantry_supply_agent names release_relief_pack",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "pantry_supply_agent",
+   "destination": "check_pantry_packs",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "pantry_supply_agent",
+   "destination": "reserve_relief_pack",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "pantry_supply_agent",
+   "destination": "release_relief_pack",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://17291856.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-266d3f6e07e814dd761afc1730e6936bcddf6fc4177ec722be9e8c9082d997d8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-266d3f6e07e814dd761afc1730e6936bcddf6fc4177ec722be9e8c9082d997d8",
+   "firstSeen": "2026-11-30T16:30:18.267Z",
+   "lastSeen": "2026-11-30T16:30:18.267Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/17291856.github.io_relaygrid_peers_pantry_pantry.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

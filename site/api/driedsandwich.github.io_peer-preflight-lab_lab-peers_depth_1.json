@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_1",
+ "name": "Foundation Lab / Peer collection",
+ "checkedAt": "2026-11-30T16:30:23.569Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "depth_1",
+   "destination": "https://peer-preflight-peers.vercel.app",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-765163347c09237a0ff24bc3f57fe80ae24888388a497399acb24f1747bfa7b6",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-765163347c09237a0ff24bc3f57fe80ae24888388a497399acb24f1747bfa7b6",
+   "firstSeen": "2026-11-30T16:30:23.569Z",
+   "lastSeen": "2026-11-30T16:30:23.569Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/driedsandwich.github.io_peer-preflight-lab_lab-peers_depth_1.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

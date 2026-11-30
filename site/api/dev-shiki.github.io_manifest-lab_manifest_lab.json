@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://dev-shiki.github.io/manifest-lab/manifest_lab",
+ "name": "ManifestLab Conformance Workbench",
+ "checkedAt": "2026-11-30T16:29:42.824Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "manifest_coordinator names civic_directory; manifest_coordinator names website_get_workbench_state; manifest_coordinator names website_load_bundle_preset; manifest_coordinator names website_run_conformance_audit; manifest_coordinator names website_simulate_peer_hop; manifest_coordinator names website_clear_audit_workspace",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "manifest_coordinator",
+   "destination": "civic_directory",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "manifest_coordinator",
+   "destination": "website_get_workbench_state",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "manifest_coordinator",
+   "destination": "website_load_bundle_preset",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "manifest_coordinator",
+   "destination": "website_run_conformance_audit",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "manifest_coordinator",
+   "destination": "website_simulate_peer_hop",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "manifest_coordinator",
+   "destination": "website_clear_audit_workspace",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://dev-shiki.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-b63f255f41b7fc5aca6bd30b2add7f21462f3479faa3e102df1592d15ac1632a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b63f255f41b7fc5aca6bd30b2add7f21462f3479faa3e102df1592d15ac1632a",
+   "firstSeen": "2026-11-30T16:29:42.824Z",
+   "lastSeen": "2026-11-30T16:29:42.824Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/dev-shiki.github.io_manifest-lab_manifest_lab.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

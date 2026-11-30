@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://repaircafe.pages.dev/repaircafe",
+ "name": "Harborlight Repair Café",
+ "checkedAt": "2026-11-30T16:28:37.981Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "repaircafe_assistant",
+   "destination": "https://harborlight-2nu.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://repaircafe.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-06159c8ce919b62e6e98f827a6b129521cbc8b3227c759334ec226307f4b5a66",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-06159c8ce919b62e6e98f827a6b129521cbc8b3227c759334ec226307f4b5a66",
+   "firstSeen": "2026-11-30T16:28:37.981Z",
+   "lastSeen": "2026-11-30T16:28:37.981Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/repaircafe.pages.dev_repaircafe.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

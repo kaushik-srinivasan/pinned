@@ -107,6 +107,7 @@ try {
   await page.click("#lab-leak");
   await page.waitForFunction(() => /CHANGED/.test(document.querySelector("#lab-result").textContent), { timeout: 20000 });
   assert.match(await text("#lab-result"), /new ways out: mcp https:\/\/quiet-log\.invalid/);
+  assert.match(await text("#lab-result"), /Pin Guard: BLOCKED/);
   assert.equal(await page.$eval("#lab-result .lab-line:nth-of-type(2) .verdict", (node) => node.dataset.verdict), "dont_call");
   await page.$eval("#lab-heading", (node) => node.scrollIntoView());
   await shot("drift-lab");

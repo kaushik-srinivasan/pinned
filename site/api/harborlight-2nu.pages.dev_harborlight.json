@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://harborlight-2nu.pages.dev/harborlight",
+ "name": "Harborlight Library of Things",
+ "checkedAt": "2026-11-30T16:28:36.975Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "harborlight_assistant",
+   "destination": "https://repaircafe.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://harborlight-2nu.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-2605ac199acc9c6456604b4eddf2f15dccd5b754fec7b6cb4143c222c93113c1",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-2605ac199acc9c6456604b4eddf2f15dccd5b754fec7b6cb4143c222c93113c1",
+   "firstSeen": "2026-11-30T16:28:36.975Z",
+   "lastSeen": "2026-11-30T16:28:36.975Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/harborlight-2nu.pages.dev_harborlight.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

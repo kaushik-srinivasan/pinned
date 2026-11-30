@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://portlink-au-desk.web.app/portlink_desk",
+ "name": "PortLink Desk Assistant",
+ "checkedAt": "2026-11-30T16:30:01.493Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "port_desk_assistant",
+   "destination": "https://portlink-au-sentinel.web.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://portlink-au-desk.web.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-76a9315c12c62d8ad0ea30cd07fcf1c8b75e8051dac40aa317cf3086173acfde",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-76a9315c12c62d8ad0ea30cd07fcf1c8b75e8051dac40aa317cf3086173acfde",
+   "firstSeen": "2026-11-30T16:30:01.493Z",
+   "lastSeen": "2026-11-30T16:30:01.493Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/portlink-au-desk.web.app_portlink_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

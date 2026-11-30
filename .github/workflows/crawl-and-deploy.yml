@@ -35,6 +35,9 @@ jobs:
       - name: Crawl
         if: github.event_name != 'push'
         run: node crawler/crawl.mjs
+        env:
+          # Read-only use: lists open pull requests to the public list of agentic websites.
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Flip the daily-change test fixture
         if: github.event_name != 'push'
         run: node crawler/shift-fixture.mjs

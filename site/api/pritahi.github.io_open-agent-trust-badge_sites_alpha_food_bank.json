@@ -1,0 +1,28 @@
+{
+ "networkUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/alpha/food_bank",
+ "name": "Kutch Community Food Bank",
+ "checkedAt": "2026-11-30T16:30:08.612Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [],
+ "fingerprint": "sha256-808c78894471db95ada66161824b276f96504f50cb6110fa46b05a7596e5c8ee",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-808c78894471db95ada66161824b276f96504f50cb6110fa46b05a7596e5c8ee",
+   "firstSeen": "2026-11-30T16:30:08.612Z",
+   "lastSeen": "2026-11-30T16:30:08.612Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pritahi.github.io_open-agent-trust-badge_sites_alpha_food_bank.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://gacaca6.github.io/repair-route/repair_route",
+ "name": "Repair Route",
+ "checkedAt": "2026-11-30T16:29:43.534Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "route_guide",
+   "destination": "https://raw.githubusercontent.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://gacaca6.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f23eba7158d2ed104f62b0bbf989d12ac30c4453207324e494c20bb41b69190c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f23eba7158d2ed104f62b0bbf989d12ac30c4453207324e494c20bb41b69190c",
+   "firstSeen": "2026-11-30T16:29:43.534Z",
+   "lastSeen": "2026-11-30T16:29:43.534Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/gacaca6.github.io_repair-route_repair_route.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

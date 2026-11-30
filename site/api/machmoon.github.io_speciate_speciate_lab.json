@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://machmoon.github.io/speciate/speciate_lab",
+ "name": "Speciate",
+ "checkedAt": "2026-11-30T16:28:44.926Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://machmoon.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-302af69d29a96343a4cfc3cc2c7a05e1d39d052bb65cffa89ba472c0b5b34896",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-302af69d29a96343a4cfc3cc2c7a05e1d39d052bb65cffa89ba472c0b5b34896",
+   "firstSeen": "2026-11-30T16:28:44.926Z",
+   "lastSeen": "2026-11-30T16:28:44.926Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/machmoon.github.io_speciate_speciate_lab.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

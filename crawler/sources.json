@@ -1,0 +1,18 @@
+{
+  "note": "Other public indexes that Pinned reads to discover networks. It takes only the network addresses, then fetches and checks each network itself. Each network found this way says so in its 'source'.",
+  "indexes": [
+    {
+      "name": "Rayo",
+      "page": "https://akshit9162.github.io/rayo/",
+      "url": "https://akshit9162.github.io/rayo/data/index.json",
+      "list": "networks",
+      "address": "url",
+      "label": "brand"
+    }
+  ],
+  "pullRequests": {
+    "repo": "cognizant-ai-labs/agentic-web",
+    "file": "docs/agentic_websites.md",
+    "max": 100
+  }
+}

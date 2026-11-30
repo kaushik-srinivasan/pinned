@@ -3,9 +3,12 @@
 //
 //   node crawler/crawl.mjs [--seeds <file>] [--out <site folder>] [--only <text>] [--no-upstream]
 //
-// Seeds: crawler/seeds.json, plus every row of the public list of agentic websites in
-// the Open Agentic Web repository (read fresh on each run), plus the partner networks
-// that indexed networks name, up to three links away from a seed.
+// Seeds: crawler/seeds.json; every row of the public list of agentic websites in the
+// Open Agentic Web repository; rows that open pull requests propose adding to that list;
+// network addresses in the other public indexes named in crawler/sources.json (only the
+// addresses are taken: every network is fetched and checked here); and the partner
+// networks that indexed networks name, up to three links away. All are read fresh on
+// each run, and each network records where it was found.
 //
 // Manners: three GET requests per network for its public agent files, no credentials, a
 // plain user agent, a pause between networks, and robots.txt is obeyed: a site that
@@ -45,7 +48,7 @@ const TIMEOUT_MS = 20000;
 const PAUSE_MS = 300;
 // Some hosts send the CORS header only when asked from an origin, as a browser does.
 const CALLER_ORIGIN = "https://kaushik-srinivasan.github.io";
-const MAX_DISCOVERED = 150;
+const MAX_DISCOVERED = 300;
 const MAX_HOPS = 3;
 const UPSTREAM_LIST = "https://raw.githubusercontent.com/cognizant-ai-labs/agentic-web/main/docs/agentic_websites.md";
 const CHANGED_DAYS = 7;
@@ -77,6 +80,59 @@ async function upstreamSeeds() {
   } catch {
     return [];
   }
+}
+
+/** Turn the rows of a list table (or of a diff that adds rows) into seeds. */
+function rowsToSeeds(text, prefix, source) {
+  const seeds = [];
+  for (const line of text.split("\n")) {
+    if (!line.startsWith(`${prefix}|http`)) continue;
+    const cells = line.slice(prefix.length).trim().replace(/^\||\|$/g, "").split("|").map((cell) => cell.trim());
+    const link = /\((https?:\/\/[^)\s]+)\)/.exec(cells[cells.length - 1] || "");
+    if (link) seeds.push({ site: cells[0], listedName: cells[1], address: link[1], source });
+  }
+  return seeds;
+}
+
+/** Rows that open pull requests propose for the public list. Best effort. */
+async function pullRequestSeeds(config) {
+  const seeds = [];
+  if (!config) return seeds;
+  const headers = { "User-Agent": USER_AGENT, Accept: "application/vnd.github+json" };
+  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  try {
+    const list = await fetch(`https://api.github.com/repos/${config.repo}/pulls?state=open&per_page=${Math.min(100, config.max || 50)}`, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
+    if (!list.ok) return seeds;
+    for (const pull of await list.json()) {
+      const files = await fetch(`https://api.github.com/repos/${config.repo}/pulls/${pull.number}/files?per_page=100`, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
+      if (!files.ok) break;
+      for (const file of await files.json()) {
+        if (file.filename === config.file && file.patch) seeds.push(...rowsToSeeds(file.patch, "+", `proposed for the public list in pull request #${pull.number}`));
+      }
+    }
+  } catch {
+    // An unreadable API adds nothing.
+  }
+  return seeds;
+}
+
+/** Network addresses from other public indexes. Only the addresses and names are taken. */
+async function otherIndexSeeds(indexes) {
+  const seeds = [];
+  for (const index of indexes || []) {
+    try {
+      if (!(await robotsAllow(index.url))) continue;
+      const response = await politeFetch(index.url);
+      if (!response.ok) continue;
+      const data = await response.json();
+      for (const entry of data[index.list] || []) {
+        if (typeof entry?.[index.address] === "string") seeds.push({ site: "", listedName: entry[index.label] || "", address: entry[index.address], source: `found in ${index.name}'s public index` });
+      }
+    } catch {
+      // An unreadable index adds nothing.
+    }
+  }
+  return seeds;
 }
 
 const robotsCache = new Map();
@@ -148,15 +204,19 @@ function badge(state, colour, title) {
 }
 
 const fileSeeds = readJson(seedsPath, { seeds: [] }).seeds;
-const listSeeds = process.argv.includes("--no-upstream") || only ? [] : await upstreamSeeds();
+const offline = process.argv.includes("--no-upstream") || Boolean(only);
+const sources = readJson(join(here, "sources.json"), {});
+const listSeeds = offline ? [] : await upstreamSeeds();
+const pullSeeds = offline ? [] : await pullRequestSeeds(sources.pullRequests);
+const indexSeeds = offline ? [] : await otherIndexSeeds(sources.indexes);
 const seenAddress = new Set();
 const seeds = [];
-for (const seed of [...fileSeeds, ...listSeeds]) {
+for (const seed of [...fileSeeds, ...listSeeds, ...pullSeeds, ...indexSeeds]) {
   if (seenAddress.has(seed.address) || (only && !seed.address.includes(only))) continue;
   seenAddress.add(seed.address);
   seeds.push({ ...seed, hops: 0 });
 }
-console.log(`Seeds: ${fileSeeds.length} from seeds.json, ${listSeeds.length} read from the public list, ${seeds.length} distinct.`);
+console.log(`Seeds: ${fileSeeds.length} from seeds.json, ${listSeeds.length} from the public list, ${pullSeeds.length} from open pull requests, ${indexSeeds.length} from other public indexes, ${seeds.length} distinct.`);
 
 const previous = readJson(join(out, "index.json"), { sites: [] });
 const history = readJson(join(out, "history.json"), {});
@@ -212,8 +272,8 @@ while (queue.length) {
     for (const url of report.calls || []) {
       let reserved = true;
       try {
-        // .invalid is a reserved name that never resolves; the test fixtures use it.
-        reserved = /\.invalid$/i.test(new URL(url).hostname);
+        // Reserved names that never resolve; test fixtures and examples use them.
+        reserved = /(\.invalid|\.example|\.test|\.localhost|^localhost|^127\.|^\[::1\])$|^localhost$|^127\./i.test(new URL(url).hostname);
       } catch {
         reserved = true;
       }
@@ -268,6 +328,14 @@ writeFileSync(join(out, "snapshot.json"), text({
 
 // The static API and the badges: one file each per network.
 const catalog = new Catalog({ index: { generatedAt, sites }, changes, history });
+// Every headline number in one file, so pages and write-ups never state a stale count.
+const bySource = {};
+for (const site of sites) {
+  const kind = /pull request/.test(site.source || "") ? "open pull requests to the public list" : /^named by/.test(site.source || "") ? "links from other networks" : site.source || "unknown";
+  bySource[kind] = (bySource[kind] || 0) + 1;
+}
+const third = changes.changes.filter((change) => !change.fixture && !change.ours);
+writeFileSync(join(out, "stats.json"), text({ ...catalog.stats(), origins: new Set(sites.map((site) => site.origin).filter(Boolean)).size, bySource, changesOnRecord: changes.changes.length, changesOnOtherPublishersNetworks: third.length, skippedByRobots }));
 for (const folder of ["api", "badge"]) {
   rmSync(join(siteDir, folder), { recursive: true, force: true });
   mkdirSync(join(siteDir, folder), { recursive: true });

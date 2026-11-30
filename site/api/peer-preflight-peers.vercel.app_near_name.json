@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://peer-preflight-peers.vercel.app/near_name",
+ "name": "Foundation Lab / Peer collection",
+ "checkedAt": "2026-11-30T16:30:44.566Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
+ "fileChecks": {
+  "passed": 5,
+  "of": 7
+ },
+ "problems": [
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "The manifest has no complete entry named near_name.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "No definition URL.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": null,
+ "fingerprints": [],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/peer-preflight-peers.vercel.app_near_name.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

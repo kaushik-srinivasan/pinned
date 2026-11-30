@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+ "name": "Gatehouse",
+ "checkedAt": "2026-11-30T16:28:40.977Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "gatehouse_concierge names gate_peer",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "gatehouse_concierge",
+   "destination": "gate_peer",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://zuhairhalawa.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
+   "firstSeen": "2026-11-30T16:28:40.977Z",
+   "lastSeen": "2026-11-30T16:28:40.977Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zuhairhalawa.github.io_gatehouse_gatehouse.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

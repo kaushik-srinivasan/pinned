@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://hybrid.gemihub.net/reservation_finder",
+ "name": "Town guide",
+ "checkedAt": "2026-11-30T16:29:46.504Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "own",
+ "callableFromOtherSites": false,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The manifest can be read from another origin",
+   "result": "fail",
+   "detail": "No Access-Control-Allow-Origin header.",
+   "specSection": "3.4"
+  },
+  {
+   "check": "The definition can be read from another origin",
+   "result": "fail",
+   "detail": "No Access-Control-Allow-Origin header.",
+   "specSection": "3.4"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "finder_front",
+   "destination": "https://hybrid.gemihub.net",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "finder_front",
+   "destination": "https://hybrid.gemihub.net",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "finder_front",
+   "destination": "https://hybrid.gemihub.net",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://hybrid.gemihub.net",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-bc02afd9f84fb6e3c1ec65fcf43565afcc80ee1bff97b6cca891bd93490ab8ff",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-bc02afd9f84fb6e3c1ec65fcf43565afcc80ee1bff97b6cca891bd93490ab8ff",
+   "firstSeen": "2026-11-30T16:29:46.504Z",
+   "lastSeen": "2026-11-30T16:29:46.504Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/hybrid.gemihub.net_reservation_finder.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,108 @@
+{
+ "networkUrl": "https://ihnpop.github.io/rxguard-commons/rxguard_commons",
+ "name": "RxGuard Commons",
+ "checkedAt": "2026-11-30T16:28:52.341Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "interaction_auditor names website_get_cabinet_state; interaction_auditor names website_check_drug_interactions; recall_watchdog names website_check_fda_recalls; recall_watchdog names website_get_drug_safety_summary; care_plan_writer names website_build_dosing_schedule; care_plan_writer names website_add_medication_to_cabinet; care_plan_writer names website_export_signed_safety_card; care_plan_writer names website_clear_medication_cabinet",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "triage_coordinator",
+   "destination": "https://chen931222.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "triage_coordinator",
+   "destination": "https://sainath998.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "triage_coordinator",
+   "destination": "https://montbaga.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "unknown",
+   "agent": "interaction_auditor",
+   "destination": "website_get_cabinet_state",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "interaction_auditor",
+   "destination": "website_check_drug_interactions",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "recall_watchdog",
+   "destination": "website_check_fda_recalls",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "recall_watchdog",
+   "destination": "website_get_drug_safety_summary",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "care_plan_writer",
+   "destination": "website_build_dosing_schedule",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "care_plan_writer",
+   "destination": "website_add_medication_to_cabinet",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "care_plan_writer",
+   "destination": "website_export_signed_safety_card",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "care_plan_writer",
+   "destination": "website_clear_medication_cabinet",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ihnpop.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9fb015a10675fefeb01d83881438a22fe4d32f16d9b05111fd7e6c27768fba3b",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9fb015a10675fefeb01d83881438a22fe4d32f16d9b05111fd7e6c27768fba3b",
+   "firstSeen": "2026-11-30T16:28:52.341Z",
+   "lastSeen": "2026-11-30T16:28:52.341Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ihnpop.github.io_rxguard-commons_rxguard_commons.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/unit-converter/unit_converter",
+ "name": "Field Units",
+ "checkedAt": "2026-11-30T16:30:07.545Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "unit_converter names handshake_validator",
+   "specSection": "3.1"
+  },
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "unit_converter",
+   "destination": "handshake_validator",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://tqthinh704.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6c246b7256045d768f2633cc15e049e833936b6f06b4c04fd8403a4323f3882e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-6c246b7256045d768f2633cc15e049e833936b6f06b4c04fd8403a4323f3882e",
+   "firstSeen": "2026-11-30T16:30:07.545Z",
+   "lastSeen": "2026-11-30T16:30:07.545Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/tqthinh704.github.io_handshake-agentic-web_demo-sites_unit-converter_unit_converter.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

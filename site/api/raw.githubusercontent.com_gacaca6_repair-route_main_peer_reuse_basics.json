@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/reuse_basics",
+ "name": "Reuse Basics",
+ "checkedAt": "2026-11-30T16:30:37.972Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
+   "firstSeen": "2026-11-30T16:30:37.972Z",
+   "lastSeen": "2026-11-30T16:30:37.972Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/raw.githubusercontent.com_gacaca6_repair-route_main_peer_reuse_basics.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

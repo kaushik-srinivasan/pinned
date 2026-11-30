@@ -3,6 +3,7 @@
 import { Catalog, REACH, VERDICTS, VERDICT_MEANING } from "./catalog.js";
 import { Pins } from "./pins.js";
 import { Vet } from "./vet.js";
+import { PinGuard } from "./pin-guard.js";
 
 const REACH_SHORT = { static: "Static only", own: "Own origin", declared: "Declared peers", undeclared: "Undeclared reach", unknown: "Unreadable" };
 const RESULT_MARK = { pass: "Pass", warn: "Warning", fail: "Fail", na: "Not decided" };
@@ -144,7 +145,7 @@ export class App {
   /** Draw the table for the current search and filters. */
   static renderTable() {
     const reach = App.el("#f-reach").value;
-    const found = App.catalog.search({ query: App.el("#q").value, reach: reach ? [reach] : [], limit: 50 });
+    const found = App.catalog.search({ query: App.el("#q").value, reach: reach ? [reach] : [], limit: 1000 });
     let rows = found.results;
     if (App.el("#f-problems").checked) {
       rows = rows.filter((row) => !row.reachable || (App.catalog.find(row.networkUrl).score?.failed || 0) > 0 || (App.catalog.find(row.networkUrl).brokenCalls || []).length > 0);
@@ -417,6 +418,8 @@ export class App {
     out.append(line("After the edit", after));
     const notes = Vet.describeChange(before, after).notes;
     out.append(App.make("p", `CHANGED. ${notes.join("; ") || "The definition differs."}.`, "alert bad"));
+    const guard = PinGuard.check({ [App.lab.url]: `sha256-${before.sha256}` }, App.lab.url, after.sha256);
+    out.append(App.make("p", guard.status === "mismatch" ? "Pin Guard: BLOCKED. A site that locked the published version declines this call, so the edited network never runs." : "Pin Guard: allowed.", guard.status === "mismatch" ? "alert bad" : "alert good"));
     out.append(App.make("p", "This is what a pin check shows when a publisher makes the same edit. The edit was made on a copy in this tab; nothing was published.", "muted"));
   }
 

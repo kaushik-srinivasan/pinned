@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://deeptanshuyadav4.github.io/claimcheck/claimcheck",
+ "name": "ClaimCheck",
+ "checkedAt": "2026-11-30T16:29:04.618Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://deeptanshuyadav4.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9a292086fb18ee4c122220f4d40b8cad3e0ff437f5cebaee6ed8a6ad71b4a102",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9a292086fb18ee4c122220f4d40b8cad3e0ff437f5cebaee6ed8a6ad71b4a102",
+   "firstSeen": "2026-11-30T16:29:04.618Z",
+   "lastSeen": "2026-11-30T16:29:04.618Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/deeptanshuyadav4.github.io_claimcheck_claimcheck.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

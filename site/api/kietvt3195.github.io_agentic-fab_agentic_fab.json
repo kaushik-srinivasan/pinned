@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://kietvt3195.github.io/agentic-fab/agentic_fab",
+ "name": "AgenticFab",
+ "checkedAt": "2026-11-30T16:28:50.867Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "agentic_fab_frontman names website_list_profiles; agentic_fab_frontman names website_apply_to_workbench; structural_bom_agent names website_list_profiles; structural_bom_agent names website_calculate_bom_and_deflection; cutlist_optimizer_agent names website_optimize_cut_list; quote_compliance_agent names website_issue_signed_rfq",
+   "specSection": "3.1"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "agentic_fab_frontman",
+   "destination": "website_list_profiles",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "agentic_fab_frontman",
+   "destination": "website_apply_to_workbench",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "structural_bom_agent",
+   "destination": "website_list_profiles",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "structural_bom_agent",
+   "destination": "website_calculate_bom_and_deflection",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "cutlist_optimizer_agent",
+   "destination": "website_optimize_cut_list",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "quote_compliance_agent",
+   "destination": "website_issue_signed_rfq",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://kietvt3195.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ce8ea702fdb0e5284f5260f4e40729d5a935fe85ab4ba03e514b7f2750b2a8e0",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ce8ea702fdb0e5284f5260f4e40729d5a935fe85ab4ba03e514b7f2750b2a8e0",
+   "firstSeen": "2026-11-30T16:28:50.867Z",
+   "lastSeen": "2026-11-30T16:28:50.867Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/kietvt3195.github.io_agentic-fab_agentic_fab.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}
