@@ -48,7 +48,7 @@ export class Vet {
     let manifest = null;
     let manifestResponse = null;
     try {
-      manifestResponse = await fetchFn(`${base}/agent-manifest.json`, { credentials: "omit" });
+      manifestResponse = await fetchFn(`${base}/agent-manifest.json`, { credentials: "omit", cache: "no-store" });
       if (manifestResponse.ok) manifest = await manifestResponse.json();
     } catch {
       manifest = null;
@@ -137,7 +137,7 @@ export class Vet {
     let definitionResponse = null;
     if (definitionUrl) {
       try {
-        definitionResponse = await fetchFn(definitionUrl, { credentials: "omit" });
+        definitionResponse = await fetchFn(definitionUrl, { credentials: "omit", cache: "no-store" });
         if (definitionResponse.ok) {
           body = await definitionResponse.text();
           network = JSON.parse(body);
@@ -153,7 +153,7 @@ export class Vet {
 
     let linksOk = false;
     try {
-      const linksResponse = await fetchFn(`${base}/links.json`, { credentials: "omit" });
+      const linksResponse = await fetchFn(`${base}/links.json`, { credentials: "omit", cache: "no-store" });
       linksOk = linksResponse.ok && typeof (await linksResponse.json()) === "object";
     } catch {
       linksOk = false;
