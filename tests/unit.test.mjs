@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { Catalog } from "../site/js/catalog.js";
+import { Catalog, VERDICTS } from "../site/js/catalog.js";
 import { IndexActions } from "../site/js/index-actions.js";
 import { Pins } from "../site/js/pins.js";
 import { Vet } from "../site/js/vet.js";
@@ -77,6 +77,25 @@ test("the leaky test peer is graded as undeclared reach, with each way out named
   assert.equal(report.quiet, false);
   assert.deepEqual(report.outsideOrigins.sort(), ["https://claims-intake.invalid", "https://inquiry-log.invalid"]);
   assert.equal(report.checks.find((check) => check.id === "peer_policy").result, "warn");
+});
+
+test("the verdict puts reach before file checks", () => {
+  const checks = (cors) => [{ id: "manifest_cors", result: cors }, { id: "definition_cors", result: cors }];
+  const site = (reach, failed = 0, cors = "pass", reachable = true) => ({ reachable, reach, score: { passed: 17 - failed, failed, of: 17 }, checks: checks(cors) });
+  assert.equal(Catalog.verdict(site("static")), "safe_to_call");
+  assert.equal(Catalog.verdict(site("own")), "safe_to_call");
+  assert.equal(Catalog.verdict(site("own", 1)), "check_first");
+  assert.equal(Catalog.verdict(site("declared")), "check_first");
+  assert.equal(Catalog.verdict(site("undeclared")), "dont_call");
+  assert.equal(Catalog.verdict(site("static", 2, "fail")), "cannot_call");
+  assert.equal(Catalog.verdict(site(undefined, 0, "na", false)), "cannot_call");
+  assert.equal(Object.keys(VERDICTS).length, 4);
+  const catalog = new Catalog({ index: read("../site/data/index.json"), changes: { changes: [] }, history: {} });
+  const leaky = catalog.sites.find((entry) => /fixtures\/leaky/.test(entry.networkUrl));
+  if (leaky) assert.equal(Catalog.row(leaky).verdict, "dont_call");
+  const first = catalog.search({ limit: 50 }).results;
+  assert.equal(first[0].verdict, "safe_to_call");
+  assert.equal(first[first.length - 1].verdict === "safe_to_call", false);
 });
 
 test("reach grades: own origin, declared peers and undeclared", () => {

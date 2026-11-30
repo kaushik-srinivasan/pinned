@@ -53,7 +53,7 @@
           <p id="count" class="muted" aria-live="polite"></p>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Network</th><th class="num">Checks</th><th>Reach</th><th class="num">Agents</th><th>Fingerprint</th></tr></thead>
+              <thead><tr><th>Network</th><th>Verdict</th><th>Reach</th><th class="num">File checks</th><th>Fingerprint</th></tr></thead>
               <tbody id="rows"></tbody>
             </table>
           </div>
@@ -93,10 +93,23 @@
           <dt><span class="badge" data-reach="undeclared">Undeclared reach</span></dt>
           <dd>It names an origin its peer policy does not list, its policy is open, it runs publisher code, or a tool name resolves to nothing.</dd>
         </dl>
-        <p class="muted">The checks column is the share of 17 published-file checks passed, from sections 2, 3 and 6 of MVP Profile 0.3.
-          It is not a safety rating. What a site's runtime does when it runs, such as showing consent cards, cannot be read from its
-          files and is not scored. The data is open: <a href="data/index.json">index.json</a>, <a href="data/changes.json">changes.json</a>,
+        <p><strong>The verdict puts reach first.</strong> <em>Safe to call</em>: nothing in its published files gives a request a way
+          past its publisher's own site, and no file check failed. <em>Check first</em>: it names other origins its peer policy lists,
+          or a check failed. <em>Don't call</em>: it can pass a request somewhere its own policy does not account for.
+          <em>Can't be called</em>: another site's browser cannot load it. A network with clean files and an undeclared way out is
+          never rated above "don't call".</p>
+        <p class="muted">File checks are 17 checks on the published files, from sections 2, 3 and 6 of MVP Profile 0.3. A verdict is a
+          reading of files, not a guarantee. What a site's runtime does when it runs, such as showing consent cards, cannot be read
+          from its files. The data is open: <a href="data/index.json">index.json</a>, <a href="data/changes.json">changes.json</a>,
           <a href="data/history.json">history.json</a>, <a href="data/agents.lock.json">agents.lock.json</a>.</p>
+      </section>
+
+      <section class="card grades" aria-labelledby="fits-heading">
+        <h2 id="fits-heading">Where Pinned fits</h2>
+        <p>Directories and search engines for the open agentic web, such as Agent Atlas and Rayo, help you <em>find</em> an agent and
+          rank it today. Pinned is for the day after: it keeps a <strong>lock file</strong> of the exact definition you reviewed and
+          shows a <strong>diff of what a change opened</strong>, such as a new outside service, when the publisher edits it.
+          Use a directory to choose a peer, and a pin to keep trusting it. The data here is open, so those tools can read it too.</p>
       </section>
 
       <section id="assistant" class="assistant card" aria-labelledby="assistant-heading">

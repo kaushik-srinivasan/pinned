@@ -1,6 +1,6 @@
 // The page: the index table, a network's report, the live check, pins and the change
 // feed. Everything here works with no AI key. site.js adds the assistant on top.
-import { Catalog, REACH } from "./catalog.js";
+import { Catalog, REACH, VERDICTS, VERDICT_MEANING } from "./catalog.js";
 import { Pins } from "./pins.js";
 import { Vet } from "./vet.js";
 
@@ -89,6 +89,20 @@ export class App {
     return node;
   }
 
+  /**
+   * A verdict label for a network.
+   *
+   * :param site: A site report.
+   * :return: The element.
+   */
+  static verdictTag(site) {
+    const verdict = Catalog.verdict(site);
+    const node = App.make("span", VERDICTS[verdict], "verdict");
+    node.dataset.verdict = verdict;
+    node.title = VERDICT_MEANING[verdict];
+    return node;
+  }
+
   /** Draw the counts at the top. */
   static renderStats() {
     const stats = App.catalog.stats();
@@ -96,12 +110,14 @@ export class App {
     box.replaceChildren();
     const items = [
       [stats.total, "networks indexed"],
+      [stats.safe, "safe to call"],
+      [stats.dontCall, "don't call: undeclared reach"],
       [stats.unreachable, "listed but unreadable"],
       [stats.notCrossOrigin, "not readable from another origin"],
-      [stats.static, "static only"],
-      [stats.undeclared, "with undeclared reach"],
       [stats.brokenCalls, "partner calls that cannot work"],
-      [stats.changed, "changed since first seen"],
+      stats.changed
+        ? [stats.changed, "changed since first seen"]
+        : [stats.fingerprinted, "fingerprints on file; changes show below as publishers edit"],
     ];
     for (const [value, label] of items) {
       const cell = App.make("div", "", "stat");
@@ -128,11 +144,14 @@ export class App {
       if (row.networkUrl === App.selected) line.className = "selected";
       const name = document.createElement("td");
       name.append(App.make("strong", row.name || row.networkUrl), App.make("span", new URL(row.networkUrl).host, "host"));
-      const score = App.make("td", row.reachable ? `${row.score}%` : "n/a", "num");
+      const record = App.catalog.find(row.networkUrl);
+      const verdictCell = document.createElement("td");
+      verdictCell.append(App.verdictTag(record));
+      const score = App.make("td", row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a", "num");
       const reachCell = document.createElement("td");
       reachCell.append(App.badge(row.reachable ? row.reach : "unknown"));
       const print = App.make("td", row.fingerprint ? row.fingerprint.slice(7, 17) : "none", "mono");
-      line.append(name, score, reachCell, App.make("td", String(row.agents), "num"), print);
+      line.append(name, verdictCell, reachCell, score, print);
       const open = App.openReport.bind(null, row.networkUrl);
       line.addEventListener("click", open);
       line.addEventListener("keydown", (event) => {
@@ -177,9 +196,12 @@ export class App {
       box.append(...App.driftNotes(site, live));
     }
     if (site.reachable) {
+      const banner = App.make("p", "", "verdict-banner");
+      banner.dataset.verdict = Catalog.verdict(site);
+      banner.append(App.make("strong", VERDICTS[Catalog.verdict(site)]), App.make("span", ` ${VERDICT_MEANING[Catalog.verdict(site)]}`));
       const head = App.make("p", "", "report-head");
-      head.append(App.badge(site.reach), App.make("span", ` ${site.score.percent}% of ${site.score.of} checks. ${site.agents.length} ${site.agents.length === 1 ? "agent" : "agents"}: ${site.agents.join(", ")}.`));
-      box.append(head, App.make("p", REACH[site.reach], "muted"));
+      head.append(App.badge(site.reach), App.make("span", ` ${site.score.passed} of ${site.score.of} file checks passed. ${site.agents.length} ${site.agents.length === 1 ? "agent" : "agents"}: ${site.agents.join(", ")}.`));
+      box.append(banner, head, App.make("p", REACH[site.reach], "muted"));
       const print = App.make("p", "Fingerprint ", "muted");
       print.append(App.make("code", `sha256-${site.sha256}`));
       box.append(print);

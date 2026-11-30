@@ -91,7 +91,9 @@ while (queue.length) {
   if (!seed.discoveredFrom) {
     for (const url of report.calls || []) {
       const known = sites.some((site) => site.networkUrl === url) || queued.has(url);
-      if (!known && discovered < MAX_DISCOVERED && !only) {
+      // .invalid is a reserved name that never resolves; the test fixtures use it.
+      const reserved = /\.invalid$/i.test(new URL(url).hostname);
+      if (!known && !reserved && discovered < MAX_DISCOVERED && !only) {
         queued.add(url);
         discovered += 1;
         queue.push({ address: url, site: "", listedName: "", source: `named by ${report.listedName || report.name}`, discoveredFrom: report.networkUrl });

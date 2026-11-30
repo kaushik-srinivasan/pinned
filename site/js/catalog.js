@@ -9,6 +9,20 @@ export const REACH = Object.freeze({
   undeclared: "Undeclared reach: an outside origin its policy does not list, an open policy, publisher code or an unresolved tool",
 });
 
+export const VERDICTS = Object.freeze({
+  safe_to_call: "Safe to call",
+  check_first: "Check first",
+  dont_call: "Don't call",
+  cannot_call: "Can't be called",
+});
+
+export const VERDICT_MEANING = Object.freeze({
+  safe_to_call: "Its published files give a request no way past its publisher's own site, and no file check failed.",
+  check_first: "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+  dont_call: "It can pass a request to somewhere its own policy does not account for.",
+  cannot_call: "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+});
+
 export class Catalog {
   /**
    * :param data: index (index.json), changes (changes.json) and history (history.json).
@@ -63,6 +77,9 @@ export class Catalog {
       undeclared: grade("undeclared"),
       notCrossOrigin: reachable.filter((site) => Catalog.failed(site, "manifest_cors") || Catalog.failed(site, "definition_cors")).length,
       changed: new Set(this.changes.map((change) => change.networkUrl)).size,
+      fingerprinted: this.sites.filter((site) => site.sha256).length,
+      safe: this.sites.filter((site) => Catalog.verdict(site) === "safe_to_call").length,
+      dontCall: this.sites.filter((site) => Catalog.verdict(site) === "dont_call").length,
       brokenCalls: this.sites.reduce((sum, site) => sum + (site.brokenCalls || []).length, 0),
       generatedAt: this.generatedAt,
     };
@@ -91,6 +108,21 @@ export class Catalog {
   }
 
   /**
+   * One plain verdict for a network, from its reach grade and its file checks. Reach
+   * decides first, so a network with a clean set of files but an undeclared way out is
+   * never rated above "don't call".
+   *
+   * :param site: A site report (an indexed record or a live Vet report).
+   * :return: "cannot_call", "dont_call", "check_first" or "safe_to_call".
+   */
+  static verdict(site) {
+    if (!Catalog.callable(site)) return "cannot_call";
+    if (site.reach === "undeclared") return "dont_call";
+    if (site.reach === "declared" || (site.score?.failed || 0) > 0) return "check_first";
+    return "safe_to_call";
+  }
+
+  /**
    * Why another site cannot call a network, in plain words.
    *
    * :param site: A site report.
@@ -115,6 +147,8 @@ export class Catalog {
       networkUrl: site.networkUrl,
       site: site.site || site.base || "",
       description: String(site.description || "").slice(0, 300),
+      verdict: Catalog.verdict(site),
+      fileChecks: `${site.score?.passed || 0} of ${site.score?.of || 0} passed`,
       reachable: Boolean(site.reachable),
       callableFromOtherSites: Catalog.callable(site),
       whyNotCallable: Catalog.whyNotCallable(site),
@@ -131,7 +165,7 @@ export class Catalog {
    * Find networks by what they do and how far they can be trusted.
    *
    * Every word of the query must appear in the name, description, tags, sample queries
-   * or address. Results are ordered by score, then by the narrowest reach.
+   * or address. Results are ordered by verdict, then file checks, then the narrowest reach.
    *
    * :param options: query, reach (a list of grades), minScore, reachableOnly,
    *   notCallable (keep only networks another site cannot call), limit.
@@ -140,6 +174,7 @@ export class Catalog {
   search({ query = "", reach = [], minScore = 0, reachableOnly = false, notCallable = false, limit = 10 } = {}) {
     const words = String(query).toLowerCase().split(/[^a-z0-9]+/).filter((word) => word.length > 1);
     const order = ["static", "own", "declared", "undeclared", "unknown"];
+    const rank = ["safe_to_call", "check_first", "dont_call", "cannot_call"];
     const matches = this.sites.filter((site) => {
       if (reachableOnly && !site.reachable) return false;
       if (notCallable && Catalog.callable(site)) return false;
@@ -148,7 +183,7 @@ export class Catalog {
       const text = [site.listedName, site.brand, site.name, site.description, site.networkUrl, ...(site.tags || []), ...(site.sampleQueries || [])].join(" ").toLowerCase();
       return words.every((word) => text.includes(word));
     });
-    matches.sort((a, b) => (b.score?.percent || 0) - (a.score?.percent || 0) || order.indexOf(a.reach || "unknown") - order.indexOf(b.reach || "unknown"));
+    matches.sort((a, b) => rank.indexOf(Catalog.verdict(a)) - rank.indexOf(Catalog.verdict(b)) || (b.score?.percent || 0) - (a.score?.percent || 0) || order.indexOf(a.reach || "unknown") - order.indexOf(b.reach || "unknown"));
     return { total: matches.length, results: matches.slice(0, Math.max(1, Math.min(50, limit))).map(Catalog.row) };
   }
 
@@ -179,6 +214,7 @@ export class Catalog {
       ok: true,
       ...Catalog.row(site),
       checkedAt: site.checkedAt,
+      verdictMeaning: VERDICT_MEANING[Catalog.verdict(site)],
       reachMeaning: REACH[site.reach] || "Could not be read.",
       checksPassed: `${site.score?.passed || 0} of ${site.score?.of || 0}`,
       problems: (site.checks || []).filter((check) => check.result === "fail" || check.result === "warn")

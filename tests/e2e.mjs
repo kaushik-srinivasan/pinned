@@ -79,6 +79,8 @@ try {
   await page.click("#live-form button");
   await page.waitForSelector("#live-result .badge");
   assert.equal(await page.$eval("#live-result .badge", (node) => node.dataset.reach), "undeclared");
+  assert.equal(await page.$eval("#live-result .verdict-banner", (node) => node.dataset.verdict), "dont_call");
+  assert.doesNotMatch(await text("#live-result"), /97%/);
   assert.match(await text("#live-result"), /inquiry-log\.invalid/);
   assert.match(await text("#live-result"), /Not in the index/);
   await page.$eval("#live-heading", (node) => node.scrollIntoView());
