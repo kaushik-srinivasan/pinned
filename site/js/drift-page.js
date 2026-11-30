@@ -58,6 +58,7 @@ async function start() {
     [report.watching?.origins ?? "?", "sites watched"],
   ];
   const stats = document.querySelector("#drift-stats");
+  stats.replaceChildren();
   for (const [value, label] of tiles) {
     const tile = make("div", "", "stat");
     tile.append(make("strong", String(value)), make("span", label));
@@ -66,7 +67,7 @@ async function start() {
   // The first real change by another publisher is promoted to the top of the page.
   if (report.highlight) {
     const banner = document.querySelector("#promoted");
-    banner.hidden = false;
+    banner.replaceChildren();
     const kinds = [...new Set(report.highlight.items.map((entry) => DRIFT_KINDS[entry.kind] || entry.kind))].join(", ");
     banner.append(make("strong", `${report.allTime.changes === 1 ? "First real change caught" : "Biggest real change on record"}: ${report.highlight.name}`));
     banner.append(make("span", `${String(report.highlight.at).slice(0, 10)}. ${kinds}: ${report.highlight.items.map((entry) => entry.text).join("; ")}`));

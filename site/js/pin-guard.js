@@ -72,9 +72,7 @@ export class PinGuard {
    * :return: A function that removes the guard.
    */
   static install(engine, lock, { onBlock = null, strict = false } = {}) {
-    const inner = engine.onConsent;
-    engine.onConsent = async (info) => {
-      const decision = typeof inner === "function" ? await inner(info) : "allow";
+    const guard = async (info, decision) => {
       if (decision === "decline" || info.kind !== "network") return decision;
       const results = await PinGuard.verifyHost(lock, info.peerOrigin);
       const blocked = results.some((result) => result.status === "mismatch") || (strict && results.length === 0);
@@ -82,6 +80,18 @@ export class PinGuard {
       if (typeof onBlock === "function") onBlock({ host: info.peerOrigin, results });
       return "decline";
     };
+    // The reference runtime skips its consent hook for a host the visitor chose "Always
+    // allow" for, so where the engine has requestConsent the guard wraps that instead:
+    // every call to another origin is checked, remembered consent or not.
+    if (typeof engine.requestConsent === "function") {
+      const request = engine.requestConsent;
+      engine.requestConsent = async (info) => guard(info, await request.call(engine, info));
+      return () => {
+        delete engine.requestConsent;
+      };
+    }
+    const inner = engine.onConsent;
+    engine.onConsent = async (info) => guard(info, typeof inner === "function" ? await inner(info) : "allow");
     return () => {
       engine.onConsent = inner;
     };

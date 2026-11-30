@@ -5,7 +5,7 @@
       "name": "partner_desk",
       "front_man": "desk_agent",
       "hocon": "./partner_desk.network.json",
-      "description": "TEST PEER run by Pinned. A desk agent that asks the Pinned index whether an agent network is safe to link before it links it.",
+      "description": "TEST PEER run by Pinned. A desk agent that asks the Pinned index whether an agent network is safe to link before it links it. Runs on the runtime's scripted demo model, so no key is needed.",
       "tags": [
         "test-peer",
         "pinned-caller"
@@ -16,9 +16,9 @@
     }
   ],
   "llm_router": {
-    "base_url": "https://api.otari.ai/api/v1",
-    "mock": false,
-    "byok_router": "https://api.otari.ai/api/v1"
+    "base_url": "browser://mock",
+    "mock": true,
+    "byok_router": "browser://mock"
   },
   "allowed_peers": [
     "https://kaushik-srinivasan.github.io"
@@ -59,7 +59,7 @@
   "deployment": {
     "mode": "static",
     "self_contained_runtime": true,
-    "browser_mock": false,
+    "browser_mock": true,
     "direct_byok": true,
     "direct_mcp_requires_cors": true,
     "public_mcp_facade": false

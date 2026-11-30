@@ -106,3 +106,17 @@ Pinned, an index of published agent networks, already computes this digest for e
 network it crawls, keeps each network's digest history, and publishes
 `agents.lock.json` in the format above:
 `https://kaushik-srinivasan.github.io/pinned/data/agents.lock.json`.
+
+## A related finding to mention (verified 2026-11-30)
+
+`engine.requestConsent` returns "allow" for a host the visitor chose "Always allow" for
+without calling `engine.onConsent` (`runtime/engine.js`, `requestConsent`). So any guard a
+site installs on `onConsent` is skipped for remembered hosts. Pin Guard now wraps
+`requestConsent` instead, so every call to another origin is checked. A pin hook inside
+`resolveRemote`, as proposed above, would not depend on either.
+
+## Status of the pull request
+
+Not opened. Kaushik decides. The pull request would touch only `runtime/engine.js` and
+`runtime/remote.js` (the hook and its test), as sized above, and link the live demo:
+https://raw.githack.com/kaushik-srinivasan/pinned/main/site/fixtures/caller/index.html

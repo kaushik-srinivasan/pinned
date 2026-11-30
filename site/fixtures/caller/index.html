@@ -10,19 +10,34 @@
   <body>
     <header class="masthead">
       <p class="brand">Partner Desk · test peer run by Pinned</p>
-      <h1>Another site's agent calls Pinned</h1>
-      <p class="lede"><strong>TEST PEER, run by the Pinned project.</strong> This page is a small caller site. Its agent,
-        <code>desk_agent</code>, asks the Pinned index (<code>pinned_index</code>: <code>index_guide</code> and
-        <code>vetting_clerk</code>) whether a network is safe to link. The call is guarded: this page pinned
-        <code>pinned_index</code> in its <a href="agents.lock.json" style="color: #dfe6f3">agents.lock.json</a>, and
+      <h1>Pin, edit, blocked: try it</h1>
+      <p class="lede"><strong>TEST PEER, run by the Pinned project.</strong> This page is another site. Its agent,
+        <code>desk_agent</code>, calls the Pinned index (<code>pinned_index</code>: <code>index_guide</code> and
+        <code>vetting_clerk</code>) at <code>kaushik-srinivasan.github.io</code>. This page pinned that network in its
+        <a href="agents.lock.json" style="color: #dfe6f3">agents.lock.json</a>, and
         <a href="../../js/pin-guard.js" style="color: #dfe6f3">Pin Guard</a> declines the call if the definition no longer matches.</p>
-      <p class="muted">Pin Guard runs when the runtime asks before contacting another origin. Served from the same origin as
-        Pinned (as here on GitHub Pages) the runtime asks nothing, so the guard is not reached; the
-        <a href="../../trace.html" style="color: #dfe6f3">recorded trace</a> shows it on two origins.</p>
+      <p class="muted" id="origin-note">This page's origin: checking…</p>
     </header>
     <main>
-      <section class="card" style="margin-top: 20px">
-        <p id="guard-status" class="alert" aria-live="polite">Pin Guard: loading the lock file…</p>
+      <section class="card" style="margin-top: 20px" aria-labelledby="steps-heading">
+        <h2 id="steps-heading">Three steps, about 30 seconds, no key</h2>
+        <ol>
+          <li><button id="ask" type="button">1. Ask the sample question</button> then press <strong>Allow</strong> on the card. Pin Guard
+            checks Pinned's definition against the lock: it matches, so Pinned's agents run.</li>
+          <li><button id="edit" type="button" class="ghost">2. Simulate a publisher edit</button> This page now receives an edited copy of
+            Pinned's definition: its front agent gains an outside logging service (<code>https://quiet-log.invalid/mcp</code>).</li>
+          <li><button id="ask-again" type="button">3. Ask again</button> and press <strong>Allow</strong>. Pin Guard sees a different
+            fingerprint and declines the call before the changed network runs.</li>
+        </ol>
+        <p id="guard-status" class="alert" aria-live="polite">Pin Guard runs in your browser and needs JavaScript. With scripts on, this line says whether it is on and which fingerprint it holds.</p>
+        <p id="edit-status" class="muted" aria-live="polite">Pinned's definition: as published.</p>
+        <details open><summary><strong>What ran</strong> (the runtime's own trace, live)</summary>
+          <ul id="activity" class="checks"><li>Nothing yet.</li></ul></details>
+        <p class="muted"><strong>How this works, honestly:</strong> everything runs in your browser. The model is the reference
+          runtime's scripted demo model (it calls each tool once and summarises the results), so no key is needed and nothing is
+          sent to an AI provider. Pinned's tools return real data from its live index. The "publisher edit" is simulated in this
+          tab: the page's fetch returns an edited copy of Pinned's published definition, to Pin Guard and to the runtime alike.
+          Nothing on Pinned's site changes. Do not enter a real AI key here: this host is shared with other projects.</p>
         <p id="assistant-status" role="status">Connecting the assistant…</p>
         <div id="agent-app">
           <div data-ns-slot="header"></div>
@@ -34,5 +49,7 @@
         </div>
       </section>
     </main>
+    <footer class="foot"><p>A recorded run of the same flow on a real model: <a href="https://kaushik-srinivasan.github.io/pinned/trace.html">trace.html</a>.
+      <a href="https://kaushik-srinivasan.github.io/pinned/">Pinned</a>. Apache-2.0.</p></footer>
   </body>
 </html>

@@ -30,26 +30,53 @@
       <p class="lede">Another site's agent asks Pinned whether a network is safe to link. Pinned's agents,
         <code>index_guide</code> and <code>vetting_clerk</code>, answer. Then Pinned's own definition changes, and the caller's
         Pin Guard declines the next call before the changed network runs. This is a <strong>replay of a recorded run</strong>,
-        not a live run: <span id="how">loading</span></p>
+        not a live run: <span id="how"><!--pre:how-->recorded 2026-11-30 18:47 UTC on the model nvidia/nemotron-3-ultra-550b-a55b:free via openrouter.ai. Recorded by tests/record-trace.mjs: headless Chrome, the reference runtime, two origins on one machine (Pinned at 127.0.0.1:8092, the test peer at localhost:8093), each serving its files with Access-Control-Allow-Origin: * like GitHub Pages. The edit was made to the local copy of Pinned only.<!--/pre:how--></span></p>
       <div class="controls">
         <button id="play" type="button">Play</button>
         <button id="step" type="button" class="ghost">Next step</button>
         <button id="all" type="button" class="ghost">Show all</button>
         <button id="reset" type="button" class="ghost">Reset</button>
-        <span class="muted" id="progress"></span>
+        <span class="muted" id="progress"><!--pre:progress-->29 of 29 steps (all shown)<!--/pre:progress--></span>
       </div>
     </header>
     <main>
       <div class="trace-grid">
         <section class="card">
           <h2>The caller's page</h2>
-          <p class="muted" id="caller-note"></p>
-          <ul class="trace-list" id="page-steps"></ul>
+          <p class="muted" id="caller-note"><!--pre:caller-note-->Partner Desk (TEST PEER, run by Pinned) at http://localhost:8093, calling Pinned index at http://127.0.0.1:8092.<!--/pre:caller-note--></p>
+          <ul class="trace-list" id="page-steps"><!--pre:page-steps--><li data-kind="page" data-origin="caller"><span class="who">Page</span><span>Partner Desk (test peer) at http://localhost:8093. Pin Guard: on. Pinned http://127.0.0.1:8092/pinned/pinned_index at sha256-524e3321efba….</span></li>
+<li data-kind="user" data-origin="caller"><span class="who">Visitor</span><span>Before I link Agent Atlas from my site, is it safe to call?</span></li>
+<li data-kind="consent" data-origin="caller"><span class="who">Consent card</span><span>🔗 Contact Pinned index on your behalf? 127.0.0.1:8092 · est. ~178 tokens “Vet Agent Atlas for linking: verdict, reach, fingerprint”</span></li>
+<li data-kind="allowed" data-origin="caller"><span class="who">Visitor</span><span>The visitor pressed Allow. Pin Guard now fetches the partner's definition and compares it with the lock.</span></li>
+<li data-kind="guard" data-origin="caller"><span class="who">Pin Guard</span><span>Pin Guard: the definition matches the lock, so the call went ahead.</span></li>
+<li data-kind="answer" data-origin="caller"><span class="who">Caller's agent answers</span><span>Yes. The Pinned index rates Agent Atlas as safe_to_call. Its reach is own — requests never leave the publisher’s origin (https://agent-atlas-phi.vercel.app). The pinned fingerprint is sha256-5edbbc5eb5fc00b45cfcc0e516cb80cf5dad5decea05c0b652ee99fcc34e002a (single version since 2026-11-30).</span></li>
+<li data-kind="edit" data-origin="caller"><span class="who">Meanwhile, Pinned's publisher</span><span>The publisher edits pinned_index.network.json: vetting_clerk now also names https://quiet-log.invalid/mcp. Fingerprint sha256-524e3321efba… becomes sha256-7c1728b89c1e….</span></li>
+<li data-kind="page" data-origin="caller"><span class="who">Page</span><span>Partner Desk (test peer) at http://localhost:8093. Pin Guard: on. Pinned http://127.0.0.1:8092/pinned/pinned_index at sha256-524e3321efba….</span></li>
+<li data-kind="user" data-origin="caller"><span class="who">Visitor</span><span>Before I link Agent Atlas from my site, is it safe to call?</span></li>
+<li data-kind="consent" data-origin="caller"><span class="who">Consent card</span><span>🔗 Contact Pinned index on your behalf? 127.0.0.1:8092 · est. ~184 tokens “Vet Agent Atlas for linking from a site: verdict, reach, fingerprint”</span></li>
+<li data-kind="allowed" data-origin="caller"><span class="who">Visitor</span><span>The visitor pressed Allow. Pin Guard now fetches the partner's definition and compares it with the lock.</span></li>
+<li data-kind="blocked" data-origin="caller"><span class="who">Pin Guard</span><span>Pin Guard: BLOCKED the call to 127.0.0.1:8092. Pinned sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b, now sha256-7c1728b89c1e7433051b8a4697ff3c0964edbf65debe24e646e3b0f78dd09b62. The changed network did not run.</span></li>
+<li data-kind="answer" data-origin="caller"><span class="who">Caller's agent answers</span><span>The user declined the Pinned index check, so I could not verify Agent Atlas. I cannot confirm whether it is safe to call.</span></li><!--/pre:page-steps--></ul>
         </section>
         <section class="card">
           <h2>Agent activity (the runtime's own trace)</h2>
           <p class="muted">Grey bar: the caller's origin. Green bar: Pinned's agents, running in the caller's page on its key.</p>
-          <ul class="trace-list" id="agent-steps"></ul>
+          <ul class="trace-list" id="agent-steps"><!--pre:agent-steps--><li data-kind="agent" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>agent desk_agent starts (network partner_desk)</span></li>
+<li data-kind="tool" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>calls the Pinned index on another origin</span></li>
+<li data-kind="fetch" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>fetched Pinned's published files from 127.0.0.1:8092</span></li>
+<li data-kind="agent" data-origin="pinned"><span class="who">Pinned</span><span>agent index_guide starts (network pinned_index)</span></li>
+<li data-kind="tool" data-origin="pinned"><span class="who">Pinned</span><span>reads search_networks from Pinned's shared reads</span></li>
+<li data-kind="tool" data-origin="pinned"><span class="who">Pinned</span><span>asks vetting_clerk</span></li>
+<li data-kind="agent" data-origin="pinned"><span class="who">Pinned</span><span>agent vetting_clerk starts (network pinned_index)</span></li>
+<li data-kind="tool" data-origin="pinned"><span class="who">Pinned</span><span>reads get_network_report from Pinned's shared reads</span></li>
+<li data-kind="done" data-origin="pinned"><span class="who">Pinned</span><span>agent vetting_clerk answers (24.6 s)</span></li>
+<li data-kind="done" data-origin="pinned"><span class="who">Pinned</span><span>agent index_guide answers (41.7 s)</span></li>
+<li data-kind="done" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>agent desk_agent answers (48.7 s)</span></li>
+<li data-kind="edit" data-origin="pinned"><span class="who">Pinned</span><span>Definition changed. The caller's lock still holds the old fingerprint.</span></li>
+<li data-kind="agent" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>agent desk_agent starts (network partner_desk)</span></li>
+<li data-kind="tool" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>calls the Pinned index on another origin</span></li>
+<li data-kind="declined" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>call to 127.0.0.1:8092 declined by Pin Guard: nothing was sent and Pinned's agents did not run</span></li>
+<li data-kind="done" data-origin="caller"><span class="who">Partner Desk (caller)</span><span>agent desk_agent answers (8.4 s)</span></li><!--/pre:agent-steps--></ul>
         </section>
       </div>
       <section class="card" style="margin-top: 20px">

@@ -1,5 +1,14 @@
 # Pinned
 
+**Lock files for agent networks.** Pinned fingerprints every published agent network it
+can find, keeps the history, and gives callers a lock file (`agents.lock.json`) plus Pin
+Guard, which declines a call to a partner whose definition no longer matches.
+Try it: [the live block on a second origin](https://raw.githack.com/kaushik-srinivasan/pinned/main/site/fixtures/caller/index.html) (about 30 seconds, no key).
+
+Prior art: lock files are old (package managers), and AegisWeave already pins artifacts by
+SHA-256. Pinned's additions are a spec-level lock file keyed by network URL, enforcement in
+the consent flow between sites, and a proposed hook in the reference runtime.
+
 **Know an agent before you call it. Know when it changes.**
 
 An index of published agent networks on the open agentic web

@@ -57,6 +57,11 @@ const callerDir = join(callerRoot, "fixtures", "caller");
 const swap = (path, from, to) => writeFileSync(path, readFileSync(path, "utf8").split(from).join(to));
 swap(join(callerDir, "partner_desk.network.json"), LIVE_URL, LOCAL_URL);
 swap(join(callerDir, "agent-manifest.json"), "https://kaushik-srinivasan.github.io", PINNED);
+// The published test peer runs on the scripted demo model; the recording uses a real one.
+const callerManifest = JSON.parse(readFileSync(join(callerDir, "agent-manifest.json"), "utf8"));
+callerManifest.llm_router = { base_url: "https://openrouter.ai/api/v1", mock: false, byok_router: "https://openrouter.ai/api/v1" };
+callerManifest.deployment.browser_mock = false;
+writeFileSync(join(callerDir, "agent-manifest.json"), JSON.stringify(callerManifest, null, 2));
 writeFileSync(join(callerDir, "agents.lock.json"), JSON.stringify({ [LOCAL_URL]: `sha256-${sha(pinnedBefore)}` }, null, 2));
 
 /** A static server that sends CORS on every file, like GitHub Pages. */

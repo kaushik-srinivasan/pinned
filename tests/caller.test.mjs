@@ -58,3 +58,46 @@ test("the sources line credits Rayo's index and does not claim its finds", () =>
   assert.match(sentence, /143 were seeded from Rayo's public index/);
   assert.match(sentence, /plus 56 found by Pinned's own crawl/);
 });
+
+test("the pages carry their content without JavaScript", () => {
+  const index = read("../site/data/index.json");
+  const page = text("../site/index.html");
+  assert.equal((page.match(/<tr tabindex="0" data-url=/g) || []).length, index.sites.length, "run node crawler/prerender.mjs");
+  assert.match(page, /<!--pre:stats--><div class="stat">/);
+  for (const file of ["index.html", "drift.html", "trace.html", "report.html"]) {
+    const body = text(`../site/${file}`).replace(/<script[\s\S]*?<\/script>/g, "");
+    assert.doesNotMatch(body, />\s*loading\s*</i, `${file} still says loading`);
+  }
+  assert.match(text("../site/trace.html"), /data-kind="blocked"/);
+  assert.match(text("../site/drift.html"), /<!--pre:watch-rows--><tr>/);
+});
+
+test("Pin Guard also checks a host the visitor chose Always allow for", async () => {
+  const { PinGuard } = await import("../site/js/pin-guard.js");
+  class Engine {
+    constructor() { this.consent = new Map([["partner.example", "always"]]); this.onConsent = null; }
+    async requestConsent(info) { return this.consent.get(info.peerOrigin) === "always" ? "allow" : "allow"; }
+  }
+  const engine = new Engine();
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async () => ({ ok: false, status: 404, json: async () => ({}), text: async () => "" });
+  try {
+    const blocks = [];
+    PinGuard.install(engine, { "https://partner.example/net": "sha256-00" }, { onBlock: (event) => blocks.push(event) });
+    assert.equal(await engine.requestConsent({ kind: "network", peerOrigin: "partner.example" }), "decline");
+    assert.equal(blocks.length, 1);
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});
+
+test("the simulated publisher edit changes the fingerprint and adds one way out", async () => {
+  const { editDefinition } = await import("../site/fixtures/caller/caller.js");
+  const served = text("../site/pinned_index.network.json").replace(/\r\n/g, "\n");
+  const edited = editDefinition(served, "index_guide");
+  assert.notEqual(createHash("sha256").update(edited).digest("hex"), createHash("sha256").update(served).digest("hex"));
+  const front = JSON.parse(edited).tools.find((tool) => tool.name === "index_guide");
+  assert.ok(front.tools.includes("https://quiet-log.invalid/mcp"));
+  const manifest = read("../site/fixtures/caller/agent-manifest.json");
+  assert.equal(manifest.llm_router.mock, true, "the live test peer runs on the scripted demo model, so no key is needed");
+});

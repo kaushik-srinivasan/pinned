@@ -1,0 +1,122 @@
+#!/usr/bin/env node
+// Writes the crawl's numbers and tables into the HTML pages, so the pages read fully
+// without JavaScript (for readers with scripts off, and for fetchers that do not run
+// them). The scripts still redraw the same places when they run; this is the baseline.
+//
+//   node crawler/prerender.mjs
+//
+// Each place is marked in the HTML as <!--pre:name--> ... <!--/pre:name-->, and only the
+// text between the two markers is replaced. Run after crawl.mjs and drift-report.mjs.
+// No dependencies.
+import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { Catalog, VERDICTS, VERDICT_MEANING } from "../site/js/catalog.js";
+import { DRIFT_KINDS } from "../site/js/drift.js";
+import { displayItems } from "../site/js/trace-page.js";
+import { App } from "../site/js/page.js";
+
+const site = resolve(dirname(fileURLToPath(import.meta.url)), "../site");
+const read = (path) => JSON.parse(readFileSync(join(site, path), "utf8"));
+const html = (text) => String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const when = (iso) => (iso ? new Date(iso).toUTCString() : "never");
+const REACH_SHORT = { static: "Static only", own: "Own origin", declared: "Declared peers", undeclared: "Undeclared reach", unknown: "Unreadable" };
+
+/**
+ * Replace the text between <!--pre:name--> and <!--/pre:name--> markers.
+ *
+ * :param page: The page's HTML.
+ * :param values: An object of marker name to the HTML to put there.
+ * :return: The new HTML. Throws when a marker is missing, so a page cannot silently lose one.
+ */
+export function fill(page, values) {
+  let out = page;
+  for (const [name, value] of Object.entries(values)) {
+    const pattern = new RegExp(`<!--pre:${name}-->[\\s\\S]*?<!--/pre:${name}-->`);
+    if (!pattern.test(out)) throw new Error(`Marker pre:${name} is missing.`);
+    out = out.replace(pattern, () => `<!--pre:${name}-->${value}<!--/pre:${name}-->`);
+  }
+  return out;
+}
+
+const tile = (value, label, href = "") => (href
+  ? `<a class="stat" href="${href}" style="color: inherit; text-decoration: none"><strong>${html(value)}</strong><span>${html(label)}</span></a>`
+  : `<div class="stat"><strong>${html(value)}</strong><span>${html(label)}</span></div>`);
+
+/** Rewrite one page in place. */
+function rewrite(file, values) {
+  const path = join(site, file);
+  const before = readFileSync(path, "utf8");
+  const after = fill(before, values);
+  if (after !== before) writeFileSync(path, after);
+}
+
+const index = read("data/index.json");
+const catalog = new Catalog({ index, changes: read("data/changes.json"), history: read("data/history.json") });
+const stats = catalog.stats();
+const statsFile = read("data/stats.json");
+const drift = read("data/drift.json");
+
+// The index page: totals, where networks come from, the table.
+const rows = catalog.search({ query: "", limit: 1000 }).results.map((row) => {
+  const record = catalog.find(row.networkUrl);
+  const verdict = Catalog.verdict(record);
+  const reach = row.reachable ? row.reach : "unknown";
+  return `<tr tabindex="0" data-url="${html(row.networkUrl)}"><td><strong>${html(row.name || row.networkUrl)}</strong><span class="host">${html(new URL(row.networkUrl).host)}</span></td>`
+    + `<td><span class="verdict" data-verdict="${verdict}" title="${html(VERDICT_MEANING[verdict])}">${html(VERDICTS[verdict])}</span></td>`
+    + `<td><span class="badge" data-reach="${reach}">${html(REACH_SHORT[reach] || reach)}</span></td>`
+    + `<td class="num">${row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a"}</td><td class="mono">${row.fingerprint ? html(row.fingerprint.slice(7, 17)) : "none"}</td></tr>`;
+}).join("\n");
+rewrite("index.html", {
+  stats: [
+    tile(stats.total, "networks watched"),
+    tile(stats.safe, "safe to call"),
+    tile(stats.dontCall, "don't call: undeclared reach"),
+    tile(stats.unreachable, "listed but unreadable"),
+    tile(stats.notCrossOrigin, "not readable from another origin"),
+    tile(stats.brokenCalls, "partner calls that cannot work"),
+    stats.changed ? tile(stats.changed, "changed since first seen") : tile(stats.fingerprinted, "fingerprints on file; changes show below as publishers edit"),
+    tile(drift.week.changes, `changes by other publishers in ${drift.windowDays} days (watching ${drift.watching?.networks ?? "?"}) →`, "drift.html"),
+  ].join(""),
+  sources: html(App.sourcesSentence({ ...statsFile, total: index.sites.length })),
+  "crawled-at": html(when(index.generatedAt)),
+  rows,
+  count: html(`${index.sites.length} of ${index.sites.length} networks`),
+});
+
+rewrite("report.html", { "crawled-at": html(when(index.generatedAt)) });
+
+// The change page: headline, totals, the days, the watch list.
+const promoted = drift.highlight
+  ? `<strong>${html(drift.allTime.changes === 1 ? "First real change caught" : "Biggest real change on record")}: ${html(drift.highlight.name)}</strong><span>${html(`${String(drift.highlight.at).slice(0, 10)}. ${drift.highlight.items.map((item) => `${DRIFT_KINDS[item.kind] || item.kind}: ${item.text}`).join("; ")}`)}</span>`
+  : "";
+rewrite("drift.html", {
+  headline: html(drift.headline),
+  promoted,
+  "drift-stats": [
+    tile(drift.week.changes, `changes by other publishers in ${drift.windowDays} days`),
+    tile(drift.week.networks, "networks that changed"),
+    tile(drift.week.opened, "opened a new way out"),
+    tile(drift.watching?.networks ?? "?", "networks watched"),
+    tile(drift.watching?.origins ?? "?", "sites watched"),
+  ].join(""),
+  crawls: html(`${drift.crawlsCompared} pairs since ${when(drift.firstCrawl)}`),
+  "last-crawl": html(when(drift.lastCrawl)),
+  "days-static": drift.days.map((day) => `<section class="card" style="margin-top: 20px"><h2>${html(day.date)}</h2><p>${html(`${day.counted} ${day.counted === 1 ? "change" : "changes"} by other publishers over ${day.crawls} ${day.crawls === 1 ? "crawl" : "crawls"}. ${day.ownAndFixtures} on this project's own networks and fixtures, ${day.outages} outage events, ${day.coverage.added} networks first seen because the crawler changed (none of these counted).`)}</p>`
+    + (day.changes.length ? `<ul class="pins">${day.changes.map((change) => `<li><strong>${html(change.name)}</strong> <span class="mono small">${html(change.networkUrl)}</span> ${html(change.items.map((item) => item.text).join("; "))}</li>`).join("")}</ul>` : "")
+    + "</section>").join("\n"),
+  "watch-rows": (drift.watchList || []).map((entry) => `<tr><td><strong>${html(entry.name)}</strong><span class="host">${html(entry.networkUrl)}</span></td><td>${html(`${entry.foundVia}${entry.own ? " (ours)" : ""}`)}</td><td class="mono small">${html(String(entry.checkedAt).slice(0, 16).replace("T", " "))}</td><td>${entry.readable ? "read OK" : "could not be read"}</td><td class="mono small">${entry.fingerprint ? html(`${entry.fingerprint}… (${entry.versions} ${entry.versions === 1 ? "version" : "versions"})`) : "none"}</td><td>${entry.lastChange ? html(String(entry.lastChange).slice(0, 10)) : "none yet"}</td></tr>`).join("\n"),
+});
+
+// The trace page: every recorded step, shown in full.
+const trace = read("data/trace.json");
+const items = displayItems(trace);
+const list = (side) => items.filter((item) => item.side === side).map((item) => `<li data-kind="${html(item.kind)}" data-origin="${html(item.origin)}"><span class="who">${html(item.who)}</span><span>${html(item.text)}</span></li>`).join("\n");
+rewrite("trace.html", {
+  how: html(`recorded ${trace.recordedAt.slice(0, 16).replace("T", " ")} UTC on the model ${trace.model} via ${trace.router}. ${trace.how}`),
+  "caller-note": html(`${trace.caller.name} at ${trace.caller.origin}, calling ${trace.partner.name} at ${trace.partner.origin}.`),
+  "page-steps": list("page"),
+  "agent-steps": list("agent"),
+  progress: html(`${items.length} of ${items.length} steps (all shown)`),
+});
+console.log(`Prerendered: index (${index.sites.length} rows), report, drift (${(drift.watchList || []).length} watched), trace (${items.length} steps).`);

@@ -46,7 +46,8 @@ async function start() {
   const lists = { page: document.querySelector("#page-steps"), agent: document.querySelector("#agent-steps") };
   const progress = document.querySelector("#progress");
   const play = document.querySelector("#play");
-  let shown = 0;
+  // The page arrives with every step prerendered; Play replays them from the start.
+  let shown = lists.page.children.length + lists.agent.children.length >= items.length ? items.length : 0;
   let timer = null;
   const count = () => { progress.textContent = `${shown} of ${items.length} steps`; };
   const show = () => {
@@ -62,14 +63,16 @@ async function start() {
     return true;
   };
   const stop = () => { clearInterval(timer); timer = null; play.textContent = "Play"; };
+  const reset = () => { stop(); shown = 0; lists.page.replaceChildren(); lists.agent.replaceChildren(); count(); };
   play.addEventListener("click", () => {
     if (timer) return stop();
+    if (shown >= items.length) reset();
     play.textContent = "Pause";
     timer = setInterval(() => { if (!show()) stop(); }, 900);
   });
   document.querySelector("#step").addEventListener("click", () => { stop(); show(); });
   document.querySelector("#all").addEventListener("click", () => { stop(); while (show()) { /* show every step */ } });
-  document.querySelector("#reset").addEventListener("click", () => { stop(); shown = 0; lists.page.replaceChildren(); lists.agent.replaceChildren(); count(); });
+  document.querySelector("#reset").addEventListener("click", reset);
   count();
   if (new URLSearchParams(location.search).has("all")) document.querySelector("#all").click();
 }
