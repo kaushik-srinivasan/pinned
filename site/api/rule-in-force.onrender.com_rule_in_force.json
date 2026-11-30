@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://rule-in-force.onrender.com/rule_in_force",
+ "name": "Rule in force Assistant",
+ "checkedAt": "2026-11-30T16:00:10.094Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rule-in-force.onrender.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a8875e7c961c3dcfa45d4c4c02e54ad05904d750852058f5f006501b88f26b6d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a8875e7c961c3dcfa45d4c4c02e54ad05904d750852058f5f006501b88f26b6d",
+   "firstSeen": "2026-11-30T00:22:15.861Z",
+   "lastSeen": "2026-11-30T16:00:10.094Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rule-in-force.onrender.com_rule_in_force.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

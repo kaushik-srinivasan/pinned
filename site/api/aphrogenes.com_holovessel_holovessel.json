@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+ "name": "Holovessel 络宇",
+ "checkedAt": "2026-11-30T16:00:00.667Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "fufu names chosen_agent",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "fufu",
+   "destination": "https://isaro.aphrogenes.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "fufu",
+   "destination": "https://akshit9162.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "fufu",
+   "destination": "https://agent-atlas-phi.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "unknown",
+   "agent": "fufu",
+   "destination": "chosen_agent",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://aphrogenes.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-41485dd5b5707f94a60707eda14272c0c372847cc1b929e24696ab8cf70e5ae3",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-41485dd5b5707f94a60707eda14272c0c372847cc1b929e24696ab8cf70e5ae3",
+   "firstSeen": "2026-11-30T00:22:13.835Z",
+   "lastSeen": "2026-11-30T16:00:00.667Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/aphrogenes.com_holovessel_holovessel.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

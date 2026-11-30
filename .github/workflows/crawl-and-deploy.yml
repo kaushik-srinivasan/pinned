@@ -15,6 +15,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  attestations: write
 
 concurrency:
   group: pages
@@ -44,9 +45,19 @@ jobs:
         run: |
           git config user.name "pinned-crawler"
           git config user.email "pinned-crawler@users.noreply.github.com"
-          git add site/data site/fixtures/shifty
+          git add site/data site/api site/badge site/fixtures/shifty
           git diff --cached --quiet || git commit -m "Crawl $(date -u +%Y-%m-%d)"
           git push
+      # Sign the snapshot: a keyless attestation that this repository's workflow produced
+      # these exact files. Anyone can check it with the GitHub CLI (see the README).
+      - name: Attest the lock file and the snapshot
+        if: github.event_name != 'push'
+        continue-on-error: true
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            site/data/agents.lock.json
+            site/data/snapshot.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

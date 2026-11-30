@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://standards.agenticsystemcore.com/agents/standards_map",
+ "name": "Standards Map guide",
+ "checkedAt": "2026-11-30T16:00:25.690Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://standards.agenticsystemcore.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ac9bf532f1e594a6fa5c633b9b03b09a48d4de67ca8669815fe16a6449e6a32e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ac9bf532f1e594a6fa5c633b9b03b09a48d4de67ca8669815fe16a6449e6a32e",
+   "firstSeen": "2026-11-30T00:22:17.289Z",
+   "lastSeen": "2026-11-30T16:00:25.690Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/standards.agenticsystemcore.com_agents_standards_map.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

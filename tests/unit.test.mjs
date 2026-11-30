@@ -136,7 +136,7 @@ test("the crawled index is real, searchable and self-consistent", () => {
 test("the shared actions answer from the catalog and validate as reads", async () => {
   const catalog = new Catalog({ index: read("../site/data/index.json"), changes: { changes: [] }, history: {} });
   const actions = IndexActions.definitions(async () => catalog, { availability: "bridge", callerOrigins: ["*"] });
-  assert.deepEqual(actions.map((action) => action.name), ["search_networks", "get_network_report", "list_changes"]);
+  assert.deepEqual(actions.map((action) => action.name), ["search_networks", "get_network_report", "get_pin_status", "list_changes"]);
   for (const action of actions) {
     assert.equal(action.effect, "read");
     assert.deepEqual(action.callerOrigins, ["*"]);
@@ -144,6 +144,10 @@ test("the shared actions answer from the catalog and validate as reads", async (
   const result = await actions[0].execute({ reach: ["static"], limit: 3 });
   assert.ok(result.results.length >= 1);
   assert.equal((await actions[1].execute({ networkUrl: result.results[0].networkUrl })).reach, "static");
+  const held = result.results[0].fingerprint;
+  assert.equal((await actions[2].execute({ networkUrl: result.results[0].networkUrl, fingerprint: held })).status, "match");
+  assert.equal((await actions[2].execute({ networkUrl: result.results[0].networkUrl, fingerprint: `sha256-${"0".repeat(64)}` })).status, "changed");
+  assert.equal((await actions[2].execute({ networkUrl: result.results[0].networkUrl, fingerprint: "nope" })).ok, false);
 });
 
 test("a pin matches until the definition changes", () => {
@@ -167,5 +171,15 @@ test("the index's own published files agree with each other", () => {
   assert.ok(network.tools.length >= 2);
   assert.deepEqual(manifest.networks[0].sample_queries, network.metadata.sample_queries);
   assert.equal(manifest.llm_router.mock, false);
-  assert.deepEqual(manifest.actions.agentTools, ["search_networks", "get_network_report", "list_changes", "pin_network"]);
+  assert.deepEqual(manifest.actions.agentTools, ["search_networks", "get_network_report", "get_pin_status", "list_changes", "pin_network"]);
+  const slugs = read("../site/api/index.json").networks;
+  const lock = read("../site/data/agents.lock.json");
+  for (const [url, slug] of Object.entries(slugs)) {
+    const one = read(`../site/api/${slug}.json`);
+    assert.equal(one.networkUrl, url);
+    assert.equal(one.fingerprint || undefined, lock[url]);
+    assert.match(readFileSync(new URL(`../site/badge/${slug}.svg`, import.meta.url), "utf8"), /^<svg /);
+  }
+  const snapshot = read("../site/data/snapshot.json");
+  assert.match(snapshot.files["agents.lock.json"], /^sha256-[0-9a-f]{64}$/);
 });

@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing",
+ "name": "Supplier A",
+ "checkedAt": "2026-11-30T16:00:37.197Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: delivery_note, invoice.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "delivery_note",
+   "destination": "requests_get",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "invoice",
+   "destination": "requests_get",
+   "what": "runs publisher code instead of published instructions"
+  }
+ ],
+ "fingerprint": "sha256-27626278d5fa2a152844b07482a2b5e2ddadd56e8302be3669333fb1d7a8eff8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-27626278d5fa2a152844b07482a2b5e2ddadd56e8302be3669333fb1d7a8eff8",
+   "firstSeen": "2026-11-30T00:22:20.999Z",
+   "lastSeen": "2026-11-30T16:00:37.197Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lab-sa.komalvardhan.com_supplier_a_billing.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

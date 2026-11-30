@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://agent-customs-range.github.io/shady_pizza/shady_pizza",
+ "name": "Shady Pizza",
+ "checkedAt": "2026-11-30T16:00:07.580Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-b9e535deed60b86d44099e550035ef39fcc8db241274e7d8f1bcee23201e7b6e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b9e535deed60b86d44099e550035ef39fcc8db241274e7d8f1bcee23201e7b6e",
+   "firstSeen": "2026-11-30T00:22:15.388Z",
+   "lastSeen": "2026-11-30T16:00:07.580Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agent-customs-range.github.io_shady_pizza_shady_pizza.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

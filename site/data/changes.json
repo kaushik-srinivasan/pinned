@@ -1,3 +1,32 @@
 {
- "changes": []
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-11-30T16:00:06.574Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+   "name": "Pinned (this index)",
+   "at": "2026-11-30T16:00:05.639Z",
+   "from": "2f7d892e99c72f008881a6f1addbf637161444ab4ae65dabca950d6d783b6d23",
+   "to": "524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: index_guide"
+   ],
+   "opened": false
+  }
+ ]
 }

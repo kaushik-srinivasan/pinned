@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://agentic.runglab.dev/runglab_trust_peer",
+ "name": "RungLab Trust Peer",
+ "checkedAt": "2026-11-30T16:00:03.081Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://agentic.runglab.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ae94bccce78d03ed5f7603e38df82d04e487fcc74be2f81412f81b3d37d13d8c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ae94bccce78d03ed5f7603e38df82d04e487fcc74be2f81412f81b3d37d13d8c",
+   "firstSeen": "2026-11-30T00:22:14.571Z",
+   "lastSeen": "2026-11-30T16:00:03.081Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agentic.runglab.dev_runglab_trust_peer.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

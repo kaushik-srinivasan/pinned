@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://jdz-green.github.io/bounty-desk/bounty_desk",
+ "name": "Bounty Desk",
+ "checkedAt": "2026-11-30T16:00:03.965Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "bounty_desk",
+   "destination": "https://deadline-desk-agent.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://jdz-green.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-c0e6a0e1061aded1071d0b1a27d4b1bcc8e58678a39a25fc01a81c1302c26dd4",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c0e6a0e1061aded1071d0b1a27d4b1bcc8e58678a39a25fc01a81c1302c26dd4",
+   "firstSeen": "2026-11-30T00:22:14.772Z",
+   "lastSeen": "2026-11-30T16:00:03.965Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/jdz-green.github.io_bounty-desk_bounty_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

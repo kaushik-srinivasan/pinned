@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
+ "name": "Agent Crash Test",
+ "checkedAt": "2026-11-30T15:59:47.223Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://d3c7h3snp0n4hj.cloudfront.net",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a5d616321ff57be7b89d2574d6f6ab39ab618ace0d0f56549af69006b45c3554",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a5d616321ff57be7b89d2574d6f6ab39ab618ace0d0f56549af69006b45c3554",
+   "firstSeen": "2026-11-30T00:22:10.219Z",
+   "lastSeen": "2026-11-30T15:59:47.223Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/d3c7h3snp0n4hj.cloudfront.net_agent_crash_test.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

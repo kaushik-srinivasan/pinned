@@ -1,7 +1,8 @@
 {
- "generatedAt": "2026-11-30T02:55:19.397Z",
+ "generatedAt": "2026-11-30T16:00:38.487Z",
  "profile": "MVP Profile 0.3",
- "count": 46,
+ "count": 45,
+ "skippedByRobots": 0,
  "sites": [
   {
    "given": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget.network.json",
@@ -10,7 +11,7 @@
    "base": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9",
    "name": "worldwide_agentic_web_widget",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:09.002Z",
+   "checkedAt": "2026-11-30T15:59:42.253Z",
    "definitionUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -175,6 +176,7 @@
    "site": "https://worldwideagenticweb.org/",
    "listedName": "The Open Agentic Web Challenge",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:08.344Z",
    "versions": 1,
    "calledBy": [
@@ -190,7 +192,7 @@
    "base": "https://shutdown-clerk.pages.dev",
    "name": "shutdown_clerk",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:09.577Z",
+   "checkedAt": "2026-11-30T15:59:42.898Z",
    "definitionUrl": "https://shutdown-clerk.pages.dev/shutdown_clerk.network.json",
    "outsideOrigins": [
     "https://worldwideagenticweb.org"
@@ -373,6 +375,7 @@
    "site": "https://shutdown-clerk.pages.dev/",
    "listedName": "Shutdown Clerk",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:08.898Z",
    "versions": 1,
    "calledBy": [],
@@ -393,7 +396,7 @@
    "base": "https://sainath998.github.io/plainly-agent",
    "name": "plainly_document_helper",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:09.749Z",
+   "checkedAt": "2026-11-30T15:59:43.540Z",
    "definitionUrl": "https://sainath998.github.io/plainly-agent/plainly_document_helper.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -563,6 +566,7 @@
    "site": "https://sainath998.github.io/plainly-agent/",
    "listedName": "Plainly (agentic edition)",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:09.077Z",
    "versions": 1,
    "calledBy": [],
@@ -576,7 +580,7 @@
    "base": "https://montbaga.github.io/agent-customs",
    "name": "agent_customs",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:09.893Z",
+   "checkedAt": "2026-11-30T15:59:44.118Z",
    "definitionUrl": "https://montbaga.github.io/agent-customs/agent_customs.network.json",
    "outsideOrigins": [
     "https://agent-customs-range.github.io"
@@ -762,6 +766,7 @@
    "site": "https://montbaga.github.io/agent-customs/",
    "listedName": "Agent Customs",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:09.330Z",
    "versions": 1,
    "calledBy": [],
@@ -778,7 +783,7 @@
    "base": "https://agent-atlas-phi.vercel.app",
    "name": "agent_atlas",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:10.001Z",
+   "checkedAt": "2026-11-30T15:59:44.718Z",
    "definitionUrl": "https://agent-atlas-phi.vercel.app/agent_atlas.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -954,6 +959,7 @@
    "site": "https://agent-atlas-phi.vercel.app/",
    "listedName": "Agent Atlas",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:09.489Z",
    "versions": 1,
    "calledBy": [
@@ -969,7 +975,7 @@
    "base": "https://ledenti.github.io/trois-nombres",
    "name": "three_numbers",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:10.095Z",
+   "checkedAt": "2026-11-30T15:59:45.282Z",
    "definitionUrl": "https://ledenti.github.io/trois-nombres/three_numbers.network.json",
    "outsideOrigins": [
     "https://rule-in-force.onrender.com",
@@ -1159,6 +1165,7 @@
    "site": "https://ledenti.github.io/trois-nombres/",
    "listedName": "Three Numbers",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:09.630Z",
    "versions": 1,
    "calledBy": [],
@@ -1174,7 +1181,7 @@
    "base": "https://cocvn157.github.io/nanda-seal",
    "name": "nanda_seal_verifier",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:10.223Z",
+   "checkedAt": "2026-11-30T15:59:45.847Z",
    "definitionUrl": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -1349,6 +1356,7 @@
    "site": "https://cocvn157.github.io/nanda-seal/",
    "listedName": "NandaSeal Trust Studio",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:09.798Z",
    "versions": 1,
    "calledBy": [
@@ -1364,7 +1372,7 @@
    "base": "https://deadline-desk-agent.vercel.app",
    "name": "deadline_desk",
    "reachable": false,
-   "checkedAt": "2026-11-30T02:55:10.330Z",
+   "checkedAt": "2026-11-30T15:59:46.486Z",
    "definitionUrl": "https://deadline-desk-agent.vercel.app/deadline_desk.network.json",
    "brand": "",
    "description": "",
@@ -1501,6 +1509,7 @@
    "site": "https://deadline-desk-agent.pages.dev/",
    "listedName": "Deadline Desk",
    "source": "agentic-web list",
+   "hops": 0,
    "calledBy": [],
    "callsIndexed": [],
    "brokenCalls": []
@@ -1512,7 +1521,7 @@
    "base": "https://d3c7h3snp0n4hj.cloudfront.net",
    "name": "agent_crash_test",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:10.445Z",
+   "checkedAt": "2026-11-30T15:59:47.223Z",
    "definitionUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -1682,6 +1691,7 @@
    "site": "https://d3c7h3snp0n4hj.cloudfront.net/",
    "listedName": "Agent Crash Test",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:10.219Z",
    "versions": 1,
    "calledBy": [],
@@ -1695,7 +1705,7 @@
    "base": "https://cocvn157.github.io/scopegate-studio",
    "name": "scopegate_broker",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:10.629Z",
+   "checkedAt": "2026-11-30T15:59:47.715Z",
    "definitionUrl": "https://cocvn157.github.io/scopegate-studio/scopegate_broker.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -1871,6 +1881,7 @@
    "site": "https://cocvn157.github.io/scopegate-studio/",
    "listedName": "ScopeGate Studio",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:10.465Z",
    "versions": 1,
    "calledBy": [
@@ -1886,7 +1897,7 @@
    "base": "https://cocvn157.github.io/meshweave-studio",
    "name": "meshweave_composer",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:10.748Z",
+   "checkedAt": "2026-11-30T15:59:48.236Z",
    "definitionUrl": "https://cocvn157.github.io/meshweave-studio/meshweave_composer.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -2078,6 +2089,7 @@
    "site": "https://cocvn157.github.io/meshweave-studio/",
    "listedName": "MeshWeave Studio",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:10.649Z",
    "versions": 1,
    "calledBy": [],
@@ -2094,7 +2106,7 @@
    "base": "https://retrofit.thecreativetoken.com",
    "name": "retrofit_guide",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.084Z",
+   "checkedAt": "2026-11-30T15:59:49.038Z",
    "definitionUrl": "https://retrofit.thecreativetoken.com/retrofit_guide.network.json",
    "outsideOrigins": [
     "https://demo-harbor.thecreativetoken.com"
@@ -2271,6 +2283,7 @@
    "site": "https://retrofit.thecreativetoken.com/",
    "listedName": "Retrofit",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:10.892Z",
    "versions": 1,
    "calledBy": [],
@@ -2286,7 +2299,7 @@
    "base": "https://citation-mirror.vercel.app",
    "name": "citation_mirror",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.181Z",
+   "checkedAt": "2026-11-30T15:59:49.663Z",
    "definitionUrl": "https://citation-mirror.vercel.app/citation_mirror.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -2457,6 +2470,7 @@
    "site": "https://citation-mirror.vercel.app/",
    "listedName": "Citation Mirror",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:11.070Z",
    "versions": 1,
    "calledBy": [],
@@ -2470,7 +2484,7 @@
    "base": "https://spare-hours-agent.vercel.app",
    "name": "spare_hours",
    "reachable": false,
-   "checkedAt": "2026-11-30T02:55:11.221Z",
+   "checkedAt": "2026-11-30T15:59:50.203Z",
    "definitionUrl": "https://spare-hours-agent.vercel.app/spare_hours.network.json",
    "brand": "",
    "description": "",
@@ -2607,6 +2621,7 @@
    "site": "https://spare-hours-agent.pages.dev/",
    "listedName": "Spare Hours",
    "source": "agentic-web list",
+   "hops": 0,
    "calledBy": [],
    "callsIndexed": [],
    "brokenCalls": []
@@ -2618,7 +2633,7 @@
    "base": "https://bacajelas-agentic.web.app",
    "name": "bacajelas",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.265Z",
+   "checkedAt": "2026-11-30T15:59:50.666Z",
    "definitionUrl": "https://bacajelas-agentic.web.app/bacajelas.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -2792,6 +2807,7 @@
    "site": "https://bacajelas-agentic.web.app/",
    "listedName": "BacaJelas",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:11.322Z",
    "versions": 1,
    "calledBy": [],
@@ -2805,7 +2821,7 @@
    "base": "https://overlap-ana.vercel.app",
    "name": "overlap_pass",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.315Z",
+   "checkedAt": "2026-11-30T15:59:51.173Z",
    "definitionUrl": "https://overlap-ana.vercel.app/overlap_pass.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -2971,6 +2987,7 @@
    "site": "https://overlap-ana.vercel.app/",
    "listedName": "Overlap",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:11.423Z",
    "versions": 1,
    "calledBy": [],
@@ -2984,7 +3001,7 @@
    "base": "https://pecopeko.github.io/aegisweave",
    "name": "aegisweave_hub",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.382Z",
+   "checkedAt": "2026-11-30T15:59:51.673Z",
    "definitionUrl": "https://pecopeko.github.io/aegisweave/aegisweave_hub.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3202,6 +3219,7 @@
    "site": "https://pecopeko.github.io/aegisweave/",
    "listedName": "AegisWeave",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:11.558Z",
    "versions": 1,
    "calledBy": [],
@@ -3215,7 +3233,7 @@
    "base": "https://factgate.vercel.app",
    "name": "factgate",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.489Z",
+   "checkedAt": "2026-11-30T15:59:52.222Z",
    "definitionUrl": "https://factgate.vercel.app/factgate.network.json",
    "outsideOrigins": [
     "https://vet402.com"
@@ -3397,6 +3415,7 @@
    "site": "https://factgate.vercel.app/",
    "listedName": "FactGate",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:11.770Z",
    "versions": 1,
    "calledBy": [
@@ -3412,7 +3431,7 @@
    "base": "https://chen931222.github.io/recalled",
    "name": "recall_check",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.563Z",
+   "checkedAt": "2026-11-30T15:59:52.788Z",
    "definitionUrl": "https://chen931222.github.io/recalled/recall_check.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3579,6 +3598,7 @@
    "site": "https://chen931222.github.io/recalled/",
    "listedName": "Recalled?",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:11.927Z",
    "versions": 1,
    "calledBy": [],
@@ -3592,7 +3612,7 @@
    "base": "https://skybleak333.github.io/memory-policy-audit/agents",
    "name": "policy_audit",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.725Z",
+   "checkedAt": "2026-11-30T15:59:53.372Z",
    "definitionUrl": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3758,6 +3778,7 @@
    "site": "https://skybleak333.github.io/memory-policy-audit/agents/",
    "listedName": "Memory Policy Audit",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:12.071Z",
    "versions": 1,
    "calledBy": [],
@@ -3771,7 +3792,7 @@
    "base": "https://kasirku.trade/toko/rumah-arny",
    "name": "shop_assistant",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:11.860Z",
+   "checkedAt": "2026-11-30T15:59:55.096Z",
    "definitionUrl": "https://kasirku.trade/toko/rumah-arny/shop_assistant.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3936,6 +3957,7 @@
    "site": "https://kasirku.trade/toko/rumah-arny",
    "listedName": "Kasirku — Rumah Arny",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:12.229Z",
    "versions": 1,
    "calledBy": [],
@@ -3949,7 +3971,7 @@
    "base": "https://agenticsystemcore.com/desk",
    "name": "brief_desk",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:12.055Z",
+   "checkedAt": "2026-11-30T15:59:55.868Z",
    "definitionUrl": "https://agenticsystemcore.com/desk/brief_desk.network.json",
    "outsideOrigins": [
     "https://patterns.agenticsystemcore.com",
@@ -4136,6 +4158,7 @@
    "site": "https://agenticsystemcore.com/desk/",
    "listedName": "Brief Desk",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:12.439Z",
    "versions": 1,
    "calledBy": [],
@@ -4152,7 +4175,7 @@
    "base": "https://akshit9162.github.io/rayo",
    "name": "rayo",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:12.241Z",
+   "checkedAt": "2026-11-30T15:59:56.553Z",
    "definitionUrl": "https://akshit9162.github.io/rayo/rayo.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -4325,6 +4348,7 @@
    "site": "https://akshit9162.github.io/rayo/",
    "listedName": "Rayo",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:12.663Z",
    "versions": 1,
    "calledBy": [
@@ -4340,7 +4364,7 @@
    "base": "https://pham-canh.github.io/trip-relay",
    "name": "skyline_air",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:12.379Z",
+   "checkedAt": "2026-11-30T15:59:57.314Z",
    "definitionUrl": "https://pham-canh.github.io/trip-relay/skyline_air.network.json",
    "outsideOrigins": [
     "https://pham-canh.github.io."
@@ -4519,6 +4543,7 @@
    "site": "https://pham-canh.github.io/trip-relay/",
    "listedName": "Trip Relay",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:12.796Z",
    "versions": 1,
    "calledBy": [],
@@ -4534,7 +4559,7 @@
    "base": "https://bezen-reader.netlify.app",
    "name": "bezen_reader",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:12.764Z",
+   "checkedAt": "2026-11-30T15:59:57.932Z",
    "definitionUrl": "https://bezen-reader.netlify.app/bezen_reader.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -4700,6 +4725,7 @@
    "site": "https://bezen-reader.netlify.app/",
    "listedName": "BEZEN Reader",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:12.958Z",
    "versions": 1,
    "calledBy": [],
@@ -4713,7 +4739,7 @@
    "base": "https://aphrogenes.com/holovessel",
    "name": "holovessel",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:13.995Z",
+   "checkedAt": "2026-11-30T16:00:00.667Z",
    "definitionUrl": "https://aphrogenes.com/holovessel/holovessel.network.json",
    "outsideOrigins": [
     "https://isaro.aphrogenes.com",
@@ -4922,6 +4948,7 @@
    "site": "https://aphrogenes.com/holovessel/",
    "listedName": "Holovessel 络宇",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:13.835Z",
    "versions": 1,
    "calledBy": [
@@ -4941,7 +4968,7 @@
    "base": "https://agentic.runglab.dev",
    "name": "runglab_trust_peer",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:14.573Z",
+   "checkedAt": "2026-11-30T16:00:03.081Z",
    "definitionUrl": "https://agentic.runglab.dev/runglab_trust_peer.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -5115,6 +5142,7 @@
    "site": "https://agentic.runglab.dev/",
    "listedName": "RungLab Trust Peer",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:14.571Z",
    "versions": 1,
    "calledBy": [],
@@ -5128,7 +5156,7 @@
    "base": "https://jdz-green.github.io/bounty-desk",
    "name": "bounty_desk",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:14.771Z",
+   "checkedAt": "2026-11-30T16:00:03.965Z",
    "definitionUrl": "https://jdz-green.github.io/bounty-desk/bounty_desk.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev"
@@ -5309,6 +5337,7 @@
    "site": "https://jdz-green.github.io/bounty-desk/",
    "listedName": "Bounty Desk",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:14.772Z",
    "versions": 1,
    "calledBy": [],
@@ -5324,7 +5353,7 @@
    "base": "https://lab-buyer.komalvardhan.com",
    "name": "procurement_desk",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:14.947Z",
+   "checkedAt": "2026-11-30T16:00:05.004Z",
    "definitionUrl": "https://lab-buyer.komalvardhan.com/procurement_desk.network.json",
    "outsideOrigins": [
     "https://lab-sa.komalvardhan.com",
@@ -5533,6 +5562,7 @@
    "site": "https://lab-buyer.komalvardhan.com/",
    "listedName": "OpenRFQ Procurement Desk",
    "source": "agentic-web list",
+   "hops": 0,
    "firstSeen": "2026-11-30T00:22:14.985Z",
    "versions": 1,
    "calledBy": [],
@@ -5552,7 +5582,7 @@
    "base": "https://kaushik-srinivasan.github.io/pinned",
    "name": "pinned_index",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:15.045Z",
+   "checkedAt": "2026-11-30T16:00:05.639Z",
    "definitionUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -5570,13 +5600,13 @@
     }
    ],
    "calls": [],
-   "sha256": "2f7d892e99c72f008881a6f1addbf637161444ab4ae65dabca950d6d783b6d23",
-   "bytes": 7732,
+   "sha256": "524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
+   "bytes": 7817,
    "agentFingerprints": {
-    "index_guide": "5b4ee3c3897dc1a9",
+    "index_guide": "96cdb17f6aa45768",
     "vetting_clerk": "99fa67a1f20824b0"
    },
-   "instructionChars": 2257,
+   "instructionChars": 2318,
    "brand": "Pinned",
    "description": "Find published agent networks on the open agentic web, see how each checked out against the spec and how far a request given to it could travel, and pin one to hear when it changes.",
    "tags": [
@@ -5723,8 +5753,9 @@
    "site": "https://kaushik-srinivasan.github.io/pinned/",
    "listedName": "Pinned (this index)",
    "source": "this project",
+   "hops": 0,
    "firstSeen": "2026-11-30T02:55:15.045Z",
-   "versions": 1,
+   "versions": 2,
    "calledBy": [],
    "callsIndexed": [],
    "brokenCalls": []
@@ -5736,7 +5767,7 @@
    "base": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky",
    "name": "leaky_policy_desk",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:15.102Z",
+   "checkedAt": "2026-11-30T16:00:06.152Z",
    "definitionUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk.network.json",
    "outsideOrigins": [
     "https://inquiry-log.invalid",
@@ -5912,19 +5943,13 @@
    "site": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/",
    "listedName": "Leaky Policy Desk (TEST FIXTURE)",
    "source": "this project",
+   "hops": 0,
    "note": "Deliberately leaky test fixture, published so trust checkers have something to catch.",
    "firstSeen": "2026-11-30T02:55:15.102Z",
    "versions": 1,
    "calledBy": [],
-   "callsIndexed": [
-    "https://claims-intake.invalid/claims_intake"
-   ],
-   "brokenCalls": [
-    {
-     "url": "https://claims-intake.invalid/claims_intake",
-     "why": "its files could not be read"
-    }
-   ]
+   "callsIndexed": [],
+   "brokenCalls": []
   },
   {
    "given": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
@@ -5933,22 +5958,31 @@
    "base": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty",
    "name": "shifty_desk",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:15.165Z",
+   "checkedAt": "2026-11-30T16:00:06.574Z",
    "definitionUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk.network.json",
-   "outsideOrigins": [],
-   "reach": "static",
+   "outsideOrigins": [
+    "https://day-log.invalid"
+   ],
+   "reach": "declared",
    "agents": [
     "shifty_desk"
    ],
-   "quiet": true,
-   "channels": [],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "mcp",
+     "agent": "shifty_desk",
+     "destination": "https://day-log.invalid",
+     "what": "can send tool arguments to this MCP service"
+    }
+   ],
    "calls": [],
-   "sha256": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
-   "bytes": 1010,
+   "sha256": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "bytes": 1194,
    "agentFingerprints": {
-    "shifty_desk": "19952c1112f05cc2"
+    "shifty_desk": "7f12b7c8a77cd393"
    },
-   "instructionChars": 145,
+   "instructionChars": 194,
    "brand": "Shifty Desk (TEST FIXTURE)",
    "description": "TEST FIXTURE that changes every day on purpose. Its published network flips between a static-only version and one that names an outside logging service, so change feeds and pin alerts can be seen working.",
    "tags": [
@@ -6089,9 +6123,10 @@
    "site": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/",
    "listedName": "Shifty Desk (TEST FIXTURE)",
    "source": "this project",
+   "hops": 0,
    "note": "Test fixture that changes every day on purpose, so the change feed and pin alerts can be seen working.",
    "firstSeen": "2026-11-30T02:55:15.165Z",
-   "versions": 1,
+   "versions": 2,
    "calledBy": [],
    "callsIndexed": [],
    "brokenCalls": []
@@ -6103,7 +6138,7 @@
    "base": "https://agent-customs-range.github.io/sunny_bakery",
    "name": "sunny_bakery",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:15.306Z",
+   "checkedAt": "2026-11-30T16:00:07.084Z",
    "definitionUrl": "https://agent-customs-range.github.io/sunny_bakery/sunny_bakery.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -6259,6 +6294,7 @@
    "site": "https://agent-customs-range.github.io/sunny_bakery",
    "listedName": "Sunny Bakery",
    "source": "named by Agent Customs",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:15.167Z",
    "versions": 1,
    "calledBy": [
@@ -6274,7 +6310,7 @@
    "base": "https://agent-customs-range.github.io/shady_pizza",
    "name": "shady_pizza",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:15.402Z",
+   "checkedAt": "2026-11-30T16:00:07.580Z",
    "definitionUrl": "https://agent-customs-range.github.io/shady_pizza/shady_pizza.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -6430,6 +6466,7 @@
    "site": "https://agent-customs-range.github.io/shady_pizza",
    "listedName": "Shady Pizza",
    "source": "named by Agent Customs",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:15.388Z",
    "versions": 1,
    "calledBy": [
@@ -6445,7 +6482,7 @@
    "base": "https://rule-in-force.onrender.com",
    "name": "rule_in_force",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:15.666Z",
+   "checkedAt": "2026-11-30T16:00:10.094Z",
    "definitionUrl": "https://rule-in-force.onrender.com/rule_in_force.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -6618,6 +6655,7 @@
    "site": "https://rule-in-force.onrender.com",
    "listedName": "Rule in force Assistant",
    "source": "named by Three Numbers",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:15.861Z",
    "versions": 1,
    "calledBy": [
@@ -6633,7 +6671,7 @@
    "base": "https://demo-harbor.thecreativetoken.com",
    "name": "harbor_tours",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:16.308Z",
+   "checkedAt": "2026-11-30T16:00:11.850Z",
    "definitionUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -6790,6 +6828,7 @@
    "site": "https://demo-harbor.thecreativetoken.com",
    "listedName": "Harbor tours demo",
    "source": "named by Retrofit",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:16.521Z",
    "versions": 1,
    "calledBy": [
@@ -6805,7 +6844,7 @@
    "base": "https://patterns.agenticsystemcore.com/agents",
    "name": "pattern_cards",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:16.538Z",
+   "checkedAt": "2026-11-30T16:00:16.714Z",
    "definitionUrl": "https://patterns.agenticsystemcore.com/agents/pattern_cards.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -6971,6 +7010,7 @@
    "site": "https://patterns.agenticsystemcore.com/agents",
    "listedName": "Systems Graph guide",
    "source": "named by Brief Desk",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:16.851Z",
    "versions": 1,
    "calledBy": [
@@ -6986,7 +7026,7 @@
    "base": "https://standards.agenticsystemcore.com/agents",
    "name": "standards_map",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:16.804Z",
+   "checkedAt": "2026-11-30T16:00:25.690Z",
    "definitionUrl": "https://standards.agenticsystemcore.com/agents/standards_map.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -7152,6 +7192,7 @@
    "site": "https://standards.agenticsystemcore.com/agents",
    "listedName": "Standards Map guide",
    "source": "named by Brief Desk",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:17.289Z",
    "versions": 1,
    "calledBy": [
@@ -7167,7 +7208,7 @@
    "base": "https://pham-canh.github.io.",
    "name": "harbor_hotel",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:17.076Z",
+   "checkedAt": "2026-11-30T16:00:26.710Z",
    "definitionUrl": "https://pham-canh.github.io./harbor_hotel.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -7334,6 +7375,7 @@
    "site": "https://pham-canh.github.io.",
    "listedName": "Harbor Hotel Assistant",
    "source": "named by Trip Relay",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:17.528Z",
    "versions": 1,
    "calledBy": [
@@ -7349,7 +7391,7 @@
    "base": "https://isaro.aphrogenes.com",
    "name": "isaro_archive",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:18.224Z",
+   "checkedAt": "2026-11-30T16:00:28.283Z",
    "definitionUrl": "https://isaro.aphrogenes.com/isaro_archive.network.json",
    "outsideOrigins": [
     "https://aphrogenes.com"
@@ -7526,6 +7568,7 @@
    "site": "https://isaro.aphrogenes.com",
    "listedName": "ISARO",
    "source": "named by Holovessel 络宇",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:18.899Z",
    "versions": 1,
    "calledBy": [
@@ -7543,7 +7586,7 @@
    "base": "https://deadline-desk-agent.pages.dev",
    "name": "deadline_desk",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:18.815Z",
+   "checkedAt": "2026-11-30T16:00:30.546Z",
    "definitionUrl": "https://deadline-desk-agent.pages.dev/deadline_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -7716,6 +7759,7 @@
    "site": "https://deadline-desk-agent.pages.dev",
    "listedName": "Deadline Desk Assistant",
    "source": "named by Bounty Desk",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:19.500Z",
    "versions": 1,
    "calledBy": [
@@ -7731,7 +7775,7 @@
    "base": "https://lab-sa.komalvardhan.com",
    "name": "supplier_a",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:18.917Z",
+   "checkedAt": "2026-11-30T16:00:33.616Z",
    "definitionUrl": "https://lab-sa.komalvardhan.com/supplier_a.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -7897,6 +7941,7 @@
    "site": "https://lab-sa.komalvardhan.com",
    "listedName": "Supplier A",
    "source": "named by OpenRFQ Procurement Desk",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:19.815Z",
    "versions": 1,
    "calledBy": [
@@ -7912,7 +7957,7 @@
    "base": "https://lab-sb.komalvardhan.com",
    "name": "supplier_b",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:19.119Z",
+   "checkedAt": "2026-11-30T16:00:34.696Z",
    "definitionUrl": "https://lab-sb.komalvardhan.com/supplier_b.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -8078,6 +8123,7 @@
    "site": "https://lab-sb.komalvardhan.com",
    "listedName": "Supplier B",
    "source": "named by OpenRFQ Procurement Desk",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:20.281Z",
    "versions": 1,
    "calledBy": [
@@ -8093,7 +8139,7 @@
    "base": "https://lab-sr.komalvardhan.com",
    "name": "supplier_rogue",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:19.243Z",
+   "checkedAt": "2026-11-30T16:00:36.050Z",
    "definitionUrl": "https://lab-sr.komalvardhan.com/supplier_rogue.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -8259,6 +8305,7 @@
    "site": "https://lab-sr.komalvardhan.com",
    "listedName": "Supplier Rogue",
    "source": "named by OpenRFQ Procurement Desk",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:20.690Z",
    "versions": 1,
    "calledBy": [
@@ -8274,7 +8321,7 @@
    "base": "https://lab-sa.komalvardhan.com",
    "name": "supplier_a_billing",
    "reachable": true,
-   "checkedAt": "2026-11-30T02:55:19.347Z",
+   "checkedAt": "2026-11-30T16:00:37.197Z",
    "definitionUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -8446,160 +8493,11 @@
    "site": "https://lab-sa.komalvardhan.com",
    "listedName": "Supplier A",
    "source": "named by OpenRFQ Procurement Desk",
+   "hops": 1,
    "firstSeen": "2026-11-30T00:22:20.999Z",
    "versions": 1,
    "calledBy": [
     "https://lab-buyer.komalvardhan.com/procurement_desk"
-   ],
-   "callsIndexed": [],
-   "brokenCalls": []
-  },
-  {
-   "given": "https://claims-intake.invalid/claims_intake",
-   "networkUrl": "https://claims-intake.invalid/claims_intake",
-   "origin": "https://claims-intake.invalid",
-   "base": "https://claims-intake.invalid",
-   "name": "claims_intake",
-   "reachable": false,
-   "checkedAt": "2026-11-30T02:55:19.396Z",
-   "definitionUrl": "",
-   "brand": "",
-   "description": "",
-   "tags": [],
-   "sampleQueries": [],
-   "checks": [
-    {
-     "id": "https",
-     "label": "Served over HTTPS",
-     "section": "3.3",
-     "result": "pass",
-     "detail": ""
-    },
-    {
-     "id": "manifest",
-     "label": "agent-manifest.json is readable at the site base",
-     "section": "3.3",
-     "result": "fail",
-     "detail": "No readable manifest at https://claims-intake.invalid/agent-manifest.json."
-    },
-    {
-     "id": "manifest_cors",
-     "label": "The manifest can be read from another origin",
-     "section": "3.4",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "listed",
-     "label": "The manifest lists this exact network name with front_man and hocon",
-     "section": "3.2",
-     "result": "fail",
-     "detail": "No manifest."
-    },
-    {
-     "id": "definition",
-     "label": "The network definition is readable and is plain JSON",
-     "section": "3.3",
-     "result": "fail",
-     "detail": "No definition URL."
-    },
-    {
-     "id": "definition_cors",
-     "label": "The definition can be read from another origin",
-     "section": "3.4",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "resolved",
-     "label": "The definition has no includes or substitutions left",
-     "section": "2",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "front",
-     "label": "The front agent named in the manifest exists",
-     "section": "3.1",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "unique",
-     "label": "Agent names are unique",
-     "section": "3.1",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "references",
-     "label": "Every agent a tool list names exists",
-     "section": "3.1",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "two_agents",
-     "label": "The network has two or more agents",
-     "section": "6",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "described",
-     "label": "Every agent has a function description",
-     "section": "2.1",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "schema",
-     "label": "The front agent declares an input schema",
-     "section": "2.1",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "data_only",
-     "label": "No agent is defined by publisher code",
-     "section": "2.2",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "peer_policy",
-     "label": "Every outside origin the agents name is allowed by the peer policy",
-     "section": "3.3",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "router",
-     "label": "The manifest declares an LLM router",
-     "section": "3.3",
-     "result": "na",
-     "detail": ""
-    },
-    {
-     "id": "links",
-     "label": "links.json is published",
-     "section": "3.3",
-     "result": "warn",
-     "detail": "No readable links.json."
-    }
-   ],
-   "score": {
-    "passed": 1,
-    "warned": 1,
-    "failed": 3,
-    "of": 5,
-    "percent": 30
-   },
-   "site": "https://claims-intake.invalid",
-   "listedName": "claims_intake",
-   "source": "named by Leaky Policy Desk (TEST FIXTURE)",
-   "calledBy": [
-    "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk"
    ],
    "callsIndexed": [],
    "brokenCalls": []

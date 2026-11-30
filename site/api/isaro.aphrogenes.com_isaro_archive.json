@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://isaro.aphrogenes.com/isaro_archive",
+ "name": "ISARO",
+ "checkedAt": "2026-11-30T16:00:28.283Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "archivist",
+   "destination": "https://aphrogenes.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://isaro.aphrogenes.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-760c594eeb2aff3ba25367b3a5e397ceeb512066339aa16b58cb04955d907028",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-760c594eeb2aff3ba25367b3a5e397ceeb512066339aa16b58cb04955d907028",
+   "firstSeen": "2026-11-30T00:22:18.899Z",
+   "lastSeen": "2026-11-30T16:00:28.283Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/isaro.aphrogenes.com_isaro_archive.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

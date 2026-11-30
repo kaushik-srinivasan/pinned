@@ -54,6 +54,71 @@ Each report names every way out: kind, agent, destination.
 - `data/agents.lock.json` and the page's download use one format: network URL to
   `sha256-<hex>`. `UPSTREAM_PIN_HOOK.md` drafts the runtime change that would enforce it.
 
+## Verdicts
+
+Each network gets one plain verdict, and reach decides first: **Safe to call** (no way past
+its publisher's own site, no failed check), **Check first** (names outside origins its
+peer policy lists, or a check failed), **Don't call** (an undeclared way out), **Can't be
+called** (another site's browser cannot load it). A verdict is a reading of files, not a
+guarantee.
+
+## Call Pinned from your agent
+
+Pinned is an agent network other sites can run (spec section 3.2). Put
+`https://kaushik-srinivasan.github.io/pinned/pinned_index` in an agent's `tools` and
+`https://kaushik-srinivasan.github.io` in `allowed_peers`. Its action bridge shares four
+reads with every caller:
+
+| Tool | Arguments | Returns |
+|---|---|---|
+| `website_search_networks` | `query`, `reach`, `minScore`, `reachableOnly`, `notCallable`, `limit` | networks, safest first, with verdict, reach and fingerprint |
+| `website_get_network_report` | `networkUrl` | failed checks, every way out, links, fingerprint history, how to call it |
+| `website_get_pin_status` | `networkUrl`, `fingerprint` | `match`, `changed` or `unreadable`, and what a change opened |
+| `website_list_changes` | `limit` | the change feed |
+
+**MCP:** not offered. An MCP server answers POST requests, and this site is static files on
+GitHub Pages, so `agent_mcp.available` is `false` in the manifest. The static JSON API
+below carries the same facts for tools that are not agent networks.
+
+## Badge and JSON API
+
+Static files, rewritten at each crawl. `api/index.json` maps each network URL to a slug.
+
+```text
+https://kaushik-srinivasan.github.io/pinned/api/index.json        network URL -> slug
+https://kaushik-srinivasan.github.io/pinned/api/<slug>.json       verdict, reach, fingerprint, history, changes
+https://kaushik-srinivasan.github.io/pinned/badge/<slug>.svg      the badge
+```
+
+```markdown
+[![Pinned](https://kaushik-srinivasan.github.io/pinned/badge/<slug>.svg)](https://kaushik-srinivasan.github.io/pinned/)
+```
+
+The badge shows the verdict and the first seven characters of the fingerprint. For a week
+after a network's definition changes it turns amber and shows the date of the change.
+Every file is served with `Access-Control-Allow-Origin: *`.
+
+## Verify a snapshot
+
+Each scheduled crawl writes `data/snapshot.json` (the SHA-256 of every data file) and
+attests `agents.lock.json` and `snapshot.json` with the repository's GitHub identity
+(a keyless Sigstore attestation; no private key is stored anywhere). To check a copy:
+
+```shell
+curl -O https://kaushik-srinivasan.github.io/pinned/data/agents.lock.json
+gh attestation verify agents.lock.json --repo kaushik-srinivasan/pinned
+```
+
+The crawl data is also committed on every run, so the repository's history is a second,
+public record of every fingerprint.
+
+## Drift lab
+
+On the page, "Drift lab" loads the Shifty Desk test fixture, then edits a copy of it in
+the tab (one instruction, or an added outside logging service) and runs the same check a
+pin check runs. It shows the new fingerprint, the verdict and what the edit opened.
+Nothing is published by the lab.
+
 ## Use it from your own site or CI
 
 ```js
@@ -102,9 +167,11 @@ node --test "tests/*.test.mjs"
 node tests/e2e.mjs SKILL <scratch dir with puppeteer-core>
 ```
 
-The crawler sends three GET requests per network, with no credentials, a plain user
-agent and an Origin header, the way a browser on another site would. It follows partner
-networks one hop from a seed.
+The crawler reads `crawler/seeds.json` and, on every run, the public list of agentic
+websites in the Open Agentic Web repository, then follows partner networks up to three
+links from a seed. It sends three GET requests per network, with no credentials, a named
+user agent and an Origin header, pauses between networks, and obeys `robots.txt`: a site
+that disallows these paths is left alone.
 
 ## Add or remove a network
 

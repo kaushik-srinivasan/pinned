@@ -48,6 +48,22 @@ export class IndexActions {
         ...extra,
       },
       {
+        name: "get_pin_status",
+        description: "Check a pin: compare a fingerprint the caller holds for one indexed network with the fingerprint on record from the last crawl. Returns match, changed or unreadable, the current fingerprint and verdict, and for a change what it opened. Use it before calling a network you pinned earlier. Changes nothing.",
+        effect: "read",
+        inputSchema: {
+          type: "object",
+          additionalProperties: false,
+          required: ["networkUrl", "fingerprint"],
+          properties: {
+            networkUrl: { type: "string", maxLength: 300, description: "The networkUrl of an indexed network." },
+            fingerprint: { type: "string", maxLength: 80, description: "The pinned fingerprint: sha256- then 64 hex characters." },
+          },
+        },
+        execute: async (args) => (await getCatalog()).pinStatus(args.networkUrl, args.fingerprint),
+        ...extra,
+      },
+      {
         name: "list_changes",
         description: "List networks whose published definition changed between crawls, newest first: the old and new fingerprint, which agents were added, removed or edited, and any new way out the change opened. Call it when asked what changed or whether a network can still be trusted. Changes nothing.",
         effect: "read",

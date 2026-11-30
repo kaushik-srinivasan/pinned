@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>What changed on the open agentic web, month by month: Pinned</title>
+    <meta name="description" content="A monthly report of published agent networks whose definitions changed, from Pinned's daily crawl: which agents were edited and what each change opened.">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/report.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="brand"><a href="./" style="color: inherit">Pinned</a></p>
+      <h1>What changed on the open agentic web</h1>
+      <p class="lede">Every day Pinned fingerprints each published agent network it knows. When a publisher edits one, the change
+        is recorded here: which agents were added, removed or edited, and whether the edit opened a new way for a request to
+        leave. This page is drawn from <a href="data/changes.json" style="color: #dfe6f3">changes.json</a> and needs no key.</p>
+      <p class="muted">Records start on 30 November 2026. Last crawl: <span id="crawled-at">loading</span>.</p>
+    </header>
+    <main>
+      <section class="card">
+        <label class="check"><input id="show-fixtures" type="checkbox"> Also show this project's own networks and test fixtures</label>
+        <p id="report-empty" class="muted" hidden>No other publisher's network has changed since records began. Changes appear here
+          after the daily crawl that first sees them.</p>
+      </section>
+      <div id="months"></div>
+    </main>
+    <footer class="foot">
+      <p>A change means the SHA-256 of the published definition differs from the last crawl. It does not mean the change is
+        harmful. "Opened a way out" means the new definition names an MCP service, another site, a bridge or code that the old
+        one did not. <a href="./">Back to the index</a>.</p>
+    </footer>
+  </body>
+</html>

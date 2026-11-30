@@ -92,6 +92,9 @@ tbody tr.selected { background: var(--own-bg); }
 .verdict-banner[data-verdict="check_first"] { background: var(--warn-bg); color: var(--warn); }
 .verdict-banner[data-verdict="dont_call"] { background: var(--bad-bg); color: var(--bad); }
 .verdict-banner span { color: var(--ink); }
+.embed { background: #eef0f4; border-radius: 8px; padding: 8px 10px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12.5px; }
+.lab-line { margin: 8px 0; }
+#lab-result { margin-top: 12px; }
 .report[hidden] { display: none; }
 #live-result { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
 .report-head { margin: 10px 0 4px; }

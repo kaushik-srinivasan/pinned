@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://cocvn157.github.io/scopegate-studio/scopegate_broker",
+ "name": "ScopeGate Studio",
+ "checkedAt": "2026-11-30T15:59:47.715Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://cocvn157.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-748875400056bf3c9c1bf244ac359a938c54ae40be9eda2b7546760244041e91",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-748875400056bf3c9c1bf244ac359a938c54ae40be9eda2b7546760244041e91",
+   "firstSeen": "2026-11-30T00:22:10.465Z",
+   "lastSeen": "2026-11-30T15:59:47.715Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/cocvn157.github.io_scopegate-studio_scopegate_broker.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

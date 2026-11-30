@@ -34,6 +34,16 @@
         <div id="live-result" class="report" hidden aria-live="polite"></div>
       </section>
 
+      <section class="card" aria-labelledby="lab-heading">
+        <h2 id="lab-heading">Drift lab: see an alert in 15 seconds</h2>
+        <p>Load a test fixture, then edit a copy of it the way a publisher could: change one instruction, or add an outside
+          logging service. The fingerprint moves, and the page says what the edit opened.</p>
+        <button id="lab-load" type="button">1. Load the test fixture</button>
+        <button id="lab-edit" type="button" class="ghost" disabled>2a. Edit one instruction</button>
+        <button id="lab-leak" type="button" class="ghost" disabled>2b. Add an outside logging service</button>
+        <div id="lab-result" class="report" hidden aria-live="polite"></div>
+      </section>
+
       <div class="columns">
         <section class="card" aria-labelledby="index-heading">
           <h2 id="index-heading">The index</h2>
@@ -76,6 +86,7 @@
           </section>
           <section class="card" aria-labelledby="changes-heading">
             <h2 id="changes-heading">What changed</h2>
+            <p class="muted"><a href="report.html">Monthly report: what changed on the open agentic web</a></p>
             <ul id="changes" class="pins"></ul>
           </section>
         </div>
@@ -101,7 +112,8 @@
         <p class="muted">File checks are 17 checks on the published files, from sections 2, 3 and 6 of MVP Profile 0.3. A verdict is a
           reading of files, not a guarantee. What a site's runtime does when it runs, such as showing consent cards, cannot be read
           from its files. The data is open: <a href="data/index.json">index.json</a>, <a href="data/changes.json">changes.json</a>,
-          <a href="data/history.json">history.json</a>, <a href="data/agents.lock.json">agents.lock.json</a>.</p>
+          <a href="data/history.json">history.json</a>, <a href="data/agents.lock.json">agents.lock.json</a>,
+          <a href="data/snapshot.json">snapshot.json</a> (digests; each crawl's lock file is attested with the repository's GitHub identity).</p>
       </section>
 
       <section class="card grades" aria-labelledby="fits-heading">
@@ -114,8 +126,9 @@
 
       <section id="assistant" class="assistant card" aria-labelledby="assistant-heading">
         <h2 id="assistant-heading">Ask the index, or let your agent ask it</h2>
-        <p>The index is an agentic website itself. Its network, <code>pinned_index</code>, shares three reads with every site:
-          search, a network's report and the change feed. Another site's agent can call it to find and vet a peer before linking to it.</p>
+        <p>The index is an agentic website itself. Its network, <code>pinned_index</code>, shares four reads with every site:
+          search, a network's report, a pin check and the change feed. The same facts are plain files too:
+          <a href="api/index.json">api/index.json</a> lists one JSON file and one badge per network. Another site's agent can call it to find and vet a peer before linking to it.</p>
         <p class="assistant-note">Your messages go to the AI provider you choose in the settings below, on your own key.</p>
         <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the index above.</p>
         <div id="agent-app">

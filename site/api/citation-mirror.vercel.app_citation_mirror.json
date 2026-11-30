@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://citation-mirror.vercel.app/citation_mirror",
+ "name": "Citation Mirror",
+ "checkedAt": "2026-11-30T15:59:49.663Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://citation-mirror.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-44f490fa593d4ca5472339a3dfc9c101b7650d0e82f8ba97afa5f7e865d724ef",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-44f490fa593d4ca5472339a3dfc9c101b7650d0e82f8ba97afa5f7e865d724ef",
+   "firstSeen": "2026-11-30T00:22:11.070Z",
+   "lastSeen": "2026-11-30T15:59:49.663Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/citation-mirror.vercel.app_citation_mirror.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

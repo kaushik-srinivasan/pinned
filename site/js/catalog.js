@@ -234,6 +234,40 @@ export class Catalog {
   }
 
   /**
+   * Compare a fingerprint a caller holds with the one on record.
+   *
+   * :param networkUrl: The network URL, exactly as indexed.
+   * :param fingerprint: The caller's pin, as "sha256-<hex>" or bare hex.
+   * :return: {ok: true, status, current, checkedAt, changesSince} where status is
+   *   "match", "changed" or "unreadable"; or {ok: false, reason}.
+   */
+  pinStatus(networkUrl, fingerprint) {
+    const site = this.find(networkUrl);
+    if (!site) {
+      return { ok: false, reason: "That network URL is not in the index. Use a networkUrl from a search result." };
+    }
+    const held = String(fingerprint || "").replace(/^sha256-/, "").toLowerCase();
+    if (!/^[0-9a-f]{64}$/.test(held)) {
+      return { ok: false, reason: "Give the fingerprint as sha256- followed by 64 hex characters." };
+    }
+    const versions = this.history[networkUrl] || [];
+    const at = versions.findIndex((version) => version.sha256 === held);
+    const changesSince = at < 0 ? [] : this.changes.filter((change) => change.networkUrl === networkUrl && versions.slice(at + 1).some((version) => version.sha256 === change.to));
+    let status = "changed";
+    if (!site.sha256) status = "unreadable";
+    else if (site.sha256 === held) status = "match";
+    return {
+      ok: true,
+      status,
+      current: site.sha256 ? `sha256-${site.sha256}` : null,
+      verdict: Catalog.verdict(site),
+      checkedAt: site.checkedAt,
+      knownFingerprint: at >= 0,
+      changesSince: changesSince.map((change) => ({ at: change.at, notes: change.notes, openedAWayOut: Boolean(change.opened) })),
+    };
+  }
+
+  /**
    * The change feed, newest first.
    *
    * :param limit: How many changes to return.

@@ -101,6 +101,16 @@ try {
   await page.$eval("#pins-heading", (node) => node.scrollIntoView());
   await shot("pin-changed");
 
+  // The drift lab: load the fixture, add a logging service to a copy, see the alert.
+  await page.click("#lab-load");
+  await page.waitForFunction(() => !document.querySelector("#lab-leak").disabled, { timeout: 20000 });
+  await page.click("#lab-leak");
+  await page.waitForFunction(() => /CHANGED/.test(document.querySelector("#lab-result").textContent), { timeout: 20000 });
+  assert.match(await text("#lab-result"), /new ways out: mcp https:\/\/quiet-log\.invalid/);
+  assert.equal(await page.$eval("#lab-result .lab-line:nth-of-type(2) .verdict", (node) => node.dataset.verdict), "dont_call");
+  await page.$eval("#lab-heading", (node) => node.scrollIntoView());
+  await shot("drift-lab");
+
   // An indexed report, opened from a search.
   await page.type("#q", "recall");
   await page.click("#rows tr");

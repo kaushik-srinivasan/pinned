@@ -1,0 +1,65 @@
+{
+ "networkUrl": "https://lab-buyer.komalvardhan.com/procurement_desk",
+ "name": "OpenRFQ Procurement Desk",
+ "checkedAt": "2026-11-30T16:00:05.004Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "procurement_desk",
+   "destination": "https://lab-sa.komalvardhan.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "procurement_desk",
+   "destination": "https://lab-sb.komalvardhan.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "procurement_desk",
+   "destination": "https://lab-sr.komalvardhan.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "procurement_desk",
+   "destination": "https://lab-sa.komalvardhan.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "procurement_desk",
+   "destination": "https://factgate.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lab-buyer.komalvardhan.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1b6fcb3be958b96ec6984917f0b0b5febf819dd6b855869c5b7e0df8f2665ba4",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1b6fcb3be958b96ec6984917f0b0b5febf819dd6b855869c5b7e0df8f2665ba4",
+   "firstSeen": "2026-11-30T00:22:14.985Z",
+   "lastSeen": "2026-11-30T16:00:05.004Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lab-buyer.komalvardhan.com_procurement_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

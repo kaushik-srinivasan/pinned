@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://ledenti.github.io/trois-nombres/three_numbers",
+ "name": "Three Numbers",
+ "checkedAt": "2026-11-30T15:59:45.282Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "reader",
+   "destination": "https://rule-in-force.onrender.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "mcp",
+   "agent": "ledger_reader",
+   "destination": "https://three-numbers-mcp.onrender.com",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ledenti.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-57447cbdbf7e162c8669fc4cca57faa864ea3612856d8ed3b3f6066a104c42d5",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-57447cbdbf7e162c8669fc4cca57faa864ea3612856d8ed3b3f6066a104c42d5",
+   "firstSeen": "2026-11-30T00:22:09.630Z",
+   "lastSeen": "2026-11-30T15:59:45.282Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ledenti.github.io_trois-nombres_three_numbers.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

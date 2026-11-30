@@ -78,6 +78,7 @@
     "agentTools": [
       "search_networks",
       "get_network_report",
+      "get_pin_status",
       "list_changes",
       "pin_network"
     ]
