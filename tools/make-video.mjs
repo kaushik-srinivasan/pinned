@@ -222,6 +222,13 @@ const browser = await puppeteer.launch({
 try {
   const page = await browser.newPage();
   await page.setViewport({ width: 1280, height: 720 });
+  if (stage === "b") {
+    // Stage b stands for a later visit: drop the HTTP cache so the browser asks the site
+    // again. The pins in localStorage are kept.
+    const client = await page.createCDPSession();
+    await client.send("Network.clearBrowserCache");
+    await client.detach();
+  }
   await page.goto(site, { waitUntil: "networkidle0" });
   await page.waitForSelector("#rows tr");
   const wanted = stage === "a" ? ["intro", "index", "findings", "leaky", "pin"] : ["changed", "agentic"];
