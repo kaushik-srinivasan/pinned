@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://repaircafe.pages.dev/repaircafe",
  "name": "Harborlight Repair Café",
- "checkedAt": "2026-11-30T16:28:37.981Z",
+ "checkedAt": "2026-11-30T16:41:39.154Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-06159c8ce919b62e6e98f827a6b129521cbc8b3227c759334ec226307f4b5a66",
    "firstSeen": "2026-11-30T16:28:37.981Z",
-   "lastSeen": "2026-11-30T16:28:37.981Z"
+   "lastSeen": "2026-11-30T16:41:39.154Z"
   }
  ],
  "changedRecently": false,

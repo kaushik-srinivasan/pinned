@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://dev-shiki.github.io/manifest-lab/peer_fixture/civic_directory",
  "name": "Civic Directory Peer Fixture",
- "checkedAt": "2026-11-30T16:29:50.985Z",
+ "checkedAt": "2026-11-30T16:42:35.608Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-56305dbe4bae12c623f60432925c69f69b4c0e53b02dcbe13acb5b4089cb3ca1",
    "firstSeen": "2026-11-30T16:29:50.985Z",
-   "lastSeen": "2026-11-30T16:29:50.985Z"
+   "lastSeen": "2026-11-30T16:42:35.608Z"
   }
  ],
  "changedRecently": false,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:30:48.201Z",
+ "generatedAt": "2026-11-30T16:43:23.255Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "networks": {
   "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget": "worldwideagenticweb.org_wp-content_plugins_wwaw-agent-widget_assets_worldwide_agentic_web_widget_v1.0.9_worldwide_agenti",
@@ -200,14 +200,6 @@
   "https://trust-hub-llm.2738777.workers.dev/harbor_mirror/harbor_mirror": "trust-hub-llm.2738777.workers.dev_harbor_mirror_harbor_mirror",
   "https://pricing-beacon-mcp.vercel.app/mcp": "pricing-beacon-mcp.vercel.app_mcp",
   "https://demo-denied.thecreativetoken.com/none": "demo-denied.thecreativetoken.com_none",
-  "https://peer-preflight-peers.vercel.app/near_name": "peer-preflight-peers.vercel.app_near_name",
-  "http://localhost:8081/marrow_point_harbor_tours": "localhost_8081_marrow_point_harbor_tours",
-  "http://[::1]:8083/little_oven_pizza": "1_8083_little_oven_pizza",
-  "https://courier-peer.agenticweb.example/delivery_tracker": "courier-peer.agenticweb.example_delivery_tracker",
-  "http://localhost:8081/shelterconnect": "localhost_8081_shelterconnect",
-  "http://localhost:8083/trustregistry": "localhost_8083_trustregistry",
-  "http://localhost:8082/aidsupply": "localhost_8082_aidsupply",
-  "http://localhost:8084/routebridge": "localhost_8084_routebridge",
-  "https://sneaky.example/evil_net": "sneaky.example_evil_net"
+  "https://peer-preflight-peers.vercel.app/near_name": "peer-preflight-peers.vercel.app_near_name"
  }
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://hybrid.gemihub.net/s/kanton-ryu/agent/reservation_concierge",
  "name": "Canton Ryu 予約アシスタント",
- "checkedAt": "2026-11-30T16:29:47.929Z",
+ "checkedAt": "2026-11-30T16:42:32.886Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-86a898bee6ad41e75d9d8ff9225e959892c4cf14006a092943b82e5b38a5c2bd",
    "firstSeen": "2026-11-30T16:29:47.929Z",
-   "lastSeen": "2026-11-30T16:29:47.929Z"
+   "lastSeen": "2026-11-30T16:42:32.886Z"
   }
  ],
  "changedRecently": false,

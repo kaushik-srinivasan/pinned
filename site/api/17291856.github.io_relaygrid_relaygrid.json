@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://17291856.github.io/relaygrid/relaygrid",
  "name": "relaygrid",
- "checkedAt": "2026-11-30T16:30:19.676Z",
+ "checkedAt": "2026-11-30T16:43:01.398Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-95cf1120eca1de184181e29ec4dda289372e5a7fb1f28f5e557397aa4c042a8a",
    "firstSeen": "2026-11-30T16:30:19.676Z",
-   "lastSeen": "2026-11-30T16:30:19.676Z"
+   "lastSeen": "2026-11-30T16:43:01.398Z"
   }
  ],
  "changedRecently": false,
