@@ -1,0 +1,91 @@
+// The weekly change page: draws data/drift.json and the per-day files it points to.
+import { DRIFT_KINDS } from "./drift.js";
+
+const make = (tag, text = "", className = "") => {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+};
+
+/** One change as a list item. */
+function changeItem(change) {
+  const item = document.createElement("li");
+  if (change.items.some((entry) => entry.kind === "way_out_opened")) item.dataset.state = "changed";
+  if (change.own) item.append(make("span", "this project or test fixture (not counted)", "host"));
+  item.append(make("strong", change.name || change.networkUrl), make("span", ` ${change.networkUrl}`, "mono small"));
+  const kinds = [...new Set(change.items.map((entry) => DRIFT_KINDS[entry.kind] || entry.kind))].join(", ");
+  item.append(make("span", ` ${String(change.at).slice(0, 16).replace("T", " ")} UTC. ${kinds}: `));
+  item.append(make("span", change.items.map((entry) => entry.text).join("; ")));
+  if (change.fromSha || change.toSha) item.append(make("span", ` ${change.fromSha ? `sha256-${change.fromSha.slice(0, 12)}…` : "none"} to ${change.toSha ? `sha256-${change.toSha.slice(0, 12)}…` : "none"}`, "mono small"));
+  return item;
+}
+
+async function start() {
+  const base = new URL("../data/", import.meta.url);
+  const report = await (await fetch(new URL("drift.json", base), { cache: "no-store" })).json();
+  document.querySelector("#headline").textContent = report.headline;
+  document.title = `${report.headline}: Pinned`;
+  document.querySelector("#crawls").textContent = `${report.crawlsCompared} pairs since ${report.firstCrawl ? new Date(report.firstCrawl).toUTCString() : "the first crawl"}`;
+  document.querySelector("#last-crawl").textContent = report.lastCrawl ? new Date(report.lastCrawl).toUTCString() : "never";
+  const tiles = [
+    [report.week.changes, `changes by other publishers in ${report.windowDays} days`],
+    [report.week.networks, "networks that changed"],
+    [report.week.opened, "opened a new way out"],
+    [report.watching?.networks ?? "?", "networks watched"],
+    [report.watching?.origins ?? "?", "sites watched"],
+  ];
+  const stats = document.querySelector("#drift-stats");
+  for (const [value, label] of tiles) {
+    const tile = make("div", "", "stat");
+    tile.append(make("strong", String(value)), make("span", label));
+    stats.append(tile);
+  }
+  if (report.highlight) {
+    document.querySelector("#highlight-card").hidden = false;
+    const list = make("ul", "", "pins");
+    list.append(changeItem(report.highlight));
+    document.querySelector("#highlight").append(list);
+  }
+  const empty = document.querySelector("#drift-empty");
+  if (!report.allTime.changes) {
+    empty.hidden = false;
+    empty.textContent = `No other publisher has changed a network since records began. Watching ${report.watching?.networks ?? "?"} networks on ${report.watching?.origins ?? "?"} sites; every daily crawl is compared with the one before it.`;
+  }
+  // Per-day detail, including this project's own changes and outages, for the toggle.
+  const days = await Promise.all(report.days.map(async (day) => {
+    try {
+      return await (await fetch(new URL(day.file, base), { cache: "no-store" })).json();
+    } catch {
+      return { ...day, outages: [] };
+    }
+  }));
+  const render = () => {
+    const showOwn = document.querySelector("#show-own").checked;
+    const box = document.querySelector("#days");
+    box.replaceChildren();
+    for (const day of days) {
+      const card = make("section", "", "card");
+      card.style.marginTop = "20px";
+      card.append(make("h2", day.date));
+      const own = day.changes.length - day.counted;
+      const notes = [`${day.counted} ${day.counted === 1 ? "change" : "changes"} by other publishers over ${day.crawls} ${day.crawls === 1 ? "crawl" : "crawls"}`];
+      if (own) notes.push(`${own} on this project's own networks and fixtures`);
+      if (day.outages.length) notes.push(`${day.outages.length} outage ${day.outages.length === 1 ? "event" : "events"} (not counted)`);
+      if (day.coverage.added || day.coverage.removed) notes.push(`coverage: ${day.coverage.added} networks first seen and ${day.coverage.removed} no longer reached because the crawler changed (not counted)`);
+      card.append(make("p", `${notes.join(". ")}.`));
+      const list = make("ul", "", "pins");
+      for (const change of day.changes) if (showOwn || change.counted) list.append(changeItem(change));
+      for (const outage of day.outages) {
+        if (outage.own && !showOwn) continue;
+        list.append(make("li", `${outage.name}: ${outage.state} at ${String(outage.at).slice(0, 16).replace("T", " ")} UTC (outage, not counted) ${outage.networkUrl}`));
+      }
+      if (list.children.length) card.append(list);
+      box.append(card);
+    }
+  };
+  document.querySelector("#show-own").addEventListener("change", render);
+  render();
+}
+
+await start();

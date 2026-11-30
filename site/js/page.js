@@ -140,6 +140,22 @@ export class App {
       box.append(cell);
     }
     App.el("#crawled-at").textContent = stats.generatedAt ? new Date(stats.generatedAt).toUTCString() : "never";
+    App.renderDriftTile(box);
+  }
+
+  /** One more tile from the committed crawl history: other publishers' changes this week. */
+  static async renderDriftTile(box) {
+    try {
+      const drift = await (await fetch(new URL("../data/drift.json", import.meta.url), { cache: "no-store" })).json();
+      const cell = App.make("a", "", "stat");
+      cell.href = "drift.html";
+      cell.style.color = "inherit";
+      cell.style.textDecoration = "none";
+      cell.append(App.make("strong", String(drift.week.changes)), App.make("span", `changes by other publishers in ${drift.windowDays} days (watching ${drift.watching?.networks ?? "?"}) →`));
+      box.append(cell);
+    } catch {
+      // No report yet: the tile is left out.
+    }
   }
 
   /** Draw the table for the current search and filters. */

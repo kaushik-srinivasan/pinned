@@ -76,9 +76,34 @@ reads with every caller:
 | `website_get_pin_status` | `networkUrl`, `fingerprint` | `match`, `changed` or `unreadable`, and what a change opened |
 | `website_list_changes` | `limit` | the change feed |
 
-**MCP:** not offered. An MCP server answers POST requests, and this site is static files on
-GitHub Pages, so `agent_mcp.available` is `false` in the manifest. The static JSON API
-below carries the same facts for tools that are not agent networks.
+**MCP (local, stdio):** `mcp/pinned-mcp.mjs` is a small MCP server you run yourself. It reads
+the published JSON below and answers "has this agent changed since I pinned it?". There is
+no hosted MCP endpoint: this site is static files on GitHub Pages, so `agent_mcp.available`
+stays `false` in the manifest.
+
+```json
+{ "mcpServers": { "pinned": { "command": "node", "args": ["/path/to/pinned/mcp/pinned-mcp.mjs"] } } }
+```
+
+| MCP tool | Arguments | Returns |
+|---|---|---|
+| `has_changed_since_pin` | `networkUrl`, `pinnedFingerprint` | `changed` true/false, current fingerprint, the changes since your pin |
+| `get_verdict` | `networkUrl` | verdict, reach, file checks, problems, ways out |
+| `check_lock` | `lock` (an `agents.lock.json` object) | which entries match, changed, or are not indexed |
+| `changes_this_week` | none | the rolling seven-day change report |
+
+Node 18 or newer, no dependencies. `--data <folder>` reads a local copy of `site/` instead.
+
+## What changed this week (from the committed crawl history)
+
+Each crawl is committed, so the repository holds one snapshot per crawl.
+`crawler/drift-report.mjs` compares every committed crawl with the one before it and writes
+`data/drift.json` (the rolling seven-day report: "the agentic web changed N times this week")
+and `data/drift/<date>.json` (one file per day). `drift.html` draws it. It lists new and
+withdrawn agent networks, agents added, removed or edited, ways out opened or closed,
+partners added or dropped, and verdicts that moved. Not counted: this project's own networks
+and test fixtures, outages, and networks that appeared or vanished on a day the crawler
+itself changed. When nothing has changed it says so and shows how many networks it watches.
 
 ## Badge and JSON API
 
@@ -88,13 +113,16 @@ Static files, rewritten at each crawl. `api/index.json` maps each network URL to
 https://kaushik-srinivasan.github.io/pinned/api/index.json        network URL -> slug
 https://kaushik-srinivasan.github.io/pinned/api/<slug>.json       verdict, reach, fingerprint, history, changes
 https://kaushik-srinivasan.github.io/pinned/badge/<slug>.svg      the badge
+https://kaushik-srinivasan.github.io/pinned/data/agents.lock.json  every network URL -> sha256 fingerprint
+https://kaushik-srinivasan.github.io/pinned/data/drift.json        this week's changes
 ```
 
 ```markdown
 [![Pinned](https://kaushik-srinivasan.github.io/pinned/badge/<slug>.svg)](https://kaushik-srinivasan.github.io/pinned/)
 ```
 
-The badge shows the verdict and the first seven characters of the fingerprint. For a week
+The badge reads "pinned | verified ✓ 1a2b3c4" for a network that is safe to call, and
+otherwise shows its verdict; both carry the first seven characters of the fingerprint. For a week
 after a network's definition changes it turns amber and shows the date of the change.
 Every file is served with `Access-Control-Allow-Origin: *`.
 

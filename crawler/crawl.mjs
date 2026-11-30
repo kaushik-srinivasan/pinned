@@ -32,6 +32,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Vet } from "../site/js/vet.js";
 import { Catalog, VERDICTS, VERDICT_MEANING } from "../site/js/catalog.js";
+import { badge, badgeState, slugOf } from "./artifacts.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const option = (name, fallback) => {
@@ -182,27 +183,6 @@ async function robotsAllow(address) {
   return best.allow;
 }
 
-/** A file-safe name for a network URL. */
-function slugOf(networkUrl) {
-  const url = new URL(networkUrl);
-  return `${url.host}${url.pathname}`.toLowerCase().replace(/[^a-z0-9._-]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 120);
-}
-
-/** Escape text for SVG. */
-function xml(text) {
-  return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
-
-/** An SVG badge: "pinned | <state>". Plain shapes and system fonts only. */
-function badge(state, colour, title) {
-  const left = 52;
-  const right = Math.round(state.length * 6.4) + 16;
-  const width = left + right;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="20" role="img" aria-label="${xml(title)}"><title>${xml(title)}</title>`
-    + `<rect width="${width}" height="20" rx="3" fill="#22304a"/><rect x="${left}" width="${right}" height="20" rx="3" fill="${colour}"/><rect x="${left}" width="4" height="20" fill="${colour}"/>`
-    + `<g fill="#fff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11"><text x="8" y="14">pinned</text><text x="${left + 8}" y="14">${xml(state)}</text></g></svg>\n`;
-}
-
 const fileSeeds = readJson(seedsPath, { seeds: [] }).seeds;
 const offline = process.argv.includes("--no-upstream") || Boolean(only);
 const sources = readJson(join(here, "sources.json"), {});
@@ -341,7 +321,6 @@ for (const folder of ["api", "badge"]) {
   mkdirSync(join(siteDir, folder), { recursive: true });
 }
 const slugs = {};
-const colours = { safe_to_call: "#1e6b52", check_first: "#8a5a00", dont_call: "#a3351c", cannot_call: "#59636e" };
 for (const site of sites) {
   let slug = slugOf(site.networkUrl);
   while (Object.values(slugs).includes(slug)) slug += "_";
@@ -370,11 +349,15 @@ for (const site of sites) {
     badge: `https://kaushik-srinivasan.github.io/pinned/badge/${slug}.svg`,
     page: "https://kaushik-srinivasan.github.io/pinned/",
   }));
-  const state = recent ? `changed ⚠ ${lastChange.at.slice(0, 10)}` : site.sha256 ? `${VERDICTS[verdict].toLowerCase()} ✓ ${site.sha256.slice(0, 7)}` : "unreadable";
-  const colour = recent ? "#b06a00" : site.sha256 ? colours[verdict] : colours.cannot_call;
+  const { state, colour } = badgeState(site, verdict, lastChange, Boolean(recent));
   writeFileSync(join(siteDir, "badge", `${slug}.svg`), badge(state, colour, `Pinned: ${report.name} - ${state}`));
 }
-writeFileSync(join(siteDir, "api", "index.json"), text({ generatedAt, about: "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.", networks: slugs }));
+writeFileSync(join(siteDir, "api", "index.json"), text({
+  generatedAt,
+  about: "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
+  files: { lock: "../data/agents.lock.json", stats: "../data/stats.json", changes: "../data/changes.json", drift: "../data/drift.json", snapshot: "../data/snapshot.json" },
+  networks: slugs,
+}));
 
 const real = changes.changes.filter((change) => !change.fixture && !change.ours).length;
 console.log(`Indexed ${sites.length} networks: ${sites.filter((site) => site.reachable).length} readable, ${discovered} found through links, ${skippedByRobots} left alone for robots.txt. Changes on record: ${changes.changes.length} (${real} on other publishers' networks).`);

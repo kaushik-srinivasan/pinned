@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The agentic web this week: Pinned</title>
+    <meta name="description" content="How many times the open agentic web changed this week, from the committed history of Pinned's daily crawl: new and withdrawn agent networks, agents added or removed, new ways out.">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/drift-page.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="brand"><a href="./" style="color: inherit">Pinned</a></p>
+      <h1 id="headline">The agentic web this week</h1>
+      <p class="lede">Every crawl is committed to the repository. This page compares each crawl with the one before it and lists
+        what other publishers changed: agent networks that appeared or were withdrawn, agents added or removed, ways out opened
+        or closed, partners added or dropped. Drawn from <a href="data/drift.json" style="color: #dfe6f3">drift.json</a>
+        (one file per day under <span class="mono">data/drift/</span>); no key needed.</p>
+      <div id="drift-stats" class="stats" aria-label="This week"></div>
+      <p class="muted">Crawls compared: <span id="crawls">loading</span>. Last crawl: <span id="last-crawl">loading</span>.</p>
+    </header>
+    <main>
+      <section class="card" id="highlight-card" hidden style="margin-top: 20px">
+        <h2>Biggest change on record</h2>
+        <div id="highlight"></div>
+      </section>
+      <section class="card" style="margin-top: 20px">
+        <label class="check"><input id="show-own" type="checkbox"> Also show this project's own networks and test fixtures (never counted)</label>
+        <p id="drift-empty" class="muted" hidden></p>
+      </section>
+      <div id="days"></div>
+    </main>
+    <footer class="foot">
+      <p>What is not counted: this project's own networks and test fixtures; a network that could not be read (an outage, shown
+        separately); networks that appeared or vanished on a day the crawler itself changed (more sources, new checks), shown as
+        "coverage"; and a network that only dropped out because a whole discovery source could not be read that day. A changed
+        fingerprint always counts: the published bytes changed. A change is not a judgement that it is harmful.
+        <a href="report.html">Monthly report</a> · <a href="./">Back to the index</a>.</p>
+    </footer>
+  </body>
+</html>

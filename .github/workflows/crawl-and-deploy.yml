@@ -29,6 +29,9 @@ jobs:
       url: ${{ steps.first_try.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The change report compares every committed crawl with the one before it.
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -41,6 +44,9 @@ jobs:
       - name: Flip the daily-change test fixture
         if: github.event_name != 'push'
         run: node crawler/shift-fixture.mjs
+      - name: Change report from the committed crawl history
+        if: github.event_name != 'push'
+        run: node crawler/drift-report.mjs
       - name: Test
         run: node --test "tests/*.test.mjs"
       - name: Commit the crawl
@@ -48,7 +54,7 @@ jobs:
         run: |
           git config user.name "pinned-crawler"
           git config user.email "pinned-crawler@users.noreply.github.com"
-          git add site/data site/api site/badge site/fixtures/shifty
+          git add -A site/data site/api site/badge site/fixtures/shifty
           git diff --cached --quiet || git commit -m "Crawl $(date -u +%Y-%m-%d)"
           git push
       # Sign the snapshot: a keyless attestation that this repository's workflow produced
