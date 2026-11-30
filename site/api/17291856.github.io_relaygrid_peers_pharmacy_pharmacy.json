@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://17291856.github.io/relaygrid/peers/pharmacy/pharmacy",
  "name": "pharmacy",
- "checkedAt": "2026-11-30T16:58:04.405Z",
+ "checkedAt": "2026-11-30T18:28:18.032Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-8a15e9b77715b10f7345382178feb729288a1bb6754dc687dc441cde8b2734a6",
    "firstSeen": "2026-11-30T16:30:18.784Z",
-   "lastSeen": "2026-11-30T16:58:04.405Z"
+   "lastSeen": "2026-11-30T18:28:18.032Z"
   }
  ],
  "changedRecently": false,

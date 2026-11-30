@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://endpoint-primer.pages.dev/endpoint_primer",
  "name": "Endpoint Primer",
- "checkedAt": "2026-11-30T16:56:32.656Z",
+ "checkedAt": "2026-11-30T18:26:54.496Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-f926b5a366bdeddd14c069fb66c62fd3a86752cea58562b6b714cf6f3cf5be7c",
    "firstSeen": "2026-11-30T16:28:50.154Z",
-   "lastSeen": "2026-11-30T16:56:32.656Z"
+   "lastSeen": "2026-11-30T18:26:54.496Z"
   }
  ],
  "changedRecently": false,

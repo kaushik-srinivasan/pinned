@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a/loop_a",
  "name": "Fixture / loop_a",
- "checkedAt": "2026-11-30T16:58:16.376Z",
+ "checkedAt": "2026-11-30T18:28:27.150Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-77bfc5f5ce72007ef0c109d5b871f1af79f89171c0b2320f1ecf12238f81a6ed",
    "firstSeen": "2026-11-30T16:30:29.284Z",
-   "lastSeen": "2026-11-30T16:58:16.376Z"
+   "lastSeen": "2026-11-30T18:28:27.150Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ryannb01.github.io/DeckCast/deckcast",
  "name": "DeckCast",
- "checkedAt": "2026-11-30T16:57:14.152Z",
+ "checkedAt": "2026-11-30T18:27:35.406Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-8b0e2d3444f65687e666b49c6ae17689dd9c10ae54bd091cf1a28d40803b9c34",
    "firstSeen": "2026-11-30T16:29:32.761Z",
-   "lastSeen": "2026-11-30T16:57:14.152Z"
+   "lastSeen": "2026-11-30T18:27:35.406Z"
   }
  ],
  "changedRecently": false,

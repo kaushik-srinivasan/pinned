@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://boond-shop.boond-shop.workers.dev/boond",
  "name": "boond",
- "checkedAt": "2026-11-30T16:56:40.793Z",
+ "checkedAt": "2026-11-30T18:27:08.399Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-492097db7d950f90a9416f013e05b5cb5bd530945208b4c29f8f51b72dd7b0c1",
    "firstSeen": "2026-11-30T16:28:57.765Z",
-   "lastSeen": "2026-11-30T16:56:40.793Z"
+   "lastSeen": "2026-11-30T18:27:08.399Z"
   }
  ],
  "changedRecently": false,

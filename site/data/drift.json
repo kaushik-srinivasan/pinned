@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-11-30T16:58:33.686Z",
+ "generatedAt": "2026-11-30T18:28:41.362Z",
  "windowDays": 7,
- "crawlsCompared": 6,
+ "crawlsCompared": 7,
  "firstCrawl": "2026-11-30T00:22:21.127Z",
- "lastCrawl": "2026-11-30T16:58:33.686Z",
+ "lastCrawl": "2026-11-30T18:28:41.362Z",
  "watching": {
   "networks": 199,
   "readable": 193,
   "origins": 111
  },
  "week": {
-  "since": "2026-11-23T16:58:33.686Z",
+  "since": "2026-11-23T18:28:41.362Z",
   "changes": 0,
   "networks": 0,
   "opened": 0,
@@ -19,15 +19,15 @@
  "allTime": {
   "changes": 0,
   "networks": 0,
-  "ownAndFixtures": 8
+  "ownAndFixtures": 9
  },
  "highlight": null,
  "days": [
   {
    "date": "2026-11-30",
-   "crawls": 6,
+   "crawls": 7,
    "counted": 0,
-   "ownAndFixtures": 8,
+   "ownAndFixtures": 9,
    "outages": 2,
    "coverage": {
     "added": 162,

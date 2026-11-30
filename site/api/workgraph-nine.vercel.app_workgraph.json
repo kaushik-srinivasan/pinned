@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://workgraph-nine.vercel.app/workgraph",
  "name": "WorkGraph Assistant",
- "checkedAt": "2026-11-30T16:57:17.186Z",
+ "checkedAt": "2026-11-30T18:27:38.014Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-c2ded7fb77bfbc739eccede1fad6a539e387134dba02902f06215afdd18c0127",
    "firstSeen": "2026-11-30T16:29:36.080Z",
-   "lastSeen": "2026-11-30T16:57:17.186Z"
+   "lastSeen": "2026-11-30T18:27:38.014Z"
   }
  ],
  "changedRecently": false,

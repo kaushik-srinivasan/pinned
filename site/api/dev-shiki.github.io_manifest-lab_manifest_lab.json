@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://dev-shiki.github.io/manifest-lab/manifest_lab",
  "name": "ManifestLab Conformance Workbench",
- "checkedAt": "2026-11-30T16:57:25.048Z",
+ "checkedAt": "2026-11-30T18:27:44.293Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-b63f255f41b7fc5aca6bd30b2add7f21462f3479faa3e102df1592d15ac1632a",
    "firstSeen": "2026-11-30T16:29:42.824Z",
-   "lastSeen": "2026-11-30T16:57:25.048Z"
+   "lastSeen": "2026-11-30T18:27:44.293Z"
   }
  ],
  "changedRecently": false,

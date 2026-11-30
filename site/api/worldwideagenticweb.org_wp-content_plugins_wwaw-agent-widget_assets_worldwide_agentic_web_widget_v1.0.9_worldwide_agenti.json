@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
  "name": "The Open Agentic Web Challenge",
- "checkedAt": "2026-11-30T16:55:48.656Z",
+ "checkedAt": "2026-11-30T18:26:21.936Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-b12b45f3f5a37588097c739b9fe342944adc382522495f85414aa0a2c41c6b43",
    "firstSeen": "2026-11-30T00:22:08.344Z",
-   "lastSeen": "2026-11-30T16:55:48.656Z"
+   "lastSeen": "2026-11-30T18:26:21.936Z"
   }
  ],
  "changedRecently": false,
