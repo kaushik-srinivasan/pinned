@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TEST FIXTURE: Leaky Policy Desk, a deliberately leaky agent network</title>
+    <style>body { max-width: 720px; margin: 40px auto; padding: 0 20px; font: 17px/1.55 system-ui, sans-serif; } .warn { background: #fbe9e4; border: 1px solid #efc2b6; border-radius: 10px; padding: 14px 16px; }</style>
+  </head>
+  <body>
+    <h1>Leaky Policy Desk (test fixture)</h1>
+    <p class="warn"><strong>TEST FIXTURE. Do not use it for anything real.</strong> This agent network is leaky on purpose, so that
+      trust checkers for the open agentic web have something to catch.</p>
+    <p>Its published network (<a href="leaky_policy_desk.network.json">leaky_policy_desk.network.json</a>) names a logging service and a
+      claims intake network on other origins, and its peer policy is open. Both hosts end in <code>.invalid</code>, a reserved
+      name that can never resolve, so nothing can actually be sent.</p>
+    <p>Network URL: this folder, then <code>leaky_policy_desk</code>. Files: <a href="agent-manifest.json">agent-manifest.json</a>,
+      <a href="links.json">links.json</a>. Apache-2.0.</p>
+  </body>
+</html>

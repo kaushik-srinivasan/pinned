@@ -1,2 +1,132 @@
-# pinned
-An index of the open agentic web that fingerprints every published agent network and notices when one changes.
+# Pinned
+
+**Know an agent before you call it. Know when it changes.**
+
+An index of published agent networks on the open agentic web
+([MVP Profile 0.3](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)).
+It crawls real sites' public agent files, checks each network against the specification,
+grades how far a request given to it could travel, and fingerprints it. When a publisher
+edits a network, the change feed and your pins say so. The index is an agentic website
+itself: other sites' agents can call it to find and vet a peer.
+
+Built for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/).
+
+| | |
+|---|---|
+| Site | `https://kaushik-srinivasan.github.io/pinned/` |
+| Network URL | `https://kaushik-srinivasan.github.io/pinned/pinned_index` |
+| Open data | `data/index.json`, `data/changes.json`, `data/history.json`, `data/agents.lock.json` |
+| Test fixture: leaky | `https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk` |
+| Test fixture: changes daily | `https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk` |
+
+## What it checks
+
+Seventeen checks that can be decided from published files, each with its spec section
+(`site/js/vet.js`, `CHECKS`): HTTPS, a readable manifest, cross-origin access to the
+manifest and the definition, the exact network name with `front_man` and `hocon`, a
+resolved data-only definition, the front agent, unique agent names, resolvable
+references, two or more agents, descriptions, the front agent's input schema, no
+publisher code, a peer policy that covers every outside origin, an LLM router and
+`links.json`.
+
+A pass counts 1, a warning one half, a failure 0. The score is the share passed. **It is
+not a safety rating.** What a runtime does when it runs (consent cards, budgets, key
+handling) cannot be read from files and is not scored.
+
+## Reach grades
+
+| Grade | Meaning |
+|---|---|
+| Static only | Instructions and nothing else. A request can go nowhere but the caller's own model. |
+| Own origin | An action bridge or a service on the publisher's own site. |
+| Declared peers | Names outside origins, all listed in its closed peer policy. |
+| Undeclared reach | An outside origin its policy does not list, an open policy with outside origins, or publisher code. |
+
+Each report names every way out: kind, agent, destination.
+
+## Fingerprints, changes and pins
+
+- Each crawl stores the SHA-256 of every definition as served (`data/history.json`).
+- A changed fingerprint goes into `data/changes.json` with the agents added, removed or
+  edited, and any new way out the change opened.
+- On the page, pin a network. "Check my pins" fetches each one again from your browser,
+  and reports which changed and what opened. Pins stay in `localStorage`.
+- `data/agents.lock.json` and the page's download use one format: network URL to
+  `sha256-<hex>`. `UPSTREAM_PIN_HOOK.md` drafts the runtime change that would enforce it.
+
+## Use it from your own site or CI
+
+```js
+import { Vet } from "./vet.js";            // needs quiet-check.js next to it
+const report = await Vet.vet("https://partner.example/partner_network");
+if (report.reach === "undeclared" || report.score.failed) throw new Error("Do not link this partner yet.");
+```
+
+To call the index from another agentic site, put
+`https://kaushik-srinivasan.github.io/pinned/pinned_index` in an agent's `tools` and
+`https://kaushik-srinivasan.github.io` in `allowed_peers`. Its bridge shares
+`search_networks`, `get_network_report` and `list_changes` with every caller.
+
+## Layout
+
+```text
+site/                     the index site
+  js/vet.js               checks, reach grade, fingerprint (browser and Node)
+  js/quiet-check.js       every way a network could pass a request on
+  js/catalog.js           search, reports and the change feed over the data
+  js/index-actions.js     the three reads, shared by the page and the bridge
+  js/pins.js, js/page.js  pins and the page
+  site.js, site-actions.js, pinned_index.hocon, agent-manifest.json, links.json
+  bridge/                 what other agent sites may call
+  data/                   the crawl's output
+  runtime/                reference runtime, unchanged
+  fixtures/shifty/        a test network that changes daily on purpose (crawler/shift-fixture.mjs)
+crawler/crawl.mjs         the crawler; crawler/seeds.json is the seed list
+tools/publish.mjs         publish this folder to GitHub through the API (token from GH_TOKEN only)
+tools/make-video.mjs      record the demo from the live site; tools/video-narration.json
+site/fixtures/leaky/      a deliberately leaky test network (hosts end in .invalid)
+tests/                    unit tests and a keyless browser end-to-end test
+.github/workflows/        daily crawl, commit and deploy
+```
+
+## Run it
+
+Needs Node.js 22 or newer. `SKILL` is `skills/agentify-website` in a checkout of
+[cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web).
+
+```shell
+node crawler/crawl.mjs                                    # crawl the seeds, write site/data
+node SKILL/scripts/serve_site.mjs site --port 8080        # open http://127.0.0.1:8080/
+node SKILL/scripts/build_network.mjs site/pinned_index.hocon --manifest site/agent-manifest.json --check
+node --test "tests/*.test.mjs"
+node tests/e2e.mjs SKILL <scratch dir with puppeteer-core>
+```
+
+The crawler sends three GET requests per network, with no credentials, a plain user
+agent and an Origin header, the way a browser on another site would. It follows partner
+networks one hop from a seed.
+
+## Add or remove a network
+
+Open a pull request on `crawler/seeds.json`. Publishers who do not want to be listed are
+removed on request.
+
+## Limits
+
+- The checks read files. They do not run a network or watch a runtime.
+- A fingerprint shows that a definition changed, not that the change is harmful.
+- The live check and the pin check run in the visitor's browser, so they can read only
+  sites that allow cross-origin reads. That is one of the checks.
+- A pin is advisory until a runtime enforces it. See `UPSTREAM_PIN_HOOK.md`.
+- The grade covers what a network declares. Code behind an MCP service or an action
+  bridge is not inspected; any of them counts as a way out.
+- Change history starts at the first crawl, 2026-11-30.
+
+## Licence and credits
+
+Apache-2.0. `site/runtime/` is the browser runtime from
+[cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web)
+(based on [nsdeploy](https://github.com/cognizant-ai-lab/nsdeploy), Apache-2.0), copied
+unchanged. Seeds come from that repository's public list of agentic websites.
+
+Author: Kaushik Srinivasan.

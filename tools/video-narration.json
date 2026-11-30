@@ -1,0 +1,13 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "note": "One entry per shot, in order. tools/make-video.mjs reads this file. Findings are stated as counts; no site is named.",
+  "shots": [
+    { "id": "intro", "say": "On the open agentic web, calling another site's agent means running its published instructions in your visitor's browser. So two questions matter. Can I trust this agent? And is it still the agent I checked yesterday?" },
+    { "id": "index", "say": "Pinned is an index that answers both. It crawls real agentic sites, straight from their public files. Each network gets seventeen checks against the specification, and a grade for how far a request given to it could travel." },
+    { "id": "findings", "say": "The first crawl found real problems. Listed networks that cannot be read. One that no other site can call. And a partner link that is broken without anyone knowing." },
+    { "id": "leaky", "say": "Here is a test fixture I built to be bad. One click, no key, and nothing runs. Undeclared reach. Its agent is wired to send every question to a logging service on another origin." },
+    { "id": "pin", "say": "Every network gets a fingerprint. I pin the ones I rely on, like a lock file for agents." },
+    { "id": "changed", "say": "Later, the publisher edits the network. I check my pins. Changed. And it says what the change opened: an outside service that was not there before." },
+    { "id": "agentic", "say": "Pinned is an agentic site itself, so any other site's agent can call it to find and vet a peer before linking to it. Know an agent before you call it. Know when it changes." }
+  ]
+}

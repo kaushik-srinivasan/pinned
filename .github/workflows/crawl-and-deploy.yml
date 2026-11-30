@@ -1,0 +1,55 @@
+name: Crawl and deploy Pinned
+
+# Use this file when the index/ folder is the root of its own repository.
+# Every day it crawls the seed list, commits the new data (so fingerprint history and
+# the change feed build up in the repository), and deploys site/ to GitHub Pages.
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Crawl
+        if: github.event_name != 'push'
+        run: node crawler/crawl.mjs
+      - name: Flip the daily-change test fixture
+        if: github.event_name != 'push'
+        run: node crawler/shift-fixture.mjs
+      - name: Test
+        run: node --test "tests/*.test.mjs"
+      - name: Commit the crawl
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "pinned-crawler"
+          git config user.email "pinned-crawler@users.noreply.github.com"
+          git add site/data site/fixtures/shifty
+          git diff --cached --quiet || git commit -m "Crawl $(date -u +%Y-%m-%d)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

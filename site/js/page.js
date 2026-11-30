@@ -1,0 +1,377 @@
+// The page: the index table, a network's report, the live check, pins and the change
+// feed. Everything here works with no AI key. site.js adds the assistant on top.
+import { Catalog, REACH } from "./catalog.js";
+import { Pins } from "./pins.js";
+import { Vet } from "./vet.js";
+
+const REACH_SHORT = { static: "Static only", own: "Own origin", declared: "Declared peers", undeclared: "Undeclared reach", unknown: "Unreadable" };
+const RESULT_MARK = { pass: "Pass", warn: "Warning", fail: "Fail", na: "Not decided" };
+
+export class App {
+  /** The catalog the page and the assistant share. */
+  static catalog = null;
+
+  /** The visitor's pins. */
+  static pins = null;
+
+  /** What changed in each pinned network, from the last pin check. */
+  static pinNotes = {};
+
+  /** The network whose report is open. */
+  static selected = "";
+
+  /** Load the data and draw the page. */
+  static async start() {
+    App.catalog = await Catalog.load(new URL("../data/", import.meta.url));
+    App.pins = new Pins(App.storage());
+    App.pins.onChange(App.renderPins);
+    App.el("#q").addEventListener("input", App.renderTable);
+    App.el("#f-reach").addEventListener("change", App.renderTable);
+    App.el("#f-problems").addEventListener("change", App.renderTable);
+    App.el("#live-form").addEventListener("submit", App.onLiveCheck);
+    App.el("#pins-check").addEventListener("click", App.checkPins);
+    App.el("#pins-export").addEventListener("click", App.exportPins);
+    App.renderStats();
+    App.renderTable();
+    App.renderChanges();
+    App.renderPins();
+  }
+
+  /**
+   * localStorage, or null where it is blocked.
+   *
+   * :return: A Storage object or null.
+   */
+  static storage() {
+    try {
+      localStorage.getItem("x");
+      return localStorage;
+    } catch {
+      return null;
+    }
+  }
+
+  /**
+   * Find one element.
+   *
+   * :param selector: A CSS selector.
+   * :return: The element, or null.
+   */
+  static el(selector) {
+    return document.querySelector(selector);
+  }
+
+  /**
+   * Make an element with text.
+   *
+   * :param tag: The tag name.
+   * :param text: Its text.
+   * :param className: An optional class.
+   * :return: The element.
+   */
+  static make(tag, text = "", className = "") {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  /**
+   * A coloured badge for a reach grade.
+   *
+   * :param reach: The grade.
+   * :return: The element.
+   */
+  static badge(reach) {
+    const node = App.make("span", REACH_SHORT[reach] || REACH_SHORT.unknown, "badge");
+    node.dataset.reach = reach || "unknown";
+    node.title = REACH[reach] || "Its files could not be read.";
+    return node;
+  }
+
+  /** Draw the counts at the top. */
+  static renderStats() {
+    const stats = App.catalog.stats();
+    const box = App.el("#stats");
+    box.replaceChildren();
+    const items = [
+      [stats.total, "networks indexed"],
+      [stats.unreachable, "listed but unreadable"],
+      [stats.notCrossOrigin, "not readable from another origin"],
+      [stats.static, "static only"],
+      [stats.undeclared, "with undeclared reach"],
+      [stats.brokenCalls, "partner calls that cannot work"],
+      [stats.changed, "changed since first seen"],
+    ];
+    for (const [value, label] of items) {
+      const cell = App.make("div", "", "stat");
+      cell.append(App.make("strong", String(value)), App.make("span", label));
+      box.append(cell);
+    }
+    App.el("#crawled-at").textContent = stats.generatedAt ? new Date(stats.generatedAt).toUTCString() : "never";
+  }
+
+  /** Draw the table for the current search and filters. */
+  static renderTable() {
+    const reach = App.el("#f-reach").value;
+    const found = App.catalog.search({ query: App.el("#q").value, reach: reach ? [reach] : [], limit: 50 });
+    let rows = found.results;
+    if (App.el("#f-problems").checked) {
+      rows = rows.filter((row) => !row.reachable || (App.catalog.find(row.networkUrl).score?.failed || 0) > 0 || (App.catalog.find(row.networkUrl).brokenCalls || []).length > 0);
+    }
+    const body = App.el("#rows");
+    body.replaceChildren();
+    for (const row of rows) {
+      const line = document.createElement("tr");
+      line.tabIndex = 0;
+      line.dataset.url = row.networkUrl;
+      if (row.networkUrl === App.selected) line.className = "selected";
+      const name = document.createElement("td");
+      name.append(App.make("strong", row.name || row.networkUrl), App.make("span", new URL(row.networkUrl).host, "host"));
+      const score = App.make("td", row.reachable ? `${row.score}%` : "n/a", "num");
+      const reachCell = document.createElement("td");
+      reachCell.append(App.badge(row.reachable ? row.reach : "unknown"));
+      const print = App.make("td", row.fingerprint ? row.fingerprint.slice(7, 17) : "none", "mono");
+      line.append(name, score, reachCell, App.make("td", String(row.agents), "num"), print);
+      const open = App.openReport.bind(null, row.networkUrl);
+      line.addEventListener("click", open);
+      line.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") open();
+      });
+      body.append(line);
+    }
+    App.el("#count").textContent = `${rows.length} of ${App.catalog.sites.length} networks`;
+  }
+
+  /**
+   * Open one indexed network's report.
+   *
+   * :param networkUrl: The network URL.
+   */
+  static openReport(networkUrl) {
+    App.selected = networkUrl;
+    App.renderTable();
+    const site = App.catalog.find(networkUrl);
+    App.renderReport(App.el("#report"), site, App.catalog.report(networkUrl), null);
+    App.el("#report").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  /**
+   * Draw a report: an indexed one, or one from a live check.
+   *
+   * :param box: The element to draw into.
+   * :param site: The full record (a Vet report).
+   * :param summary: The Catalog.report() summary, or null for a live check.
+   * :param live: For a live check, {indexed, pin} to compare with; else null.
+   */
+  static renderReport(box, site, summary, live) {
+    box.replaceChildren();
+    box.hidden = false;
+    const title = App.make("h3", site.listedName || site.brand || site.name || site.networkUrl);
+    box.append(title, App.make("p", site.networkUrl, "mono"));
+    if (site.description) box.append(App.make("p", site.description));
+    if (!site.reachable) {
+      box.append(App.make("p", "Its public agent files could not be read, so it cannot be called or vetted.", "alert bad"));
+    }
+    if (live) {
+      box.append(...App.driftNotes(site, live));
+    }
+    if (site.reachable) {
+      const head = App.make("p", "", "report-head");
+      head.append(App.badge(site.reach), App.make("span", ` ${site.score.percent}% of ${site.score.of} checks. ${site.agents.length} ${site.agents.length === 1 ? "agent" : "agents"}: ${site.agents.join(", ")}.`));
+      box.append(head, App.make("p", REACH[site.reach], "muted"));
+      const print = App.make("p", "Fingerprint ", "muted");
+      print.append(App.make("code", `sha256-${site.sha256}`));
+      box.append(print);
+      const pin = App.make("button", App.pins.all()[site.networkUrl]?.sha256 === site.sha256 ? "Pinned at this fingerprint" : "Pin this fingerprint");
+      pin.type = "button";
+      pin.addEventListener("click", () => {
+        App.pins.pin(site.networkUrl, site.sha256, site.listedName || site.brand || site.name, site);
+        pin.textContent = "Pinned at this fingerprint";
+      });
+      box.append(pin);
+      if (!live) {
+        const again = App.make("button", "Check it live now", "ghost");
+        again.type = "button";
+        again.addEventListener("click", App.liveCheck.bind(null, site.networkUrl));
+        box.append(again);
+      }
+    }
+    for (const broken of site.brokenCalls || []) {
+      box.append(App.make("p", `It calls ${broken.url}, but ${broken.why}.`, "alert bad"));
+    }
+    if ((site.channels || []).length) {
+      box.append(App.make("h4", "Ways a request could travel on"));
+      const list = document.createElement("ul");
+      for (const channel of site.channels) {
+        list.append(App.make("li", `${channel.kind}: ${channel.agent === "*" ? "the site" : channel.agent} ${channel.what} (${channel.destination})`));
+      }
+      box.append(list);
+    }
+    box.append(App.make("h4", "Published-file checks"));
+    const listOf = (results) => {
+      const list = document.createElement("ul");
+      list.className = "checks";
+      for (const check of (site.checks || []).filter((item) => results.includes(item.result))) {
+        const item = App.make("li", `${RESULT_MARK[check.result]}: ${check.label} (spec ${check.section})${check.detail ? `. ${check.detail}` : ""}`);
+        item.dataset.result = check.result;
+        list.append(item);
+      }
+      return list;
+    };
+    const problems = listOf(["fail", "warn"]);
+    if (problems.children.length) {
+      box.append(problems);
+    } else if (site.reachable) {
+      box.append(App.make("p", "Every check that could be decided passed.", "muted"));
+    }
+    const rest = document.createElement("details");
+    const passed = listOf(["pass", "na"]);
+    rest.append(App.make("summary", `${passed.children.length} passed or not decided`), passed);
+    box.append(rest);
+    if (summary && summary.ok) {
+      if (summary.calledBy.length || summary.calls.length) {
+        box.append(App.make("h4", "Links"));
+        if (summary.calls.length) box.append(App.make("p", `Calls: ${summary.calls.join(", ")}`, "mono small"));
+        if (summary.calledBy.length) box.append(App.make("p", `Called by: ${summary.calledBy.join(", ")}`, "mono small"));
+      }
+      box.append(App.make("h4", "Fingerprints seen"));
+      const versions = document.createElement("ul");
+      for (const version of summary.fingerprints) {
+        versions.append(App.make("li", `${version.fingerprint.slice(0, 23)}…  first seen ${version.firstSeen.slice(0, 10)}, last seen ${version.lastSeen.slice(0, 10)}`, "mono small"));
+      }
+      box.append(versions);
+    }
+  }
+
+  /**
+   * Say whether a live result differs from the index and from the visitor's pin.
+   *
+   * :param site: The live report.
+   * :param live: {indexed, pin}.
+   * :return: A list of elements.
+   */
+  static driftNotes(site, live) {
+    const notes = [];
+    if (live.pin) {
+      const state = Pins.compare(live.pin, site);
+      const text = {
+        match: "Matches your pin. The definition is the one you pinned.",
+        changed: `CHANGED since you pinned it on ${live.pin.pinnedAt.slice(0, 10)}. Read the report again before you trust it.`,
+        unreachable: "Could not be read, so your pin cannot be checked.",
+      }[state];
+      notes.push(App.make("p", text, state === "match" ? "alert good" : "alert bad"));
+    }
+    if (live.indexed && live.indexed.sha256 && site.sha256) {
+      const same = live.indexed.sha256 === site.sha256;
+      notes.push(App.make("p", same ? `Same fingerprint as the last crawl (${live.indexed.checkedAt.slice(0, 10)}).` : `Different from the last crawl (${live.indexed.checkedAt.slice(0, 10)}): the publisher changed it.`, same ? "alert good" : "alert bad"));
+    } else if (!live.indexed) {
+      notes.push(App.make("p", "Not in the index. This is a live reading from your browser.", "alert"));
+    }
+    return notes;
+  }
+
+  /**
+   * The live check form. Submitting it is the visitor's consent to read that site's
+   * public agent files from this browser.
+   *
+   * :param event: The submit event.
+   */
+  static onLiveCheck(event) {
+    event.preventDefault();
+    App.liveCheck(App.el("#live-url").value.trim());
+  }
+
+  /**
+   * Vet a network from this browser, now.
+   *
+   * :param address: A network URL or definition URL.
+   */
+  static async liveCheck(address) {
+    const box = App.el("#live-result");
+    box.hidden = false;
+    box.replaceChildren(App.make("p", "Reading its public files…", "muted"));
+    App.el("#live-url").value = address;
+    try {
+      const report = await Vet.vet(address);
+      const live = { indexed: App.catalog.find(report.networkUrl), pin: App.pins.all()[report.networkUrl] || null };
+      App.renderReport(box, report, null, live);
+    } catch (error) {
+      box.replaceChildren(App.make("p", `That address could not be checked: ${error.message}`, "alert bad"));
+    }
+    box.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  /** Draw the visitor's pins. */
+  static renderPins(states = {}) {
+    const pins = App.pins.all();
+    const list = App.el("#pins");
+    list.replaceChildren();
+    const entries = Object.entries(pins);
+    App.el("#pins-empty").hidden = entries.length > 0;
+    for (const [url, pin] of entries) {
+      const item = document.createElement("li");
+      const state = states[url];
+      if (state) item.dataset.state = state;
+      const label = { match: "unchanged", changed: "CHANGED", unreachable: "unreachable" }[state] || "not checked yet";
+      item.append(App.make("strong", pin.name || url), App.make("span", ` ${url}`, "mono small"), App.make("span", ` sha256-${pin.sha256.slice(0, 12)}…, pinned ${pin.pinnedAt.slice(0, 10)}: ${label} `));
+      if (state === "changed" && App.pinNotes[url]?.length) {
+        item.append(App.make("span", `What changed: ${App.pinNotes[url].join("; ")}. `, "pin-notes"));
+      }
+      const remove = App.make("button", "Unpin", "ghost small");
+      remove.type = "button";
+      remove.addEventListener("click", App.pins.unpin.bind(App.pins, url));
+      item.append(remove);
+      list.append(item);
+    }
+  }
+
+  /** Fetch every pinned network again and say which changed. */
+  static async checkPins() {
+    const states = {};
+    const status = App.el("#pins-status");
+    const entries = Object.entries(App.pins.all());
+    status.textContent = `Checking ${entries.length} pinned networks…`;
+    for (const [url, pin] of entries) {
+      let report = null;
+      try {
+        report = await Vet.vet(url);
+      } catch {
+        report = null;
+      }
+      states[url] = Pins.compare(pin, report);
+      App.pinNotes[url] = states[url] === "changed" && pin.snapshot ? Vet.describeChange(pin.snapshot, report).notes : [];
+      App.renderPins(states);
+    }
+    const changed = Object.values(states).filter((state) => state === "changed").length;
+    status.textContent = changed ? `${changed} pinned ${changed === 1 ? "network has" : "networks have"} changed.` : `All ${entries.length} pins checked. None changed.`;
+  }
+
+  /** Download the pins as agents.lock.json. */
+  static exportPins() {
+    const link = document.createElement("a");
+    link.download = "agents.lock.json";
+    link.href = URL.createObjectURL(new Blob([`${JSON.stringify(App.pins.lockFile(), null, 2)}\n`], { type: "application/json" }));
+    link.click();
+  }
+
+  /** Draw the change feed. */
+  static renderChanges() {
+    const feed = App.catalog.recentChanges(20);
+    const list = App.el("#changes");
+    list.replaceChildren();
+    if (!feed.changes.length) {
+      list.append(App.make("li", "No network has changed since it was first indexed. Each crawl compares every fingerprint with the last one and lists changes here.", "muted"));
+      return;
+    }
+    for (const change of feed.changes) {
+      const item = document.createElement("li");
+      if (change.opened) item.dataset.state = "changed";
+      item.append(App.make("strong", change.name || change.networkUrl), App.make("span", ` ${change.at.slice(0, 10)}: ${change.from.slice(0, 10)}… to ${change.to.slice(0, 10)}…. ${(change.notes || []).join("; ") || "Definition edited."}`));
+      list.append(item);
+    }
+  }
+}
+
+// Start only in a browser. Node tests import the modules this file uses, not this file.
+export const ready = typeof document !== "undefined" ? App.start() : Promise.resolve();

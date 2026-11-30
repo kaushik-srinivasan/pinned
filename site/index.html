@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pinned: an index of the open agentic web that notices when an agent changes</title>
+    <meta name="description" content="A crawled index of published agent networks: spec checks, every way a request could travel on, and a fingerprint of each network so you hear when its publisher changes it. Other agents can query it.">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/page.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="brand">Pinned</p>
+      <h1>Know an agent before you call it. Know when it changes.</h1>
+      <p class="lede">On the open agentic web, a site's agents are a public file that runs in your visitor's browser. This index
+        crawls those files, checks each against the specification, lists every way a request given to it could travel on,
+        and fingerprints it. When a publisher edits an agent you rely on, you find out.</p>
+      <div id="stats" class="stats" aria-label="Index totals"></div>
+      <p class="muted">Last crawl: <span id="crawled-at">loading</span>. Read from each site's public agent files only. No AI and no key needed.</p>
+    </header>
+
+    <main>
+      <section class="card" aria-labelledby="live-heading">
+        <h2 id="live-heading">Check any network now</h2>
+        <form id="live-form" class="live">
+          <label for="live-url">Network URL (the folder with agent-manifest.json, then the network name) or a .network.json address</label>
+          <div class="row">
+            <input id="live-url" type="url" required placeholder="https://example.org/my_network" autocomplete="off">
+            <button type="submit">Check it</button>
+          </div>
+        </form>
+        <p class="muted">Your browser reads that site's public agent files directly. Nothing else is sent, and nothing runs.</p>
+        <div id="live-result" class="report" hidden aria-live="polite"></div>
+      </section>
+
+      <div class="columns">
+        <section class="card" aria-labelledby="index-heading">
+          <h2 id="index-heading">The index</h2>
+          <div class="filters">
+            <label for="q">Search</label>
+            <input id="q" type="search" placeholder="recall, procurement, translate…" autocomplete="off">
+            <label for="f-reach">Reach</label>
+            <select id="f-reach">
+              <option value="">Any</option>
+              <option value="static">Static only</option>
+              <option value="own">Own origin</option>
+              <option value="declared">Declared peers</option>
+              <option value="undeclared">Undeclared reach</option>
+            </select>
+            <label class="check"><input id="f-problems" type="checkbox"> Only with problems</label>
+          </div>
+          <p id="count" class="muted" aria-live="polite"></p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Network</th><th class="num">Checks</th><th>Reach</th><th class="num">Agents</th><th>Fingerprint</th></tr></thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="stack">
+          <section class="card" aria-labelledby="report-heading">
+            <h2 id="report-heading">Report</h2>
+            <div id="report" class="report" aria-live="polite"><p class="muted">Choose a network in the index to see its checks, its ways out, who it calls and its fingerprints.</p></div>
+          </section>
+          <section class="card" aria-labelledby="pins-heading">
+            <h2 id="pins-heading">Your pins</h2>
+            <p>Pin the fingerprint of a network you rely on. Check your pins and the page fetches each one again and tells you which
+              changed. Pins stay in this browser.</p>
+            <p id="pins-empty" class="muted">No pins yet.</p>
+            <ul id="pins" class="pins"></ul>
+            <button id="pins-check" type="button">Check my pins now</button>
+            <button id="pins-export" type="button" class="ghost">Download agents.lock.json</button>
+            <p id="pins-status" class="muted" aria-live="polite"></p>
+          </section>
+          <section class="card" aria-labelledby="changes-heading">
+            <h2 id="changes-heading">What changed</h2>
+            <ul id="changes" class="pins"></ul>
+          </section>
+        </div>
+      </div>
+
+      <section class="card grades" aria-labelledby="grades-heading">
+        <h2 id="grades-heading">How to read it</h2>
+        <dl>
+          <dt><span class="badge" data-reach="static">Static only</span></dt>
+          <dd>Instructions and nothing else. A request given to this network can go nowhere but the caller's own model.</dd>
+          <dt><span class="badge" data-reach="own">Own origin</span></dt>
+          <dd>It has an action bridge or a service on its publisher's own site. That site's code can receive what its agents pass.</dd>
+          <dt><span class="badge" data-reach="declared">Declared peers</span></dt>
+          <dd>It names other origins, and each is listed in its closed peer policy. A conforming runtime still asks the visitor before each contact.</dd>
+          <dt><span class="badge" data-reach="undeclared">Undeclared reach</span></dt>
+          <dd>It names an origin its peer policy does not list, its policy is open, it runs publisher code, or a tool name resolves to nothing.</dd>
+        </dl>
+        <p class="muted">The checks column is the share of 17 published-file checks passed, from sections 2, 3 and 6 of MVP Profile 0.3.
+          It is not a safety rating. What a site's runtime does when it runs, such as showing consent cards, cannot be read from its
+          files and is not scored. The data is open: <a href="data/index.json">index.json</a>, <a href="data/changes.json">changes.json</a>,
+          <a href="data/history.json">history.json</a>, <a href="data/agents.lock.json">agents.lock.json</a>.</p>
+      </section>
+
+      <section id="assistant" class="assistant card" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the index, or let your agent ask it</h2>
+        <p>The index is an agentic website itself. Its network, <code>pinned_index</code>, shares three reads with every site:
+          search, a network's report and the change feed. Another site's agent can call it to find and vet a peer before linking to it.</p>
+        <p class="assistant-note">Your messages go to the AI provider you choose in the settings below, on your own key.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the index above.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>Seeds come from the public list of agentic websites in the Open Agentic Web repository and from the networks those sites name.
+        To add or remove a network, open a pull request on the seed list. Apache-2.0. The vetting module is one file with no
+        dependencies: <a href="js/vet.js">vet.js</a> with <a href="js/quiet-check.js">quiet-check.js</a>.</p>
+    </footer>
+  </body>
+</html>

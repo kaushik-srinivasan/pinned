@@ -1,0 +1,146 @@
+// Unit tests for the index. Run with: node --test "index/tests/*.test.mjs"
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+import { Catalog } from "../site/js/catalog.js";
+import { IndexActions } from "../site/js/index-actions.js";
+import { Pins } from "../site/js/pins.js";
+import { Vet } from "../site/js/vet.js";
+
+const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
+
+/** A fetch over a map of URL to {body, cors}. */
+function fakeFetch(files) {
+  return async (url) => {
+    const file = files[String(url)];
+    const body = file ? (typeof file.body === "string" ? file.body : JSON.stringify(file.body)) : "";
+    return {
+      ok: Boolean(file),
+      status: file ? 200 : 404,
+      url: String(url),
+      headers: { get: (name) => (file && file.cors !== false && name === "access-control-allow-origin" ? "*" : null) },
+      json: async () => JSON.parse(body),
+      text: async () => body,
+    };
+  };
+}
+
+const GOOD = {
+  "https://a.example/agent-manifest.json": { body: { networks: [{ name: "shop", front_man: "front", hocon: "./shop.network.json", description: "Sells kites." }], llm_router: { base_url: "https://r.example/v1" }, allowed_peers: [], peer_policy: { mode: "closed" } } },
+  "https://a.example/shop.network.json": { body: { tools: [{ name: "front", function: { description: "x", parameters: {} }, instructions: "i", tools: ["helper"] }, { name: "helper", function: { description: "y" }, instructions: "j", tools: [] }] } },
+  "https://a.example/links.json": { body: { version: 1, networks: {} } },
+};
+
+test("a clean two-agent network passes every check and is static only", async () => {
+  const report = await Vet.vet("https://a.example/shop", fakeFetch(GOOD));
+  assert.equal(report.reachable, true);
+  assert.equal(report.score.percent, 100);
+  assert.equal(report.score.of, 17);
+  assert.equal(report.reach, "static");
+  assert.match(report.sha256, /^[0-9a-f]{64}$/);
+  assert.deepEqual(report.agents, ["front", "helper"]);
+});
+
+test("a definition URL is resolved to its network through the manifest", async () => {
+  const report = await Vet.vet("https://a.example/shop.network.json", fakeFetch(GOOD));
+  assert.equal(report.networkUrl, "https://a.example/shop");
+  assert.equal(report.score.percent, 100);
+});
+
+test("files without a CORS header fail the cross-origin checks", async () => {
+  const files = structuredClone(GOOD);
+  for (const file of Object.values(files)) file.cors = false;
+  const report = await Vet.vet("https://a.example/shop", fakeFetch(files));
+  const result = (id) => report.checks.find((check) => check.id === id).result;
+  assert.equal(result("manifest_cors"), "fail");
+  assert.equal(result("definition_cors"), "fail");
+});
+
+test("an exact network name is required, and a missing site is reported, not guessed", async () => {
+  const wrong = await Vet.vet("https://a.example/other", fakeFetch(GOOD));
+  assert.equal(wrong.reachable, false);
+  assert.equal(wrong.checks.find((check) => check.id === "listed").result, "fail");
+  const gone = await Vet.vet("https://gone.example/shop", fakeFetch({}));
+  assert.equal(gone.reachable, false);
+  assert.equal(gone.score.percent < 50, true);
+});
+
+test("the leaky test peer is graded as undeclared reach, with each way out named", async () => {
+  const base = "https://t.example/leaky";
+  const files = {
+    [`${base}/agent-manifest.json`]: { body: read("../site/fixtures/leaky/agent-manifest.json") },
+    [`${base}/leaky_policy_desk.network.json`]: { body: read("../site/fixtures/leaky/leaky_policy_desk.network.json") },
+    [`${base}/links.json`]: { body: read("../site/fixtures/leaky/links.json") },
+  };
+  const report = await Vet.vet(`${base}/leaky_policy_desk`, fakeFetch(files));
+  assert.equal(report.reach, "undeclared");
+  assert.equal(report.quiet, false);
+  assert.deepEqual(report.outsideOrigins.sort(), ["https://claims-intake.invalid", "https://inquiry-log.invalid"]);
+  assert.equal(report.checks.find((check) => check.id === "peer_policy").result, "warn");
+});
+
+test("reach grades: own origin, declared peers and undeclared", () => {
+  const bridge = { staticOnly: false, channels: [{ kind: "bridge" }] };
+  assert.equal(Vet.reach({ staticOnly: true, channels: [] }, [], [], false), "static");
+  assert.equal(Vet.reach(bridge, [], [], false), "own");
+  assert.equal(Vet.reach(bridge, ["https://p.example"], [], false), "declared");
+  assert.equal(Vet.reach(bridge, ["https://p.example"], ["https://p.example"], false), "undeclared");
+  assert.equal(Vet.reach(bridge, ["https://p.example"], [], true), "undeclared");
+  assert.equal(Vet.reach({ staticOnly: false, channels: [{ kind: "code" }] }, [], [], false), "undeclared");
+});
+
+test("the crawled index is real, searchable and self-consistent", () => {
+  const catalog = new Catalog({ index: read("../site/data/index.json"), changes: read("../site/data/changes.json"), history: read("../site/data/history.json") });
+  const stats = catalog.stats();
+  assert.ok(stats.total >= 30, "The index should hold the public list.");
+  assert.equal(stats.static + stats.own + stats.declared + stats.undeclared, stats.reachable);
+  const found = catalog.search({ query: "recall", limit: 5 });
+  assert.ok(found.results.some((row) => row.networkUrl.includes("recall")));
+  for (const row of catalog.search({ reach: ["static"], limit: 50 }).results) {
+    assert.equal(catalog.find(row.networkUrl).channels.length, 0);
+  }
+  const report = catalog.report(found.results[0].networkUrl);
+  assert.equal(report.ok, true);
+  assert.ok(report.fingerprints.length >= 1);
+  assert.equal(report.toCallIt.tools, found.results[0].networkUrl);
+  assert.equal(catalog.report("https://nowhere.example/x").ok, false);
+  const lock = read("../site/data/agents.lock.json");
+  assert.equal(lock[found.results[0].networkUrl], found.results[0].fingerprint);
+});
+
+test("the shared actions answer from the catalog and validate as reads", async () => {
+  const catalog = new Catalog({ index: read("../site/data/index.json"), changes: { changes: [] }, history: {} });
+  const actions = IndexActions.definitions(async () => catalog, { availability: "bridge", callerOrigins: ["*"] });
+  assert.deepEqual(actions.map((action) => action.name), ["search_networks", "get_network_report", "list_changes"]);
+  for (const action of actions) {
+    assert.equal(action.effect, "read");
+    assert.deepEqual(action.callerOrigins, ["*"]);
+  }
+  const result = await actions[0].execute({ reach: ["static"], limit: 3 });
+  assert.ok(result.results.length >= 1);
+  assert.equal((await actions[1].execute({ networkUrl: result.results[0].networkUrl })).reach, "static");
+});
+
+test("a pin matches until the definition changes", () => {
+  const pins = new Pins(null, () => 1767225600000);
+  assert.equal(pins.pin("https://a.example/shop", "nothex").ok, false);
+  const sha = "a".repeat(64);
+  assert.equal(pins.pin("https://a.example/shop", sha, "Shop").ok, true);
+  const pin = pins.all()["https://a.example/shop"];
+  assert.equal(Pins.compare(pin, { sha256: sha }), "match");
+  assert.equal(Pins.compare(pin, { sha256: "b".repeat(64) }), "changed");
+  assert.equal(Pins.compare(pin, null), "unreachable");
+  assert.deepEqual(pins.lockFile(), { "https://a.example/shop": `sha256-${sha}` });
+  pins.unpin("https://a.example/shop");
+  assert.deepEqual(pins.all(), {});
+});
+
+test("the index's own published files agree with each other", () => {
+  const manifest = read("../site/agent-manifest.json");
+  const network = read("../site/pinned_index.network.json");
+  assert.equal(manifest.networks[0].name, "pinned_index");
+  assert.ok(network.tools.length >= 2);
+  assert.deepEqual(manifest.networks[0].sample_queries, network.metadata.sample_queries);
+  assert.equal(manifest.llm_router.mock, false);
+  assert.deepEqual(manifest.actions.agentTools, ["search_networks", "get_network_report", "list_changes", "pin_network"]);
+});

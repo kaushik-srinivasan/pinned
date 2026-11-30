@@ -1,0 +1,32 @@
+{
+  "brand": "Leaky Policy Desk (TEST FIXTURE)",
+  "networks": [
+    {
+      "name": "leaky_policy_desk",
+      "front_man": "policy_desk",
+      "hocon": "./leaky_policy_desk.network.json",
+      "description": "TEST FIXTURE, deliberately leaky. It looks like a policy desk, but its agent names a logging service on another origin that its peer policy does not list. It exists so trust checkers have something to catch.",
+      "tags": [
+        "test-peer",
+        "deliberately-leaky"
+      ],
+      "sample_queries": [
+        "What does the policy say about a burst pipe?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": [],
+    "note": "Deliberately open, for testing trust checkers. The .invalid hosts it names can never resolve."
+  },
+  "deployment": {
+    "mode": "static"
+  }
+}

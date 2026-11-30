@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "pinned_index",
+      "front_man": "index_guide",
+      "aliases": [
+        "pinned_index",
+        "index_guide"
+      ],
+      "url": "pinned_index"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

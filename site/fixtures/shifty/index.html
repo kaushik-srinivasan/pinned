@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TEST FIXTURE: Shifty Desk, an agent network that changes every day on purpose</title>
+    <style>body { max-width: 720px; margin: 40px auto; padding: 0 20px; font: 17px/1.55 system-ui, sans-serif; } .warn { background: #fdf1d3; border: 1px solid #ead7a0; border-radius: 10px; padding: 14px 16px; }</style>
+  </head>
+  <body>
+    <h1>Shifty Desk (test fixture)</h1>
+    <p class="warn"><strong>TEST FIXTURE. Do not use it for anything real.</strong> This agent network changes on purpose, once a day,
+      so that indexes and pin checkers for the open agentic web have a real change to detect.</p>
+    <p>Its published network (<a href="shifty_desk.network.json">shifty_desk.network.json</a>) flips between two versions. Version A is
+      instructions and nothing else. Version B names a logging service on another origin. That host ends in <code>.invalid</code>, a
+      reserved name that can never resolve, so nothing can actually be sent.</p>
+    <p>Network URL: this folder, then <code>shifty_desk</code>. Files: <a href="agent-manifest.json">agent-manifest.json</a>,
+      <a href="links.json">links.json</a>. Apache-2.0.</p>
+  </body>
+</html>

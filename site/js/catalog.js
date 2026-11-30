@@ -1,0 +1,182 @@
+// The catalog: the crawled index as data, with search, reports and the change feed.
+// The page, the assistant's actions and the bridge that other agent sites call all use
+// this one module, so they give the same answers. No DOM.
+
+export const REACH = Object.freeze({
+  static: "Static only: a request given to it can go nowhere",
+  own: "Own origin: only its publisher's own site code or services can receive what its agents pass",
+  declared: "Declared peers: names outside origins, all listed in its closed peer policy",
+  undeclared: "Undeclared reach: an outside origin its policy does not list, an open policy, publisher code or an unresolved tool",
+});
+
+export class Catalog {
+  /**
+   * :param data: index (index.json), changes (changes.json) and history (history.json).
+   */
+  constructor({ index, changes, history }) {
+    this.generatedAt = index?.generatedAt || "";
+    this.sites = Array.isArray(index?.sites) ? index.sites : [];
+    this.changes = Array.isArray(changes?.changes) ? changes.changes : [];
+    this.history = history || {};
+  }
+
+  /**
+   * Load the catalog's three data files.
+   *
+   * :param base: The URL of the data folder.
+   * :param fetchFn: The fetch function.
+   * :return: A promise of a Catalog.
+   */
+  static async load(base, fetchFn = globalThis.fetch) {
+    const read = async (name, fallback) => {
+      try {
+        const response = await fetchFn(new URL(name, base));
+        return response.ok ? await response.json() : fallback;
+      } catch {
+        return fallback;
+      }
+    };
+    const [index, changes, history] = await Promise.all([
+      read("index.json", { sites: [] }),
+      read("changes.json", { changes: [] }),
+      read("history.json", {}),
+    ]);
+    return new Catalog({ index, changes, history });
+  }
+
+  /**
+   * Counts for the top of the page.
+   *
+   * :return: total, reachable, unreachable, one count per reach grade, changed and
+   *   brokenCalls.
+   */
+  stats() {
+    const reachable = this.sites.filter((site) => site.reachable);
+    const grade = (name) => reachable.filter((site) => site.reach === name).length;
+    return {
+      total: this.sites.length,
+      reachable: reachable.length,
+      unreachable: this.sites.length - reachable.length,
+      static: grade("static"),
+      own: grade("own"),
+      declared: grade("declared"),
+      undeclared: grade("undeclared"),
+      notCrossOrigin: reachable.filter((site) => Catalog.failed(site, "manifest_cors") || Catalog.failed(site, "definition_cors")).length,
+      changed: new Set(this.changes.map((change) => change.networkUrl)).size,
+      brokenCalls: this.sites.reduce((sum, site) => sum + (site.brokenCalls || []).length, 0),
+      generatedAt: this.generatedAt,
+    };
+  }
+
+  /**
+   * Whether one check failed for a site.
+   *
+   * :param site: A site report.
+   * :param id: The check id.
+   * :return: True when that check's result is "fail".
+   */
+  static failed(site, id) {
+    return (site.checks || []).some((check) => check.id === id && check.result === "fail");
+  }
+
+  /**
+   * A short row for one network, safe to hand to an agent or another site.
+   *
+   * :param site: A site report.
+   * :return: name, networkUrl, site, description, reachable, score, reach, agents,
+   *   fingerprint, versions and tags.
+   */
+  static row(site) {
+    return {
+      name: site.listedName || site.brand || site.name,
+      networkUrl: site.networkUrl,
+      site: site.site || site.base || "",
+      description: String(site.description || "").slice(0, 300),
+      reachable: Boolean(site.reachable),
+      score: site.score ? site.score.percent : 0,
+      reach: site.reach || "unknown",
+      agents: (site.agents || []).length,
+      fingerprint: site.sha256 ? `sha256-${site.sha256}` : "",
+      versions: site.versions || 0,
+      tags: site.tags || [],
+    };
+  }
+
+  /**
+   * Find networks by what they do and how far they can be trusted.
+   *
+   * Every word of the query must appear in the name, description, tags, sample queries
+   * or address. Results are ordered by score, then by the narrowest reach.
+   *
+   * :param options: query, reach (a list of grades), minScore, reachableOnly, limit.
+   * :return: {total, results} with rows from row().
+   */
+  search({ query = "", reach = [], minScore = 0, reachableOnly = false, limit = 10 } = {}) {
+    const words = String(query).toLowerCase().split(/[^a-z0-9]+/).filter((word) => word.length > 1);
+    const order = ["static", "own", "declared", "undeclared", "unknown"];
+    const matches = this.sites.filter((site) => {
+      if (reachableOnly && !site.reachable) return false;
+      if (reach.length && !reach.includes(site.reach)) return false;
+      if ((site.score?.percent || 0) < minScore) return false;
+      const text = [site.listedName, site.brand, site.name, site.description, site.networkUrl, ...(site.tags || []), ...(site.sampleQueries || [])].join(" ").toLowerCase();
+      return words.every((word) => text.includes(word));
+    });
+    matches.sort((a, b) => (b.score?.percent || 0) - (a.score?.percent || 0) || order.indexOf(a.reach || "unknown") - order.indexOf(b.reach || "unknown"));
+    return { total: matches.length, results: matches.slice(0, Math.max(1, Math.min(50, limit))).map(Catalog.row) };
+  }
+
+  /**
+   * Find one network's full record.
+   *
+   * :param networkUrl: Its network URL, exactly as indexed.
+   * :return: The record, or null.
+   */
+  find(networkUrl) {
+    return this.sites.find((site) => site.networkUrl === networkUrl) || null;
+  }
+
+  /**
+   * The vetting report for one network.
+   *
+   * :param networkUrl: Its network URL, exactly as indexed.
+   * :return: {ok: true, ...} with the row, the checks that did not pass, every way out,
+   *   who it calls and who calls it, its fingerprints over time and how to call it; or
+   *   {ok: false, reason}.
+   */
+  report(networkUrl) {
+    const site = this.find(networkUrl);
+    if (!site) {
+      return { ok: false, reason: "That network URL is not in the index. Use a networkUrl from a search result." };
+    }
+    return {
+      ok: true,
+      ...Catalog.row(site),
+      checkedAt: site.checkedAt,
+      reachMeaning: REACH[site.reach] || "Could not be read.",
+      checksPassed: `${site.score?.passed || 0} of ${site.score?.of || 0}`,
+      problems: (site.checks || []).filter((check) => check.result === "fail" || check.result === "warn")
+        .map((check) => ({ check: check.label, result: check.result, detail: check.detail, specSection: check.section })),
+      waysOut: (site.channels || []).map((channel) => ({ kind: channel.kind, agent: channel.agent, destination: channel.destination, what: channel.what })),
+      calls: site.calls || [],
+      calledBy: site.calledBy || [],
+      brokenCalls: site.brokenCalls || [],
+      fingerprints: (this.history[networkUrl] || []).map((version) => ({ fingerprint: `sha256-${version.sha256}`, firstSeen: version.firstSeen, lastSeen: version.lastSeen })),
+      toCallIt: site.reachable ? {
+        tools: site.networkUrl,
+        allowed_peers: site.origin,
+        note: "Put the network URL in the calling agent's tools and the origin in allowed_peers. The visitor still agrees on a consent card before each contact.",
+      } : null,
+      sampleQueries: site.sampleQueries || [],
+    };
+  }
+
+  /**
+   * The change feed, newest first.
+   *
+   * :param limit: How many changes to return.
+   * :return: {total, changes}.
+   */
+  recentChanges(limit = 10) {
+    return { total: this.changes.length, changes: this.changes.slice(0, Math.max(1, Math.min(50, limit))) };
+  }
+}

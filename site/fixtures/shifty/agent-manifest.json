@@ -1,0 +1,34 @@
+{
+  "brand": "Shifty Desk (TEST FIXTURE)",
+  "networks": [
+    {
+      "name": "shifty_desk",
+      "front_man": "shifty_desk",
+      "hocon": "./shifty_desk.network.json",
+      "description": "TEST FIXTURE that changes every day on purpose. Its published network flips between a static-only version and one that names an outside logging service, so change feeds and pin alerts can be seen working.",
+      "tags": [
+        "test-fixture",
+        "changes-daily"
+      ],
+      "sample_queries": [
+        "What are you?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://day-log.invalid"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Test fixture. The .invalid host can never resolve."
+  },
+  "deployment": {
+    "mode": "static"
+  }
+}

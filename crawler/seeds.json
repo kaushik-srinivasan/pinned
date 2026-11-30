@@ -1,0 +1,199 @@
+{
+  "note": "Seeds come from the public list at github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md (snapshot 2026-11-29) plus this project's own sites. Add a network with a pull request.",
+  "seeds": [
+    {
+      "site": "https://worldwideagenticweb.org/",
+      "listedName": "The Open Agentic Web Challenge",
+      "address": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://shutdown-clerk.pages.dev/",
+      "listedName": "Shutdown Clerk",
+      "address": "https://shutdown-clerk.pages.dev/shutdown_clerk.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://sainath998.github.io/plainly-agent/",
+      "listedName": "Plainly (agentic edition)",
+      "address": "https://sainath998.github.io/plainly-agent/plainly_document_helper.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://montbaga.github.io/agent-customs/",
+      "listedName": "Agent Customs",
+      "address": "https://montbaga.github.io/agent-customs/agent_customs.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://agent-atlas-phi.vercel.app/",
+      "listedName": "Agent Atlas",
+      "address": "https://agent-atlas-phi.vercel.app/agent_atlas",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://ledenti.github.io/trois-nombres/",
+      "listedName": "Three Numbers",
+      "address": "https://ledenti.github.io/trois-nombres/three_numbers.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://cocvn157.github.io/nanda-seal/",
+      "listedName": "NandaSeal Trust Studio",
+      "address": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://deadline-desk-agent.pages.dev/",
+      "listedName": "Deadline Desk",
+      "address": "https://deadline-desk-agent.vercel.app/deadline_desk.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://d3c7h3snp0n4hj.cloudfront.net/",
+      "listedName": "Agent Crash Test",
+      "address": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://cocvn157.github.io/scopegate-studio/",
+      "listedName": "ScopeGate Studio",
+      "address": "https://cocvn157.github.io/scopegate-studio/scopegate_broker.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://cocvn157.github.io/meshweave-studio/",
+      "listedName": "MeshWeave Studio",
+      "address": "https://cocvn157.github.io/meshweave-studio/meshweave_composer.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://retrofit.thecreativetoken.com/",
+      "listedName": "Retrofit",
+      "address": "https://retrofit.thecreativetoken.com/retrofit_guide.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://citation-mirror.vercel.app/",
+      "listedName": "Citation Mirror",
+      "address": "https://citation-mirror.vercel.app/citation_mirror.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://spare-hours-agent.pages.dev/",
+      "listedName": "Spare Hours",
+      "address": "https://spare-hours-agent.vercel.app/spare_hours.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://bacajelas-agentic.web.app/",
+      "listedName": "BacaJelas",
+      "address": "https://bacajelas-agentic.web.app/bacajelas.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://overlap-ana.vercel.app/",
+      "listedName": "Overlap",
+      "address": "https://overlap-ana.vercel.app/overlap_pass.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://pecopeko.github.io/aegisweave/",
+      "listedName": "AegisWeave",
+      "address": "https://pecopeko.github.io/aegisweave/aegisweave_hub.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://factgate.vercel.app/",
+      "listedName": "FactGate",
+      "address": "https://factgate.vercel.app/factgate.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://chen931222.github.io/recalled/",
+      "listedName": "Recalled?",
+      "address": "https://chen931222.github.io/recalled/recall_check.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://skybleak333.github.io/memory-policy-audit/agents/",
+      "listedName": "Memory Policy Audit",
+      "address": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://kasirku.trade/toko/rumah-arny",
+      "listedName": "Kasirku — Rumah Arny",
+      "address": "https://kasirku.trade/toko/rumah-arny/shop_assistant.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://agenticsystemcore.com/desk/",
+      "listedName": "Brief Desk",
+      "address": "https://agenticsystemcore.com/desk/brief_desk.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://akshit9162.github.io/rayo/",
+      "listedName": "Rayo",
+      "address": "https://akshit9162.github.io/rayo/rayo.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://pham-canh.github.io/trip-relay/",
+      "listedName": "Trip Relay",
+      "address": "https://pham-canh.github.io/trip-relay/skyline_air.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://bezen-reader.netlify.app/",
+      "listedName": "BEZEN Reader",
+      "address": "https://bezen-reader.netlify.app/bezen_reader.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://aphrogenes.com/holovessel/",
+      "listedName": "Holovessel 络宇",
+      "address": "https://aphrogenes.com/holovessel/holovessel.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://agentic.runglab.dev/",
+      "listedName": "RungLab Trust Peer",
+      "address": "https://agentic.runglab.dev/runglab_trust_peer.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://jdz-green.github.io/bounty-desk/",
+      "listedName": "Bounty Desk",
+      "address": "https://jdz-green.github.io/bounty-desk/bounty_desk.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://lab-buyer.komalvardhan.com/",
+      "listedName": "OpenRFQ Procurement Desk",
+      "address": "https://lab-buyer.komalvardhan.com/procurement_desk.network.json",
+      "source": "agentic-web list"
+    },
+    {
+      "site": "https://kaushik-srinivasan.github.io/pinned/",
+      "listedName": "Pinned (this index)",
+      "address": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+      "source": "this project"
+    },
+    {
+      "site": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/",
+      "listedName": "Leaky Policy Desk (TEST FIXTURE)",
+      "address": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk",
+      "source": "this project",
+      "note": "Deliberately leaky test fixture, published so trust checkers have something to catch."
+    },
+    {
+      "site": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/",
+      "listedName": "Shifty Desk (TEST FIXTURE)",
+      "address": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+      "source": "this project",
+      "note": "Test fixture that changes every day on purpose, so the change feed and pin alerts can be seen working."
+    }
+  ]
+}

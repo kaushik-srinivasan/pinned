@@ -1,0 +1,65 @@
+// The index's three reads as actions. The page registers them for its own assistant, and
+// bridge/bridge-actions.js shares the same ones with every other agent site. They return
+// only what the public index page shows.
+import { Catalog, REACH } from "./catalog.js";
+
+export class IndexActions {
+  /**
+   * Build the three read actions over a catalog.
+   *
+   * :param getCatalog: A function that returns a promise of the Catalog.
+   * :param extra: Fields to add to each definition, such as availability and callerOrigins.
+   * :return: The action definitions.
+   */
+  static definitions(getCatalog, extra = {}) {
+    return [
+      {
+        name: "search_networks",
+        description: "Search the index of published agent networks on the open agentic web. Returns matching networks, best checked first, each with its networkUrl, what it does, its conformance score (percent of published-file checks passed), its reach grade, its agent count and its SHA-256 fingerprint. Reach grades, narrowest first: static, own, declared, undeclared. Call it before recommending or naming any network, and again in each turn that needs it. Changes nothing.",
+        effect: "read",
+        inputSchema: {
+          type: "object",
+          additionalProperties: false,
+          properties: {
+            query: { type: "string", maxLength: 120, description: "Words for what the network should do, such as recall or procurement. Leave out to list all." },
+            reach: { type: "array", maxItems: 4, items: { type: "string", enum: Object.keys(REACH) }, description: "Keep only these reach grades." },
+            minScore: { type: "integer", minimum: 0, maximum: 100, description: "Keep only networks with at least this conformance score." },
+            reachableOnly: { type: "boolean", description: "Leave out networks whose files could not be read." },
+            limit: { type: "integer", minimum: 1, maximum: 50, description: "How many to return. Default 10." },
+          },
+        },
+        execute: async (args) => ({ indexedAt: (await getCatalog()).generatedAt, ...(await getCatalog()).search(args) }),
+        ...extra,
+      },
+      {
+        name: "get_network_report",
+        description: "Get the vetting report for one indexed network: the checks it did not pass with the spec section of each, every way a request given to it could travel on (MCP services, other sites, its action bridge, code), which networks it calls and which call it, partner calls that cannot work, every fingerprint it has had, and the two lines a site adds to call it. Pass a networkUrl from website_search_networks in this turn. Changes nothing.",
+        effect: "read",
+        inputSchema: {
+          type: "object",
+          additionalProperties: false,
+          required: ["networkUrl"],
+          properties: {
+            networkUrl: { type: "string", maxLength: 300, description: "The networkUrl of an indexed network, exactly as search returned it." },
+          },
+        },
+        execute: async (args) => (await getCatalog()).report(args.networkUrl),
+        ...extra,
+      },
+      {
+        name: "list_changes",
+        description: "List networks whose published definition changed between crawls, newest first: the old and new fingerprint, which agents were added, removed or edited, and any new way out the change opened. Call it when asked what changed or whether a network can still be trusted. Changes nothing.",
+        effect: "read",
+        inputSchema: {
+          type: "object",
+          additionalProperties: false,
+          properties: {
+            limit: { type: "integer", minimum: 1, maximum: 50, description: "How many to return. Default 10." },
+          },
+        },
+        execute: async (args) => (await getCatalog()).recentChanges(args.limit),
+        ...extra,
+      },
+    ];
+  }
+}

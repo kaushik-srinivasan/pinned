@@ -1,0 +1,85 @@
+{
+  "brand": "Pinned",
+  "networks": [
+    {
+      "name": "pinned_index",
+      "front_man": "index_guide",
+      "hocon": "./pinned_index.network.json",
+      "description": "Find published agent networks on the open agentic web, see how each checked out against the spec and how far a request given to it could travel, and pin one to hear when it changes.",
+      "tags": [
+        "agentified-website",
+        "index",
+        "discovery",
+        "trust",
+        "conformance"
+      ],
+      "sample_queries": [
+        "Which networks can check a product for safety recalls, and which of them is safest to call?",
+        "Show me the networks that are static only.",
+        "Is Agent Atlas safe to call? What did its checks find?",
+        "Which listed networks cannot be called from another site, and why?",
+        "Has any network changed since it was first indexed?",
+        "Pin the Recalled? network so I hear if it changes.",
+        "Can you run one of these networks for me and give me its answer?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "The agents call no other site. The page's own live check reads a site's public agent files only when the visitor asks for it."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "pinned_index",
+    "front_man": "index_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#22304a"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "pinned_index",
+        "front_man": "index_guide",
+        "aliases": [
+          "pinned_index",
+          "index_guide"
+        ],
+        "url": "pinned_index"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_networks",
+      "get_network_report",
+      "list_changes",
+      "pin_network"
+    ]
+  }
+}
