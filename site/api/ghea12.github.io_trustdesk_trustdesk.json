@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ghea12.github.io/trustdesk/trustdesk",
  "name": "TrustDesk",
- "checkedAt": "2026-11-30T16:41:48.287Z",
+ "checkedAt": "2026-11-30T16:56:34.175Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-79b681deb2b20e6609d72138681f0a6867e47b3b77501e79a6bb4f990d92b04d",
    "firstSeen": "2026-11-30T16:28:51.649Z",
-   "lastSeen": "2026-11-30T16:41:48.287Z"
+   "lastSeen": "2026-11-30T16:56:34.175Z"
   }
  ],
  "changedRecently": false,

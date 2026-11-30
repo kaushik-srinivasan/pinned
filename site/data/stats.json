@@ -1,18 +1,18 @@
 {
  "total": 199,
- "reachable": 192,
- "unreachable": 7,
+ "reachable": 193,
+ "unreachable": 6,
  "static": 51,
  "own": 79,
- "declared": 49,
+ "declared": 50,
  "undeclared": 13,
  "notCrossOrigin": 2,
  "changed": 2,
- "fingerprinted": 192,
+ "fingerprinted": 193,
  "safe": 118,
  "dontCall": 13,
  "brokenCalls": 6,
- "generatedAt": "2026-11-30T16:43:23.255Z",
+ "generatedAt": "2026-11-30T16:58:33.686Z",
  "origins": 111,
  "bySource": {
   "agentic-web list": 29,
@@ -21,7 +21,7 @@
   "found in Rayo's public index": 143,
   "links from other networks": 3
  },
- "changesOnRecord": 3,
+ "changesOnRecord": 4,
  "changesOnOtherPublishersNetworks": 0,
  "skippedByRobots": 0
 }

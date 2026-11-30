@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://saltbox-coffee-demo.netlify.app/saltbox_coffee",
  "name": "Saltbox Coffee",
- "checkedAt": "2026-11-30T16:42:59.548Z",
+ "checkedAt": "2026-11-30T16:58:03.115Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-661f0426a2e5d9f0b736f790ebd2015834c8cc46691a62d907db6550e99ad020",
    "firstSeen": "2026-11-30T16:30:17.418Z",
-   "lastSeen": "2026-11-30T16:42:59.548Z"
+   "lastSeen": "2026-11-30T16:58:03.115Z"
   }
  ],
  "changedRecently": false,

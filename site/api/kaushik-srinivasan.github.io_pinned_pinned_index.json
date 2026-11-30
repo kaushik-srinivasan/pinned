@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
  "name": "Pinned (this index)",
- "checkedAt": "2026-11-30T16:41:37.055Z",
+ "checkedAt": "2026-11-30T16:56:20.034Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -30,7 +30,7 @@
   {
    "fingerprint": "sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
    "firstSeen": "2026-11-30T16:00:05.639Z",
-   "lastSeen": "2026-11-30T16:41:37.055Z"
+   "lastSeen": "2026-11-30T16:56:20.034Z"
   }
  ],
  "changedRecently": true,

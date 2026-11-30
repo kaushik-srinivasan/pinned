@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ahmed-za55.github.io/agentguard/agentguard",
  "name": "AgentGuard",
- "checkedAt": "2026-11-30T16:41:49.636Z",
+ "checkedAt": "2026-11-30T16:56:35.482Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-b3cb0c3d40bc25c7824aa738d5a0b61482b8fc30d8d9c418b244de4d9f307452",
    "firstSeen": "2026-11-30T16:28:52.951Z",
-   "lastSeen": "2026-11-30T16:41:49.636Z"
+   "lastSeen": "2026-11-30T16:56:35.482Z"
   }
  ],
  "changedRecently": false,

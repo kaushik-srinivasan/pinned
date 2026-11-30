@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/beta/transit",
  "name": "Anjar Transit Helper",
- "checkedAt": "2026-11-30T16:42:51.916Z",
+ "checkedAt": "2026-11-30T16:57:53.935Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-4a51098a71e9c4f4eef2828db687afdc37b844f8c3c21b7c7cce6a16a0ad446d",
    "firstSeen": "2026-11-30T16:30:09.123Z",
-   "lastSeen": "2026-11-30T16:42:51.916Z"
+   "lastSeen": "2026-11-30T16:57:53.935Z"
   }
  ],
  "changedRecently": false,

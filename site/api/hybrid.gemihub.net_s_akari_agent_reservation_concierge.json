@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://hybrid.gemihub.net/s/akari/agent/reservation_concierge",
  "name": "Robata Akari 予約アシスタント",
- "checkedAt": "2026-11-30T16:42:15.352Z",
+ "checkedAt": "2026-11-30T16:57:06.976Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-9cb34eda27440cd2f961e1eed1f7f0fb72f6db2f2cee80fd2027ea17575b22e2",
    "firstSeen": "2026-11-30T16:29:26.289Z",
-   "lastSeen": "2026-11-30T16:42:15.352Z"
+   "lastSeen": "2026-11-30T16:57:06.976Z"
   }
  ],
  "changedRecently": false,

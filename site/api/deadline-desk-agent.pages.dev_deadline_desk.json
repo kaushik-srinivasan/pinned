@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://deadline-desk-agent.pages.dev/deadline_desk",
  "name": "Deadline Desk Assistant",
- "checkedAt": "2026-11-30T16:42:06.534Z",
+ "checkedAt": "2026-11-30T16:56:55.454Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-56dacd21043018a8a4b954876560e1d767535d97ad384a3e59b87d1b0a3726c5",
    "firstSeen": "2026-11-30T00:22:19.500Z",
-   "lastSeen": "2026-11-30T16:42:06.534Z"
+   "lastSeen": "2026-11-30T16:56:55.454Z"
   }
  ],
  "changedRecently": false,

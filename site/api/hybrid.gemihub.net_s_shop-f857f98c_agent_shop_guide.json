@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://hybrid.gemihub.net/s/shop-f857f98c/agent/shop_guide",
  "name": "nano ご案内",
- "checkedAt": "2026-11-30T16:42:58.242Z",
+ "checkedAt": "2026-11-30T16:58:01.688Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-bec3378e31275422e0bda71111d767ccd51b751bc9d9c7d27c72a5ebd77dd982",
    "firstSeen": "2026-11-30T16:30:15.818Z",
-   "lastSeen": "2026-11-30T16:42:58.242Z"
+   "lastSeen": "2026-11-30T16:58:01.688Z"
   }
  ],
  "changedRecently": false,

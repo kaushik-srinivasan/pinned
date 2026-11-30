@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:43:23.255Z",
+ "generatedAt": "2026-11-30T16:58:33.686Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "networks": {
   "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget": "worldwideagenticweb.org_wp-content_plugins_wwaw-agent-widget_assets_worldwide_agentic_web_widget_v1.0.9_worldwide_agenti",

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_2/depth_2",
  "name": "Fixture / depth_2",
- "checkedAt": "2026-11-30T16:43:05.491Z",
+ "checkedAt": "2026-11-30T16:58:11.949Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-4a3b889620df0cb3844e91813e782166888fbc1cdffdc01aebe5151dd9b6373c",
    "firstSeen": "2026-11-30T16:30:24.954Z",
-   "lastSeen": "2026-11-30T16:43:05.491Z"
+   "lastSeen": "2026-11-30T16:58:11.949Z"
   }
  ],
  "changedRecently": false,
