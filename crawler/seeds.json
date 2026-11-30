@@ -194,6 +194,13 @@
       "address": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
       "source": "this project",
       "note": "Test fixture that changes every day on purpose, so the change feed and pin alerts can be seen working."
+    },
+    {
+      "site": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/",
+      "listedName": "Partner Desk (TEST PEER)",
+      "address": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
+      "source": "this project",
+      "note": "Test peer run by this project: its agent calls the Pinned index behind Pin Guard."
     }
   ]
 }

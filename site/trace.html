@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pin, edit, blocked: another site's agent calls Pinned (recorded trace)</title>
+    <meta name="description" content="A recorded run: another site's agent calls Pinned's agents, index_guide and vetting_clerk answer, then the Pinned definition changes and Pin Guard declines the next call.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .trace-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; margin-top: 20px; }
+      .trace-list { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
+      .trace-list li { padding: 8px 10px; border-radius: 8px; margin-bottom: 6px; background: #f3f5f8; overflow-wrap: anywhere; }
+      .trace-list li[data-kind="user"] { background: #e7eefb; }
+      .trace-list li[data-kind="consent"] { background: #fff6dd; }
+      .trace-list li[data-kind="blocked"], .trace-list li[data-kind="declined"] { background: var(--bad-bg); color: var(--bad); font-weight: 700; }
+      .trace-list li[data-kind="guard"] { background: var(--good-bg); color: var(--good); font-weight: 600; }
+      .trace-list li[data-kind="edit"] { background: #fbe9e4; border: 2px dashed var(--bad); }
+      .trace-list li[data-origin="caller"] { border-left: 5px solid #5b6b8c; }
+      .trace-list li[data-origin="pinned"] { border-left: 5px solid #1e6b52; }
+      .who { display: block; font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+      .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      @media (max-width: 860px) { .trace-grid { grid-template-columns: 1fr; } }
+    </style>
+    <script type="module" src="js/trace-page.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="brand"><a href="./" style="color: inherit">Pinned</a></p>
+      <h1>Pin, edit, blocked</h1>
+      <p class="lede">Another site's agent asks Pinned whether a network is safe to link. Pinned's agents,
+        <code>index_guide</code> and <code>vetting_clerk</code>, answer. Then Pinned's own definition changes, and the caller's
+        Pin Guard declines the next call before the changed network runs. This is a <strong>replay of a recorded run</strong>,
+        not a live run: <span id="how">loading</span></p>
+      <div class="controls">
+        <button id="play" type="button">Play</button>
+        <button id="step" type="button" class="ghost">Next step</button>
+        <button id="all" type="button" class="ghost">Show all</button>
+        <button id="reset" type="button" class="ghost">Reset</button>
+        <span class="muted" id="progress"></span>
+      </div>
+    </header>
+    <main>
+      <div class="trace-grid">
+        <section class="card">
+          <h2>The caller's page</h2>
+          <p class="muted" id="caller-note"></p>
+          <ul class="trace-list" id="page-steps"></ul>
+        </section>
+        <section class="card">
+          <h2>Agent activity (the runtime's own trace)</h2>
+          <p class="muted">Grey bar: the caller's origin. Green bar: Pinned's agents, running in the caller's page on its key.</p>
+          <ul class="trace-list" id="agent-steps"></ul>
+        </section>
+      </div>
+      <section class="card" style="margin-top: 20px">
+        <h2>What this shows, and what it does not</h2>
+        <p>The caller is a test peer run by this project (<a href="fixtures/caller/">Partner Desk</a>), clearly labelled. Its page
+          pins <code>pinned_index</code> in <code>agents.lock.json</code> and installs <a href="js/pin-guard.js">pin-guard.js</a>.
+          The edit was made to a local copy of Pinned only; the live definition did not change. When Pin Guard declines, the
+          runtime tells the caller's agent that the call was declined, which is why its answer says "declined". The guard and
+          the runtime read the partner's file separately, so a server that answers the two reads differently is not caught;
+          the runtime hook proposed upstream would close that. The full trace is <a href="data/trace.json">data/trace.json</a>;
+          the recorder is <code>tests/record-trace.mjs</code>.</p>
+      </section>
+    </main>
+    <footer class="foot"><p><a href="./">Back to the index</a> · <a href="drift.html">What changed this week</a></p></footer>
+  </body>
+</html>

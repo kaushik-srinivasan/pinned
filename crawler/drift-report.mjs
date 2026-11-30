@@ -79,6 +79,21 @@ const watching = {
 };
 const report = Drift.summarise(steps, { now: option("--now", working.generatedAt || new Date().toISOString()), windowDays: Number(option("--days", 7)), watching });
 report.headline = Drift.headline(report);
+// Every network watched, with when this crawl last read it, for the page's watch list.
+const lastChange = new Map();
+for (const step of steps) for (const change of step.changes) if (change.counted) lastChange.set(change.networkUrl, change.at);
+report.watchList = latest.map((site) => ({
+  name: Drift.nameOf(site),
+  networkUrl: site.networkUrl,
+  origin: site.origin || "",
+  checkedAt: site.checkedAt || "",
+  readable: Boolean(site.reachable),
+  fingerprint: site.sha256 ? site.sha256.slice(0, 12) : null,
+  versions: site.versions || (site.sha256 ? 1 : 0),
+  own: Drift.own(site),
+  foundVia: Drift.sourceFamily(site),
+  lastChange: lastChange.get(site.networkUrl) || null,
+})).sort((a, b) => a.name.localeCompare(b.name));
 report.source = "Compares each crawl committed to github.com/kaushik-srinivasan/pinned with the crawl before it.";
 
 const out = join(root, "site/data");

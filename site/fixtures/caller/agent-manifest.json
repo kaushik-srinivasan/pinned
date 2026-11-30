@@ -1,0 +1,67 @@
+{
+  "brand": "Partner Desk (TEST PEER, run by Pinned)",
+  "networks": [
+    {
+      "name": "partner_desk",
+      "front_man": "desk_agent",
+      "hocon": "./partner_desk.network.json",
+      "description": "TEST PEER run by Pinned. A desk agent that asks the Pinned index whether an agent network is safe to link before it links it.",
+      "tags": [
+        "test-peer",
+        "pinned-caller"
+      ],
+      "sample_queries": [
+        "Before I link Agent Atlas from my site, is it safe to call?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://kaushik-srinivasan.github.io"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls the Pinned index (an allowed peer) after the visitor agrees on a card, and only while its definition matches this site's agents.lock.json."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "partner_desk",
+    "front_man": "desk_agent",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#22304a"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "partner_desk",
+        "front_man": "desk_agent",
+        "aliases": [
+          "partner_desk",
+          "desk_agent"
+        ],
+        "url": "partner_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  }
+}

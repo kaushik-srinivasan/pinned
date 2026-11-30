@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TEST PEER run by Pinned: Partner Desk calls the Pinned index, behind Pin Guard</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script type="module" src="caller.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="brand">Partner Desk · test peer run by Pinned</p>
+      <h1>Another site's agent calls Pinned</h1>
+      <p class="lede"><strong>TEST PEER, run by the Pinned project.</strong> This page is a small caller site. Its agent,
+        <code>desk_agent</code>, asks the Pinned index (<code>pinned_index</code>: <code>index_guide</code> and
+        <code>vetting_clerk</code>) whether a network is safe to link. The call is guarded: this page pinned
+        <code>pinned_index</code> in its <a href="agents.lock.json" style="color: #dfe6f3">agents.lock.json</a>, and
+        <a href="../../js/pin-guard.js" style="color: #dfe6f3">Pin Guard</a> declines the call if the definition no longer matches.</p>
+      <p class="muted">Pin Guard runs when the runtime asks before contacting another origin. Served from the same origin as
+        Pinned (as here on GitHub Pages) the runtime asks nothing, so the guard is not reached; the
+        <a href="../../trace.html" style="color: #dfe6f3">recorded trace</a> shows it on two origins.</p>
+    </header>
+    <main>
+      <section class="card" style="margin-top: 20px">
+        <p id="guard-status" class="alert" aria-live="polite">Pin Guard: loading the lock file…</p>
+        <p id="assistant-status" role="status">Connecting the assistant…</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

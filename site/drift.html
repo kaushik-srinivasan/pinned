@@ -16,6 +16,7 @@
         what other publishers changed: agent networks that appeared or were withdrawn, agents added or removed, ways out opened
         or closed, partners added or dropped. Drawn from <a href="data/drift.json" style="color: #dfe6f3">drift.json</a>
         (one file per day under <span class="mono">data/drift/</span>); no key needed.</p>
+      <div id="promoted" class="verdict-banner" data-verdict="dont_call" hidden style="margin: 0 0 16px"></div>
       <div id="drift-stats" class="stats" aria-label="This week"></div>
       <p class="muted">Crawls compared: <span id="crawls">loading</span>. Last crawl: <span id="last-crawl">loading</span>.</p>
     </header>
@@ -29,6 +30,17 @@
         <p id="drift-empty" class="muted" hidden></p>
       </section>
       <div id="days"></div>
+      <section class="card" style="margin-top: 20px" aria-labelledby="watch-heading">
+        <h2 id="watch-heading">Every network watched</h2>
+        <p class="muted" id="watch-note">Each row is read again by every daily crawl. "Last checked" is when the latest crawl read it.</p>
+        <div class="filters"><input id="watch-q" type="search" placeholder="Filter by name or address" aria-label="Filter the watch list"></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Network</th><th>Found via</th><th>Last checked (UTC)</th><th>Status</th><th>Fingerprint</th><th>Last real change</th></tr></thead>
+            <tbody id="watch-rows"></tbody>
+          </table>
+        </div>
+      </section>
     </main>
     <footer class="foot">
       <p>What is not counted: this project's own networks and test fixtures; a network that could not be read (an outage, shown

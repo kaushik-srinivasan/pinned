@@ -21,6 +21,28 @@ function changeItem(change) {
   return item;
 }
 
+/** The table of every watched network, with a filter. */
+function renderWatchList(list) {
+  const rows = document.querySelector("#watch-rows");
+  const query = document.querySelector("#watch-q");
+  document.querySelector("#watch-note").textContent = `${list.length} networks, each read again by every daily crawl. "Last checked" is when the latest crawl read it. Networks marked "ours" are this project's own and never counted.`;
+  const draw = () => {
+    const text = query.value.trim().toLowerCase();
+    rows.replaceChildren();
+    for (const site of list) {
+      if (text && !`${site.name} ${site.networkUrl}`.toLowerCase().includes(text)) continue;
+      const line = document.createElement("tr");
+      const name = make("td");
+      name.append(make("strong", site.name), make("span", site.networkUrl, "host"));
+      const status = site.readable ? "read OK" : "could not be read";
+      line.append(name, make("td", `${site.foundVia}${site.own ? " (ours)" : ""}`), make("td", String(site.checkedAt).slice(0, 16).replace("T", " "), "mono small"), make("td", status), make("td", site.fingerprint ? `${site.fingerprint}… (${site.versions} ${site.versions === 1 ? "version" : "versions"})` : "none", "mono small"), make("td", site.lastChange ? String(site.lastChange).slice(0, 10) : "none yet"));
+      rows.append(line);
+    }
+  };
+  query.addEventListener("input", draw);
+  draw();
+}
+
 async function start() {
   const base = new URL("../data/", import.meta.url);
   const report = await (await fetch(new URL("drift.json", base), { cache: "no-store" })).json();
@@ -41,6 +63,17 @@ async function start() {
     tile.append(make("strong", String(value)), make("span", label));
     stats.append(tile);
   }
+  // The first real change by another publisher is promoted to the top of the page.
+  if (report.highlight) {
+    const banner = document.querySelector("#promoted");
+    banner.hidden = false;
+    const kinds = [...new Set(report.highlight.items.map((entry) => DRIFT_KINDS[entry.kind] || entry.kind))].join(", ");
+    banner.append(make("strong", `${report.allTime.changes === 1 ? "First real change caught" : "Biggest real change on record"}: ${report.highlight.name}`));
+    banner.append(make("span", `${String(report.highlight.at).slice(0, 10)}. ${kinds}: ${report.highlight.items.map((entry) => entry.text).join("; ")}`));
+    if (report.highlight.items.some((entry) => entry.kind === "way_out_opened")) banner.dataset.verdict = "dont_call";
+    else banner.dataset.verdict = "check_first";
+  }
+  renderWatchList(report.watchList || []);
   if (report.highlight) {
     document.querySelector("#highlight-card").hidden = false;
     const list = make("ul", "", "pins");

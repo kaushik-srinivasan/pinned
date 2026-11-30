@@ -173,9 +173,28 @@ change; `--update` rewrites the lock after you have reviewed it).
 
 `crawler/seeds.json`; the public list of agentic websites; rows that open pull requests
 propose for that list; links between networks; and other public indexes named in
-`crawler/sources.json` (today Rayo's). From another index Pinned takes only network
-addresses. It fetches and checks every network itself, and each record's `source` says
+`crawler/sources.json` (today Rayo's). **Credit:** most of the networks Pinned watches
+(143 of 199 on 2026-11-30; live split in `data/stats.json`, `bySource`) were first found by
+Rayo's public index. Rayo indexes and ranks; Pinned pins and enforces. From another index
+Pinned takes only network addresses. It fetches and checks every network itself, and each record's `source` says
 where it was found. Live counts are in `data/stats.json`.
+
+## Another site's agent calls Pinned: pin, edit, blocked
+
+`site/fixtures/caller/` is a test peer run by this project, labelled as such: Partner
+Desk, whose agent `desk_agent` calls `pinned_index` before it links a network. Its page
+pins `pinned_index` in its own `agents.lock.json` and installs Pin Guard.
+`tests/record-trace.mjs` serves Pinned and the caller on two origins on one machine, asks
+the caller's agent a question on a real model (Pinned's `index_guide` searches, asks
+`vetting_clerk`, which reads the network's report), then edits the local copy of Pinned's
+definition and asks again: Pin Guard declines the call before the changed network runs.
+`trace.html` replays the recorded run from `data/trace.json`. On GitHub Pages the caller
+and Pinned share one origin, so the runtime asks nothing and the guard is not reached
+there; the trace is the two-origin run.
+
+```shell
+OPENROUTER_API_KEY=... node tests/record-trace.mjs <folder with puppeteer-core> <model>
+```
 
 ## Drift lab
 

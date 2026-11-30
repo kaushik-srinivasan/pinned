@@ -15,8 +15,11 @@
       <h1>Know an agent before you call it. Know when it changes.</h1>
       <p class="lede">On the open agentic web, a site's agents are a public file that runs in your visitor's browser. This index
         crawls those files, checks each against the specification, lists every way a request given to it could travel on,
-        and fingerprints it. When a publisher edits an agent you rely on, you find out.</p>
+        and fingerprints it. When a publisher edits an agent you rely on, you find out, and Pin Guard can refuse the call.</p>
+      <p class="lede"><a href="trace.html" style="color: #fff; font-weight: 700">See it work: another site's agent calls Pinned's agents,
+        then a changed definition is blocked →</a> (a recorded run you can replay, no key needed)</p>
       <div id="stats" class="stats" aria-label="Index totals"></div>
+      <p class="muted" id="sources">Where the networks come from: loading.</p>
       <p class="muted">Last crawl: <span id="crawled-at">loading</span>. Read from each site's public agent files only. No AI and no key needed.</p>
     </header>
 
@@ -118,8 +121,9 @@
 
       <section class="card grades" aria-labelledby="fits-heading">
         <h2 id="fits-heading">Where Pinned fits</h2>
-        <p>Directories and search engines for the open agentic web, such as Agent Atlas and Rayo, help you <em>find</em> an agent and
-          rank it today. Pinned is for the day after: it keeps a <strong>lock file</strong> of the exact definition you reviewed and
+        <p><strong>Rayo indexes, Atlas finds, Pinned pins and enforces.</strong> Directories and search engines for the open
+          agentic web, such as Agent Atlas and Rayo, help you <em>find</em> an agent and rank it today. Most of the networks Pinned
+          watches were first found by Rayo: credit for that coverage is Rayo's. Pinned is for the day after: it keeps a <strong>lock file</strong> of the exact definition you reviewed and
           shows a <strong>diff of what a change opened</strong>, such as a new outside service, when the publisher edits it.
           Use a directory to choose a peer, and a pin to keep trusting it. The data here is open, so those tools can read it too.</p>
         <p><strong>It works with them.</strong> Pinned discovers networks from the public list, from open pull requests to that list,

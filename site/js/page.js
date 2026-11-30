@@ -124,7 +124,7 @@ export class App {
     const box = App.el("#stats");
     box.replaceChildren();
     const items = [
-      [stats.total, "networks indexed"],
+      [stats.total, "networks watched"],
       [stats.safe, "safe to call"],
       [stats.dontCall, "don't call: undeclared reach"],
       [stats.unreachable, "listed but unreadable"],
@@ -141,6 +141,36 @@ export class App {
     }
     App.el("#crawled-at").textContent = stats.generatedAt ? new Date(stats.generatedAt).toUTCString() : "never";
     App.renderDriftTile(box);
+    App.renderSources();
+  }
+
+  /** Where the networks were found, with the credit to Rayo's public index first. */
+  static async renderSources() {
+    try {
+      const stats = await (await fetch(new URL("../data/stats.json", import.meta.url), { cache: "no-store" })).json();
+      App.el("#sources").textContent = App.sourcesSentence(stats);
+    } catch {
+      App.el("#sources").textContent = "";
+    }
+  }
+
+  /**
+   * One sentence on where the watched networks came from.
+   *
+   * :param stats: data/stats.json.
+   * :return: The sentence.
+   */
+  static sourcesSentence(stats) {
+    const by = stats.bySource || {};
+    const rayo = Object.entries(by).filter(([source]) => /Rayo/.test(source)).reduce((sum, [, count]) => sum + count, 0);
+    const rest = (stats.total || 0) - rayo;
+    const parts = [
+      [by["agentic-web list"], "the challenge's public list"],
+      [by["open pull requests to the public list"], "open pull requests to that list"],
+      [by["links from other networks"], "links between networks"],
+      [by["this project"], "this project's own networks and fixtures"],
+    ].filter(([count]) => count).map(([count, label]) => `${count} from ${label}`);
+    return `Where the ${stats.total} networks come from: ${rayo} were seeded from Rayo's public index (Rayo found them; Pinned re-fetches and checks each one), plus ${rest} found by Pinned's own crawl (${parts.join(", ")}). Rayo indexes; Pinned pins and enforces.`;
   }
 
   /** One more tile from the committed crawl history: other publishers' changes this week. */

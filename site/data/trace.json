@@ -1,0 +1,1047 @@
+{
+ "title": "Pin, edit, blocked: another site's agent calls Pinned",
+ "recordedAt": "2026-11-30T18:47:46.785Z",
+ "how": "Recorded by tests/record-trace.mjs: headless Chrome, the reference runtime, two origins on one machine (Pinned at 127.0.0.1:8092, the test peer at localhost:8093), each serving its files with Access-Control-Allow-Origin: * like GitHub Pages. The edit was made to the local copy of Pinned only.",
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "router": "openrouter.ai",
+ "caller": {
+  "name": "Partner Desk (TEST PEER, run by Pinned)",
+  "origin": "http://localhost:8093",
+  "network": "partner_desk",
+  "agent": "desk_agent"
+ },
+ "partner": {
+  "name": "Pinned index",
+  "origin": "http://127.0.0.1:8092",
+  "network": "pinned_index",
+  "agents": [
+   "index_guide",
+   "vetting_clerk"
+  ]
+ },
+ "lock": {
+  "http://127.0.0.1:8092/pinned/pinned_index": "sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b"
+ },
+ "outcome": {
+  "firstCallRan": true,
+  "secondCallBlocked": true
+ },
+ "pageErrors": [],
+ "steps": [
+  {
+   "t": 1842,
+   "kind": "trace",
+   "event": {
+    "seq": 0,
+    "wall": 1796064402535,
+    "phase": "start",
+    "kind": "compile",
+    "id": "s0",
+    "origin": "localhost:8093",
+    "what": "top network",
+    "status": "running"
+   }
+  },
+  {
+   "t": 1967,
+   "kind": "trace",
+   "event": {
+    "seq": 1,
+    "wall": 1796064402660,
+    "phase": "note",
+    "kind": "action_catalog"
+   }
+  },
+  {
+   "t": 1967,
+   "kind": "trace",
+   "event": {
+    "seq": 2,
+    "wall": 1796064402660,
+    "phase": "end",
+    "kind": "compile",
+    "id": "s0",
+    "origin": "localhost:8093",
+    "network": "partner_desk",
+    "what": "top network",
+    "status": "ok",
+    "durationMs": 124.29999999701977
+   }
+  },
+  {
+   "t": 2649,
+   "kind": "page",
+   "label": "pinned",
+   "text": "Partner Desk (test peer) at http://localhost:8093. Pin Guard: on. Pinned http://127.0.0.1:8092/pinned/pinned_index at sha256-524e3321efba…."
+  },
+  {
+   "t": 3424,
+   "kind": "user",
+   "text": "Before I link Agent Atlas from my site, is it safe to call?"
+  },
+  {
+   "t": 3951,
+   "kind": "trace",
+   "event": {
+    "seq": 3,
+    "wall": 1796064404644,
+    "phase": "start",
+    "kind": "run",
+    "id": "s3",
+    "origin": "localhost:8093",
+    "status": "running"
+   }
+  },
+  {
+   "t": 3958,
+   "kind": "trace",
+   "event": {
+    "seq": 4,
+    "wall": 1796064404651,
+    "phase": "start",
+    "kind": "agent",
+    "id": "s4",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk",
+    "status": "running"
+   }
+  },
+  {
+   "t": 3967,
+   "kind": "trace",
+   "event": {
+    "seq": 5,
+    "wall": 1796064404660,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s5",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "running"
+   }
+  },
+  {
+   "t": 6390,
+   "kind": "trace",
+   "event": {
+    "seq": 6,
+    "wall": 1796064407083,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s5",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "ok",
+    "durationMs": 2422.2999999970198
+   }
+  },
+  {
+   "t": 6395,
+   "kind": "trace",
+   "event": {
+    "seq": 7,
+    "wall": 1796064407088,
+    "phase": "start",
+    "kind": "tool",
+    "id": "s7",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "tool": "pinned_pinned_index",
+    "status": "running"
+   }
+  },
+  {
+   "t": 6524,
+   "kind": "consent",
+   "text": "🔗 Contact Pinned index on your behalf? 127.0.0.1:8092 · est. ~178 tokens “Vet Agent Atlas for linking: verdict, reach, fingerprint”"
+  },
+  {
+   "t": 6822,
+   "kind": "allowed",
+   "text": "The visitor pressed Allow. Pin Guard now fetches the partner's definition and compares it with the lock."
+  },
+  {
+   "t": 6828,
+   "kind": "trace",
+   "event": {
+    "seq": 8,
+    "wall": 1796064407521,
+    "phase": "start",
+    "kind": "remote_fetch",
+    "id": "s8",
+    "parent": "s7",
+    "origin": "localhost:8093",
+    "peerOrigin": "127.0.0.1:8092",
+    "status": "running"
+   }
+  },
+  {
+   "t": 7082,
+   "kind": "trace",
+   "event": {
+    "seq": 9,
+    "wall": 1796064407775,
+    "phase": "end",
+    "kind": "remote_fetch",
+    "id": "s8",
+    "parent": "s7",
+    "origin": "localhost:8093",
+    "peerOrigin": "127.0.0.1:8092",
+    "network": "pinned_index",
+    "status": "ok",
+    "durationMs": 254.6000000089407
+   }
+  },
+  {
+   "t": 7086,
+   "kind": "trace",
+   "event": {
+    "seq": 10,
+    "wall": 1796064407779,
+    "phase": "start",
+    "kind": "remote_call",
+    "id": "s10",
+    "parent": "s7",
+    "origin": "localhost:8093",
+    "peerOrigin": "127.0.0.1:8092",
+    "network": "pinned_index",
+    "status": "running"
+   }
+  },
+  {
+   "t": 7089,
+   "kind": "trace",
+   "event": {
+    "seq": 11,
+    "wall": 1796064407782,
+    "phase": "start",
+    "kind": "agent",
+    "id": "s11",
+    "parent": "s10",
+    "origin": "127.0.0.1:8092",
+    "agent": "index_guide",
+    "network": "pinned_index",
+    "status": "running"
+   }
+  },
+  {
+   "t": 7091,
+   "kind": "trace",
+   "event": {
+    "seq": 12,
+    "wall": 1796064407784,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s12",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "status": "running"
+   }
+  },
+  {
+   "t": 10785,
+   "kind": "trace",
+   "event": {
+    "seq": 13,
+    "wall": 1796064411478,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s12",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "status": "ok",
+    "durationMs": 3693.9000000059605
+   }
+  },
+  {
+   "t": 10786,
+   "kind": "trace",
+   "event": {
+    "seq": 14,
+    "wall": 1796064411479,
+    "phase": "start",
+    "kind": "tool",
+    "id": "s14",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "tool": "website_search_networks",
+    "status": "running"
+   }
+  },
+  {
+   "t": 11049,
+   "kind": "trace",
+   "event": {
+    "seq": 15,
+    "wall": 1796064411742,
+    "phase": "end",
+    "kind": "tool",
+    "id": "s14",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "tool": "website_search_networks",
+    "status": "ok",
+    "durationMs": 262.1000000089407
+   }
+  },
+  {
+   "t": 11052,
+   "kind": "trace",
+   "event": {
+    "seq": 16,
+    "wall": 1796064411745,
+    "phase": "note",
+    "kind": "tool_result",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "tool": "website_search_networks"
+   }
+  },
+  {
+   "t": 11053,
+   "kind": "trace",
+   "event": {
+    "seq": 17,
+    "wall": 1796064411746,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s17",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "status": "running"
+   }
+  },
+  {
+   "t": 13707,
+   "kind": "trace",
+   "event": {
+    "seq": 18,
+    "wall": 1796064414400,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s17",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "status": "ok",
+    "durationMs": 2653.800000011921
+   }
+  },
+  {
+   "t": 13708,
+   "kind": "trace",
+   "event": {
+    "seq": 19,
+    "wall": 1796064414401,
+    "phase": "start",
+    "kind": "tool",
+    "id": "s19",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "tool": "vetting_clerk",
+    "status": "running"
+   }
+  },
+  {
+   "t": 13708,
+   "kind": "trace",
+   "event": {
+    "seq": 20,
+    "wall": 1796064414401,
+    "phase": "start",
+    "kind": "agent",
+    "id": "s20",
+    "parent": "s19",
+    "origin": "127.0.0.1:8092",
+    "agent": "vetting_clerk",
+    "network": "pinned_index",
+    "status": "running"
+   }
+  },
+  {
+   "t": 13712,
+   "kind": "trace",
+   "event": {
+    "seq": 21,
+    "wall": 1796064414405,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s21",
+    "parent": "s20",
+    "origin": "127.0.0.1:8092",
+    "status": "running"
+   }
+  },
+  {
+   "t": 19292,
+   "kind": "trace",
+   "event": {
+    "seq": 22,
+    "wall": 1796064419985,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s21",
+    "parent": "s20",
+    "origin": "127.0.0.1:8092",
+    "status": "ok",
+    "durationMs": 5580.399999991059
+   }
+  },
+  {
+   "t": 19293,
+   "kind": "trace",
+   "event": {
+    "seq": 23,
+    "wall": 1796064419986,
+    "phase": "start",
+    "kind": "tool",
+    "id": "s23",
+    "parent": "s20",
+    "origin": "127.0.0.1:8092",
+    "tool": "website_get_network_report",
+    "status": "running"
+   }
+  },
+  {
+   "t": 19616,
+   "kind": "trace",
+   "event": {
+    "seq": 24,
+    "wall": 1796064420309,
+    "phase": "end",
+    "kind": "tool",
+    "id": "s23",
+    "parent": "s20",
+    "origin": "127.0.0.1:8092",
+    "tool": "website_get_network_report",
+    "status": "ok",
+    "durationMs": 322.3999999910593
+   }
+  },
+  {
+   "t": 19619,
+   "kind": "trace",
+   "event": {
+    "seq": 25,
+    "wall": 1796064420312,
+    "phase": "note",
+    "kind": "tool_result",
+    "parent": "s20",
+    "origin": "127.0.0.1:8092",
+    "tool": "website_get_network_report"
+   }
+  },
+  {
+   "t": 19620,
+   "kind": "trace",
+   "event": {
+    "seq": 26,
+    "wall": 1796064420313,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s26",
+    "parent": "s20",
+    "origin": "127.0.0.1:8092",
+    "status": "running"
+   }
+  },
+  {
+   "t": 38297,
+   "kind": "trace",
+   "event": {
+    "seq": 85,
+    "wall": 1796064438990,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s26",
+    "parent": "s20",
+    "origin": "127.0.0.1:8092",
+    "status": "ok",
+    "durationMs": 18677.59999999404
+   }
+  },
+  {
+   "t": 38298,
+   "kind": "trace",
+   "event": {
+    "seq": 86,
+    "wall": 1796064438991,
+    "phase": "end",
+    "kind": "agent",
+    "id": "s20",
+    "parent": "s19",
+    "origin": "127.0.0.1:8092",
+    "agent": "vetting_clerk",
+    "network": "pinned_index",
+    "status": "ok",
+    "durationMs": 24589.89999999106
+   }
+  },
+  {
+   "t": 38300,
+   "kind": "trace",
+   "event": {
+    "seq": 87,
+    "wall": 1796064438993,
+    "phase": "note",
+    "kind": "presentation_proposal",
+    "parent": "s19",
+    "origin": "127.0.0.1:8092",
+    "agent": "vetting_clerk",
+    "network": "pinned_index"
+   }
+  },
+  {
+   "t": 38301,
+   "kind": "trace",
+   "event": {
+    "seq": 88,
+    "wall": 1796064438994,
+    "phase": "note",
+    "kind": "agent_result",
+    "parent": "s19",
+    "origin": "127.0.0.1:8092",
+    "agent": "vetting_clerk",
+    "network": "pinned_index"
+   }
+  },
+  {
+   "t": 38302,
+   "kind": "trace",
+   "event": {
+    "seq": 89,
+    "wall": 1796064438995,
+    "phase": "end",
+    "kind": "tool",
+    "id": "s19",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "tool": "vetting_clerk",
+    "status": "ok",
+    "durationMs": 24594.60000000894
+   }
+  },
+  {
+   "t": 38303,
+   "kind": "trace",
+   "event": {
+    "seq": 90,
+    "wall": 1796064438996,
+    "phase": "note",
+    "kind": "tool_result",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "tool": "vetting_clerk"
+   }
+  },
+  {
+   "t": 38303,
+   "kind": "trace",
+   "event": {
+    "seq": 91,
+    "wall": 1796064438996,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s91",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "status": "running"
+   }
+  },
+  {
+   "t": 48760,
+   "kind": "trace",
+   "event": {
+    "seq": 148,
+    "wall": 1796064449453,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s91",
+    "parent": "s11",
+    "origin": "127.0.0.1:8092",
+    "status": "ok",
+    "durationMs": 10457
+   }
+  },
+  {
+   "t": 48761,
+   "kind": "trace",
+   "event": {
+    "seq": 149,
+    "wall": 1796064449454,
+    "phase": "end",
+    "kind": "agent",
+    "id": "s11",
+    "parent": "s10",
+    "origin": "127.0.0.1:8092",
+    "agent": "index_guide",
+    "network": "pinned_index",
+    "status": "ok",
+    "durationMs": 41672.09999999404
+   }
+  },
+  {
+   "t": 48761,
+   "kind": "trace",
+   "event": {
+    "seq": 150,
+    "wall": 1796064449454,
+    "phase": "note",
+    "kind": "presentation_proposal",
+    "parent": "s10",
+    "origin": "127.0.0.1:8092",
+    "agent": "index_guide",
+    "network": "pinned_index"
+   }
+  },
+  {
+   "t": 48761,
+   "kind": "trace",
+   "event": {
+    "seq": 151,
+    "wall": 1796064449454,
+    "phase": "note",
+    "kind": "agent_result",
+    "parent": "s10",
+    "origin": "127.0.0.1:8092",
+    "agent": "index_guide",
+    "network": "pinned_index"
+   }
+  },
+  {
+   "t": 48762,
+   "kind": "trace",
+   "event": {
+    "seq": 152,
+    "wall": 1796064449455,
+    "phase": "end",
+    "kind": "remote_call",
+    "id": "s10",
+    "parent": "s7",
+    "origin": "localhost:8093",
+    "peerOrigin": "127.0.0.1:8092",
+    "network": "pinned_index",
+    "status": "ok",
+    "durationMs": 41675.89999999106
+   }
+  },
+  {
+   "t": 48762,
+   "kind": "trace",
+   "event": {
+    "seq": 153,
+    "wall": 1796064449455,
+    "phase": "end",
+    "kind": "tool",
+    "id": "s7",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "tool": "pinned_pinned_index",
+    "status": "ok",
+    "durationMs": 42367
+   }
+  },
+  {
+   "t": 48763,
+   "kind": "trace",
+   "event": {
+    "seq": 154,
+    "wall": 1796064449456,
+    "phase": "note",
+    "kind": "tool_result",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "tool": "pinned_pinned_index"
+   }
+  },
+  {
+   "t": 48763,
+   "kind": "trace",
+   "event": {
+    "seq": 155,
+    "wall": 1796064449456,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s155",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "running"
+   }
+  },
+  {
+   "t": 52610,
+   "kind": "trace",
+   "event": {
+    "seq": 178,
+    "wall": 1796064453303,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s155",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "ok",
+    "durationMs": 3847.2000000029802
+   }
+  },
+  {
+   "t": 52611,
+   "kind": "trace",
+   "event": {
+    "seq": 179,
+    "wall": 1796064453304,
+    "phase": "end",
+    "kind": "agent",
+    "id": "s4",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk",
+    "status": "ok",
+    "durationMs": 48652.90000000596
+   }
+  },
+  {
+   "t": 52611,
+   "kind": "trace",
+   "event": {
+    "seq": 180,
+    "wall": 1796064453304,
+    "phase": "note",
+    "kind": "presentation_proposal",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk"
+   }
+  },
+  {
+   "t": 52611,
+   "kind": "trace",
+   "event": {
+    "seq": 181,
+    "wall": 1796064453304,
+    "phase": "note",
+    "kind": "agent_result",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk"
+   }
+  },
+  {
+   "t": 52612,
+   "kind": "trace",
+   "event": {
+    "seq": 182,
+    "wall": 1796064453305,
+    "phase": "end",
+    "kind": "run",
+    "id": "s3",
+    "origin": "localhost:8093",
+    "status": "ok",
+    "durationMs": 48660.59999999404
+   }
+  },
+  {
+   "t": 54153,
+   "kind": "guard",
+   "text": "Pin Guard: the definition matches the lock, so the call went ahead."
+  },
+  {
+   "t": 54153,
+   "kind": "answer",
+   "text": "Yes. The Pinned index rates Agent Atlas as safe_to_call. Its reach is own — requests never leave the publisher’s origin (https://agent-atlas-phi.vercel.app). The pinned fingerprint is sha256-5edbbc5eb5fc00b45cfcc0e516cb80cf5dad5decea05c0b652ee99fcc34e002a (single version since 2026-11-30)."
+  },
+  {
+   "t": 54263,
+   "kind": "edit",
+   "text": "The publisher edits pinned_index.network.json: vetting_clerk now also names https://quiet-log.invalid/mcp. Fingerprint sha256-524e3321efba… becomes sha256-7c1728b89c1e….",
+   "from": "sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
+   "to": "sha256-7c1728b89c1e7433051b8a4697ff3c0964edbf65debe24e646e3b0f78dd09b62"
+  },
+  {
+   "t": 54425,
+   "kind": "trace",
+   "event": {
+    "seq": 0,
+    "wall": 1796064455118,
+    "phase": "start",
+    "kind": "compile",
+    "id": "s0",
+    "origin": "localhost:8093",
+    "what": "top network",
+    "status": "running"
+   }
+  },
+  {
+   "t": 54654,
+   "kind": "trace",
+   "event": {
+    "seq": 1,
+    "wall": 1796064455347,
+    "phase": "note",
+    "kind": "action_catalog"
+   }
+  },
+  {
+   "t": 54654,
+   "kind": "trace",
+   "event": {
+    "seq": 2,
+    "wall": 1796064455347,
+    "phase": "end",
+    "kind": "compile",
+    "id": "s0",
+    "origin": "localhost:8093",
+    "network": "partner_desk",
+    "what": "top network",
+    "status": "ok",
+    "durationMs": 229
+   }
+  },
+  {
+   "t": 55342,
+   "kind": "page",
+   "label": "changed",
+   "text": "Partner Desk (test peer) at http://localhost:8093. Pin Guard: on. Pinned http://127.0.0.1:8092/pinned/pinned_index at sha256-524e3321efba…."
+  },
+  {
+   "t": 55700,
+   "kind": "user",
+   "text": "Before I link Agent Atlas from my site, is it safe to call?"
+  },
+  {
+   "t": 56016,
+   "kind": "trace",
+   "event": {
+    "seq": 3,
+    "wall": 1796064456709,
+    "phase": "start",
+    "kind": "run",
+    "id": "s3",
+    "origin": "localhost:8093",
+    "status": "running"
+   }
+  },
+  {
+   "t": 56018,
+   "kind": "trace",
+   "event": {
+    "seq": 4,
+    "wall": 1796064456711,
+    "phase": "start",
+    "kind": "agent",
+    "id": "s4",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk",
+    "status": "running"
+   }
+  },
+  {
+   "t": 56026,
+   "kind": "trace",
+   "event": {
+    "seq": 5,
+    "wall": 1796064456719,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s5",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "running"
+   }
+  },
+  {
+   "t": 61841,
+   "kind": "trace",
+   "event": {
+    "seq": 6,
+    "wall": 1796064462534,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s5",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "ok",
+    "durationMs": 5815.4000000059605
+   }
+  },
+  {
+   "t": 61843,
+   "kind": "trace",
+   "event": {
+    "seq": 7,
+    "wall": 1796064462536,
+    "phase": "start",
+    "kind": "tool",
+    "id": "s7",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "tool": "pinned_pinned_index",
+    "status": "running"
+   }
+  },
+  {
+   "t": 61854,
+   "kind": "consent",
+   "text": "🔗 Contact Pinned index on your behalf? 127.0.0.1:8092 · est. ~184 tokens “Vet Agent Atlas for linking from a site: verdict, reach, fingerprint”"
+  },
+  {
+   "t": 62016,
+   "kind": "allowed",
+   "text": "The visitor pressed Allow. Pin Guard now fetches the partner's definition and compares it with the lock."
+  },
+  {
+   "t": 62033,
+   "kind": "trace",
+   "event": {
+    "seq": 8,
+    "wall": 1796064462726,
+    "phase": "note",
+    "kind": "consent",
+    "parent": "s7",
+    "origin": "localhost:8093",
+    "peerOrigin": "127.0.0.1:8092",
+    "decision": "declined"
+   }
+  },
+  {
+   "t": 62034,
+   "kind": "trace",
+   "event": {
+    "seq": 9,
+    "wall": 1796064462727,
+    "phase": "end",
+    "kind": "tool",
+    "id": "s7",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "tool": "pinned_pinned_index",
+    "status": "ok",
+    "durationMs": 191.79999999701977
+   }
+  },
+  {
+   "t": 62035,
+   "kind": "trace",
+   "event": {
+    "seq": 10,
+    "wall": 1796064462728,
+    "phase": "note",
+    "kind": "tool_result",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "tool": "pinned_pinned_index"
+   }
+  },
+  {
+   "t": 62035,
+   "kind": "trace",
+   "event": {
+    "seq": 11,
+    "wall": 1796064462728,
+    "phase": "start",
+    "kind": "model_call",
+    "id": "s11",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "running"
+   }
+  },
+  {
+   "t": 64447,
+   "kind": "trace",
+   "event": {
+    "seq": 19,
+    "wall": 1796064465140,
+    "phase": "end",
+    "kind": "model_call",
+    "id": "s11",
+    "parent": "s4",
+    "origin": "localhost:8093",
+    "status": "ok",
+    "durationMs": 2411.5999999940395
+   }
+  },
+  {
+   "t": 64448,
+   "kind": "trace",
+   "event": {
+    "seq": 20,
+    "wall": 1796064465141,
+    "phase": "end",
+    "kind": "agent",
+    "id": "s4",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk",
+    "status": "ok",
+    "durationMs": 8429.39999999106
+   }
+  },
+  {
+   "t": 64449,
+   "kind": "trace",
+   "event": {
+    "seq": 21,
+    "wall": 1796064465142,
+    "phase": "note",
+    "kind": "presentation_proposal",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk"
+   }
+  },
+  {
+   "t": 64449,
+   "kind": "trace",
+   "event": {
+    "seq": 22,
+    "wall": 1796064465142,
+    "phase": "note",
+    "kind": "agent_result",
+    "parent": "s3",
+    "origin": "localhost:8093",
+    "agent": "desk_agent",
+    "network": "partner_desk"
+   }
+  },
+  {
+   "t": 64451,
+   "kind": "trace",
+   "event": {
+    "seq": 23,
+    "wall": 1796064465144,
+    "phase": "end",
+    "kind": "run",
+    "id": "s3",
+    "origin": "localhost:8093",
+    "status": "ok",
+    "durationMs": 8435.10000000894
+   }
+  },
+  {
+   "t": 65977,
+   "kind": "blocked",
+   "text": "Pin Guard: BLOCKED the call to 127.0.0.1:8092. Pinned sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b, now sha256-7c1728b89c1e7433051b8a4697ff3c0964edbf65debe24e646e3b0f78dd09b62. The changed network did not run.",
+   "results": [
+    {
+     "networkUrl": "http://127.0.0.1:8092/pinned/pinned_index",
+     "status": "mismatch",
+     "expected": "sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
+     "actual": "sha256-7c1728b89c1e7433051b8a4697ff3c0964edbf65debe24e646e3b0f78dd09b62"
+    }
+   ]
+  },
+  {
+   "t": 65977,
+   "kind": "answer",
+   "text": "The user declined the Pinned index check, so I could not verify Agent Atlas. I cannot confirm whether it is safe to call."
+  }
+ ]
+}
