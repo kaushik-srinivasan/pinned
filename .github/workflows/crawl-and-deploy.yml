@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.first_try.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,5 +51,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # The deploy step sometimes fails with "No artifacts named github-pages were found"
+      # although the upload succeeded. Try once more before failing the run.
+      - id: first_try
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before the second try
+        if: steps.first_try.outcome == 'failure'
+        run: sleep 45
       - id: deployment
+        if: steps.first_try.outcome == 'failure'
         uses: actions/deploy-pages@v4
