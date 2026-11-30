@@ -15,7 +15,7 @@ export class IndexActions {
     return [
       {
         name: "search_networks",
-        description: "Search the index of published agent networks on the open agentic web. Returns matching networks, best checked first, each with its networkUrl, what it does, its conformance score (percent of published-file checks passed), its reach grade, its agent count and its SHA-256 fingerprint. Reach grades, narrowest first: static, own, declared, undeclared. Call it before recommending or naming any network, and again in each turn that needs it. Changes nothing.",
+        description: "Search the index of published agent networks on the open agentic web. Returns matching networks, best checked first, each with its networkUrl, what it does, its conformance score (percent of published-file checks passed), its reach grade, its agent count and its SHA-256 fingerprint. Reach grades, narrowest first: static, own, declared, undeclared. Reach says where a request given to the network could travel. It does not say whether the network can be called: callableFromOtherSites says that, and whyNotCallable gives the reason. Call it before recommending or naming any network, and again in each turn that needs it. Changes nothing.",
         effect: "read",
         inputSchema: {
           type: "object",
@@ -25,6 +25,7 @@ export class IndexActions {
             reach: { type: "array", maxItems: 4, items: { type: "string", enum: Object.keys(REACH) }, description: "Keep only these reach grades." },
             minScore: { type: "integer", minimum: 0, maximum: 100, description: "Keep only networks with at least this conformance score." },
             reachableOnly: { type: "boolean", description: "Leave out networks whose files could not be read." },
+            notCallable: { type: "boolean", description: "Keep only networks that another site cannot call: unreadable files, or no cross-origin access." },
             limit: { type: "integer", minimum: 1, maximum: 50, description: "How many to return. Default 10." },
           },
         },

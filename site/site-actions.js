@@ -38,7 +38,7 @@ class SiteActions {
   static pinNetworkAction() {
     return {
       name: "pin_network",
-      description: "Call it only when the visitor asks to pin, watch or trust a network. Saves the network's indexed fingerprint in this browser's pin list, so the page can tell the visitor later if the publisher changed it. The visitor can unpin it on the page. Returns the pin, or ok false with a reason. Contacts no one.",
+      description: "Call it only when the visitor asks to pin, watch or trust a network. Saves the network's indexed fingerprint in this browser's pin list, so the page can show whether the publisher changed it when the visitor presses Check my pins. Nothing notifies the visitor by itself: say so. The visitor can unpin it on the page. Returns the pin, or ok false with a reason. Contacts no one.",
       effect: "write",
       inputSchema: {
         type: "object",

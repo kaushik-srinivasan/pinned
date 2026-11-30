@@ -80,6 +80,29 @@ export class Catalog {
   }
 
   /**
+   * Whether another site's browser could load this network: its files must be readable,
+   * and readable from another origin. This is separate from its reach grade.
+   *
+   * :param site: A site report.
+   * :return: True when a partner call to it can work.
+   */
+  static callable(site) {
+    return Boolean(site.reachable) && !Catalog.failed(site, "manifest_cors") && !Catalog.failed(site, "definition_cors");
+  }
+
+  /**
+   * Why another site cannot call a network, in plain words.
+   *
+   * :param site: A site report.
+   * :return: The reason, or an empty string when it can be called.
+   */
+  static whyNotCallable(site) {
+    if (!site.reachable) return "Its public agent files could not be read at the listed address.";
+    if (!Catalog.callable(site)) return "Its agent files are served without a cross-origin header, so a browser on another site cannot load them.";
+    return "";
+  }
+
+  /**
    * A short row for one network, safe to hand to an agent or another site.
    *
    * :param site: A site report.
@@ -93,6 +116,8 @@ export class Catalog {
       site: site.site || site.base || "",
       description: String(site.description || "").slice(0, 300),
       reachable: Boolean(site.reachable),
+      callableFromOtherSites: Catalog.callable(site),
+      whyNotCallable: Catalog.whyNotCallable(site),
       score: site.score ? site.score.percent : 0,
       reach: site.reach || "unknown",
       agents: (site.agents || []).length,
@@ -108,14 +133,16 @@ export class Catalog {
    * Every word of the query must appear in the name, description, tags, sample queries
    * or address. Results are ordered by score, then by the narrowest reach.
    *
-   * :param options: query, reach (a list of grades), minScore, reachableOnly, limit.
+   * :param options: query, reach (a list of grades), minScore, reachableOnly,
+   *   notCallable (keep only networks another site cannot call), limit.
    * :return: {total, results} with rows from row().
    */
-  search({ query = "", reach = [], minScore = 0, reachableOnly = false, limit = 10 } = {}) {
+  search({ query = "", reach = [], minScore = 0, reachableOnly = false, notCallable = false, limit = 10 } = {}) {
     const words = String(query).toLowerCase().split(/[^a-z0-9]+/).filter((word) => word.length > 1);
     const order = ["static", "own", "declared", "undeclared", "unknown"];
     const matches = this.sites.filter((site) => {
       if (reachableOnly && !site.reachable) return false;
+      if (notCallable && Catalog.callable(site)) return false;
       if (reach.length && !reach.includes(site.reach)) return false;
       if ((site.score?.percent || 0) < minScore) return false;
       const text = [site.listedName, site.brand, site.name, site.description, site.networkUrl, ...(site.tags || []), ...(site.sampleQueries || [])].join(" ").toLowerCase();

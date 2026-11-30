@@ -104,6 +104,12 @@ test("the crawled index is real, searchable and self-consistent", () => {
   assert.ok(report.fingerprints.length >= 1);
   assert.equal(report.toCallIt.tools, found.results[0].networkUrl);
   assert.equal(catalog.report("https://nowhere.example/x").ok, false);
+  for (const row of catalog.search({ notCallable: true, limit: 50 }).results) {
+    assert.equal(row.callableFromOtherSites, false);
+    assert.ok(row.whyNotCallable.length > 10);
+  }
+  assert.ok(catalog.search({ notCallable: true, limit: 50 }).total >= 1);
+  assert.equal(catalog.search({ reach: ["static"], limit: 1 }).results[0].whyNotCallable.length >= 0, true);
   const lock = read("../site/data/agents.lock.json");
   assert.equal(lock[found.results[0].networkUrl], found.results[0].fingerprint);
 });
