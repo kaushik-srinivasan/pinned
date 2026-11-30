@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent-undercover.yablokolabs.com/case_explainer",
  "name": "Agent Undercover",
- "checkedAt": "2026-11-30T18:54:10.868Z",
+ "checkedAt": "2026-11-30T19:15:18.092Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-bede8f10f616cf6ddbb8ddd1003fc6f06b04d5dcdbea11f4b4e4ecd97e46f914",
    "firstSeen": "2026-11-30T16:29:50.481Z",
-   "lastSeen": "2026-11-30T18:54:10.868Z"
+   "lastSeen": "2026-11-30T19:15:18.092Z"
   }
  ],
  "changedRecently": false,

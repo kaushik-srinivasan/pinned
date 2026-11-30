@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://furkanorbeyi.github.io/para/peers/jurisdiction-advisor/jurisdiction_advisor",
  "name": "jurisdiction_advisor",
- "checkedAt": "2026-11-30T18:54:45.380Z",
+ "checkedAt": "2026-11-30T19:15:45.571Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-c62a790aa4c46cb2fec74462dbe85e778e1e8aa41d33ec9a1b3fcd4cfddfd06e",
    "firstSeen": "2026-11-30T16:30:22.138Z",
-   "lastSeen": "2026-11-30T18:54:45.380Z"
+   "lastSeen": "2026-11-30T19:15:45.571Z"
   }
  ],
  "changedRecently": false,

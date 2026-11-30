@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://factgate.vercel.app/factgate",
  "name": "FactGate",
- "checkedAt": "2026-11-30T18:52:27.931Z",
+ "checkedAt": "2026-11-30T19:14:02.481Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-12cfffd913bbebb3a4e32dd1db0ecfcaadf773bb89d23967b21f817682d33c33",
    "firstSeen": "2026-11-30T00:22:11.770Z",
-   "lastSeen": "2026-11-30T18:52:27.931Z"
+   "lastSeen": "2026-11-30T19:14:02.481Z"
   }
  ],
  "changedRecently": false,

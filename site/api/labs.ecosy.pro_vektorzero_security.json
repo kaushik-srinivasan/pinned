@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://labs.ecosy.pro/vektorzero_security",
  "name": "VektorZero Labs",
- "checkedAt": "2026-11-30T18:53:15.771Z",
+ "checkedAt": "2026-11-30T19:14:34.449Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-63fed0b3c39efffb9c1c97424806dec2d492c468afd909e2cf27e700d633c57e",
    "firstSeen": "2026-11-30T16:28:48.482Z",
-   "lastSeen": "2026-11-30T18:53:15.771Z"
+   "lastSeen": "2026-11-30T19:14:34.449Z"
   }
  ],
  "changedRecently": false,

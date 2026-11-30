@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:55:10.513Z",
+ "generatedAt": "2026-11-30T19:16:06.684Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "files": {
   "lock": "../data/agents.lock.json",

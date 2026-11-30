@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier",
  "name": "Disruption Ledger",
- "checkedAt": "2026-11-30T18:53:00.231Z",
+ "checkedAt": "2026-11-30T19:14:19.122Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-a87a60a7e7ebeeefc14e46671d56ffa593c79b727bd4d15883a3b6622e2611b7",
    "firstSeen": "2026-11-30T16:28:54.593Z",
-   "lastSeen": "2026-11-30T18:53:00.231Z"
+   "lastSeen": "2026-11-30T19:14:19.122Z"
   }
  ],
  "changedRecently": false,

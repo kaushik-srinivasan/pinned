@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://shutdown-clerk.pages.dev/shutdown_clerk",
  "name": "Shutdown Clerk",
- "checkedAt": "2026-11-30T18:52:15.866Z",
+ "checkedAt": "2026-11-30T19:13:53.542Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-8240035813cd5e27afe18d16f4900ca606b1f9fb5f72a1e4ef8c00b24bda43f8",
    "firstSeen": "2026-11-30T00:22:08.898Z",
-   "lastSeen": "2026-11-30T18:52:15.866Z"
+   "lastSeen": "2026-11-30T19:13:53.542Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
  "name": "Partner Desk (TEST PEER)",
- "checkedAt": "2026-11-30T18:52:57.823Z",
+ "checkedAt": "2026-11-30T19:14:16.629Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-2467e893235eb5b3143aa3d580d4fff73977088fe8b4b269d15e85e8b51cbf5a",
    "firstSeen": "2026-11-30T18:52:57.823Z",
-   "lastSeen": "2026-11-30T18:52:57.823Z"
+   "lastSeen": "2026-11-30T19:14:16.629Z"
   }
  ],
  "changedRecently": false,

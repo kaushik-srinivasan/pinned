@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/tampered/food_bank_clone",
  "name": "Tampered Example",
- "checkedAt": "2026-11-30T18:55:07.241Z",
+ "checkedAt": "2026-11-30T19:16:03.892Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-25abafc7af5c9cb8bcb35d138f9ae2630fd05795f5d92fc742ac0fce3793739b",
    "firstSeen": "2026-11-30T16:30:41.816Z",
-   "lastSeen": "2026-11-30T18:55:07.241Z"
+   "lastSeen": "2026-11-30T19:16:03.892Z"
   }
  ],
  "changedRecently": false,

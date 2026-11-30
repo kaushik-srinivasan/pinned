@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://retrofit.thecreativetoken.com/retrofit_guide",
  "name": "Retrofit",
- "checkedAt": "2026-11-30T18:52:24.356Z",
+ "checkedAt": "2026-11-30T19:13:59.386Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-6b43b0f35575529593351c27bdad020457af8511e33c5ee0349e134fc4682f1c",
    "firstSeen": "2026-11-30T00:22:10.892Z",
-   "lastSeen": "2026-11-30T18:52:24.356Z"
+   "lastSeen": "2026-11-30T19:13:59.386Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor",
  "name": "SpendLens Desk",
- "checkedAt": "2026-11-30T18:53:14.286Z",
+ "checkedAt": "2026-11-30T19:14:32.173Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-61220e39108ddedc01a98ddc4c4a12478e82907e06bf1a94109d34c3d522c23d",
    "firstSeen": "2026-11-30T16:28:46.906Z",
-   "lastSeen": "2026-11-30T18:53:14.286Z"
+   "lastSeen": "2026-11-30T19:14:32.173Z"
   }
  ],
  "changedRecently": false,
