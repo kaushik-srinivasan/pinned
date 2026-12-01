@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
  "name": "Gatehouse",
- "checkedAt": "2026-11-30T19:14:26.283Z",
+ "checkedAt": "2026-12-01T23:53:52.258Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -33,16 +33,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
+ "fingerprint": "sha256-5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
  "fingerprints": [
   {
    "fingerprint": "sha256-a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
    "firstSeen": "2026-11-30T16:28:40.977Z",
    "lastSeen": "2026-11-30T19:14:26.283Z"
+  },
+  {
+   "fingerprint": "sha256-5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
+   "firstSeen": "2026-12-01T23:53:52.258Z",
+   "lastSeen": "2026-12-01T23:53:52.258Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-01T23:53:52.258Z",
+   "from": "a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
+   "to": "5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zuhairhalawa.github.io_gatehouse_gatehouse.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/expired/old_helper",
  "name": "Expired Example",
- "checkedAt": "2026-11-30T19:15:58.683Z",
+ "checkedAt": "2026-12-01T23:55:32.310Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-79bdc549006753f5244d4562c90b38771c6e279efdefb73464ad70a3814a478b",
    "firstSeen": "2026-11-30T16:30:37.241Z",
-   "lastSeen": "2026-11-30T19:15:58.683Z"
+   "lastSeen": "2026-12-01T23:55:32.310Z"
   }
  ],
  "changedRecently": false,

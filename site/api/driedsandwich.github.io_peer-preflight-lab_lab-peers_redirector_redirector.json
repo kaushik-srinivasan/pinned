@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/redirector/redirector",
  "name": "Fixture / redirector",
- "checkedAt": "2026-11-30T19:15:53.771Z",
+ "checkedAt": "2026-12-01T23:55:27.858Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-1d2bda24308dbe6b62d5c4cf8342286ea28429eebf85e3ccd135c129d15744b3",
    "firstSeen": "2026-11-30T16:30:31.826Z",
-   "lastSeen": "2026-11-30T19:15:53.771Z"
+   "lastSeen": "2026-12-01T23:55:27.858Z"
   }
  ],
  "changedRecently": false,

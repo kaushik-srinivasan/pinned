@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/tours/tours",
  "name": "Fixture / tours",
- "checkedAt": "2026-11-30T19:15:58.291Z",
+ "checkedAt": "2026-12-01T23:55:31.908Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-ebe7e74cc50adddfc53260438ecb3d685992b32ee85d49f5c920505eb8a3b344",
    "firstSeen": "2026-11-30T16:30:36.755Z",
-   "lastSeen": "2026-11-30T19:15:58.291Z"
+   "lastSeen": "2026-12-01T23:55:31.908Z"
   }
  ],
  "changedRecently": false,

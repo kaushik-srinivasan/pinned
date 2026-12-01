@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://namkg-blip.github.io/face-value/face_value_check",
+ "name": "Face Value",
+ "checkedAt": "2026-12-01T23:53:55.620Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "face_value_check_assistant",
+   "destination": "https://fv-demo-hall.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "face_value_check_assistant",
+   "destination": "https://fv-demo-pier.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "face_value_check_assistant",
+   "destination": "https://fv-demo-resale.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://namkg-blip.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-fd0cbf582566c5635af2640873d913a5171455a9077539ff68e95998fba88b8c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-fd0cbf582566c5635af2640873d913a5171455a9077539ff68e95998fba88b8c",
+   "firstSeen": "2026-12-01T23:53:55.620Z",
+   "lastSeen": "2026-12-01T23:53:55.620Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/namkg-blip.github.io_face-value_face_value_check.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://petri-agents.vercel.app/petri",
+ "name": "Petri",
+ "checkedAt": "2026-12-01T23:53:56.521Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://petri-agents.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-8b808b42ec560bb8143946cbf0cef544b3f523d4a4f559e07a473fbd26e899b6",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-8b808b42ec560bb8143946cbf0cef544b3f523d4a4f559e07a473fbd26e899b6",
+   "firstSeen": "2026-12-01T23:53:56.521Z",
+   "lastSeen": "2026-12-01T23:53:56.521Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/petri-agents.vercel.app_petri.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

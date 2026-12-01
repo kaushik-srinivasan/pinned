@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lantern-cafe-dusky.vercel.app/lantern_cafe",
  "name": "Lantern Café Assistant",
- "checkedAt": "2026-11-30T19:15:55.464Z",
+ "checkedAt": "2026-12-01T23:55:29.445Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-0ea7b19c1fd20a4d8ed668456af7ee6d29cae63a05980a787fddb2f9c966e70d",
    "firstSeen": "2026-11-30T16:30:33.916Z",
-   "lastSeen": "2026-11-30T19:15:55.464Z"
+   "lastSeen": "2026-12-01T23:55:29.445Z"
   }
  ],
  "changedRecently": false,

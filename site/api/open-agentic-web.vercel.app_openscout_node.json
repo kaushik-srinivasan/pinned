@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://open-agentic-web.vercel.app/openscout_node",
  "name": "OpenScout Agentic Web Node",
- "checkedAt": "2026-11-30T19:14:54.929Z",
+ "checkedAt": "2026-12-01T23:54:14.795Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-ff183928de0c7cc06680c19cce6f44098f02a7507b3753ae71942feb251bbeaf",
    "firstSeen": "2026-11-30T16:29:23.982Z",
-   "lastSeen": "2026-11-30T19:14:54.929Z"
+   "lastSeen": "2026-12-01T23:54:14.795Z"
   }
  ],
  "changedRecently": false,

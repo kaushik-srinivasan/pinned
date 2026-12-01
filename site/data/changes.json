@@ -1,6 +1,75 @@
 {
  "changes": [
   {
+   "networkUrl": "https://deadline-desk-agent.pages.dev/deadline_desk",
+   "name": "Deadline Desk Assistant",
+   "at": "2026-12-01T23:54:07.975Z",
+   "from": "56dacd21043018a8a4b954876560e1d767535d97ad384a3e59b87d1b0a3726c5",
+   "to": "4ef308690422c081546405b8dd61f7398aeba8d652d5460d0cb98cd16e503e8e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: deadline_desk_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-01T23:53:52.258Z",
+   "from": "a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
+   "to": "5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-01T23:53:39.179Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://lab-buyer.komalvardhan.com/procurement_desk",
+   "name": "OpenRFQ Procurement Desk",
+   "at": "2026-12-01T23:53:37.584Z",
+   "from": "1b6fcb3be958b96ec6984917f0b0b5febf819dd6b855869c5b7e0df8f2665ba4",
+   "to": "8b4506b90c1a6e384dbe48eb49a5052ba05088ec4cb97576ab26ad0d4e47d39c",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rfq_writer"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+   "name": "The Open Agentic Web Challenge",
+   "at": "2026-12-01T23:53:16.076Z",
+   "from": "b12b45f3f5a37588097c739b9fe342944adc382522495f85414aa0a2c41c6b43",
+   "to": "966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: homepage_researcher",
+    "agents removed: initiative_guide, challenge_guide, participation_guide",
+    "agents edited: worldwide_agentic_web_guide",
+    "new ways out: mcp https://worldwideagenticweb.org",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
    "name": "Shifty Desk (TEST FIXTURE)",
    "at": "2026-11-30T19:14:16.250Z",

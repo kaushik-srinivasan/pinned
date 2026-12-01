@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://covenant-air-site.pages.dev/air_steward",
+ "name": "Taipei air stations (demo republication)",
+ "checkedAt": "2026-12-01T23:55:08.341Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: data_steward.",
+   "specSection": "2.2"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "data_steward",
+   "destination": "DataSteward",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "*",
+   "destination": "https://covenant-air-site.pages.dev",
+   "what": "ships a code bundle that the caller's runtime may run in a worker"
+  }
+ ],
+ "fingerprint": "sha256-4d25bc03e4ccb1823cf7ad9834511fd3943a90f663fc209724910e4532ff9d4c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4d25bc03e4ccb1823cf7ad9834511fd3943a90f663fc209724910e4532ff9d4c",
+   "firstSeen": "2026-12-01T23:55:08.341Z",
+   "lastSeen": "2026-12-01T23:55:08.341Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/covenant-air-site.pages.dev_air_steward.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

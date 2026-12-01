@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent-customs-range.github.io/sunny_bakery/sunny_bakery",
  "name": "Sunny Bakery",
- "checkedAt": "2026-11-30T19:15:17.551Z",
+ "checkedAt": "2026-12-01T23:54:39.418Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-6c3533adc8bf3b4f0f8ce92869a2d055162c6052d5edae7bb738acba959e4e11",
    "firstSeen": "2026-11-30T00:22:15.167Z",
-   "lastSeen": "2026-11-30T19:15:17.551Z"
+   "lastSeen": "2026-12-01T23:54:39.418Z"
   }
  ],
  "changedRecently": false,

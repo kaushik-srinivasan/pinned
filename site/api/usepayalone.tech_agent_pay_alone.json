@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://usepayalone.tech/agent/pay_alone",
+ "name": "Pay Alone Assistant",
+ "checkedAt": "2026-12-01T23:54:27.827Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://usepayalone.tech",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-196ff489fc635e1c7574da4c1347dbb2b18d4442cebd95578ea2a56bdff5bfb0",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-196ff489fc635e1c7574da4c1347dbb2b18d4442cebd95578ea2a56bdff5bfb0",
+   "firstSeen": "2026-12-01T23:54:27.827Z",
+   "lastSeen": "2026-12-01T23:54:27.827Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/usepayalone.tech_agent_pay_alone.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

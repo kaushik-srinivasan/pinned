@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://machmoon.github.io/speciate/demo/gullwing_site/gullwing_desk",
+ "name": "Gullwing Ferries Assistant",
+ "checkedAt": "2026-12-01T23:54:58.815Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://machmoon.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3a26db5fe1cc23b17c34a6a210f75e9b140a67d9ce9f2603aaea60647c0eb5bf",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3a26db5fe1cc23b17c34a6a210f75e9b140a67d9ce9f2603aaea60647c0eb5bf",
+   "firstSeen": "2026-12-01T23:54:58.815Z",
+   "lastSeen": "2026-12-01T23:54:58.815Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/machmoon.github.io_speciate_demo_gullwing_site_gullwing_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

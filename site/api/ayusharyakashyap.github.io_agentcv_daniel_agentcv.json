@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://ayusharyakashyap.github.io/agentcv/daniel/agentcv",
+ "name": "Daniel Tan (fictional sample) · AgentCV",
+ "checkedAt": "2026-12-01T23:54:30.354Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ayusharyakashyap.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-983cad1fc7e59b5315f65e3363dc816f527830eea9d3b22f3f8b25a10675f20b",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-983cad1fc7e59b5315f65e3363dc816f527830eea9d3b22f3f8b25a10675f20b",
+   "firstSeen": "2026-12-01T23:54:30.354Z",
+   "lastSeen": "2026-12-01T23:54:30.354Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ayusharyakashyap.github.io_agentcv_daniel_agentcv.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://fv-demo-hall.github.io/fernquay_music_hall",
+ "name": "Fernquay Music Hall Assistant",
+ "checkedAt": "2026-12-01T23:54:45.236Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://fv-demo-hall.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-41f67a722d505453dd7942bd553b5e826f1778a1ee8a3ea1102eeb7ca6c3cc6e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-41f67a722d505453dd7942bd553b5e826f1778a1ee8a3ea1102eeb7ca6c3cc6e",
+   "firstSeen": "2026-12-01T23:54:45.236Z",
+   "lastSeen": "2026-12-01T23:54:45.236Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/fv-demo-hall.github.io_fernquay_music_hall.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

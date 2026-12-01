@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://nettriage.nettriage.workers.dev/net_triage",
+ "name": "NetTriage",
+ "checkedAt": "2026-12-01T23:53:55.156Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://nettriage.nettriage.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ecbcb1287255ca65e5e69f992575147477681265010cbb2204e8cf54e0a66a42",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ecbcb1287255ca65e5e69f992575147477681265010cbb2204e8cf54e0a66a42",
+   "firstSeen": "2026-12-01T23:53:55.156Z",
+   "lastSeen": "2026-12-01T23:53:55.156Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/nettriage.nettriage.workers.dev_net_triage.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

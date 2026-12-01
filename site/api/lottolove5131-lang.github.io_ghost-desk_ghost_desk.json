@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://lottolove5131-lang.github.io/ghost-desk/ghost_desk",
+ "name": "Ghost Containers Desk Assistant",
+ "checkedAt": "2026-12-01T23:54:49.904Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
+   "destination": "https://cdn.jsdelivr.net",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lottolove5131-lang.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-eccc079a1a8f9db5b89f8069e79f932e7942ac132c561669b4a2767934d4af02",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-eccc079a1a8f9db5b89f8069e79f932e7942ac132c561669b4a2767934d4af02",
+   "firstSeen": "2026-12-01T23:54:49.904Z",
+   "lastSeen": "2026-12-01T23:54:49.904Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lottolove5131-lang.github.io_ghost-desk_ghost_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

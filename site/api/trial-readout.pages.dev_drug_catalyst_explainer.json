@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://trial-readout.pages.dev/drug_catalyst_explainer",
  "name": "Readout",
- "checkedAt": "2026-11-30T19:14:22.226Z",
+ "checkedAt": "2026-12-01T23:53:43.906Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-35333251f4495eb540b5798f1897580e526bb65b8ca3059a61f32a003bc92ddb",
    "firstSeen": "2026-11-30T16:28:49.433Z",
-   "lastSeen": "2026-11-30T19:14:22.226Z"
+   "lastSeen": "2026-12-01T23:53:43.906Z"
   }
  ],
  "changedRecently": false,

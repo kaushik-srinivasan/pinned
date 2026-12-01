@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://ayusharyakashyap.github.io/agentcv/check/resume_check",
+ "name": "AgentCV résumé checker",
+ "checkedAt": "2026-12-01T23:54:48.543Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ayusharyakashyap.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-2eb24fa595dca168c32b7c08ea634a75548fb0f47efeda8c66e06474108ec1e2",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-2eb24fa595dca168c32b7c08ea634a75548fb0f47efeda8c66e06474108ec1e2",
+   "firstSeen": "2026-12-01T23:54:48.543Z",
+   "lastSeen": "2026-12-01T23:54:48.543Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ayusharyakashyap.github.io_agentcv_check_resume_check.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

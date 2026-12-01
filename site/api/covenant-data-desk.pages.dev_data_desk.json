@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
+ "name": "Covenant",
+ "checkedAt": "2026-12-01T23:55:12.711Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "data_desk",
+   "destination": "https://covenant-air-site.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "data_desk",
+   "destination": "https://covenant-clinic-site.pages.dev",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
+   "firstSeen": "2026-12-01T23:55:12.711Z",
+   "lastSeen": "2026-12-01T23:55:12.711Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/covenant-data-desk.pages.dev_data_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

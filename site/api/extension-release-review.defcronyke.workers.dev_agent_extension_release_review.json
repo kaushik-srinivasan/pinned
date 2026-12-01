@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://extension-release-review.defcronyke.workers.dev/agent/extension_release_review",
  "name": "Extension Release Review",
- "checkedAt": "2026-11-30T19:14:25.201Z",
+ "checkedAt": "2026-12-01T23:53:53.216Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-2df9560fd18033e1574df90be0cc26972e1fbb7ee37a1cbf9c608d3ac0cd40bb",
    "firstSeen": "2026-11-30T16:28:38.631Z",
-   "lastSeen": "2026-11-30T19:14:25.201Z"
+   "lastSeen": "2026-12-01T23:53:53.216Z"
   }
  ],
  "changedRecently": false,

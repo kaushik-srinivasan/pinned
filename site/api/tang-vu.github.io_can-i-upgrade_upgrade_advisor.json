@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://tang-vu.github.io/can-i-upgrade/upgrade_advisor",
+ "name": "Can I Upgrade?",
+ "checkedAt": "2026-12-01T23:54:59.323Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "upgrade_advisor names plugin_catalogue",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "upgrade_advisor",
+   "destination": "plugin_catalogue",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://tang-vu.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-73c3035ecc594150505aa0208b30c1f6186a83e0e4086b96879663e41ad8fbcd",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-73c3035ecc594150505aa0208b30c1f6186a83e0e4086b96879663e41ad8fbcd",
+   "firstSeen": "2026-12-01T23:54:59.323Z",
+   "lastSeen": "2026-12-01T23:54:59.323Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/tang-vu.github.io_can-i-upgrade_upgrade_advisor.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

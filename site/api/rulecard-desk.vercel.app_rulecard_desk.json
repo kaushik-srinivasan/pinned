@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
+ "name": "Rulecard Desk",
+ "checkedAt": "2026-12-01T23:54:52.313Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "desk_assistant names added_call_1; desk_assistant names added_call_2",
+   "specSection": "3.1"
+  },
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
+   "destination": "https://rulecard-harborline.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
+   "destination": "https://rulecard-northfield.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
+   "destination": "https://rulecard-riverton.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
+   "destination": "https://rulecard-lantern.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "unknown",
+   "agent": "desk_assistant",
+   "destination": "added_call_1",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "desk_assistant",
+   "destination": "added_call_2",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rulecard-desk.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a78ba66f26aea80996d59fc7be3f732892a7fe373d6e91922181acfc68f758c5",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a78ba66f26aea80996d59fc7be3f732892a7fe373d6e91922181acfc68f758c5",
+   "firstSeen": "2026-12-01T23:54:52.313Z",
+   "lastSeen": "2026-12-01T23:54:52.313Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-desk.vercel.app_rulecard_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

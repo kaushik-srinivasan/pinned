@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini",
+ "name": "Sambal Ibu Tini",
+ "checkedAt": "2026-12-01T23:54:53.492Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "asisten_sambal_tini",
+   "destination": "https://testwayweb-mitra.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://testwayweb3.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
+   "firstSeen": "2026-12-01T23:54:53.492Z",
+   "lastSeen": "2026-12-01T23:54:53.492Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/testwayweb3.github.io_hackathon_toko-1_toko_sambal_tini.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}
