@@ -277,4 +277,32 @@ export class Catalog {
   recentChanges(limit = 10) {
     return { total: this.changes.length, changes: this.changes.slice(0, Math.max(1, Math.min(50, limit))) };
   }
+
+  /** True for this project's own test fixtures (leaky, shifty, the test peer). */
+  static isOwnFixture(networkUrl) {
+    return /\/pinned\/fixtures\//.test(networkUrl) || /^pinned-peer\./.test(new URL(networkUrl).host);
+  }
+
+  /**
+   * Rows for the index table: one row per published definition. A definition served
+   * byte-for-byte at several addresses (same fingerprint) is shown once, with the other
+   * addresses counted. This project's own test fixtures are left out unless asked for.
+   */
+  static tableRows(rows, { showFixtures = false } = {}) {
+    const byPrint = new Map();
+    const out = [];
+    for (const row of rows) {
+      if (!showFixtures && Catalog.isOwnFixture(row.networkUrl)) continue;
+      const key = row.fingerprint || row.networkUrl;
+      const first = byPrint.get(key);
+      if (first) {
+        first.copies.push(row.networkUrl);
+        continue;
+      }
+      const entry = { ...row, copies: [] };
+      byPrint.set(key, entry);
+      out.push(entry);
+    }
+    return out;
+  }
 }

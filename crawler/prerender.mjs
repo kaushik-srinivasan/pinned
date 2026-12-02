@@ -57,11 +57,12 @@ const statsFile = read("data/stats.json");
 const drift = read("data/drift.json");
 
 // The index page: totals, where networks come from, the table.
-const rows = catalog.search({ query: "", limit: 1000 }).results.map((row) => {
+const tableRows = Catalog.tableRows(catalog.search({ query: "", limit: 1000 }).results);
+const rows = tableRows.map((row) => {
   const record = catalog.find(row.networkUrl);
   const verdict = Catalog.verdict(record);
   const reach = row.reachable ? row.reach : "unknown";
-  return `<tr tabindex="0" data-url="${html(row.networkUrl)}"><td><strong>${html(row.name || row.networkUrl)}</strong><span class="host">${html(new URL(row.networkUrl).host)}</span></td>`
+  return `<tr tabindex="0" data-url="${html(row.networkUrl)}"><td><strong>${html(row.name || row.networkUrl)}</strong><span class="host">${html(new URL(row.networkUrl).host)}</span>${row.copies.length ? `<span class="host">same file also at ${row.copies.length} other ${row.copies.length === 1 ? "address" : "addresses"}</span>` : ""}</td>`
     + `<td><span class="verdict" data-verdict="${verdict}" title="${html(VERDICT_MEANING[verdict])}">${html(VERDICTS[verdict])}</span></td>`
     + `<td><span class="badge" data-reach="${reach}">${html(REACH_SHORT[reach] || reach)}</span></td>`
     + `<td class="num">${row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a"}</td><td class="mono">${row.fingerprint ? html(row.fingerprint.slice(7, 17)) : "none"}</td></tr>`;
@@ -75,12 +76,12 @@ rewrite("index.html", {
     tile(stats.notCrossOrigin, "not readable from another origin"),
     tile(stats.brokenCalls, "partner calls that cannot work"),
     stats.changed ? tile(stats.changed, "changed since first seen") : tile(stats.fingerprinted, "fingerprints on file; changes show below as publishers edit"),
-    tile(drift.week.changes, `changes by other publishers in ${drift.windowDays} days (watching ${drift.watching?.networks ?? "?"}) →`, "drift.html"),
+    tile(drift.week.edits ?? drift.week.changes, `real edits by other publishers in ${drift.windowDays} days, plus ${drift.week.appeared ?? 0} networks newly listed →`, "drift.html"),
   ].join(""),
   sources: html(App.sourcesSentence({ ...statsFile, total: index.sites.length })),
   "crawled-at": html(when(index.generatedAt)),
   rows,
-  count: html(`${index.sites.length} of ${index.sites.length} networks`),
+  count: html(`${tableRows.length} distinct networks shown (${index.sites.length} addresses watched; identical copies shown once; Pinned's own test fixtures hidden)`),
 });
 
 rewrite("report.html", { "crawled-at": html(when(index.generatedAt)) });
@@ -93,8 +94,8 @@ rewrite("drift.html", {
   headline: html(drift.headline),
   promoted,
   "drift-stats": [
-    tile(drift.week.changes, `changes by other publishers in ${drift.windowDays} days`),
-    tile(drift.week.networks, "networks that changed"),
+    tile(drift.week.edits ?? drift.week.changes, `real edits to existing networks by other publishers in ${drift.windowDays} days`),
+    tile(drift.week.appeared ?? 0, "networks newly published or listed"),
     tile(drift.week.opened, "opened a new way out"),
     tile(drift.watching?.networks ?? "?", "networks watched"),
     tile(drift.watching?.origins ?? "?", "sites watched"),

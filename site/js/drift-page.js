@@ -51,8 +51,8 @@ async function start() {
   document.querySelector("#crawls").textContent = `${report.crawlsCompared} pairs since ${report.firstCrawl ? new Date(report.firstCrawl).toUTCString() : "the first crawl"}`;
   document.querySelector("#last-crawl").textContent = report.lastCrawl ? new Date(report.lastCrawl).toUTCString() : "never";
   const tiles = [
-    [report.week.changes, `changes by other publishers in ${report.windowDays} days`],
-    [report.week.networks, "networks that changed"],
+    [report.week.edits ?? report.week.changes, `real edits to existing networks by other publishers in ${report.windowDays} days`],
+    [report.week.appeared ?? 0, "networks newly published or listed"],
     [report.week.opened, "opened a new way out"],
     [report.watching?.networks ?? "?", "networks watched"],
     [report.watching?.origins ?? "?", "sites watched"],

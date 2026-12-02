@@ -27,7 +27,9 @@ test("drift lists a new way out, an added agent and a reach move on another publ
   assert.equal(report.week.changes, 1);
   assert.equal(report.week.opened, 1);
   assert.equal(report.highlight.networkUrl, "https://a.example.org/net");
-  assert.equal(Drift.headline(report), "The agentic web changed 1 time this week");
+  assert.equal(Drift.headline(report), "1 real edit to other publishers' agent networks this week");
+  assert.equal(report.week.edits, 1);
+  assert.equal(report.week.appeared, 0);
 });
 
 test("drift does not count our own fixtures, outages, or networks the crawler change brought in", () => {
@@ -142,4 +144,18 @@ test("the MCP server answers whether a pinned network has changed", async () => 
   } finally {
     mcp.close();
   }
+});
+
+test("the index table shows identical copies once and hides Pinned's own fixtures", async () => {
+  const { Catalog } = await import("../site/js/catalog.js");
+  const rows = [
+    { networkUrl: "https://a.example/x/net", fingerprint: "sha256-aaa" },
+    { networkUrl: "https://b.example/net", fingerprint: "sha256-aaa" },
+    { networkUrl: "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk", fingerprint: "sha256-bbb" },
+    { networkUrl: "https://c.example/other", fingerprint: "sha256-ccc" },
+  ];
+  const shown = Catalog.tableRows(rows);
+  assert.deepEqual(shown.map((row) => row.networkUrl), ["https://a.example/x/net", "https://c.example/other"]);
+  assert.deepEqual(shown[0].copies, ["https://b.example/net"]);
+  assert.equal(Catalog.tableRows(rows, { showFixtures: true }).length, 3);
 });

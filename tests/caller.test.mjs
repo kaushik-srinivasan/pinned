@@ -59,10 +59,13 @@ test("the sources line credits Rayo's index and does not claim its finds", () =>
   assert.match(sentence, /plus 56 found by Pinned's own crawl/);
 });
 
-test("the pages carry their content without JavaScript", () => {
+test("the pages carry their content without JavaScript", async () => {
   const index = read("../site/data/index.json");
   const page = text("../site/index.html");
-  assert.equal((page.match(/<tr tabindex="0" data-url=/g) || []).length, index.sites.length, "run node crawler/prerender.mjs");
+  const { Catalog } = await import("../site/js/catalog.js");
+  const catalog = new Catalog({ index, changes: read("../site/data/changes.json"), history: read("../site/data/history.json") });
+  const expected = Catalog.tableRows(catalog.search({ query: "", limit: 1000 }).results).length;
+  assert.equal((page.match(/<tr tabindex="0" data-url=/g) || []).length, expected, "run node crawler/prerender.mjs");
   assert.match(page, /<!--pre:stats--><div class="stat">/);
   for (const file of ["index.html", "drift.html", "trace.html", "report.html"]) {
     const body = text(`../site/${file}`).replace(/<script[\s\S]*?<\/script>/g, "");

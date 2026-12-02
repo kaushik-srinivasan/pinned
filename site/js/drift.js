@@ -209,6 +209,9 @@ export class Drift {
         changes: inWindow.length,
         networks: new Set(inWindow.map((change) => change.networkUrl)).size,
         opened: inWindow.filter((change) => change.items.some((item) => item.kind === "way_out_opened")).length,
+        // Edits to networks that already existed, apart from networks that first appeared.
+        edits: inWindow.filter((change) => !change.items.some((item) => item.kind === "network_added")).length,
+        appeared: inWindow.filter((change) => change.items.some((item) => item.kind === "network_added")).length,
         byKind,
       },
       allTime: { changes: counted.length, networks: new Set(counted.map((change) => change.networkUrl)).size, ownAndFixtures: all.length - counted.length },
@@ -220,7 +223,13 @@ export class Drift {
   /** The headline sentence for the report. */
   static headline(report) {
     const changes = report.week.changes;
-    if (changes > 0) return `The agentic web changed ${changes} ${changes === 1 ? "time" : "times"} this week`;
+    if (changes > 0) {
+      const edits = report.week.edits ?? changes;
+      const appeared = report.week.appeared ?? 0;
+      const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+      const lead = edits > 0 ? `${plural(edits, "real edit", "real edits")} to other publishers' agent networks this week` : "No edit to an existing network by another publisher this week";
+      return appeared > 0 ? `${lead}, and ${plural(appeared, "network", "networks")} newly published or listed` : lead;
+    }
     const watching = report.watching ? `Watching ${report.watching.networks} agent networks on ${report.watching.origins} sites` : "Watching";
     return report.allTime.changes > 0 ? `${watching}: no change by another publisher in the last ${report.windowDays} days` : `${watching}: no change by another publisher yet`;
   }

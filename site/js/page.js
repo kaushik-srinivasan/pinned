@@ -43,6 +43,7 @@ export class App {
     App.el("#q").addEventListener("input", App.renderTable);
     App.el("#f-reach").addEventListener("change", App.renderTable);
     App.el("#f-problems").addEventListener("change", App.renderTable);
+    App.el("#f-fixtures")?.addEventListener("change", App.renderTable);
     App.el("#live-form").addEventListener("submit", App.onLiveCheck);
     App.el("#pins-check").addEventListener("click", App.checkPins);
     App.el("#pins-export").addEventListener("click", App.exportPins);
@@ -181,7 +182,7 @@ export class App {
       cell.href = "drift.html";
       cell.style.color = "inherit";
       cell.style.textDecoration = "none";
-      cell.append(App.make("strong", String(drift.week.changes)), App.make("span", `changes by other publishers in ${drift.windowDays} days (watching ${drift.watching?.networks ?? "?"}) →`));
+      cell.append(App.make("strong", String(drift.week.edits ?? drift.week.changes)), App.make("span", `real edits by other publishers in ${drift.windowDays} days, plus ${drift.week.appeared ?? 0} networks newly listed →`));
       box.append(cell);
     } catch {
       // No report yet: the tile is left out.
@@ -189,10 +190,15 @@ export class App {
   }
 
   /** Draw the table for the current search and filters. */
+  /** The line under the filters: distinct networks shown out of addresses watched. */
+  static countLine(shown, watched, showFixtures) {
+    return `${shown} distinct networks shown (${watched} addresses watched; identical copies shown once${showFixtures ? "" : "; Pinned's own test fixtures hidden"})`;
+  }
+
   static renderTable() {
     const reach = App.el("#f-reach").value;
     const found = App.catalog.search({ query: App.el("#q").value, reach: reach ? [reach] : [], limit: 1000 });
-    let rows = found.results;
+    let rows = Catalog.tableRows(found.results, { showFixtures: App.el("#f-fixtures")?.checked });
     if (App.el("#f-problems").checked) {
       rows = rows.filter((row) => !row.reachable || (App.catalog.find(row.networkUrl).score?.failed || 0) > 0 || (App.catalog.find(row.networkUrl).brokenCalls || []).length > 0);
     }
@@ -205,6 +211,8 @@ export class App {
       if (row.networkUrl === App.selected) line.className = "selected";
       const name = document.createElement("td");
       name.append(App.make("strong", row.name || row.networkUrl), App.make("span", new URL(row.networkUrl).host, "host"));
+      if (row.copies.length) name.append(App.make("span", `same file also at ${row.copies.length} other ${row.copies.length === 1 ? "address" : "addresses"}`, "host"));
+      if (Catalog.isOwnFixture(row.networkUrl)) name.append(App.make("span", "TEST FIXTURE run by Pinned", "host"));
       const record = App.catalog.find(row.networkUrl);
       const verdictCell = document.createElement("td");
       verdictCell.append(App.verdictTag(record));
@@ -220,7 +228,7 @@ export class App {
       });
       body.append(line);
     }
-    App.el("#count").textContent = `${rows.length} of ${App.catalog.sites.length} networks`;
+    App.el("#count").textContent = App.countLine(rows.length, App.catalog.sites.length, App.el("#f-fixtures")?.checked);
   }
 
   /**

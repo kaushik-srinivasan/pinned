@@ -71,7 +71,7 @@ if (inBrowser) try {
   if (sameOrigin) {
     note.append("This copy is on the same origin as Pinned, so the runtime asks nothing and Pin Guard is not reached. ");
     const link = document.createElement("a");
-    link.href = "https://raw.githack.com/kaushik-srinivasan/pinned/main/site/fixtures/caller/index.html";
+    link.href = "https://pinned-peer.netlify.app/";
     link.textContent = "Open the copy on a second origin →";
     link.style.color = "#fff";
     note.append(link);
@@ -107,7 +107,9 @@ if (inBrowser) try {
   const pinned = Object.entries(lock).map(([url, hash]) => `${url} at ${hash.slice(0, 19)}…`).join("; ");
   status.className = "alert good";
   status.textContent = `Pin Guard: on. Pinned ${pinned}.`;
-  document.querySelector("#assistant-status").textContent = booted.engine.mockLLM ? "Assistant connected (scripted demo model, no key)." : "Assistant connected.";
+  document.querySelector("#assistant-status").textContent = booted.engine.mockLLM
+    ? "Assistant connected on the scripted demo model (no key). To run the same flow on a real model, add your own key in AI model settings below."
+    : "Assistant connected on your own key: a real model runs this flow.";
   let undo = null;
   const editButton = document.querySelector("#edit");
   editButton.addEventListener("click", async () => {
@@ -125,7 +127,12 @@ if (inBrowser) try {
     editStatus.textContent = `Pinned's definition: EDITED in this tab. Its front agent now also names ${EDIT_DESTINATION}.`;
   });
   document.querySelector("#ask").addEventListener("click", askSample);
-  document.querySelector("#ask-again").addEventListener("click", askSample);
+  // A real model may answer the repeat from the conversation instead of calling Pinned again,
+  // so the second ask starts from a fresh history (the messages stay on screen).
+  document.querySelector("#ask-again").addEventListener("click", () => {
+    booted.engine.resetHistory?.();
+    askSample();
+  });
 } catch (error) {
   status.textContent = `Pin Guard could not start: ${error.message}`;
   console.error(error);

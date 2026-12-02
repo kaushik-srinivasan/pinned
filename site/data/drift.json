@@ -14,6 +14,8 @@
   "changes": 37,
   "networks": 37,
   "opened": 1,
+  "edits": 4,
+  "appeared": 33,
   "byKind": {
    "agent_added": 1,
    "agent_removed": 1,
@@ -676,7 +678,7 @@
    "changes": []
   }
  ],
- "headline": "The agentic web changed 37 times this week",
+ "headline": "4 real edits to other publishers' agent networks this week, and 33 networks newly published or listed",
  "watchList": [
   {
    "name": "🐴 AgentLint",

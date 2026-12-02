@@ -119,4 +119,4 @@ site installs on `onConsent` is skipped for remembered hosts. Pin Guard now wrap
 
 Not opened. Kaushik decides. The pull request would touch only `runtime/engine.js` and
 `runtime/remote.js` (the hook and its test), as sized above, and link the live demo:
-https://raw.githack.com/kaushik-srinivasan/pinned/main/site/fixtures/caller/index.html
+https://pinned-peer.netlify.app/

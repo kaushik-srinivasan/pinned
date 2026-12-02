@@ -20,7 +20,7 @@
     </header>
     <main>
       <section class="card" style="margin-top: 20px" aria-labelledby="steps-heading">
-        <h2 id="steps-heading">Three steps, about 30 seconds, no key</h2>
+        <h2 id="steps-heading">Three steps, about 30 seconds, no key needed</h2>
         <ol>
           <li><button id="ask" type="button">1. Ask the sample question</button> then press <strong>Allow</strong> on the card. Pin Guard
             checks Pinned's definition against the lock: it matches, so Pinned's agents run.</li>
@@ -33,11 +33,13 @@
         <p id="edit-status" class="muted" aria-live="polite">Pinned's definition: as published.</p>
         <details open><summary><strong>What ran</strong> (the runtime's own trace, live)</summary>
           <ul id="activity" class="checks"><li>Nothing yet.</li></ul></details>
-        <p class="muted"><strong>How this works, honestly:</strong> everything runs in your browser. The model is the reference
-          runtime's scripted demo model (it calls each tool once and summarises the results), so no key is needed and nothing is
-          sent to an AI provider. Pinned's tools return real data from its live index. The "publisher edit" is simulated in this
-          tab: the page's fetch returns an edited copy of Pinned's published definition, to Pin Guard and to the runtime alike.
-          Nothing on Pinned's site changes. Do not enter a real AI key here: this host is shared with other projects.</p>
+        <p class="muted"><strong>How this works, honestly:</strong> everything runs in your browser. With no key, the model is the
+          reference runtime's scripted demo model (it calls each tool once and summarises the results) and nothing is sent to an
+          AI provider. With your own key (AI model settings below; a free OpenRouter key works, or Connect with Otari), the same
+          flow runs on a real model of your choice, paid by you. Either way Pinned's tools return real data from its live index
+          on another origin, <code>kaushik-srinivasan.github.io</code>. The "publisher edit" is simulated in this tab: the page's
+          fetch returns an edited copy of Pinned's published definition, to Pin Guard and to the runtime alike. Nothing on
+          Pinned's site changes.</p>
         <p id="assistant-status" role="status">Connecting the assistant…</p>
         <div id="agent-app">
           <div data-ns-slot="header"></div>
