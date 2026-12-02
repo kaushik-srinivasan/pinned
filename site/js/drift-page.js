@@ -1,5 +1,5 @@
 // The weekly change page: draws data/drift.json and the per-day files it points to.
-import { DRIFT_KINDS } from "./drift.js";
+import { Drift } from "./drift.js";
 
 const make = (tag, text = "", className = "") => {
   const node = document.createElement(tag);
@@ -11,11 +11,11 @@ const make = (tag, text = "", className = "") => {
 /** One change as a list item. */
 function changeItem(change) {
   const item = document.createElement("li");
-  if (change.items.some((entry) => entry.kind === "way_out_opened")) item.dataset.state = "changed";
+  // Red only when a change opened reach nobody declared; amber-free otherwise.
+  if (change.items.some((entry) => /to undeclared\b/i.test(entry.text))) item.dataset.state = "changed";
   if (change.own) item.append(make("span", "this project or test fixture (not counted)", "host"));
   item.append(make("strong", change.name || change.networkUrl), make("span", ` ${change.networkUrl}`, "mono small"));
-  const kinds = [...new Set(change.items.map((entry) => DRIFT_KINDS[entry.kind] || entry.kind))].join(", ");
-  item.append(make("span", ` ${String(change.at).slice(0, 16).replace("T", " ")} UTC. ${kinds}: `));
+  item.append(make("span", ` ${String(change.at).slice(0, 16).replace("T", " ")} UTC: `));
   item.append(make("span", change.items.map((entry) => entry.text).join("; ")));
   if (change.fromSha || change.toSha) item.append(make("span", ` ${change.fromSha ? `sha256-${change.fromSha.slice(0, 12)}…` : "none"} to ${change.toSha ? `sha256-${change.toSha.slice(0, 12)}…` : "none"}`, "mono small"));
   return item;
@@ -103,7 +103,7 @@ async function start() {
       card.style.marginTop = "20px";
       card.append(make("h2", day.date));
       const own = day.changes.length - day.counted;
-      const notes = [`${day.counted} ${day.counted === 1 ? "change" : "changes"} by other publishers over ${day.crawls} ${day.crawls === 1 ? "crawl" : "crawls"}`];
+      const notes = [`${Drift.countSentence(day.changes)}, over ${day.crawls} ${day.crawls === 1 ? "crawl" : "crawls"}`];
       if (own) notes.push(`${own} on this project's own networks and fixtures`);
       if (day.outages.length) notes.push(`${day.outages.length} outage ${day.outages.length === 1 ? "event" : "events"} (not counted)`);
       if (day.coverage.added || day.coverage.removed) notes.push(`coverage: ${day.coverage.added} networks first seen and ${day.coverage.removed} no longer reached because the crawler changed (not counted)`);

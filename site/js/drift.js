@@ -220,6 +220,17 @@ export class Drift {
     };
   }
 
+  /**
+   * "4 real edits and 33 networks newly published or listed" for a list of counted changes.
+   */
+  static countSentence(changes) {
+    const counted = (changes || []).filter((change) => change.counted !== false && !change.own);
+    const appeared = counted.filter((change) => change.items.some((item) => item.kind === "network_added")).length;
+    const edits = counted.length - appeared;
+    const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+    return `${plural(edits, "real edit", "real edits")} to existing networks by other publishers and ${plural(appeared, "network", "networks")} newly published or listed`;
+  }
+
   /** The headline sentence for the report. */
   static headline(report) {
     const changes = report.week.changes;

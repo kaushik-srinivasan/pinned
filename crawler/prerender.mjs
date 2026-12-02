@@ -14,6 +14,7 @@ import { fileURLToPath } from "node:url";
 import { Catalog, VERDICTS, VERDICT_MEANING } from "../site/js/catalog.js";
 import { displayItems } from "../site/js/trace-page.js";
 import { App } from "../site/js/page.js";
+import { Drift } from "../site/js/drift.js";
 
 const site = resolve(dirname(fileURLToPath(import.meta.url)), "../site");
 const read = (path) => JSON.parse(readFileSync(join(site, path), "utf8"));
@@ -102,7 +103,7 @@ rewrite("drift.html", {
   ].join(""),
   crawls: html(`${drift.crawlsCompared} pairs since ${when(drift.firstCrawl)}`),
   "last-crawl": html(when(drift.lastCrawl)),
-  "days-static": drift.days.map((day) => `<section class="card" style="margin-top: 20px"><h2>${html(day.date)}</h2><p>${html(`${day.counted} ${day.counted === 1 ? "change" : "changes"} by other publishers over ${day.crawls} ${day.crawls === 1 ? "crawl" : "crawls"}. ${day.ownAndFixtures} on this project's own networks and fixtures, ${day.outages} outage events, ${day.coverage.added} networks first seen because the crawler changed (none of these counted).`)}</p>`
+  "days-static": drift.days.map((day) => `<section class="card" style="margin-top: 20px"><h2>${html(day.date)}</h2><p>${html(`${Drift.countSentence(day.changes)}, over ${day.crawls} ${day.crawls === 1 ? "crawl" : "crawls"}. ${day.ownAndFixtures} on this project's own networks and fixtures, ${day.outages} outage events, ${day.coverage.added} networks first seen because the crawler changed (none of these counted).`)}</p>`
     + (day.changes.length ? `<ul class="pins">${day.changes.map((change) => `<li><strong>${html(change.name)}</strong> <span class="mono small">${html(change.networkUrl)}</span> ${html(change.items.map((item) => item.text).join("; "))}</li>`).join("")}</ul>` : "")
     + "</section>").join("\n"),
   "watch-rows": (drift.watchList || []).map((entry) => `<tr><td><strong>${html(entry.name)}</strong><span class="host">${html(entry.networkUrl)}</span></td><td>${html(`${entry.foundVia}${entry.own ? " (ours)" : ""}`)}</td><td class="mono small">${html(String(entry.checkedAt).slice(0, 16).replace("T", " "))}</td><td>${entry.readable ? "read OK" : "could not be read"}</td><td class="mono small">${entry.fingerprint ? html(`${entry.fingerprint}… (${entry.versions} ${entry.versions === 1 ? "version" : "versions"})`) : "none"}</td><td>${entry.lastChange ? html(String(entry.lastChange).slice(0, 10)) : "none yet"}</td></tr>`).join("\n"),
