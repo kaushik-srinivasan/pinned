@@ -12,7 +12,6 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Catalog, VERDICTS, VERDICT_MEANING } from "../site/js/catalog.js";
-import { DRIFT_KINDS } from "../site/js/drift.js";
 import { displayItems } from "../site/js/trace-page.js";
 import { App } from "../site/js/page.js";
 
@@ -88,7 +87,7 @@ rewrite("report.html", { "crawled-at": html(when(index.generatedAt)) });
 
 // The change page: headline, totals, the days, the watch list.
 const promoted = drift.highlight
-  ? `<strong>${html(drift.allTime.changes === 1 ? "First real change caught" : "Biggest real change on record")}: ${html(drift.highlight.name)}</strong><span>${html(`${String(drift.highlight.at).slice(0, 10)}. ${drift.highlight.items.map((item) => `${DRIFT_KINDS[item.kind] || item.kind}: ${item.text}`).join("; ")}`)}</span>`
+  ? `<strong>${html(drift.allTime.changes === 1 ? "First real change caught" : "Biggest real change on record")}: ${html(drift.highlight.name)}</strong><span>${html(`${String(drift.highlight.at).slice(0, 10)}: ${drift.highlight.items.map((item) => item.text).join("; ")}`)}</span>`
   : "";
 rewrite("drift.html", {
   headline: html(drift.headline),

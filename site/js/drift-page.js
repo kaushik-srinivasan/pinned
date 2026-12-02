@@ -68,11 +68,11 @@ async function start() {
   if (report.highlight) {
     const banner = document.querySelector("#promoted");
     banner.replaceChildren();
-    const kinds = [...new Set(report.highlight.items.map((entry) => DRIFT_KINDS[entry.kind] || entry.kind))].join(", ");
     banner.append(make("strong", `${report.allTime.changes === 1 ? "First real change caught" : "Biggest real change on record"}: ${report.highlight.name}`));
-    banner.append(make("span", `${String(report.highlight.at).slice(0, 10)}. ${kinds}: ${report.highlight.items.map((entry) => entry.text).join("; ")}`));
-    if (report.highlight.items.some((entry) => entry.kind === "way_out_opened")) banner.dataset.verdict = "dont_call";
-    else banner.dataset.verdict = "check_first";
+    banner.append(make("span", `${String(report.highlight.at).slice(0, 10)}: ${report.highlight.items.map((entry) => entry.text).join("; ")}`));
+    // Red only when the change opened reach nobody declared; a way out to the publisher's
+    // own origin, or a declared one, is "check first".
+    banner.dataset.verdict = report.highlight.items.some((entry) => /to undeclared/i.test(entry.text)) ? "dont_call" : "check_first";
   }
   renderWatchList(report.watchList || []);
   if (report.highlight) {

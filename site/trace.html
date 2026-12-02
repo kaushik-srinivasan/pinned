@@ -27,6 +27,7 @@
     <header class="masthead">
       <p class="brand"><a href="./" style="color: inherit">Pinned</a></p>
       <h1>Pin, edit, blocked</h1>
+      <div class="verdict-banner" data-verdict="check_first" style="margin: 0 0 14px"><strong>Recorded local run, replayed</strong><span>It was recorded with both sites served on one machine, so the addresses below are <code>localhost:8093</code> (the caller) and <code>127.0.0.1:8092</code> (Pinned): two origins, as on the web. To run the same flow live on two real origins, with no key, <a href="https://raw.githack.com/kaushik-srinivasan/pinned/main/site/fixtures/caller/index.html">open the live test peer</a>.</span></div>
       <p class="lede">Another site's agent asks Pinned whether a network is safe to link. Pinned's agents,
         <code>index_guide</code> and <code>vetting_clerk</code>, answer. Then Pinned's own definition changes, and the caller's
         Pin Guard declines the next call before the changed network runs. This is a <strong>replay of a recorded run</strong>,
