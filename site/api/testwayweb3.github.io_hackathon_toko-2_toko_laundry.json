@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry",
  "name": "Laundry Kilat",
- "checkedAt": "2026-12-03T05:04:10.229Z",
+ "checkedAt": "2026-12-03T23:22:45.670Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-e6ec9473cbc7188842931c93f683133cbba9bf5dcf39963978cdfb902d336140",
    "firstSeen": "2026-12-03T05:04:10.229Z",
-   "lastSeen": "2026-12-03T05:04:10.229Z"
+   "lastSeen": "2026-12-03T23:22:45.670Z"
   }
  ],
  "changedRecently": true,

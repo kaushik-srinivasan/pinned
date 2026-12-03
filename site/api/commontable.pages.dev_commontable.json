@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://commontable.pages.dev/commontable",
+ "name": "CommonTable",
+ "checkedAt": "2026-12-03T23:21:16.077Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "commontable",
+   "destination": "https://commontable-occ.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "commontable",
+   "destination": "https://commontable-bondholders.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "commontable",
+   "destination": "https://commontable-ethiopia.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "commontable",
+   "destination": "https://commontable-imf.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://commontable.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-992a3a7c21d38f64232826fb81e7e93dd931c33b41462cedebc99834de61aa37",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-992a3a7c21d38f64232826fb81e7e93dd931c33b41462cedebc99834de61aa37",
+   "firstSeen": "2026-12-03T23:21:16.077Z",
+   "lastSeen": "2026-12-03T23:21:16.077Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/commontable.pages.dev_commontable.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

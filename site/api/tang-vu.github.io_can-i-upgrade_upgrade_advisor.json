@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tang-vu.github.io/can-i-upgrade/upgrade_advisor",
  "name": "Can I Upgrade?",
- "checkedAt": "2026-12-03T05:04:14.907Z",
+ "checkedAt": "2026-12-03T23:22:53.748Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-73c3035ecc594150505aa0208b30c1f6186a83e0e4086b96879663e41ad8fbcd",
    "firstSeen": "2026-12-01T23:54:59.323Z",
-   "lastSeen": "2026-12-03T05:04:14.907Z"
+   "lastSeen": "2026-12-03T23:22:53.748Z"
   }
  ],
  "changedRecently": false,

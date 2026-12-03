@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://isaro.aphrogenes.com/isaro_archive",
  "name": "ISARO",
- "checkedAt": "2026-12-03T05:03:26.295Z",
+ "checkedAt": "2026-12-03T23:21:37.709Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-760c594eeb2aff3ba25367b3a5e397ceeb512066339aa16b58cb04955d907028",
    "firstSeen": "2026-11-30T00:22:18.899Z",
-   "lastSeen": "2026-12-03T05:03:26.295Z"
+   "lastSeen": "2026-12-03T23:21:37.709Z"
   }
  ],
  "changedRecently": false,

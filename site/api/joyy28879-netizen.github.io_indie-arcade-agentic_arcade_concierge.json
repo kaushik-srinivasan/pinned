@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge",
+ "name": "ArcadeGuild",
+ "checkedAt": "2026-12-03T23:21:15.283Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "peer_directory_broker",
+   "destination": "https://joyy28879-netizen.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "peer_directory_broker",
+   "destination": "https://worldwideagenticweb.org",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://joyy28879-netizen.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3d5f7821ef75918e945bcaca8b30d7f429debca44ad5a4d94a4133370f718618",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3d5f7821ef75918e945bcaca8b30d7f429debca44ad5a4d94a4133370f718618",
+   "firstSeen": "2026-12-03T23:21:15.283Z",
+   "lastSeen": "2026-12-03T23:21:15.283Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/joyy28879-netizen.github.io_indie-arcade-agentic_arcade_concierge.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

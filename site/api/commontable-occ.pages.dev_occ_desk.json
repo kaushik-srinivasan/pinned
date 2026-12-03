@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://commontable-occ.pages.dev/occ_desk",
+ "name": "CommonTable official creditors desk",
+ "checkedAt": "2026-12-03T23:21:16.793Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://commontable-occ.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
+   "firstSeen": "2026-12-03T23:21:16.793Z",
+   "lastSeen": "2026-12-03T23:21:16.793Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/commontable-occ.pages.dev_occ_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

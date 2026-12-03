@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
+ "name": "Harbour Ferry Desk (TEST PUBLISHER)",
+ "checkedAt": "2026-12-03T23:20:24.474Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
+   "firstSeen": "2026-12-03T23:20:24.474Z",
+   "lastSeen": "2026-12-03T23:20:24.474Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pinned-publisher.netlify.app_ferry_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

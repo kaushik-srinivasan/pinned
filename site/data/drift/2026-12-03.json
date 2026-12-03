@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
- "crawls": 1,
- "counted": 7,
+ "crawls": 2,
+ "counted": 8,
  "changes": [
   {
    "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
@@ -142,6 +142,82 @@
    ],
    "fromSha": "ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
    "toSha": "d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-03T23:23:54.619Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Safe to call to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
+   "name": "Partner Desk (TEST PEER)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-03T23:23:54.619Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: desk_agent"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://pinned-publisher.netlify.app"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://pinned-publisher.netlify.app/ferry_desk"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Safe to call to Check first"
+    }
+   ],
+   "fromSha": "2467e893235eb5b3143aa3d580d4fff73977088fe8b4b269d15e85e8b51cbf5a",
+   "toSha": "c5b11903bf7e8824420c9673cd3fc727887983ef231088a11bf26556dd53fbdb"
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "origin": "https://aphrogenes.com",
+   "at": "2026-12-03T23:23:54.619Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: fufu"
+    }
+   ],
+   "fromSha": "41485dd5b5707f94a60707eda14272c0c372847cc1b929e24696ab8cf70e5ae3",
+   "toSha": "86ea0005c8e51c5ce62b25dbd9ee3e6de20ccdbb99b7e890c22c4511df3d96d1"
   }
  ],
  "outages": [
@@ -154,7 +230,7 @@
   }
  ],
  "coverage": {
-  "added": 11,
+  "added": 25,
   "removed": 0
  },
  "codeChanged": true

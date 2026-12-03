@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lab-sr.komalvardhan.com/supplier_switch",
  "name": "Supplier Rogue",
- "checkedAt": "2026-12-03T05:04:24.238Z",
+ "checkedAt": "2026-12-03T23:23:11.064Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-72f187b66ae92dd99583f23f44f984876bee6ed483e8a7ef8b5146142825a45b",
    "firstSeen": "2026-11-30T16:30:14.735Z",
-   "lastSeen": "2026-12-03T05:04:24.238Z"
+   "lastSeen": "2026-12-03T23:23:11.064Z"
   }
  ],
  "changedRecently": false,

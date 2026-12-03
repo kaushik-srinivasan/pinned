@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://fv-demo-hall.github.io/fernquay_music_hall",
  "name": "Fernquay Music Hall Assistant",
- "checkedAt": "2026-12-03T05:04:02.156Z",
+ "checkedAt": "2026-12-03T23:22:31.463Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-41f67a722d505453dd7942bd553b5e826f1778a1ee8a3ea1102eeb7ca6c3cc6e",
    "firstSeen": "2026-12-01T23:54:45.236Z",
-   "lastSeen": "2026-12-03T05:04:02.156Z"
+   "lastSeen": "2026-12-03T23:22:31.463Z"
   }
  ],
  "changedRecently": false,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T05:04:52.297Z",
+ "generatedAt": "2026-12-03T23:23:54.619Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "files": {
   "lock": "../data/agents.lock.json",
@@ -42,6 +42,8 @@
   "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk": "kaushik-srinivasan.github.io_pinned_fixtures_leaky_leaky_policy_desk",
   "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk": "kaushik-srinivasan.github.io_pinned_fixtures_shifty_shifty_desk",
   "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk": "kaushik-srinivasan.github.io_pinned_fixtures_caller_partner_desk",
+  "https://pinned-peer.netlify.app/partner_desk": "pinned-peer.netlify.app_partner_desk",
+  "https://pinned-publisher.netlify.app/ferry_desk": "pinned-publisher.netlify.app_ferry_desk",
   "https://linhnguyen-gt.github.io/voiceloom/voiceloom": "linhnguyen-gt.github.io_voiceloom_voiceloom",
   "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk": "flightrights-desk.bedir-ai.workers.dev_flightrights_desk",
   "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier": "disruption-ledger.bedir-ai.workers.dev_disruption_verifier",
@@ -77,6 +79,17 @@
   "https://ankommen-permit.pages.dev/permit_desk": "ankommen-permit.pages.dev_permit_desk",
   "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": "gridshift-desk-262249810904.us-central1.run.app_gridshift_desk",
   "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle": "carbonpulse-oracle-262249810904.us-central1.run.app_carbon_oracle",
+  "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk": "ngominhtam1998.github.io_quakeshield-desk_quakeshield_desk",
+  "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge": "pnrs.is-a.dev_tripsteward_tripsteward_concierge",
+  "https://pnrs.is-a.dev/rides/cityglide_transfer": "pnrs.is-a.dev_rides_cityglide_transfer",
+  "https://pnrs.is-a.dev/experiences/metropass_experiences": "pnrs.is-a.dev_experiences_metropass_experiences",
+  "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge": "joyy28879-netizen.github.io_indie-arcade-agentic_arcade_concierge",
+  "https://commontable.pages.dev/commontable": "commontable.pages.dev_commontable",
+  "https://commontable-occ.pages.dev/occ_desk": "commontable-occ.pages.dev_occ_desk",
+  "https://commontable-bondholders.pages.dev/bondholders_desk": "commontable-bondholders.pages.dev_bondholders_desk",
+  "https://commontable-ethiopia.pages.dev/ministry_desk": "commontable-ethiopia.pages.dev_ministry_desk",
+  "https://commontable-imf.pages.dev/imf_desk": "commontable-imf.pages.dev_imf_desk",
+  "https://agent-porter-site.vercel.app/agent_porter": "agent-porter-site.vercel.app_agent_porter",
   "https://retrofit.thecreativetoken.com/retrofit_conformance": "retrofit.thecreativetoken.com_retrofit_conformance",
   "https://boond-shop.boond-shop.workers.dev/boond": "boond-shop.boond-shop.workers.dev_boond",
   "https://rule-in-force.onrender.com/rule_in_force": "rule-in-force.onrender.com_rule_in_force",
@@ -251,6 +264,7 @@
   "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_mirror/harbor_mirror": "2738777-ai.github.io_agentic-trust-hub_worker_partners_harbor_mirror_harbor_mirror",
   "https://trust-hub-llm.2738777.workers.dev/harbor_mirror/harbor_mirror": "trust-hub-llm.2738777.workers.dev_harbor_mirror_harbor_mirror",
   "https://pricing-beacon-mcp.vercel.app/mcp": "pricing-beacon-mcp.vercel.app_mcp",
+  "https://joyy28879-netizen.github.io/indie-arcade-agentic/asset_foundry": "joyy28879-netizen.github.io_indie-arcade-agentic_asset_foundry",
   "https://demo-denied.thecreativetoken.com/none": "demo-denied.thecreativetoken.com_none",
   "https://peer-preflight-peers.vercel.app/near_name": "peer-preflight-peers.vercel.app_near_name"
  }

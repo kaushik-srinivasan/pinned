@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/recipe-scaler/recipe_scaler",
  "name": "Batch Kitchen",
- "checkedAt": "2026-12-03T05:04:15.426Z",
+ "checkedAt": "2026-12-03T23:22:54.510Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-d82d2fddd28e92f51df69a02536ab2e36e8307f7394ae69c1a6be7edc1983644",
    "firstSeen": "2026-11-30T16:30:06.471Z",
-   "lastSeen": "2026-12-03T05:04:15.426Z"
+   "lastSeen": "2026-12-03T23:22:54.510Z"
   }
  ],
  "changedRecently": false,

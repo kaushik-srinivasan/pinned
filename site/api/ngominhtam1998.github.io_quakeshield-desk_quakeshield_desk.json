@@ -1,0 +1,53 @@
+{
+ "networkUrl": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk",
+ "name": "QuakeShield Desk",
+ "checkedAt": "2026-12-03T23:21:10.304Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "readiness_coordinator",
+   "destination": "https://chen931222.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "readiness_coordinator",
+   "destination": "https://sainath998.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "readiness_coordinator",
+   "destination": "https://nettriage.nettriage.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ngominhtam1998.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-fe4f4ffa62fc600bfcf8323084b265f2edce395f7fdec704f31e8b6f88bdc5b8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-fe4f4ffa62fc600bfcf8323084b265f2edce395f7fdec704f31e8b6f88bdc5b8",
+   "firstSeen": "2026-12-03T23:21:10.304Z",
+   "lastSeen": "2026-12-03T23:21:10.304Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ngominhtam1998.github.io_quakeshield-desk_quakeshield_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

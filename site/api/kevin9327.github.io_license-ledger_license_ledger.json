@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kevin9327.github.io/license-ledger/license_ledger",
  "name": "LicenseLedger",
- "checkedAt": "2026-12-03T05:02:51.334Z",
+ "checkedAt": "2026-12-03T23:20:36.566Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-19bd9635b01d2f6c570dc3a4f51fb9ee2769ee7385cf6ba6c8c9eda5808fa4fb",
    "firstSeen": "2026-11-30T16:28:45.595Z",
-   "lastSeen": "2026-12-03T05:02:51.334Z"
+   "lastSeen": "2026-12-03T23:20:36.566Z"
   }
  ],
  "changedRecently": false,

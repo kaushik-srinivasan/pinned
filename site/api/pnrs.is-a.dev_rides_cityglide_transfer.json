@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+ "name": "CityGlide Autonomous Fleet",
+ "checkedAt": "2026-12-03T23:21:13.250Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "The peer policy is open: any origin may be contacted.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pnrs.is-a.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ebb6b371b7593ddb7d98e9f20379b72960f67849ed5f3382f10d42ddfdbbcd53",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ebb6b371b7593ddb7d98e9f20379b72960f67849ed5f3382f10d42ddfdbbcd53",
+   "firstSeen": "2026-12-03T23:21:13.250Z",
+   "lastSeen": "2026-12-03T23:21:13.250Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pnrs.is-a.dev_rides_cityglide_transfer.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

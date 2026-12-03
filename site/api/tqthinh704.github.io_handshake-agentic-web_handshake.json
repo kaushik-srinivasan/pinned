@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tqthinh704.github.io/handshake-agentic-web/handshake",
  "name": "Handshake",
- "checkedAt": "2026-12-03T05:04:16.624Z",
+ "checkedAt": "2026-12-03T23:22:56.359Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-e51e7ea57e46b0a03ef96c5d9becd2f5d0f18dfbbd5a2a8b2a2484c3d880200b",
    "firstSeen": "2026-11-30T16:30:08.073Z",
-   "lastSeen": "2026-12-03T05:04:16.624Z"
+   "lastSeen": "2026-12-03T23:22:56.359Z"
   }
  ],
  "changedRecently": false,

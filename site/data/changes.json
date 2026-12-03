@@ -1,6 +1,48 @@
 {
  "changes": [
   {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
+   "name": "Partner Desk (TEST PEER)",
+   "at": "2026-12-03T23:20:22.522Z",
+   "from": "2467e893235eb5b3143aa3d580d4fff73977088fe8b4b269d15e85e8b51cbf5a",
+   "to": "c5b11903bf7e8824420c9673cd3fc727887983ef231088a11bf26556dd53fbdb",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: desk_agent",
+    "new ways out: network https://pinned-publisher.netlify.app"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-03T23:20:21.942Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "at": "2026-12-03T23:20:16.947Z",
+   "from": "41485dd5b5707f94a60707eda14272c0c372847cc1b929e24696ab8cf70e5ae3",
+   "to": "86ea0005c8e51c5ce62b25dbd9ee3e6de20ccdbb99b7e890c22c4511df3d96d1",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: fufu"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://pay-alone-hybrid.vercel.app/agent/pay_alone",
    "name": "Pay Alone Assistant",
    "at": "2026-12-03T05:04:40.657Z",

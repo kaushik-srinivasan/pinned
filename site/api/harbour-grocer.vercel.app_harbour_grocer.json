@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://harbour-grocer.vercel.app/harbour_grocer",
  "name": "Harbour Corner Grocer Assistant",
- "checkedAt": "2026-12-03T05:04:39.825Z",
+ "checkedAt": "2026-12-03T23:23:33.217Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-91a2d0d3ab7e26ea8a9a4159f5b1ae35ef3b10851e372e753b579b03239c8912",
    "firstSeen": "2026-11-30T16:30:33.261Z",
-   "lastSeen": "2026-12-03T05:04:39.825Z"
+   "lastSeen": "2026-12-03T23:23:33.217Z"
   }
  ],
  "changedRecently": false,

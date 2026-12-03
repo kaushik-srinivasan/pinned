@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://emilhuseyn.github.io/cognizant-agentic-web/triage_desk",
  "name": "Triage Desk",
- "checkedAt": "2026-12-03T05:03:38.316Z",
+ "checkedAt": "2026-12-03T23:21:54.673Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-726fee3fc566ac809a1403b3e0c1ca3d7d587795e3cf983e3c5f6bcbfdb1706c",
    "firstSeen": "2026-11-30T16:29:30.867Z",
-   "lastSeen": "2026-12-03T05:03:38.316Z"
+   "lastSeen": "2026-12-03T23:21:54.673Z"
   }
  ],
  "changedRecently": false,

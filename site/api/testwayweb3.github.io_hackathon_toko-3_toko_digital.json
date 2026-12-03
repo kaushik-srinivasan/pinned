@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-3/toko_digital",
  "name": "Kios Digital",
- "checkedAt": "2026-12-03T05:04:10.618Z",
+ "checkedAt": "2026-12-03T23:22:46.507Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-f30f42897092271ac763b1390c25cbb95b79743d7c4b3677d0a323787eed82ab",
    "firstSeen": "2026-12-03T05:04:10.618Z",
-   "lastSeen": "2026-12-03T05:04:10.618Z"
+   "lastSeen": "2026-12-03T23:22:46.507Z"
   }
  ],
  "changedRecently": true,
