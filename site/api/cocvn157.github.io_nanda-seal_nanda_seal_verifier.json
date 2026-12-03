@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier",
  "name": "NandaSeal Trust Studio",
- "checkedAt": "2026-12-01T23:53:20.573Z",
+ "checkedAt": "2026-12-03T05:02:23.243Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-2ca7cba3c85cfd3a505a57bec0592ac46286fddc56b31a346f46160762bf255c",
    "firstSeen": "2026-11-30T00:22:09.798Z",
-   "lastSeen": "2026-12-01T23:53:20.573Z"
+   "lastSeen": "2026-12-03T05:02:23.243Z"
   }
  ],
  "changedRecently": false,

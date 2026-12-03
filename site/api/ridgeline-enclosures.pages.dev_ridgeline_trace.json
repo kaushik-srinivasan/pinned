@@ -1,0 +1,53 @@
+{
+ "networkUrl": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
+ "name": "Lot Trace Chain — Ridgeline Enclosures",
+ "checkedAt": "2026-12-03T05:02:59.978Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "ridgeline_trace_lead",
+   "destination": "https://brightcoat-finishing.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "ridgeline_trace_lead",
+   "destination": "https://kestrel-powder.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "ridgeline_trace_lead",
+   "destination": "https://northbar-steel.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ridgeline-enclosures.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-e4ce4295f328cbbb198ebd40e5445a867eeef43b3a5a333f756ff846110c8b95",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-e4ce4295f328cbbb198ebd40e5445a867eeef43b3a5a333f756ff846110c8b95",
+   "firstSeen": "2026-12-03T05:02:59.978Z",
+   "lastSeen": "2026-12-03T05:02:59.978Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ridgeline-enclosures.pages.dev_ridgeline_trace.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://demo-denied.thecreativetoken.com/none",
  "name": "none",
- "checkedAt": "2026-12-01T23:55:40.859Z",
+ "checkedAt": "2026-12-03T05:04:51.575Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

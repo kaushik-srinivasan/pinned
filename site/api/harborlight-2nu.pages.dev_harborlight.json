@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://harborlight-2nu.pages.dev/harborlight",
  "name": "Harborlight Library of Things",
- "checkedAt": "2026-12-01T23:53:53.827Z",
+ "checkedAt": "2026-12-03T05:02:57.225Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-2605ac199acc9c6456604b4eddf2f15dccd5b754fec7b6cb4143c222c93113c1",
    "firstSeen": "2026-11-30T16:28:36.975Z",
-   "lastSeen": "2026-12-01T23:53:53.827Z"
+   "lastSeen": "2026-12-03T05:02:57.225Z"
   }
  ],
  "changedRecently": false,

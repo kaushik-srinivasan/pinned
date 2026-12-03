@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ayusharyakashyap.github.io/agentcv/ayush/agentcv",
  "name": "Ayush Arya Kashyap · AgentCV",
- "checkedAt": "2026-12-01T23:54:29.922Z",
+ "checkedAt": "2026-12-03T05:03:47.535Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-58d08db94903451577e55edfb7fe0735bf7f83da345ddf99db313031e32809df",
    "firstSeen": "2026-12-01T23:54:29.922Z",
-   "lastSeen": "2026-12-01T23:54:29.922Z"
+   "lastSeen": "2026-12-03T05:03:47.535Z"
   }
  ],
  "changedRecently": false,

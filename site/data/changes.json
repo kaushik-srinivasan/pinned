@@ -1,6 +1,106 @@
 {
  "changes": [
   {
+   "networkUrl": "https://pay-alone-hybrid.vercel.app/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "at": "2026-12-03T05:04:40.657Z",
+   "from": "196ff489fc635e1c7574da4c1347dbb2b18d4442cebd95578ea2a56bdff5bfb0",
+   "to": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: pay_alone_assistant, limits_and_receipts"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-3/toko_digital",
+   "name": "Kios Digital",
+   "at": "2026-12-03T05:04:10.618Z",
+   "from": "7cc07df855ab68fb129667d033c20821b5e601584049b2d30e5b9871876974c0",
+   "to": "f30f42897092271ac763b1390c25cbb95b79743d7c4b3677d0a323787eed82ab",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: asisten_digital"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry",
+   "name": "Laundry Kilat",
+   "at": "2026-12-03T05:04:10.229Z",
+   "from": "cbf20c6a8bfdc5b967a6946061ceb5cc7e6e13c9e4a223a0300be142e05d6091",
+   "to": "e6ec9473cbc7188842931c93f683133cbba9bf5dcf39963978cdfb902d336140",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: asisten_laundry"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini",
+   "name": "Sambal Ibu Tini",
+   "at": "2026-12-03T05:04:09.745Z",
+   "from": "ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
+   "to": "d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://usepayalone.tech/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "at": "2026-12-03T05:03:45.456Z",
+   "from": "196ff489fc635e1c7574da4c1347dbb2b18d4442cebd95578ea2a56bdff5bfb0",
+   "to": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: pay_alone_assistant, limits_and_receipts"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://petri-agents.vercel.app/petri",
+   "name": "Petri",
+   "at": "2026-12-03T05:02:59.456Z",
+   "from": "8b808b42ec560bb8143946cbf0cef544b3f523d4a4f559e07a473fbd26e899b6",
+   "to": "fe8289b6a31f94f8756ddae2bf8bca903ad96db0206ddc683441b87029e76d39",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: petri_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-03T05:02:55.676Z",
+   "from": "5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
+   "to": "07dcdfcd9947f1828115606d25c18b257aa5ab6229e00a38815ebb775b6c2424",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-03T05:02:42.307Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://deadline-desk-agent.pages.dev/deadline_desk",
    "name": "Deadline Desk Assistant",
    "at": "2026-12-01T23:54:07.975Z",

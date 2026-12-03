@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pricing-beacon-mcp.vercel.app/mcp",
  "name": "mcp",
- "checkedAt": "2026-12-01T23:55:40.427Z",
+ "checkedAt": "2026-12-03T05:04:49.966Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

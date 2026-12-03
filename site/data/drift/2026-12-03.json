@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-03",
+ "crawls": 1,
+ "counted": 7,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to static"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Safe to call"
+    }
+   ],
+   "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "toSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957"
+  },
+  {
+   "networkUrl": "https://petri-agents.vercel.app/petri",
+   "name": "Petri",
+   "origin": "https://petri-agents.vercel.app",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: petri_guide"
+    }
+   ],
+   "fromSha": "8b808b42ec560bb8143946cbf0cef544b3f523d4a4f559e07a473fbd26e899b6",
+   "toSha": "fe8289b6a31f94f8756ddae2bf8bca903ad96db0206ddc683441b87029e76d39"
+  },
+  {
+   "networkUrl": "https://usepayalone.tech/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "origin": "https://usepayalone.tech",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: pay_alone_assistant, limits_and_receipts"
+    }
+   ],
+   "fromSha": "196ff489fc635e1c7574da4c1347dbb2b18d4442cebd95578ea2a56bdff5bfb0",
+   "toSha": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a"
+  },
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry",
+   "name": "Laundry Kilat",
+   "origin": "https://testwayweb3.github.io",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: asisten_laundry"
+    }
+   ],
+   "fromSha": "cbf20c6a8bfdc5b967a6946061ceb5cc7e6e13c9e4a223a0300be142e05d6091",
+   "toSha": "e6ec9473cbc7188842931c93f683133cbba9bf5dcf39963978cdfb902d336140"
+  },
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-3/toko_digital",
+   "name": "Kios Digital",
+   "origin": "https://testwayweb3.github.io",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: asisten_digital"
+    }
+   ],
+   "fromSha": "7cc07df855ab68fb129667d033c20821b5e601584049b2d30e5b9871876974c0",
+   "toSha": "f30f42897092271ac763b1390c25cbb95b79743d7c4b3677d0a323787eed82ab"
+  },
+  {
+   "networkUrl": "https://pay-alone-hybrid.vercel.app/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "origin": "https://pay-alone-hybrid.vercel.app",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: pay_alone_assistant, limits_and_receipts"
+    }
+   ],
+   "fromSha": "196ff489fc635e1c7574da4c1347dbb2b18d4442cebd95578ea2a56bdff5bfb0",
+   "toSha": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
+   "toSha": "07dcdfcd9947f1828115606d25c18b257aa5ab6229e00a38815ebb775b6c2424"
+  },
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini",
+   "name": "Sambal Ibu Tini",
+   "origin": "https://testwayweb3.github.io",
+   "at": "2026-12-03T05:04:52.297Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
+   "toSha": "d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/app/preflight",
+   "name": "Peer Preflight Assistant",
+   "at": "2026-12-03T05:04:52.297Z",
+   "state": "readable again",
+   "own": false
+  }
+ ],
+ "coverage": {
+  "added": 11,
+  "removed": 0
+ },
+ "codeChanged": true
+}

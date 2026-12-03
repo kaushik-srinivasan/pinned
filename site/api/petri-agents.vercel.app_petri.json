@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://petri-agents.vercel.app/petri",
  "name": "Petri",
- "checkedAt": "2026-12-01T23:53:56.521Z",
+ "checkedAt": "2026-12-03T05:02:59.456Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -27,16 +27,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-8b808b42ec560bb8143946cbf0cef544b3f523d4a4f559e07a473fbd26e899b6",
+ "fingerprint": "sha256-fe8289b6a31f94f8756ddae2bf8bca903ad96db0206ddc683441b87029e76d39",
  "fingerprints": [
   {
    "fingerprint": "sha256-8b808b42ec560bb8143946cbf0cef544b3f523d4a4f559e07a473fbd26e899b6",
    "firstSeen": "2026-12-01T23:53:56.521Z",
    "lastSeen": "2026-12-01T23:53:56.521Z"
+  },
+  {
+   "fingerprint": "sha256-fe8289b6a31f94f8756ddae2bf8bca903ad96db0206ddc683441b87029e76d39",
+   "firstSeen": "2026-12-03T05:02:59.456Z",
+   "lastSeen": "2026-12-03T05:02:59.456Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://petri-agents.vercel.app/petri",
+   "name": "Petri",
+   "at": "2026-12-03T05:02:59.456Z",
+   "from": "8b808b42ec560bb8143946cbf0cef544b3f523d4a4f559e07a473fbd26e899b6",
+   "to": "fe8289b6a31f94f8756ddae2bf8bca903ad96db0206ddc683441b87029e76d39",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: petri_guide"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/petri-agents.vercel.app_petri.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini",
  "name": "Sambal Ibu Tini",
- "checkedAt": "2026-12-01T23:54:53.492Z",
+ "checkedAt": "2026-12-03T05:04:09.745Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,16 +33,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
+ "fingerprint": "sha256-d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d",
  "fingerprints": [
   {
    "fingerprint": "sha256-ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
    "firstSeen": "2026-12-01T23:54:53.492Z",
    "lastSeen": "2026-12-01T23:54:53.492Z"
+  },
+  {
+   "fingerprint": "sha256-d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d",
+   "firstSeen": "2026-12-03T05:04:09.745Z",
+   "lastSeen": "2026-12-03T05:04:09.745Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini",
+   "name": "Sambal Ibu Tini",
+   "at": "2026-12-03T05:04:09.745Z",
+   "from": "ae53fa3f150de8e29821ec0adf09a7394c79221ea3d4cd8d55077941ee4440be",
+   "to": "d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/testwayweb3.github.io_hackathon_toko-1_toko_sambal_tini.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

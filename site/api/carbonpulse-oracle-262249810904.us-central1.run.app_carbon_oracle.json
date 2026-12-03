@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle",
+ "name": "CarbonPulse Oracle",
+ "checkedAt": "2026-12-03T05:03:07.176Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Safe to call",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://carbonpulse-oracle-262249810904.us-central1.run.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-7dd1ee488b16a0852453ea880250b563d452f6fe1bd973645748f122466678e8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-7dd1ee488b16a0852453ea880250b563d452f6fe1bd973645748f122466678e8",
+   "firstSeen": "2026-12-03T05:03:07.176Z",
+   "lastSeen": "2026-12-03T05:03:07.176Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/carbonpulse-oracle-262249810904.us-central1.run.app_carbon_oracle.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

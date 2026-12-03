@@ -1,0 +1,59 @@
+{
+ "networkUrl": "https://ankommen-desk.pages.dev/arrival_desk",
+ "name": "Ankommen arrival desk",
+ "checkedAt": "2026-12-03T05:03:02.384Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "arrival_desk_assistant",
+   "destination": "https://ankommen-registration.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "arrival_desk_assistant",
+   "destination": "https://ankommen-insurance.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "arrival_desk_assistant",
+   "destination": "https://ankommen-bank.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "arrival_desk_assistant",
+   "destination": "https://ankommen-permit.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ankommen-desk.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
+   "firstSeen": "2026-12-03T05:03:02.384Z",
+   "lastSeen": "2026-12-03T05:03:02.384Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ankommen-desk.pages.dev_arrival_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}
