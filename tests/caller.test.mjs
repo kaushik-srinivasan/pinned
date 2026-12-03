@@ -20,8 +20,18 @@ test("the caller test peer pins the Pinned definition as it is served", () => {
   assert.ok(JSON.stringify(network).includes(LIVE));
   const manifest = read("../site/fixtures/caller/agent-manifest.json");
   assert.match(manifest.brand, /TEST PEER/);
-  assert.deepEqual(manifest.allowed_peers, ["https://kaushik-srinivasan.github.io"]);
+  assert.deepEqual(manifest.allowed_peers, ["https://kaushik-srinivasan.github.io", "https://pinned-publisher.netlify.app"]);
   assert.equal(manifest.peer_policy.mode, "closed");
+});
+
+test("the test publisher's changelog names the version the caller pinned and the version it serves", () => {
+  const lf = (path) => text(path).replace(/\r\n/g, "\n");
+  const lock = read("../site/fixtures/caller/agents.lock.json");
+  const pinned = lock["https://pinned-publisher.netlify.app/ferry_desk"];
+  const live = `sha256-${createHash("sha256").update(lf("../site/fixtures/publisher/ferry_desk.network.json")).digest("hex")}`;
+  const changelog = lf("../site/fixtures/publisher/CHANGELOG.md");
+  assert.ok(changelog.includes(pinned), "the changelog names the pinned version");
+  assert.ok(changelog.includes(live), "the changelog names the version the publisher serves");
 });
 
 test("the recorded trace shows Pinned's agents answering, then Pin Guard blocking the changed definition", () => {

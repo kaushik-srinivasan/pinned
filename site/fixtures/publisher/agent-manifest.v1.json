@@ -1,0 +1,62 @@
+{
+  "brand": "Harbour Ferry Desk (TEST PUBLISHER run by Pinned)",
+  "networks": [
+    {
+      "name": "ferry_desk",
+      "front_man": "ferry_clerk",
+      "hocon": "./ferry_desk.network.json",
+      "description": "TEST PUBLISHER run by Pinned, on its own origin. A fictional ferry timetable desk. Its network was really changed and redeployed by its publisher (see CHANGELOG.md), so Pin Guard on the Partner Desk test peer can block a real change.",
+      "tags": [
+        "test-publisher",
+        "pinned-demo"
+      ],
+      "sample_queries": [
+        "When is the next ferry from Pier 9 to Kettle Island?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://mock",
+    "mock": true,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Test publisher run by Pinned. Callable by other sites through its published network file."
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "ferry_desk",
+    "front_man": "ferry_clerk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "ferry_desk",
+        "front_man": "ferry_clerk",
+        "aliases": [
+          "ferry_desk",
+          "ferry_clerk"
+        ],
+        "url": "ferry_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  }
+}

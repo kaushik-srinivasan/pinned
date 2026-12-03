@@ -280,9 +280,23 @@ export class Catalog {
     return { total: this.changes.length, changes: this.changes.slice(0, Math.max(1, Math.min(50, limit))) };
   }
 
+  /**
+   * True when a network says in its own name, address or description that it is a test,
+   * a fixture or a demo (for example "Expired Example", "Fixture / broken", ".../examples/...").
+   * Such networks are not real services, so the index hides them by default.
+   */
+  static isTestOrDemo(site) {
+    if (!site) return false;
+    const brand = typeof site.brand === "object" && site.brand ? site.brand.name || "" : site.brand || "";
+    const name = [site.listedName, brand, site.name].filter(Boolean).join(" ");
+    return /\b(test fixture|fixture|test peer|test target|test publisher|rogue|fictional|sample|example|demo|broken bot|peer collection)\b/i.test(name)
+      || /\/(examples?|fixtures?|lab-peers|peer_fixture|checks\/invalid|sites\/(expired|tampered))\/|undercover_|\/(key_thief|broken_desk|loop_desk|harbor_invalid|harbor_loop)\b/i.test(site.networkUrl || "")
+      || /\btest fixture\b|\bdeliberately (broken|leaky|bad)\b/i.test(String(site.description || ""));
+  }
+
   /** True for this project's own test fixtures (leaky, shifty, the test peer). */
   static isOwnFixture(networkUrl) {
-    return /\/pinned\/fixtures\//.test(networkUrl) || /^pinned-peer\./.test(new URL(networkUrl).host);
+    return /\/pinned\/fixtures\//.test(networkUrl) || /^pinned-(peer|publisher)\./.test(new URL(networkUrl).host);
   }
 
   /**
@@ -290,11 +304,13 @@ export class Catalog {
    * byte-for-byte at several addresses (same fingerprint) is shown once, with the other
    * addresses counted. This project's own test fixtures are left out unless asked for.
    */
-  static tableRows(rows, { showFixtures = false } = {}) {
+  static tableRows(rows, { showFixtures = false, find = null } = {}) {
     const byPrint = new Map();
     const out = [];
     for (const row of rows) {
-      if (!showFixtures && Catalog.isOwnFixture(row.networkUrl)) continue;
+      const record = find ? find(row.networkUrl) : row;
+      row.testOrDemo = Catalog.isOwnFixture(row.networkUrl) || Catalog.isTestOrDemo(record || row);
+      if (!showFixtures && row.testOrDemo) continue;
       const key = row.fingerprint || row.networkUrl;
       const first = byPrint.get(key);
       if (first) {

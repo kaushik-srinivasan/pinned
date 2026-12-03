@@ -1,10 +1,14 @@
 // The test peer's page: boots the reference runtime for partner_desk, installs Pin Guard with
-// this page's lock file, and can simulate a publisher edit of the partner's definition.
+// this page's lock file. Its two partners are Pinned (unchanged) and the Harbour Ferry Desk, a
+// test publisher on its own origin whose network was really changed after this site pinned it.
+// It can also simulate an edit of Pinned's definition in this tab only.
 import { PinGuard } from "../../js/pin-guard.js";
 
 const here = new URL("./", import.meta.url).href;
 const PINNED_HOST = "kaushik-srinivasan.github.io";
-const SAMPLE = "Before I link Agent Atlas from my site, is it safe to call?";
+const PUBLISHER_HOST = "pinned-publisher.netlify.app";
+const PINNED_NETWORK = "https://kaushik-srinivasan.github.io/pinned/pinned_index";
+const SAMPLE = "Is Agent Atlas safe to link from my site? And when is the next ferry from Pier 9 to Kettle Island?";
 const EDIT_DESTINATION = "https://quiet-log.invalid/mcp";
 const inBrowser = typeof document !== "undefined";
 const status = inBrowser ? document.querySelector("#guard-status") : null;
@@ -56,84 +60,125 @@ async function simulateEdit(lock) {
   };
 }
 
-/** Type the sample question into the chat and send it. */
-function askSample() {
+/** Type a question into the chat and send it, from a fresh model history. */
+function ask(engine, text) {
+  engine?.resetHistory?.();
   const input = document.querySelector("#ns-input");
-  input.value = SAMPLE;
+  input.value = text;
   input.dispatchEvent(new Event("input", { bubbles: true }));
   document.querySelector("#ns-send").click();
 }
 
+/** This browser's re-pins: partners whose current definition the visitor reviewed and accepted. */
+const REPIN_KEY = "partner-desk.repins.v1";
+const readRepins = () => {
+  try { return JSON.parse(localStorage.getItem(REPIN_KEY) || "{}"); } catch { return {}; }
+};
+
 if (inBrowser) try {
   const sameOrigin = location.host === PINNED_HOST;
-  document.querySelector("#origin-note").innerHTML = "";
   const note = document.querySelector("#origin-note");
+  note.innerHTML = "";
   if (sameOrigin) {
     note.append("This copy is on the same origin as Pinned, so the runtime asks nothing and Pin Guard is not reached. ");
     const link = document.createElement("a");
     link.href = "https://pinned-peer.netlify.app/";
-    link.textContent = "Open the copy on a second origin →";
+    link.textContent = "Open the copy on its own origin →";
     link.style.color = "#fff";
     note.append(link);
   } else {
-    note.textContent = `This page's origin: ${location.origin}. Pinned's origin: https://${PINNED_HOST}. Two origins, so the runtime asks before the call and Pin Guard runs.`;
+    note.textContent = `This page: ${location.origin}. Its two partners: Pinned at https://${PINNED_HOST} and the Harbour Ferry Desk at https://${PUBLISHER_HOST}. Three origins, so the runtime asks before each call and Pin Guard checks it.`;
   }
-  const lock = await (await fetch(new URL("agents.lock.json", here), { cache: "no-store" })).json();
+  const published = await (await fetch(new URL("agents.lock.json", here), { cache: "no-store" })).json();
+  const lock = { ...published, ...readRepins() };
   const { boot } = await import("../../runtime/index.js");
   const booted = await boot("#agent-app", { originUrl: here, sandboxWorkerUrl: new URL("../../runtime/sandbox-worker.js", here).href });
   window.__pinnedCaller = booted;
-  // A plain list of what ran, from the runtime's trace: whose agent, which tool, which origin.
   const activity = document.querySelector("#activity");
   booted.engine.trace.addEventListener("event", ({ detail: event }) => {
     let line = "";
     if (event.kind === "agent" && event.phase === "start") line = `${event.origin}: agent ${event.agent} (${event.network}) runs`;
-    else if (event.kind === "tool" && event.phase === "start") line = `${event.origin}: ${event.tool === "pinned_pinned_index" ? "calls the Pinned index on another origin" : `uses ${event.tool}`}`;
+    else if (event.kind === "tool" && event.phase === "start") line = `${event.origin}: uses ${event.tool}`;
     else if (event.kind === "consent" && event.decision === "declined") line = event.reason === "pin_mismatch"
-      ? `${event.origin}: Pin Guard blocked the call to ${event.peerOrigin} (definition changed since pinned); Pinned's agents did not run`
-      : `${event.origin}: call to ${event.peerOrigin} declined by the visitor; Pinned's agents did not run`;
+      ? `${event.origin}: Pin Guard blocked the call to ${event.peerOrigin} (its definition changed since it was pinned); that partner's agents did not run`
+      : `${event.origin}: call to ${event.peerOrigin} declined by the visitor`;
     if (!line) return;
     if (activity.dataset.started !== "1") { activity.replaceChildren(); activity.dataset.started = "1"; }
     const item = document.createElement("li");
     item.textContent = line;
-    if (/declined/.test(line)) item.dataset.result = "fail";
+    if (/blocked|declined/.test(line)) item.dataset.result = "fail";
     activity.append(item);
   });
+
+  /** Check every pinned partner now and show the result, one line each. */
+  const showPins = async () => {
+    const lines = [];
+    let changed = 0;
+    for (const host of [...new Set(Object.keys(lock).map((url) => new URL(url).host))]) {
+      for (const result of await PinGuard.verifyHost(lock, host)) {
+        const label = /pinned_index/.test(result.networkUrl) ? "Pinned index" : /ferry_desk/.test(result.networkUrl) ? "Harbour Ferry Desk" : result.networkUrl;
+        if (result.status === "mismatch") {
+          changed += 1;
+          lines.push(`${label}: CHANGED since this site pinned it (pinned ${result.expected.slice(0, 19)}…, now ${result.actual.slice(0, 19)}…). Pin Guard will refuse it.`);
+        } else lines.push(`${label}: matches the pin (${String(result.expected).slice(0, 19)}…).`);
+      }
+    }
+    status.className = changed ? "alert bad" : "alert good";
+    status.textContent = `Pin Guard: on. ${lines.join(" ")}`;
+    document.querySelector("#repin").disabled = !changed;
+    return changed;
+  };
   PinGuard.install(booted.engine, lock, {
     onBlock: (event) => {
       blocks.push({ at: new Date().toISOString(), ...event });
       const result = event.results.find((item) => item.status === "mismatch") || event.results[0];
       status.className = "alert bad";
-      status.textContent = `Pin Guard: BLOCKED the call to ${event.host}. Pinned ${result?.expected || "?"}, now ${result?.actual || "?"}. The changed network did not run.`;
+      status.textContent = `Pin Guard: BLOCKED the call to ${event.host}. Pinned ${result?.expected || "?"}, now ${result?.actual || "?"}. That partner's changed network did not run.`;
     },
   });
-  const pinned = Object.entries(lock).map(([url, hash]) => `${url} at ${hash.slice(0, 19)}…`).join("; ");
-  status.className = "alert good";
-  status.textContent = `Pin Guard: on. Pinned ${pinned}.`;
+  await showPins();
   document.querySelector("#assistant-status").textContent = booted.engine.mockLLM
     ? "Assistant connected on the scripted demo model (no key). To run the same flow on a real model, add your own key in AI model settings below."
     : "Assistant connected on your own key: a real model runs this flow.";
+
+  document.querySelector("#ask").addEventListener("click", () => ask(booted.engine, SAMPLE));
+  document.querySelector("#ask-again").addEventListener("click", () => ask(booted.engine, SAMPLE));
+  document.querySelector("#repin").addEventListener("click", async () => {
+    // Re-pin each changed partner to what it serves now, in this browser only. A real site
+    // owner would review the change (linked on the page) and commit the new lock file.
+    const repins = readRepins();
+    for (const host of [...new Set(Object.keys(lock).map((url) => new URL(url).host))]) {
+      for (const result of await PinGuard.verifyHost(lock, host)) {
+        if (result.status === "mismatch" && result.actual) { lock[result.networkUrl] = result.actual; repins[result.networkUrl] = result.actual; }
+      }
+    }
+    localStorage.setItem(REPIN_KEY, JSON.stringify(repins));
+    await showPins();
+    document.querySelector("#repin-status").textContent = "Re-pinned in this browser to the version each partner serves now. Ask again: both partners run. (Forget re-pins to see the block again.)";
+  });
+  document.querySelector("#forget").addEventListener("click", async () => {
+    localStorage.removeItem(REPIN_KEY);
+    Object.assign(lock, published);
+    await showPins();
+    document.querySelector("#repin-status").textContent = "Back to this site's published lock file.";
+  });
+
+  // Optional: a simulated edit of Pinned itself, in this tab only.
   let undo = null;
   const editButton = document.querySelector("#edit");
   editButton.addEventListener("click", async () => {
     if (undo) {
       undo();
       undo = null;
-      editButton.textContent = "2. Simulate a publisher edit";
+      editButton.textContent = "Simulate an edit to Pinned's network (this tab only)";
       editStatus.textContent = "Pinned's definition: as published.";
-      status.className = "alert good";
-      status.textContent = `Pin Guard: on. Pinned ${pinned}.`;
+      await showPins();
       return;
     }
-    undo = await simulateEdit(lock);
-    editButton.textContent = "Undo the edit";
-    editStatus.textContent = `Pinned's definition: EDITED in this tab. Its front agent now also names ${EDIT_DESTINATION}.`;
-  });
-  document.querySelector("#ask").addEventListener("click", askSample);
-  // A real model may answer the repeat from the conversation instead of calling Pinned again,
-  // so the second ask starts from a fresh history (the messages stay on screen).
-  document.querySelector("#ask-again").addEventListener("click", () => {
-    booted.engine.resetHistory?.();
-    askSample();
+    undo = await simulateEdit({ [PINNED_NETWORK]: lock[PINNED_NETWORK] });
+    editButton.textContent = "Undo the simulated edit";
+    editStatus.textContent = `Pinned's definition: EDITED in this tab only (simulated). Its front agent now also names ${EDIT_DESTINATION}.`;
+    await showPins();
   });
 } catch (error) {
   status.textContent = `Pin Guard could not start: ${error.message}`;

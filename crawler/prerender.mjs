@@ -58,12 +58,12 @@ const statsFile = read("data/stats.json");
 const drift = read("data/drift.json");
 
 // The index page: totals, where networks come from, the table.
-const tableRows = Catalog.tableRows(catalog.search({ query: "", limit: 1000 }).results);
+const tableRows = Catalog.tableRows(catalog.search({ query: "", limit: 1000 }).results, { find: (url) => catalog.find(url) });
 const rows = tableRows.map((row) => {
   const record = catalog.find(row.networkUrl);
   const verdict = Catalog.verdict(record);
   const reach = row.reachable ? row.reach : "unknown";
-  return `<tr tabindex="0" data-url="${html(row.networkUrl)}"><td><strong>${html(row.name || row.networkUrl)}</strong><span class="host">${html(new URL(row.networkUrl).host)}</span>${row.copies.length ? `<span class="host">same file also at ${row.copies.length} other ${row.copies.length === 1 ? "address" : "addresses"}</span>` : ""}</td>`
+  return `<tr tabindex="0" data-url="${html(row.networkUrl)}"><td><strong>${html(row.name || row.networkUrl)}</strong><span class="host">${html(new URL(row.networkUrl).host)}</span>${row.copies.length ? ` <span class="host">(same file also at ${row.copies.length} other ${row.copies.length === 1 ? "address" : "addresses"})</span>` : ""}</td>`
     + `<td><span class="verdict" data-verdict="${verdict}" title="${html(VERDICT_MEANING[verdict])}">${html(VERDICTS[verdict])}</span></td>`
     + `<td><span class="badge" data-reach="${reach}">${html(REACH_SHORT[reach] || reach)}</span></td>`
     + `<td class="num">${row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a"}</td><td class="mono">${row.fingerprint ? html(row.fingerprint.slice(7, 17)) : "none"}</td></tr>`;
@@ -73,17 +73,18 @@ rewrite("index.html", {
   stats: [
     tile(stats.total, "networks watched"),
     tile(stats.safe, "safe to call"),
-    tile(stats.dontCall, "don't call: undeclared reach"),
-    tile(stats.unreachable, "listed but unreadable"),
-    tile(stats.notCrossOrigin, "not readable from another origin"),
-    tile(stats.brokenCalls, "partner calls that cannot work"),
-    stats.changed ? tile(stats.changed, "changed since first seen") : tile(stats.fingerprinted, "fingerprints on file; changes show below as publishers edit"),
+    tile(stats.dontCall, "don't call: can send requests somewhere it does not declare"),
+    tile(stats.unreachable, "listed, but its files can't be read"),
+    tile(stats.notCrossOrigin, "other sites can't load it"),
+    tile(stats.brokenCalls, "links to partners that are broken"),
+    stats.changed ? tile(stats.changed, "changed since first seen") : tile(stats.fingerprinted, "versions on file; changes show below as publishers edit"),
     tile(drift.week.edits ?? drift.week.changes, `real edits by other publishers in ${drift.windowDays} days, plus ${drift.week.appeared ?? 0} networks newly listed →`, "drift.html"),
   ].join(""),
   sources: html(App.sourcesSentence({ ...statsFile, total: index.sites.length })),
   "crawled-at": html(when(index.generatedAt)),
   rows,
-  count: html(`${tableRows.length} distinct networks shown (${index.sites.length} addresses watched; identical copies shown once; Pinned's own test fixtures hidden)`),
+  count: html(`${tableRows.length} networks shown (${index.sites.length} addresses watched; identical copies shown once; test and demo networks hidden)`),
+  "fixture-count": html(String(catalog.search({ query: "", limit: 1000 }).results.filter((row) => Catalog.isOwnFixture(row.networkUrl) || Catalog.isTestOrDemo(catalog.find(row.networkUrl))).length)),
 });
 
 rewrite("report.html", { "crawled-at": html(when(index.generatedAt)) });

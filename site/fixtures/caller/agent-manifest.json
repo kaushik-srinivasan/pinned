@@ -5,13 +5,13 @@
       "name": "partner_desk",
       "front_man": "desk_agent",
       "hocon": "./partner_desk.network.json",
-      "description": "TEST PEER run by Pinned. A desk agent that asks the Pinned index whether an agent network is safe to link before it links it. With no key it runs on the runtime's scripted demo model; with the visitor's own key it runs on a real model.",
+      "description": "TEST PEER run by Pinned. A desk agent that calls two partner sites (the Pinned index, and the Harbour Ferry Desk test publisher) behind Pin Guard. With no key it runs on the runtime's scripted demo model; with the visitor's own key, on a real model.",
       "tags": [
         "test-peer",
         "pinned-caller"
       ],
       "sample_queries": [
-        "Before I link Agent Atlas from my site, is it safe to call?"
+        "Is Agent Atlas safe to link from my site? And when is the next ferry from Pier 9 to Kettle Island?"
       ]
     }
   ],
@@ -21,12 +21,13 @@
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "https://kaushik-srinivasan.github.io"
+    "https://kaushik-srinivasan.github.io",
+    "https://pinned-publisher.netlify.app"
   ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Calls the Pinned index (an allowed peer) after the visitor agrees on a card, and only while its definition matches this site's agents.lock.json."
+    "note": "Calls its two pinned partners after the visitor agrees on a card, and only while each partner's definition matches this site's agents.lock.json."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

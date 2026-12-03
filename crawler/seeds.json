@@ -201,6 +201,20 @@
       "address": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
       "source": "this project",
       "note": "Test peer run by this project: its agent calls the Pinned index behind Pin Guard."
+    },
+    {
+      "site": "https://pinned-peer.netlify.app/",
+      "listedName": "Partner Desk (TEST PEER)",
+      "address": "https://pinned-peer.netlify.app/partner_desk",
+      "source": "this project",
+      "note": "Test peer run by this project on its own origin: its agent calls two pinned partners behind Pin Guard."
+    },
+    {
+      "site": "https://pinned-publisher.netlify.app/",
+      "listedName": "Harbour Ferry Desk (TEST PUBLISHER)",
+      "address": "https://pinned-publisher.netlify.app/ferry_desk",
+      "source": "this project",
+      "note": "Test publisher run by this project on its own origin; its network was really changed after the test peer pinned it (see its CHANGELOG.md)."
     }
   ]
 }

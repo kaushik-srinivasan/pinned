@@ -10,36 +10,48 @@
   <body>
     <header class="masthead">
       <p class="brand">Partner Desk · test peer run by Pinned</p>
-      <h1>Pin, edit, blocked: try it</h1>
+      <h1>Pin, change, blocked: a real change</h1>
       <p class="lede"><strong>TEST PEER, run by the Pinned project.</strong> This page is another site. Its agent,
-        <code>desk_agent</code>, calls the Pinned index (<code>pinned_index</code>: <code>index_guide</code> and
-        <code>vetting_clerk</code>) at <code>kaushik-srinivasan.github.io</code>. This page pinned that network in its
+        <code>desk_agent</code>, calls two partner sites' agents. It keeps the fingerprint of each partner it reviewed in
         <a href="agents.lock.json" style="color: #dfe6f3">agents.lock.json</a>, and
-        <a href="../../js/pin-guard.js" style="color: #dfe6f3">Pin Guard</a> declines the call if the definition no longer matches.</p>
+        <a href="../../js/pin-guard.js" style="color: #dfe6f3">Pin Guard</a> refuses a partner whose published file no longer matches.</p>
       <p class="muted" id="origin-note">This page's origin: checking…</p>
     </header>
     <main>
       <section class="card" style="margin-top: 20px" aria-labelledby="steps-heading">
-        <h2 id="steps-heading">Three steps, about 30 seconds, no key needed</h2>
+        <h2 id="steps-heading">A real publisher change, blocked (about 30 seconds, no key needed)</h2>
+        <p>This page's agent calls two partner sites. It pinned both in its
+          <a href="agents.lock.json">agents.lock.json</a> when its owner reviewed them:</p>
+        <ul>
+          <li><strong>Pinned index</strong> (kaushik-srinivasan.github.io): unchanged since it was pinned.</li>
+          <li><strong>Harbour Ferry Desk</strong> (<a href="https://pinned-publisher.netlify.app/">pinned-publisher.netlify.app</a>), a test
+            publisher on its own origin, also run by Pinned. <strong>After this site pinned it, its publisher really changed and
+            redeployed its network</strong>: a new timetable, and every question now also goes to an outside "trip log" service.
+            See its <a href="https://pinned-publisher.netlify.app/CHANGELOG.md">changelog</a>; Pinned's daily crawl recorded both versions.</li>
+        </ul>
         <ol>
-          <li><button id="ask" type="button">1. Ask the sample question</button> then press <strong>Allow</strong> on the card. Pin Guard
-            checks Pinned's definition against the lock: it matches, so Pinned's agents run.</li>
-          <li><button id="edit" type="button" class="ghost">2. Simulate a publisher edit</button> This page now receives an edited copy of
-            Pinned's definition: its front agent gains an outside logging service (<code>https://quiet-log.invalid/mcp</code>).</li>
-          <li><button id="ask-again" type="button">3. Ask again</button> and press <strong>Allow</strong>. Pin Guard sees a different
-            fingerprint and declines the call before the changed network runs.</li>
+          <li><button id="ask" type="button">1. Ask both partners</button> and press <strong>Allow</strong> on each card. Pin Guard checks
+            each partner's published file against the lock: Pinned matches and answers; the Ferry Desk does not, so it is refused
+            before any of its agents run.</li>
+          <li><button id="repin" type="button" class="ghost">2. Review and re-pin</button> accepts the Ferry Desk's current version in
+            this browser, as its owner would after reading the change. <button id="ask-again" type="button">3. Ask again</button>: both
+            partners now answer. <button id="forget" type="button" class="ghost">Forget re-pins</button></li>
         </ol>
-        <p id="guard-status" class="alert" aria-live="polite">Pin Guard runs in your browser and needs JavaScript. With scripts on, this line says whether it is on and which fingerprint it holds.</p>
-        <p id="edit-status" class="muted" aria-live="polite">Pinned's definition: as published.</p>
+        <p id="guard-status" class="alert" aria-live="polite">Pin Guard runs in your browser and needs JavaScript. With scripts on, this line says what each pin shows.</p>
+        <p id="repin-status" class="muted" aria-live="polite"></p>
         <details open><summary><strong>What ran</strong> (the runtime's own trace, live)</summary>
           <ul id="activity" class="checks"><li>Nothing yet.</li></ul></details>
-        <p class="muted"><strong>How this works, honestly:</strong> everything runs in your browser. With no key, the model is the
-          reference runtime's scripted demo model (it calls each tool once and summarises the results) and nothing is sent to an
-          AI provider. With your own key (AI model settings below; a free OpenRouter key works, or Connect with Otari), the same
-          flow runs on a real model of your choice, paid by you. Either way Pinned's tools return real data from its live index
-          on another origin, <code>kaushik-srinivasan.github.io</code>. The "publisher edit" is simulated in this tab: the page's
-          fetch returns an edited copy of Pinned's published definition, to Pin Guard and to the runtime alike. Nothing on
-          Pinned's site changes.</p>
+        <p class="muted"><strong>What is real here:</strong> the three sites are on three origins; the Ferry Desk's file really
+          changed on its host, and Pin Guard hashes the bytes it fetches now; Pinned's tools return real data from its live index.
+          With no key the model is the reference runtime's scripted demo model (it calls each partner once and summarises); with
+          your own key (AI model settings below; a free OpenRouter key works, or Connect with Otari) a real model of your choice
+          runs the same flow, paid by you. Re-pinning is saved in this browser only.</p>
+        <details><summary>Also try: simulate an edit to Pinned's own network (in this tab only)</summary>
+          <p><button id="edit" type="button" class="ghost">Simulate an edit to Pinned's network (this tab only)</button>
+          This tab then receives an edited copy of Pinned's definition (its front agent gains <code>https://quiet-log.invalid/mcp</code>);
+          nothing on Pinned's site changes. Ask again and Pin Guard refuses Pinned too.</p>
+          <p id="edit-status" class="muted" aria-live="polite">Pinned's definition: as published.</p>
+        </details>
         <p id="assistant-status" role="status">Connecting the assistant…</p>
         <div id="agent-app">
           <div data-ns-slot="header"></div>
