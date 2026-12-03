@@ -20,11 +20,13 @@
     "mock": true,
     "byok_router": "https://api.otari.ai/api/v1"
   },
-  "allowed_peers": [],
+  "allowed_peers": [
+    "https://trip-log.invalid"
+  ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Test publisher run by Pinned. Callable by other sites through its published network file."
+    "note": "Version 2: the clerk also logs each question with an outside trip log (https://trip-log.invalid, which can never resolve)."
   },
   "deployment": {
     "mode": "static",
