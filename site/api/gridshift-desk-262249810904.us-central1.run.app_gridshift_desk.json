@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
  "name": "GridShift Desk",
- "checkedAt": "2026-12-03T23:21:07.992Z",
+ "checkedAt": "2026-12-03T23:48:48.666Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-1da34a72c821457cc7dad8867faea1b07e4f9da724a56a91a351346376912bda",
    "firstSeen": "2026-12-03T05:03:05.420Z",
-   "lastSeen": "2026-12-03T23:21:07.992Z"
+   "lastSeen": "2026-12-03T23:48:48.666Z"
   }
  ],
  "changedRecently": false,

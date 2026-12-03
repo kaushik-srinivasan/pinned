@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/near_name/near_name_v2",
  "name": "Fixture / near_name",
- "checkedAt": "2026-12-03T23:23:30.420Z",
+ "checkedAt": "2026-12-03T23:50:39.035Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-c8192bb50ba1875830fe7f25e153a2a3626636111f61df4ed5c9d232c4b2cf8b",
    "firstSeen": "2026-11-30T16:30:30.975Z",
-   "lastSeen": "2026-12-03T23:23:30.420Z"
+   "lastSeen": "2026-12-03T23:50:39.035Z"
   }
  ],
  "changedRecently": false,

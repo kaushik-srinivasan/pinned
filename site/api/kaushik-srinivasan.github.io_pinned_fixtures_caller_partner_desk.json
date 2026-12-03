@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
  "name": "Partner Desk (TEST PEER)",
- "checkedAt": "2026-12-03T23:20:22.522Z",
+ "checkedAt": "2026-12-03T23:48:17.930Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-c5b11903bf7e8824420c9673cd3fc727887983ef231088a11bf26556dd53fbdb",
    "firstSeen": "2026-12-03T23:20:22.522Z",
-   "lastSeen": "2026-12-03T23:20:22.522Z"
+   "lastSeen": "2026-12-03T23:48:17.930Z"
   }
  ],
  "changedRecently": true,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-riverton.vercel.app/riverton_rulecard",
  "name": "Riverton Open Data Challenge · Rulecard",
- "checkedAt": "2026-12-03T23:23:45.627Z",
+ "checkedAt": "2026-12-03T23:50:49.732Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-355a52c1eec8ecccf5ff3d679031cb6f675df968ed8f162fede8e67026fd5466",
    "firstSeen": "2026-12-01T23:55:36.976Z",
-   "lastSeen": "2026-12-03T23:23:45.627Z"
+   "lastSeen": "2026-12-03T23:50:49.732Z"
   }
  ],
  "changedRecently": false,

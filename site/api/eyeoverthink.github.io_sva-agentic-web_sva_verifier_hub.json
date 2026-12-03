@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub",
+ "name": "SVA Open Agentic Web Node",
+ "checkedAt": "2026-12-03T23:49:02.195Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "trust_coordinator names website_publish_signed_attestation; privacy_sentinel names website_seal_untrusted_text; receipt_arbiter names website_verify_execution_receipt; epistemic_judge names website_audit_epistemic_claims",
+   "specSection": "3.1"
+  },
+  {
+   "check": "The front agent declares an input schema",
+   "result": "warn",
+   "detail": "The front agent has no function.parameters.",
+   "specSection": "2.1"
+  },
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "trust_coordinator",
+   "destination": "website_publish_signed_attestation",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "privacy_sentinel",
+   "destination": "website_seal_untrusted_text",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "receipt_arbiter",
+   "destination": "website_verify_execution_receipt",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "epistemic_judge",
+   "destination": "website_audit_epistemic_claims",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://eyeoverthink.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6226ee39bb2093e08a20c31d3fceae4168674d06cb8ebea90e6e14d043ce8703",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-6226ee39bb2093e08a20c31d3fceae4168674d06cb8ebea90e6e14d043ce8703",
+   "firstSeen": "2026-12-03T23:49:02.195Z",
+   "lastSeen": "2026-12-03T23:49:02.195Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/eyeoverthink.github.io_sva-agentic-web_sva_verifier_hub.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

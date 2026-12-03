@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://akshit9162.github.io/rayo/rayo",
  "name": "Rayo",
- "checkedAt": "2026-12-03T23:20:10.911Z",
+ "checkedAt": "2026-12-03T23:48:07.346Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-8e21b6e95ce7ee33b4e102fbf06e1f97bfbb3c68ff2437f2f55ae9197c319cef",
    "firstSeen": "2026-11-30T00:22:12.663Z",
-   "lastSeen": "2026-12-03T23:20:10.911Z"
+   "lastSeen": "2026-12-03T23:48:07.346Z"
   }
  ],
  "changedRecently": false,

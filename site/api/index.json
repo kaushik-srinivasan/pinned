@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:23:54.619Z",
+ "generatedAt": "2026-12-03T23:50:57.708Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "files": {
   "lock": "../data/agents.lock.json",
@@ -90,6 +90,7 @@
   "https://commontable-ethiopia.pages.dev/ministry_desk": "commontable-ethiopia.pages.dev_ministry_desk",
   "https://commontable-imf.pages.dev/imf_desk": "commontable-imf.pages.dev_imf_desk",
   "https://agent-porter-site.vercel.app/agent_porter": "agent-porter-site.vercel.app_agent_porter",
+  "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub": "eyeoverthink.github.io_sva-agentic-web_sva_verifier_hub",
   "https://retrofit.thecreativetoken.com/retrofit_conformance": "retrofit.thecreativetoken.com_retrofit_conformance",
   "https://boond-shop.boond-shop.workers.dev/boond": "boond-shop.boond-shop.workers.dev_boond",
   "https://rule-in-force.onrender.com/rule_in_force": "rule-in-force.onrender.com_rule_in_force",

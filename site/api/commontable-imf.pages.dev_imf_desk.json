@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://commontable-imf.pages.dev/imf_desk",
  "name": "CommonTable IMF desk",
- "checkedAt": "2026-12-03T23:21:18.799Z",
+ "checkedAt": "2026-12-03T23:49:00.692Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-669eee78982f9dcc8b2a66c6fa9be5879226eb0040dd6a000ff6c75d616e7ac0",
    "firstSeen": "2026-12-03T23:21:18.799Z",
-   "lastSeen": "2026-12-03T23:21:18.799Z"
+   "lastSeen": "2026-12-03T23:49:00.692Z"
   }
  ],
  "changedRecently": false,

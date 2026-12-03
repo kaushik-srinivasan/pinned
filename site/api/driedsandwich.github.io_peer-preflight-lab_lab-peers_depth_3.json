@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-03T23:23:24.233Z",
+ "checkedAt": "2026-12-03T23:50:34.124Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-d7e2f0ce1fc533c0121d16436c0d37665b86f2f732ec823ff5ff4259f9f1a999",
    "firstSeen": "2026-11-30T16:30:25.361Z",
-   "lastSeen": "2026-12-03T23:23:24.233Z"
+   "lastSeen": "2026-12-03T23:50:34.124Z"
   }
  ],
  "changedRecently": false,

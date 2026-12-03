@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
- "crawls": 2,
- "counted": 8,
+ "crawls": 3,
+ "counted": 9,
  "changes": [
   {
    "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
@@ -218,6 +218,77 @@
    ],
    "fromSha": "41485dd5b5707f94a60707eda14272c0c372847cc1b929e24696ab8cf70e5ae3",
    "toSha": "86ea0005c8e51c5ce62b25dbd9ee3e6de20ccdbb99b7e890c22c4511df3d96d1"
+  },
+  {
+   "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
+   "name": "Harbour Ferry Desk (TEST PUBLISHER)",
+   "origin": "https://pinned-publisher.netlify.app",
+   "at": "2026-12-03T23:50:57.708Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: ferry_clerk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://trip-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Safe to call to Check first"
+    }
+   ],
+   "fromSha": "0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
+   "toSha": "fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69"
+  },
+  {
+   "networkUrl": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub",
+   "name": "SVA Open Agentic Web Node",
+   "origin": "https://eyeoverthink.github.io",
+   "at": "2026-12-03T23:50:57.708Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: trust_coordinator, privacy_sentinel, receipt_arbiter, epistemic_judge (found through: proposed for the public list in pull request #146)"
+    }
+   ],
+   "toSha": "6226ee39bb2093e08a20c31d3fceae4168674d06cb8ebea90e6e14d043ce8703"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-03T23:50:57.708Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to static"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Safe to call"
+    }
+   ],
+   "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "toSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957"
   }
  ],
  "outages": [

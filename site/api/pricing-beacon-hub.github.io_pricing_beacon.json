@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pricing-beacon-hub.github.io/pricing_beacon",
  "name": "Pricing Beacon",
- "checkedAt": "2026-12-03T23:20:34.986Z",
+ "checkedAt": "2026-12-03T23:48:26.921Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-0d69df7afdf75f6c038b4811f96aa620935a60326204e049a9aa6a5b68e6c764",
    "firstSeen": "2026-11-30T16:28:47.631Z",
-   "lastSeen": "2026-12-03T23:20:34.986Z"
+   "lastSeen": "2026-12-03T23:48:26.921Z"
   }
  ],
  "changedRecently": false,

@@ -1,6 +1,34 @@
 {
  "changes": [
   {
+   "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
+   "name": "Harbour Ferry Desk (TEST PUBLISHER)",
+   "at": "2026-12-03T23:48:19.558Z",
+   "from": "0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
+   "to": "fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: ferry_clerk",
+    "new ways out: mcp https://trip-log.invalid",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-03T23:48:17.527Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
    "name": "Partner Desk (TEST PEER)",
    "at": "2026-12-03T23:20:22.522Z",

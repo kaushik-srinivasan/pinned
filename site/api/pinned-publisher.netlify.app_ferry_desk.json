@@ -1,11 +1,11 @@
 {
  "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
  "name": "Harbour Ferry Desk (TEST PUBLISHER)",
- "checkedAt": "2026-12-03T23:20:24.474Z",
- "verdict": "safe_to_call",
- "verdictText": "Safe to call",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
- "reach": "static",
+ "checkedAt": "2026-12-03T23:48:19.558Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 16,
@@ -19,17 +19,45 @@
    "specSection": "6"
   }
  ],
- "waysOut": [],
- "fingerprint": "sha256-0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
+ "waysOut": [
+  {
+   "kind": "mcp",
+   "agent": "ferry_clerk",
+   "destination": "https://trip-log.invalid",
+   "what": "can send tool arguments to this MCP service"
+  }
+ ],
+ "fingerprint": "sha256-fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
  "fingerprints": [
   {
    "fingerprint": "sha256-0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
    "firstSeen": "2026-12-03T23:20:24.474Z",
    "lastSeen": "2026-12-03T23:20:24.474Z"
+  },
+  {
+   "fingerprint": "sha256-fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
+   "firstSeen": "2026-12-03T23:48:19.558Z",
+   "lastSeen": "2026-12-03T23:48:19.558Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
+   "name": "Harbour Ferry Desk (TEST PUBLISHER)",
+   "at": "2026-12-03T23:48:19.558Z",
+   "from": "0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
+   "to": "fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: ferry_clerk",
+    "new ways out: mcp https://trip-log.invalid",
+    "was static only, now is not"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pinned-publisher.netlify.app_ferry_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

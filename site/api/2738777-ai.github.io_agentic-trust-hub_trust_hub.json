@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub",
  "name": "Agentic Trust Hub Assistant",
- "checkedAt": "2026-12-03T23:22:35.738Z",
+ "checkedAt": "2026-12-03T23:49:58.805Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-83f375b14f30794a4255895589dd6b802b600a4dd7224b9f5f6d1919c2b728b4",
    "firstSeen": "2026-11-30T16:29:59.427Z",
-   "lastSeen": "2026-12-03T23:22:35.738Z"
+   "lastSeen": "2026-12-03T23:49:58.805Z"
   }
  ],
  "changedRecently": false,

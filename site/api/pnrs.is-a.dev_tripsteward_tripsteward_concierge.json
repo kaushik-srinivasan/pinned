@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
  "name": "TripSteward Concierge",
- "checkedAt": "2026-12-03T23:21:12.238Z",
+ "checkedAt": "2026-12-03T23:48:52.373Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-08ce20c3f9d5d127066d4be6bbe615bb360a1c4baa853a661c3725b25f6ac25f",
    "firstSeen": "2026-12-03T23:21:12.238Z",
-   "lastSeen": "2026-12-03T23:21:12.238Z"
+   "lastSeen": "2026-12-03T23:48:52.373Z"
   }
  ],
  "changedRecently": false,
