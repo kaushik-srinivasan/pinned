@@ -237,7 +237,7 @@ site/                     the index site
   site.js, site-actions.js, pinned_index.hocon, agent-manifest.json, links.json
   bridge/                 what other agent sites may call
   data/                   the crawl's output
-  runtime/                reference runtime, unchanged
+  runtime/                reference runtime; one change in runner.js: a consent hook may say why it declined (Pin Guard: "pin mismatch", not "the user declined")
   fixtures/shifty/        a test network that changes daily on purpose (crawler/shift-fixture.mjs)
 crawler/crawl.mjs         the crawler; crawler/seeds.json is the seed list
 tools/publish.mjs         publish this folder to GitHub through the API (token from GH_TOKEN only)
@@ -287,6 +287,7 @@ removed on request.
 Apache-2.0. `site/runtime/` is the browser runtime from
 [cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web)
 (based on [nsdeploy](https://github.com/cognizant-ai-lab/nsdeploy), Apache-2.0), copied
-unchanged. Seeds come from that repository's public list of agentic websites.
+with one marked change in `runner.js` (a declining consent hook may supply the message the
+agent sees, so a Pin Guard block is not reported as the visitor's choice). Seeds come from that repository's public list of agentic websites.
 
 Author: Kaushik Srinivasan.

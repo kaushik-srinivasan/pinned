@@ -93,14 +93,16 @@ test("the verdict puts reach before file checks", () => {
   assert.equal(Object.keys(VERDICTS).length, 4);
   const catalog = new Catalog({ index: read("../site/data/index.json"), changes: { changes: [] }, history: {} });
   const leaky = catalog.sites.find((entry) => /fixtures\/leaky/.test(entry.networkUrl));
-  if (leaky) assert.equal(Catalog.row(leaky).verdict, "dont_call");
+  if (leaky) assert.equal(Catalog.row(leaky).verdictId, "dont_call");
+  if (leaky) assert.equal(Catalog.row(leaky).verdict, "Don't call");
   const first = catalog.search({ limit: 50 }).results;
-  assert.equal(first[0].verdict, "safe_to_call");
+  assert.equal(first[0].verdictId, "safe_to_call");
+  assert.equal(first[0].verdict, "Safe to call");
   const rank = ["safe_to_call", "check_first", "dont_call", "cannot_call"];
   const all = catalog.sites.slice().sort((x, y) => rank.indexOf(Catalog.verdict(x)) - rank.indexOf(Catalog.verdict(y)));
   assert.equal(Catalog.verdict(all[0]), "safe_to_call");
   for (let index = 1; index < first.length; index += 1) {
-    assert.ok(rank.indexOf(first[index].verdict) >= rank.indexOf(first[index - 1].verdict), "Search results are not ordered safest first.");
+    assert.ok(rank.indexOf(first[index].verdictId) >= rank.indexOf(first[index - 1].verdictId), "Search results are not ordered safest first.");
   }
 });
 

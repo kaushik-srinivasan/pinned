@@ -5,7 +5,7 @@ import { Pins } from "./pins.js";
 import { Vet } from "./vet.js";
 import { PinGuard } from "./pin-guard.js";
 
-const REACH_SHORT = { static: "Static only", own: "Own origin", declared: "Declared peers", undeclared: "Undeclared reach", unknown: "Unreadable" };
+const REACH_SHORT = { static: "No outside calls", own: "Only its own site", declared: "Partners it names", undeclared: "Somewhere it doesn't declare", unknown: "Unreadable" };
 const RESULT_MARK = { pass: "Pass", warn: "Warning", fail: "Fail", na: "Not decided" };
 
 export class App {

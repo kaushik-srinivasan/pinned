@@ -220,3 +220,18 @@ body > dialog button { margin-right: 8px; }
 .differs { background: rgba(255,255,255,0.08); border-radius: 8px; padding: 6px 16px; margin: 10px 0 16px; max-width: 980px; font-size: 15px; }
 .differs ul { margin: 4px 0 8px; padding-left: 20px; }
 .differs li { margin: 3px 0; }
+
+.harm { background: rgba(255,255,255,0.10); border-left: 4px solid #f2a600; border-radius: 8px; padding: 4px 16px; margin: 12px 0; max-width: 980px; font-size: 16px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 14px 0; }
+.cta .button { display: inline-block; background: #fff; color: #22304a; font-weight: 700; padding: 9px 14px; border-radius: 8px; text-decoration: none; }
+.cta .button.ghost-light { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.6); }
+.timeline { display: flex; align-items: flex-end; gap: 14px; min-height: 150px; padding: 8px 0 4px; overflow-x: auto; }
+.timeline .tl-day { display: flex; flex-direction: column; align-items: center; min-width: 64px; }
+.timeline .tl-bars { display: flex; align-items: flex-end; gap: 2px; height: 110px; }
+.timeline .tl-bar { width: 18px; border-radius: 4px 4px 0 0; min-height: 2px; position: relative; }
+.timeline .tl-bar span { position: absolute; top: -18px; left: 50%; transform: translateX(-50%); font-size: 12px; color: #22304a; font-weight: 700; }
+.timeline .tl-bar.edits { background: #257de0; }
+.timeline .tl-bar.listed { background: #f47230; }
+.timeline .tl-label { font-size: 12px; color: #5b6475; margin-top: 4px; text-align: center; }
+.tl-legend { display: flex; gap: 16px; font-size: 13px; color: #3b4558; }
+.tl-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }

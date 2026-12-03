@@ -20,7 +20,7 @@ const site = resolve(dirname(fileURLToPath(import.meta.url)), "../site");
 const read = (path) => JSON.parse(readFileSync(join(site, path), "utf8"));
 const html = (text) => String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const when = (iso) => (iso ? new Date(iso).toUTCString() : "never");
-const REACH_SHORT = { static: "Static only", own: "Own origin", declared: "Declared peers", undeclared: "Undeclared reach", unknown: "Unreadable" };
+const REACH_SHORT = { static: "No outside calls", own: "Only its own site", declared: "Partners it names", undeclared: "Somewhere it doesn't declare", unknown: "Unreadable" };
 
 /**
  * Replace the text between <!--pre:name--> and <!--/pre:name--> markers.
@@ -69,6 +69,7 @@ const rows = tableRows.map((row) => {
     + `<td class="num">${row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a"}</td><td class="mono">${row.fingerprint ? html(row.fingerprint.slice(7, 17)) : "none"}</td></tr>`;
 }).join("\n");
 rewrite("index.html", {
+  harm: html(`${stats.dontCall} of the ${stats.total} agent networks Pinned watches`),
   stats: [
     tile(stats.total, "networks watched"),
     tile(stats.safe, "safe to call"),
@@ -92,6 +93,7 @@ const promoted = drift.highlight
   ? `<strong>${html(drift.allTime.changes === 1 ? "First real change caught" : "Biggest real change on record")}: ${html(drift.highlight.name)}</strong><span>${html(`${String(drift.highlight.at).slice(0, 10)}: ${drift.highlight.items.map((item) => item.text).join("; ")}`)}</span>`
   : "";
 rewrite("drift.html", {
+  timeline: Drift.timelineHtml(drift.days),
   headline: html(drift.headline),
   promoted,
   "drift-stats": [

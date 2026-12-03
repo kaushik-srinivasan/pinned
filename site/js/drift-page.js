@@ -75,6 +75,13 @@ async function start() {
     banner.dataset.verdict = report.highlight.items.some((entry) => /to undeclared/i.test(entry.text)) ? "dont_call" : "check_first";
   }
   renderWatchList(report.watchList || []);
+  // The timeline needs each day's changes; they are in the per-day files.
+  try {
+    const full = await Promise.all(report.days.map(async (day) => ({ ...day, changes: day.changes || (await (await fetch(`data/${day.file}`)).json()).changes || [] })));
+    document.querySelector("#timeline").innerHTML = Drift.timelineHtml(full);
+  } catch {
+    // The prerendered timeline stays.
+  }
   if (report.highlight) {
     document.querySelector("#highlight-card").hidden = false;
     const list = make("ul", "", "pins");

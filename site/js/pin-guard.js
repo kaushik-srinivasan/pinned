@@ -78,6 +78,12 @@ export class PinGuard {
       const blocked = results.some((result) => result.status === "mismatch") || (strict && results.length === 0);
       if (!blocked) return decision;
       if (typeof onBlock === "function") onBlock({ host: info.peerOrigin, results });
+      // Runtimes that read it report this instead of "the user declined"; others ignore it.
+      const changed = results.find((result) => result.status === "mismatch");
+      info.declineReason = "pin_mismatch";
+      info.declineMessage = changed
+        ? `Pin Guard blocked this call: the agent network at ${info.peerOrigin} has changed since this site pinned it (pinned ${changed.expected}, now ${changed.actual}). Its agents did not run. Tell the user the partner changed and was not called; the site owner must review the change before it is trusted again.`
+        : `Pin Guard blocked this call: ${info.peerOrigin} is not in this site's lock file. Its agents did not run. Tell the user the partner was not called.`;
       return "decline";
     };
     // The reference runtime skips its consent hook for a host the visitor chose "Always

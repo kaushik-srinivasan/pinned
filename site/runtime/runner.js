@@ -443,12 +443,13 @@ export async function dispatchToolCall(ctx, entry, args, parentSpan, chain) {
         totalTokens: Math.round((requestText.length + 300) / 4) * 2,
         costText: ctx.mock ? "$0.00 (mock)" : null,
       };
-      const decision = await ctx.requestConsent?.({
-        kind: "network", peerLabel: entry.label || host, peerOrigin: host, requestText, est,
-      });
+      const consentRequest = { kind: "network", peerLabel: entry.label || host, peerOrigin: host, requestText, est };
+      const decision = await ctx.requestConsent?.(consentRequest);
       if (decision === "decline") {
-        ctx.trace.note("consent", { parent: parentSpan, origin: ctx.displayOrigin, peerOrigin: host, decision: "declined" });
-        return `The user declined to contact ${host}. Proceed without it and note that to the user.`;
+        // Pinned's build: a consent hook (Pin Guard) may say why it declined, so a blocked
+        // call is not reported to the agent as the visitor's choice.
+        ctx.trace.note("consent", { parent: parentSpan, origin: ctx.displayOrigin, peerOrigin: host, decision: "declined", reason: consentRequest.declineReason || "user" });
+        return consentRequest.declineMessage || `The user declined to contact ${host}. Proceed without it and note that to the user.`;
       }
     }
     const parsed = parseExternalAgent(entry.url, ctx.baseOrigin);

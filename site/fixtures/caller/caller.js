@@ -88,7 +88,9 @@ if (inBrowser) try {
     let line = "";
     if (event.kind === "agent" && event.phase === "start") line = `${event.origin}: agent ${event.agent} (${event.network}) runs`;
     else if (event.kind === "tool" && event.phase === "start") line = `${event.origin}: ${event.tool === "pinned_pinned_index" ? "calls the Pinned index on another origin" : `uses ${event.tool}`}`;
-    else if (event.kind === "consent" && event.decision === "declined") line = `${event.origin}: call to ${event.peerOrigin} declined; Pinned's agents did not run`;
+    else if (event.kind === "consent" && event.decision === "declined") line = event.reason === "pin_mismatch"
+      ? `${event.origin}: Pin Guard blocked the call to ${event.peerOrigin} (definition changed since pinned); Pinned's agents did not run`
+      : `${event.origin}: call to ${event.peerOrigin} declined by the visitor; Pinned's agents did not run`;
     if (!line) return;
     if (activity.dataset.started !== "1") { activity.replaceChildren(); activity.dataset.started = "1"; }
     const item = document.createElement("li");

@@ -231,6 +231,43 @@ export class Drift {
     return `${plural(edits, "real edit", "real edits")} to existing networks by other publishers and ${plural(appeared, "network", "networks")} newly published or listed`;
   }
 
+  /**
+   * A small timeline of change over the crawl's history: real edits and newly listed
+   * networks per day (per week once the history is longer than three weeks). Our own
+   * networks and fixtures are never counted. Returns HTML with numbers only, plus a
+   * table for screen readers.
+   */
+  static timelineHtml(days) {
+    const rows = [...(days || [])].sort((a, b) => a.date.localeCompare(b.date)).map((day) => {
+      const counted = (day.changes || []).filter((change) => change.counted !== false && !change.own);
+      const listed = counted.filter((change) => change.items.some((item) => item.kind === "network_added")).length;
+      return { date: day.date, crawls: day.crawls || 0, edits: counted.length - listed, listed };
+    });
+    let buckets = rows;
+    if (rows.length > 21) {
+      const byWeek = new Map();
+      for (const row of rows) {
+        const date = new Date(`${row.date}T00:00:00Z`);
+        date.setUTCDate(date.getUTCDate() - ((date.getUTCDay() + 6) % 7));
+        const key = `week of ${date.toISOString().slice(0, 10)}`;
+        const into = byWeek.get(key) || { date: key, crawls: 0, edits: 0, listed: 0 };
+        into.crawls += row.crawls; into.edits += row.edits; into.listed += row.listed;
+        byWeek.set(key, into);
+      }
+      buckets = [...byWeek.values()];
+    }
+    if (!buckets.length) return "<p class=\"muted\">No crawls compared yet.</p>";
+    const top = Math.max(1, ...buckets.map((row) => Math.max(row.edits, row.listed)));
+    const bar = (kind, value, label) => `<div class="tl-bar ${kind}" style="height:${Math.max(2, Math.round((value / top) * 100))}px" title="${label}"><span>${value}</span></div>`;
+    const cols = buckets.map((row) => `<div class="tl-day">`
+      + `<div class="tl-bars">${bar("edits", row.edits, `${row.date}: ${row.edits} real edits`)}${bar("listed", row.listed, `${row.date}: ${row.listed} newly published or listed`)}</div>`
+      + `<div class="tl-label">${row.date}<br>${row.crawls} ${row.crawls === 1 ? "crawl" : "crawls"}</div></div>`).join("");
+    const table = `<details><summary>As a table</summary><table><thead><tr><th>Day</th><th class="num">Crawls</th><th class="num">Real edits</th><th class="num">Newly published or listed</th></tr></thead><tbody>`
+      + buckets.map((row) => `<tr><td>${row.date}</td><td class="num">${row.crawls}</td><td class="num">${row.edits}</td><td class="num">${row.listed}</td></tr>`).join("")
+      + `</tbody></table></details>`;
+    return `<div class="tl-legend"><span><i style="background:#257de0"></i>real edits to existing networks</span><span><i style="background:#f47230"></i>networks newly published or listed</span></div><div class="timeline" role="img" aria-label="Changes by other publishers per day">${cols}</div>${table}`;
+  }
+
   /** The headline sentence for the report. */
   static headline(report) {
     const changes = report.week.changes;
