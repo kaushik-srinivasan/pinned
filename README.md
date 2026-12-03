@@ -3,7 +3,12 @@
 **Lock files for agent networks.** Pinned fingerprints every published agent network it
 can find, keeps the history, and gives callers a lock file (`agents.lock.json`) plus Pin
 Guard, which declines a call to a partner whose definition no longer matches.
-Try it: [the live block on a second origin](https://pinned-peer.netlify.app/) (about 30 seconds, no key).
+Try it: [a real partner change, blocked](https://pinned-peer.netlify.app/) (about 30 seconds, no key).
+A test caller on its own origin pins two partners: Pinned, and a test publisher on a third origin
+([pinned-publisher.netlify.app](https://pinned-publisher.netlify.app/)) whose network was really changed
+and redeployed after it was pinned (its `CHANGELOG.md` lists both versions; Pinned's crawl recorded both).
+Pin Guard refuses only the changed partner. Sources: `site/fixtures/caller/`, `site/fixtures/publisher/`;
+`tools/build-peer.mjs` builds the caller for its own host.
 
 Prior art: lock files are old (package managers), and AegisWeave already pins artifacts by
 SHA-256. Pinned's additions are a spec-level lock file keyed by network URL, enforcement in
