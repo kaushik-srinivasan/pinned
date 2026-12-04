@@ -85,9 +85,9 @@
         <p>The caller is a test peer run by this project (<a href="fixtures/caller/">Partner Desk</a>), clearly labelled. Its page
           pins <code>pinned_index</code> in <code>agents.lock.json</code> and installs <a href="js/pin-guard.js">pin-guard.js</a>.
           The edit was made to a local copy of Pinned only; the live definition did not change. When Pin Guard declines, the
-          runtime tells the caller's agent that the call was declined, which is why its answer says "declined". The guard and
-          the runtime read the partner's file separately, so a server that answers the two reads differently is not caught;
-          the runtime hook proposed upstream would close that. The full trace is <a href="data/trace.json">data/trace.json</a>;
+          runtime tells the caller's agent that the call was declined, which is why its answer says "declined". (This recording
+          predates two later changes: the guard now hands the runtime the exact bytes it hashed, with no second fetch, and the agent
+          is told that Pin Guard, not the visitor, declined.) The full trace is <a href="data/trace.json">data/trace.json</a>;
           the recorder is <code>tests/record-trace.mjs</code>.</p>
       </section>
     </main>

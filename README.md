@@ -167,9 +167,10 @@ const lock = await (await fetch("./agents.lock.json")).json();
 PinGuard.install(booted.engine, lock, { onBlock: (event) => console.warn("Partner changed", event) });
 ```
 
-The guard and the runtime read the partner's file separately, so a server that answers
-the two reads differently is not caught; `UPSTREAM_PIN_HOOK.md` proposes the runtime
-hook that closes this.
+No second fetch: the guard keeps the exact bytes it hashed and hands them to the runtime's
+next read of that definition, so the runtime runs what was checked (test: "Pin Guard hands
+the runtime the exact bytes it hashed"). `UPSTREAM_PIN_HOOK.md` proposes the same check inside
+the runtime itself.
 
 **In CI.** A GitHub Action fails the job when a locked network changed:
 

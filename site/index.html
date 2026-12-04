@@ -12,21 +12,23 @@
   <body>
     <header class="masthead">
       <p class="brand">Pinned</p>
-      <h1>Lock files for agent networks.</h1>
-      <p class="lede"><strong>Know an agent before your site calls it. Know when it changes.</strong></p>
-      <div class="harm" aria-label="Who it helps">
-        <p><strong>Who it helps:</strong> anyone whose site calls another site's agents. Your visitor asks your site a question;
-          your agent passes it to a partner's agents, which run that partner's published instructions on your visitor's key.
-          <strong><!--pre:harm-->15 of the 259 agent networks Pinned watches<!--/pre:harm--> can pass a visitor's request somewhere their own published policy does not account for.</strong>
-          And publishers edit their agents overnight with no notice: the challenge's own site did on 2026-12-01.
-          Pinned checks every network daily and says in plain words whether it is safe to call. Pin Guard makes your site
-          refuse a partner the moment its agents change.</p>
-      </div>
+      <h1>Your site calls other sites' agents. When one of them changes, Pinned makes your site refuse it.</h1>
+      <figure class="cold-open">
+        <img src="img/blocked-real-change.png" width="1160" height="280" alt="Pin Guard: BLOCKED the call to pinned-publisher.netlify.app. Pinned sha256-0ec6cf2b..., now sha256-fbf80bb5.... That partner's changed network did not run.">
+        <figcaption>A real change, refused (screenshot, 2026-12-03): a test site pinned two partners; one of them was then really
+          redeployed with new agents, and the site's Pin Guard refused only that one.</figcaption>
+      </figure>
       <p class="cta">
-        <a class="button" href="https://pinned-peer.netlify.app/">Try it: a real partner change, blocked (30 s, no key) →</a>
-        <a class="button ghost-light" href="drift.html">What changed this week →</a>
-        <a href="trace.html" style="color: #dfe6f3">replay a recorded real-model run</a>
+        <a class="button" href="https://pinned-peer.netlify.app/">Try it: 30 seconds, no key →</a>
+        <a class="button ghost-light" href="add.html">Add Pin Guard to your agent (3 steps) →</a>
+        <a class="button ghost-light" href="cases.html">Real changes we recorded →</a>
       </p>
+      <div class="harm" aria-label="Who it helps">
+        <p><strong>Who it helps:</strong> anyone whose site calls another site's agents. Those agents run their publisher's
+          instructions on your visitor's key, and publishers edit them with no notice: the challenge's own site did on 2026-12-01.
+          <strong><!--pre:harm-->15 of the 259 agent networks Pinned watches<!--/pre:harm--> can pass a visitor's request somewhere their own published policy does not account for.</strong>
+          Pinned checks every network daily and says in plain words whether it is safe to call.</p>
+      </div>
       <div class="differs" aria-label="How Pinned differs">
         <p><strong>How Pinned differs</strong> (checked against each project's public pages, 2026-12-02):</p>
         <ul>
@@ -38,9 +40,9 @@
             build pipeline; and a daily report of what changed across every network it watches.</li>
         </ul>
       </div>
-      <div id="stats" class="stats" aria-label="Index totals"><!--pre:stats--><div class="stat"><strong>259</strong><span>networks watched</span></div><div class="stat"><strong>156</strong><span>safe to call</span></div><div class="stat"><strong>15</strong><span>don't call: can send requests somewhere it does not declare</span></div><div class="stat"><strong>6</strong><span>listed, but its files can't be read</span></div><div class="stat"><strong>1</strong><span>other sites can't load it</span></div><div class="stat"><strong>5</strong><span>links to partners that are broken</span></div><div class="stat"><strong>15</strong><span>changed since first seen</span></div><a class="stat" href="drift.html" style="color: inherit; text-decoration: none"><strong>13</strong><span>real edits by other publishers in 7 days, plus 34 networks newly listed →</span></a><!--/pre:stats--></div>
-      <p class="muted" id="sources"><!--pre:sources-->Where the 259 networks come from: 173 were seeded from Rayo's public index (Rayo found them; Pinned re-fetches and checks each one), plus 86 found by Pinned's own crawl (76 from the challenge's public list, 4 from links between networks, 6 from this project's own networks and fixtures). Rayo indexes; Pinned pins and enforces.<!--/pre:sources--></p>
-      <p class="muted">Last crawl: <span id="crawled-at"><!--pre:crawled-at-->Fri, 04 Dec 2026 06:01:52 GMT<!--/pre:crawled-at--></span>. Read from each site's public agent files only. No AI and no key needed.</p>
+      <div id="stats" class="stats" aria-label="Index totals"><!--pre:stats--><div class="stat"><strong>259</strong><span>networks watched</span></div><div class="stat"><strong>157</strong><span>safe to call</span></div><div class="stat"><strong>15</strong><span>don't call: can send requests somewhere it does not declare</span></div><div class="stat"><strong>6</strong><span>listed, but its files can't be read</span></div><div class="stat"><strong>1</strong><span>other sites can't load it</span></div><div class="stat"><strong>5</strong><span>links to partners that are broken</span></div><div class="stat"><strong>15</strong><span>changed since first seen</span></div><a class="stat" href="drift.html" style="color: inherit; text-decoration: none"><strong>12</strong><span>real edits by other publishers in 7 days, plus 34 networks newly listed →</span></a><!--/pre:stats--></div>
+      <p class="muted" id="sources"><!--pre:sources-->Where the 259 networks come from: 173 were seeded from Rayo's public index (Rayo found them; Pinned re-fetches and checks each one), plus 86 found by Pinned's own crawl (75 from the challenge's public list, 1 from open pull requests to that list, 4 from links between networks, 6 from this project's own networks and fixtures). Rayo indexes; Pinned pins and enforces.<!--/pre:sources--></p>
+      <p class="muted">Last crawl: <span id="crawled-at"><!--pre:crawled-at-->Thu, 03 Dec 2026 23:50:57 GMT<!--/pre:crawled-at--></span>. Read from each site's public agent files only. No AI and no key needed.</p>
     </header>
 
     <main>
@@ -144,7 +146,7 @@
 <tr tabindex="0" data-url="https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier"><td><strong>Disruption Ledger</strong><span class="host">disruption-ledger.bedir-ai.workers.dev</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">a87a60a7e7</td></tr>
 <tr tabindex="0" data-url="https://endpoint-primer.pages.dev/endpoint_primer"><td><strong>Endpoint Primer</strong><span class="host">endpoint-primer.pages.dev</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">f926b5a366</td></tr>
 <tr tabindex="0" data-url="https://machmoon.github.io/speciate/speciate_lab"><td><strong>Speciate</strong><span class="host">machmoon.github.io</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">302af69d29</td></tr>
-<tr tabindex="0" data-url="https://zuhairhalawa.github.io/gatehouse/gatehouse"><td><strong>Gatehouse</strong><span class="host">zuhairhalawa.github.io</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">2ee6053ff4</td></tr>
+<tr tabindex="0" data-url="https://zuhairhalawa.github.io/gatehouse/gatehouse"><td><strong>Gatehouse</strong><span class="host">zuhairhalawa.github.io</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">07dcdfcd99</td></tr>
 <tr tabindex="0" data-url="https://petri-agents.vercel.app/petri"><td><strong>Petri</strong><span class="host">petri-agents.vercel.app</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">fe8289b6a3</td></tr>
 <tr tabindex="0" data-url="https://brightcoat-finishing.pages.dev/brightcoat_lots"><td><strong>Brightcoat Finishing (Lot Trace Chain)</strong><span class="host">brightcoat-finishing.pages.dev</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">506d2f6ff6</td></tr>
 <tr tabindex="0" data-url="https://kestrel-powder.pages.dev/kestrel_powder"><td><strong>Kestrel Powder Co. (Lot Trace Chain)</strong><span class="host">kestrel-powder.pages.dev</span></td><td><span class="verdict" data-verdict="safe_to_call" title="Its published files give a request no way past its publisher's own site, and no file check failed.">Safe to call</span></td><td><span class="badge" data-reach="own">Only its own site</span></td><td class="num">16/17</td><td class="mono">992b7a3cd3</td></tr>

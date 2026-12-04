@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Add Pin Guard to your agent in 3 steps: Pinned</title>
+    <meta name="description" content="Make your agentic site refuse a partner network once it changes: a lock file, one script, one CI line.">
+    <link rel="stylesheet" href="styles.css">
+    <style>pre { background: #f3f5f8; padding: 12px 14px; border-radius: 8px; overflow-x: auto; font-size: 14px; } ol.steps > li { margin-bottom: 22px; }</style>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="brand"><a href="./" style="color: inherit">Pinned</a></p>
+      <h1>Add Pin Guard to your agent in 3 steps</h1>
+      <p class="lede">For a site built on the Open Agentic Web reference runtime whose agent calls other sites' agents. After these
+        steps, your site refuses a partner whose published agents changed since you reviewed them, before any of them run.
+        About ten minutes. No account, no key, no server.</p>
+    </header>
+    <main>
+      <section class="card" style="margin-top: 20px">
+        <ol class="steps">
+          <li><h2>Save the partners you reviewed in <code>agents.lock.json</code></h2>
+            <p>One line per partner network: its URL and its fingerprint. Take the fingerprint from the partner's report in
+              <a href="./">the index</a>, from Pinned's published <a href="data/agents.lock.json">data/agents.lock.json</a>, or copy
+              <a href="https://github.com/kaushik-srinivasan/pinned/blob/main/tools/check-lock.mjs">check-lock.mjs</a> and let it write the file
+              after you have read the partner's files:</p>
+            <pre>{
+  "https://kaushik-srinivasan.github.io/pinned/pinned_index": "sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b"
+}</pre>
+            <pre>node check-lock.mjs agents.lock.json --update   # writes today's fingerprints; review first</pre>
+            <p>Put the file next to your <code>agent-manifest.json</code>.</p></li>
+          <li><h2>Install Pin Guard after the runtime boots</h2>
+            <p>Copy <a href="js/pin-guard.js">pin-guard.js</a> and <a href="js/quiet-check.js">quiet-check.js</a> into your site, then:</p>
+            <pre>import { PinGuard } from "./pin-guard.js";
+
+const booted = await boot("#agent-app", { originUrl: here });
+const lock = await (await fetch("./agents.lock.json", { cache: "no-store" })).json();
+PinGuard.install(booted.engine, lock, {
+  onBlock: ({ host }) =&gt; showNotice(`${host} changed since you pinned it, so it was not called.`),
+});</pre>
+            <p>From then on, every call to another site is checked at the consent step, including hosts the visitor chose "Always
+              allow" for. A changed partner is declined before it runs, and your agent is told why. The guard hands the runtime the
+              exact bytes it checked, so there is no second fetch.</p></li>
+          <li><h2>Check the lock in CI</h2>
+            <p>Fail your build when a partner changes, so you find out before your visitors do:</p>
+            <pre>- uses: kaushik-srinivasan/pinned@main
+  with:
+    lockfile: agents.lock.json</pre>
+            <p>When it fails, read what changed (the index shows each change), and run <code>check-lock.mjs --update</code> once you accept it.</p></li>
+        </ol>
+        <p>See it working: <a href="https://pinned-peer.netlify.app/">a test site that pins two partners</a>; one of them really changed after
+          it was pinned, and only that one is refused.</p>
+      </section>
+    </main>
+    <footer class="foot"><p><a href="./">Pinned</a>. Apache-2.0.</p></footer>
+  </body>
+</html>

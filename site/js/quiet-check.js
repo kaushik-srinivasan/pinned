@@ -182,6 +182,7 @@ export class QuietCheck {
       networkUrl,
       name,
       definitionUrl,
+      body,
       sha256: await QuietCheck.sha256(body),
       fetchedAt: new Date().toISOString(),
     };

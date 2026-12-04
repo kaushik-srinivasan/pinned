@@ -128,12 +128,6 @@ export class App {
       [stats.total, "networks watched"],
       [stats.safe, "safe to call"],
       [stats.dontCall, "don't call: can send requests somewhere it does not declare"],
-      [stats.unreachable, "listed, but its files can't be read"],
-      [stats.notCrossOrigin, "other sites can't load it"],
-      [stats.brokenCalls, "links to partners that are broken"],
-      stats.changed
-        ? [stats.changed, "changed since first seen"]
-        : [stats.fingerprinted, "versions on file; changes show below as publishers edit"],
     ];
     for (const [value, label] of items) {
       const cell = App.make("div", "", "stat");
@@ -532,7 +526,9 @@ export class App {
 
   /** Draw the change feed. */
   static renderChanges() {
-    const feed = App.catalog.recentChanges(20);
+    // Only other publishers' changes. Our own demo sites and fixtures change on purpose;
+    // they are on the change page behind its "show our own" toggle.
+    const feed = { changes: App.catalog.recentChanges(50).changes.filter((change) => !change.ours && !change.fixture && !/TEST FIXTURE|TEST PUBLISHER|TEST PEER/.test(change.name || "")).slice(0, 20) };
     const list = App.el("#changes");
     list.replaceChildren();
     if (!feed.changes.length) {

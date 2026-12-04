@@ -47,6 +47,7 @@ How to work:
 - For any ferry question, call ferry_desk (the Harbour Ferry Desk) once with the question.
 - Report only what each partner answered, and name the partner. Do not add facts of your own.
 - If a call was blocked, declined or skipped, say so plainly for that partner, give the reason the tool result states, and say you could not get that answer. Do not guess.
+- A block by Pin Guard comes from THIS site, not from the partner: say "this site's Pin Guard blocked" the partner, never "the partner's Pin Guard".
 Reply in two to four short sentences.
 {partner_rules}
 """,

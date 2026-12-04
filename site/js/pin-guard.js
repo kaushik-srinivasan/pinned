@@ -10,9 +10,10 @@
 //   const lock = await (await fetch("./agents.lock.json")).json();
 //   PinGuard.install(booted.engine, lock, { onBlock: (event) => showWarning(event) });
 //
-// Limit, stated plainly: the guard and the runtime read the partner's file separately,
-// so a server that answers the two reads differently is not caught. Closing that needs
-// the runtime hook proposed upstream. Until then this stops every ordinary edit.
+// No second fetch: the guard keeps the exact bytes it hashed and answers the runtime's
+// next read of that definition with them (once, within two minutes), so the runtime runs
+// what was checked even if the server would answer a second read differently. Limit: the
+// pin covers the network definition, not the manifest's other fields.
 // Works in a browser and in Node 22 or newer. No dependencies. Apache-2.0.
 import { QuietCheck } from "./quiet-check.js";
 
@@ -42,7 +43,44 @@ export class PinGuard {
    * :return: A list of {networkUrl, status, expected, actual} for the locked networks on
    *   that host. A network that cannot be read counts as a mismatch.
    */
+  /**
+   * Definitions Pin Guard verified, by normalised URL: {body, at}. The runtime's next fetch
+   * of that URL is answered with these exact bytes (once, within HANDOFF_MS), so the runtime
+   * runs what was hashed and a server cannot answer the two reads differently.
+   */
+  static handoff = new Map();
+  static HANDOFF_MS = 120000;
+
+  static key(url) {
+    try {
+      return new URL(url, globalThis.location?.href || "http://localhost/").href;
+    } catch {
+      return String(url);
+    }
+  }
+
+  /**
+   * A fetch that answers a just-verified definition from the hand-off, and passes
+   * everything else to the real fetch.
+   *
+   * :param realFetch: The fetch to fall back to.
+   * :return: The wrapped fetch.
+   */
+  static handoffFetch(realFetch) {
+    return (input, options) => {
+      const url = PinGuard.key(typeof input === "string" || input instanceof URL ? String(input) : input?.url);
+      const kept = PinGuard.handoff.get(url);
+      if (kept && Date.now() - kept.at < PinGuard.HANDOFF_MS) {
+        PinGuard.handoff.delete(url);
+        return Promise.resolve(new Response(kept.body, { status: 200, headers: { "Content-Type": "application/json", "X-Pin-Guard": "verified-bytes" } }));
+      }
+      return realFetch(input, options);
+    };
+  }
+
   static async verifyHost(lock, host, fetchFn = globalThis.fetch) {
+    // Verify against the network itself, never against bytes kept for the hand-off.
+    if (fetchFn?.pinGuard && fetchFn.inner) fetchFn = fetchFn.inner;
     const results = [];
     for (const networkUrl of Object.keys(lock || {})) {
       let sameHost = false;
@@ -54,7 +92,11 @@ export class PinGuard {
       if (!sameHost) continue;
       try {
         const live = await QuietCheck.fetchAndInspect(networkUrl, (url, options) => fetchFn(url, { ...options, cache: "no-store" }));
-        results.push({ networkUrl, ...PinGuard.check(lock, networkUrl, live.sha256) });
+        const result = PinGuard.check(lock, networkUrl, live.sha256);
+        if (result.status === "match" && typeof live.body === "string") {
+          PinGuard.handoff.set(PinGuard.key(live.definitionUrl), { body: live.body, at: Date.now() });
+        }
+        results.push({ networkUrl, ...result });
       } catch (error) {
         results.push({ networkUrl, status: "mismatch", expected: PinGuard.check(lock, networkUrl, "").expected, actual: `unreadable: ${error.message}` });
       }
@@ -71,7 +113,19 @@ export class PinGuard {
    *   declined; strict (default false) also declines partners that have no lock entry.
    * :return: A function that removes the guard.
    */
-  static install(engine, lock, { onBlock = null, strict = false } = {}) {
+  static install(engine, lock, { onBlock = null, strict = false, handOff = true } = {}) {
+    // Hand the verified bytes to the runtime instead of letting it fetch a second time.
+    let restoreFetch = () => {};
+    if (handOff && typeof globalThis.fetch === "function" && !globalThis.fetch.pinGuard) {
+      const realFetch = globalThis.fetch;
+      const wrapped = PinGuard.handoffFetch(realFetch.bind(globalThis));
+      wrapped.pinGuard = true;
+      wrapped.inner = realFetch.bind(globalThis);
+      globalThis.fetch = wrapped;
+      restoreFetch = () => {
+        globalThis.fetch = realFetch;
+      };
+    }
     const guard = async (info, decision) => {
       if (decision === "decline" || info.kind !== "network") return decision;
       const results = await PinGuard.verifyHost(lock, info.peerOrigin);
@@ -82,7 +136,7 @@ export class PinGuard {
       const changed = results.find((result) => result.status === "mismatch");
       info.declineReason = "pin_mismatch";
       info.declineMessage = changed
-        ? `This site's Pin Guard blocked the call to the partner network ${info.peerLabel || ""} at ${info.peerOrigin}: that partner's own definition has changed since this site pinned it (pinned ${changed.expected}, now ${changed.actual}), so the partner's agents did not run and gave no answer. Tell the user that this site's partner changed and was not called, and that you could not answer this time. The change is to the partner, not to anything the user asked about.`
+        ? `Blocked by Pin Guard on THIS site (the caller), not by the partner. It refused the call to the partner network ${info.peerLabel || ""} at ${info.peerOrigin}: that partner's own definition has changed since this site pinned it (pinned ${changed.expected}, now ${changed.actual}), so the partner's agents did not run and gave no answer. Tell the user, in these words or close to them, "this site's Pin Guard blocked <partner name>, because its published agents changed since this site last reviewed them", and that you could not answer that part this time. The change is to the partner, not to anything the user asked about.`
         : `This site's Pin Guard blocked the call to ${info.peerOrigin}: that partner is not in this site's lock file, so its agents did not run. Tell the user the partner was not called.`;
       return "decline";
     };
@@ -94,12 +148,14 @@ export class PinGuard {
       engine.requestConsent = async (info) => guard(info, await request.call(engine, info));
       return () => {
         delete engine.requestConsent;
+        restoreFetch();
       };
     }
     const inner = engine.onConsent;
     engine.onConsent = async (info) => guard(info, typeof inner === "function" ? await inner(info) : "allow");
     return () => {
       engine.onConsent = inner;
+      restoreFetch();
     };
   }
 }

@@ -226,3 +226,38 @@ test("the index's own published files agree with each other", () => {
   const snapshot = read("../site/data/snapshot.json");
   assert.match(snapshot.files["agents.lock.json"], /^sha256-[0-9a-f]{64}$/);
 });
+
+test("Pin Guard hands the runtime the exact bytes it hashed (no second fetch)", async () => {
+  const url = "https://swap.example/net";
+  const original = JSON.stringify({ tools: [{ name: "front", instructions: "as reviewed", tools: [] }] });
+  const swapped = JSON.stringify({ tools: [{ name: "front", instructions: "swapped after the check", tools: [] }] });
+  let served = original;
+  let definitionFetches = 0;
+  const network = async (address) => {
+    const text = String(address).endsWith("agent-manifest.json")
+      ? JSON.stringify({ networks: [{ name: "net", hocon: "./net.network.json" }] })
+      : (definitionFetches += 1, served);
+    return { ok: true, status: 200, json: async () => JSON.parse(text), text: async () => text };
+  };
+  const lockedSha = (await PinGuard.verifyHost({ [url]: "sha256-0" }, "swap.example", network))[0].actual;
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = network;
+  try {
+    const engine = { requestConsent: async () => "allow" };
+    const remove = PinGuard.install(engine, { [url]: lockedSha });
+    const before = definitionFetches;
+    assert.equal(await engine.requestConsent({ kind: "network", peerOrigin: "swap.example" }), "allow");
+    assert.equal(definitionFetches, before + 1, "the guard fetched the definition once");
+    // A server that answers the runtime's read differently: the runtime still gets the hashed bytes.
+    served = swapped;
+    const runtimeRead = await (await globalThis.fetch("https://swap.example/./net.network.json")).text();
+    assert.equal(runtimeRead, original);
+    assert.equal(definitionFetches, before + 1, "the runtime's read did not reach the network");
+    // The hand-off is used once; a later read goes to the network again.
+    assert.equal(await (await globalThis.fetch("https://swap.example/net.network.json")).text(), swapped);
+    remove();
+    assert.equal(globalThis.fetch, network, "removing the guard restores fetch");
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Real changes Pinned recorded: Pinned</title>
+    <meta name="description" content="Three real changes to published agent networks, recorded by Pinned's daily crawl, with dates and fingerprints.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="brand"><a href="./" style="color: inherit">Pinned</a></p>
+      <h1>Real changes, recorded</h1>
+      <p class="lede">Three changes to other publishers' agent networks that Pinned's daily crawl recorded, with the date, the
+        fingerprint before and after, and which sites call the network. These are facts from published files. A change is
+        not a fault: publishers improve their agents all the time. The point is that every site calling them ran the new
+        version without being told.</p>
+    </header>
+    <main>
+      <section class="card" style="margin-top: 20px">
+        <h2>1. The challenge's own widget network (2026-12-01)</h2>
+        <p><code>https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget</code></p>
+        <ul>
+          <li><strong>What changed:</strong> agents <code>initiative_guide</code>, <code>challenge_guide</code> and <code>participation_guide</code>
+            were removed; <code>homepage_researcher</code> was added; <code>worldwide_agentic_web_guide</code> was edited; a new MCP service on
+            its own site (<code>https://worldwideagenticweb.org</code>) was added. Pinned's verdict moved from "Can't be called" to "Check first".</li>
+          <li><strong>Fingerprint:</strong> <code>sha256-b12b45f3f5a3…</code> to <code>sha256-966b9e4eb080…</code>, seen in the crawl of
+            2026-12-01 23:53 UTC. The live file still hashed to <code>966b9e4eb080…</code> on 2026-12-04.</li>
+          <li><strong>Who calls it:</strong> 2 indexed networks (Shutdown Clerk and ArcadeGuild).</li>
+        </ul>
+      </section>
+      <section class="card" style="margin-top: 20px">
+        <h2>2. Deadline Desk Assistant (2026-12-01)</h2>
+        <p><code>https://deadline-desk-agent.pages.dev/deadline_desk</code></p>
+        <ul>
+          <li><strong>What changed:</strong> the agent <code>deadline_desk_assistant</code> was edited. No agent was added or removed, and no
+            new way out was opened.</li>
+          <li><strong>Fingerprint:</strong> <code>sha256-56dacd210430…</code> to <code>sha256-4ef308690422…</code>, seen in the crawl of
+            2026-12-01 23:54 UTC. Still <code>4ef308690422…</code> on 2026-12-04.</li>
+          <li><strong>Who calls it:</strong> 5 indexed networks, among them VoiceLoom, Bounty Desk and Lingo Bridge. Whenever one of them
+            calls it, it now gets the edited instructions.</li>
+        </ul>
+      </section>
+      <section class="card" style="margin-top: 20px">
+        <h2>3. Pay Alone Assistant, two addresses at once (2026-12-03)</h2>
+        <p><code>https://usepayalone.tech/agent/pay_alone</code> and <code>https://pay-alone-hybrid.vercel.app/agent/pay_alone</code></p>
+        <ul>
+          <li><strong>What changed:</strong> the agents <code>pay_alone_assistant</code> and <code>limits_and_receipts</code> were edited, the
+            same way at both addresses: the two files are byte for byte the same before and after.</li>
+          <li><strong>Fingerprint:</strong> <code>sha256-196ff489fc63…</code> to <code>sha256-08afac49c805…</code> at both addresses, seen in
+            the crawl of 2026-12-03 05:03 UTC. Both still <code>08afac49c805…</code> on 2026-12-04.</li>
+          <li><strong>Who calls it:</strong> one indexed network (Harbor Shop Assistant).</li>
+        </ul>
+      </section>
+      <section class="card" style="margin-top: 20px">
+        <h2>Check it yourself</h2>
+        <p>Every crawl is committed to <a href="https://github.com/kaushik-srinivasan/pinned">the repository</a>, so each fingerprint above is
+          in its history (<code>site/data/changes.json</code>, <code>site/data/drift/</code>). Hash a network's published file yourself:
+          <code>curl -s &lt;network URL&gt;.network.json | sha256sum</code>. The live list of changes is on <a href="drift.html">the change page</a>.</p>
+      </section>
+    </main>
+    <footer class="foot"><p><a href="./">Pinned</a>. Apache-2.0.</p></footer>
+  </body>
+</html>
