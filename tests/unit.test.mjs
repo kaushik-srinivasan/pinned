@@ -261,3 +261,17 @@ test("Pin Guard hands the runtime the exact bytes it hashed (no second fetch)", 
     globalThis.fetch = realFetch;
   }
 });
+
+test("nothing the agents receive carries an internal verdict key", async () => {
+  const { IndexActions } = await import("../site/js/index-actions.js");
+  const { Catalog } = await import("../site/js/catalog.js");
+  const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
+  const catalog = new Catalog({ index: read("../site/data/index.json"), changes: read("../site/data/changes.json"), history: read("../site/data/history.json") });
+  const actions = IndexActions.definitions(async () => catalog);
+  const ids = /safe_to_call|check_first|dont_call|cannot_call|verdictId/;
+  for (const action of actions) assert.doesNotMatch(JSON.stringify({ d: action.description, s: action.inputSchema }), ids, action.name);
+  const first = (await actions[0].execute({ limit: 5 })).results[0];
+  assert.doesNotMatch(JSON.stringify(await actions[0].execute({ limit: 50 })), ids);
+  assert.doesNotMatch(JSON.stringify(await actions[1].execute({ networkUrl: first.networkUrl })), ids);
+  assert.doesNotMatch(JSON.stringify(await actions[2].execute({ networkUrl: first.networkUrl, fingerprint: first.fingerprint || "sha256-0" })), ids);
+});

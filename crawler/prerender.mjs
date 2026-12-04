@@ -66,7 +66,7 @@ const rows = tableRows.map((row) => {
   return `<tr tabindex="0" data-url="${html(row.networkUrl)}"><td><strong>${html(row.name || row.networkUrl)}</strong><span class="host">${html(new URL(row.networkUrl).host)}</span>${row.copies.length ? ` <span class="host">(same file also at ${row.copies.length} other ${row.copies.length === 1 ? "address" : "addresses"})</span>` : ""}</td>`
     + `<td><span class="verdict" data-verdict="${verdict}" title="${html(VERDICT_MEANING[verdict])}">${html(VERDICTS[verdict])}</span></td>`
     + `<td><span class="badge" data-reach="${reach}">${html(REACH_SHORT[reach] || reach)}</span></td>`
-    + `<td class="num">${row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a"}</td><td class="mono">${row.fingerprint ? html(row.fingerprint.slice(7, 17)) : "none"}</td></tr>`;
+    + `<td class="num">${row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a"}</td><td class="mono">${row.fingerprint ? html(row.fingerprint.slice(7, 15)) : "none"}</td></tr>`;
 }).join("\n");
 rewrite("index.html", {
   harm: html(`${stats.dontCall} of the ${stats.total} agent networks Pinned watches`),

@@ -110,6 +110,21 @@ if (inBrowser) try {
     activity.append(item);
   });
 
+  // What changed, from Pinned's published change list (its daily crawl), by network and new fingerprint.
+  let changeList = null;
+  const whatChanged = async (result) => {
+    try {
+      changeList = changeList || (await (await fetch(`https://${PINNED_HOST}/pinned/data/changes.json`, { cache: "no-store" })).json()).changes || [];
+    } catch {
+      return "";
+    }
+    const actual = String(result.actual || "").replace(/^sha256-/, "");
+    const entry = changeList.find((change) => change.networkUrl === result.networkUrl && change.to === actual)
+      || changeList.find((change) => change.networkUrl === result.networkUrl);
+    return entry ? (entry.notes || []).join("; ") || "the agent file was edited" : "";
+  };
+  const short = (hash) => String(hash || "").replace(/^sha256-/, "").slice(0, 8);
+
   /** Check every pinned partner now and show the result, one line each. */
   const showPins = async () => {
     const lines = [];
@@ -119,8 +134,9 @@ if (inBrowser) try {
         const label = /pinned_index/.test(result.networkUrl) ? "Pinned index" : /ferry_desk/.test(result.networkUrl) ? "Harbour Ferry Desk" : result.networkUrl;
         if (result.status === "mismatch") {
           changed += 1;
-          lines.push(`${label}: CHANGED since this site pinned it (pinned ${result.expected.slice(0, 19)}…, now ${result.actual.slice(0, 19)}…). Pin Guard will refuse it.`);
-        } else lines.push(`${label}: matches the pin (${String(result.expected).slice(0, 19)}…).`);
+          const notes = await whatChanged(result);
+          lines.push(`${label}: CHANGED since this site pinned it (fingerprint ${short(result.expected)} → ${short(result.actual)}${notes ? `; what changed: ${notes}` : ""}). Pin Guard will refuse it.`);
+        } else lines.push(`${label}: matches the pin (${short(result.expected)}).`);
       }
     }
     status.className = changed ? "alert bad" : "alert good";
@@ -129,11 +145,19 @@ if (inBrowser) try {
     return changed;
   };
   PinGuard.install(booted.engine, lock, {
+    explain: whatChanged,
     onBlock: (event) => {
       blocks.push({ at: new Date().toISOString(), ...event });
       const result = event.results.find((item) => item.status === "mismatch") || event.results[0];
       status.className = "alert bad";
-      status.textContent = `Pin Guard: BLOCKED the call to ${event.host}. Pinned ${result?.expected || "?"}, now ${result?.actual || "?"}. That partner's changed network did not run.`;
+      status.replaceChildren();
+      status.append(`Pin Guard BLOCKED the call to ${event.host}: its agent file changed since this site pinned it (fingerprint ${short(result?.expected)} → ${short(result?.actual)}). That partner's agents did not run.`);
+      if (event.whatChanged) {
+        const what = document.createElement("span");
+        what.className = "what-changed";
+        what.textContent = `What changed: ${event.whatChanged}.`;
+        status.append(what);
+      }
     },
   });
   await showPins();
@@ -154,7 +178,7 @@ if (inBrowser) try {
     }
     localStorage.setItem(REPIN_KEY, JSON.stringify(repins));
     await showPins();
-    document.querySelector("#repin-status").textContent = "Re-pinned in this browser to the version each partner serves now. Ask again: both partners run. (Forget re-pins to see the block again.)";
+    document.querySelector("#repin-status").textContent = "Re-pinned in this browser to the version each partner serves now. Ask again: both partners run. (Undo the re-pin to see the block again.)";
   });
   document.querySelector("#forget").addEventListener("click", async () => {
     localStorage.removeItem(REPIN_KEY);

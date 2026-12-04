@@ -85,6 +85,68 @@ export class App {
    * :param className: An optional class.
    * :return: The element.
    */
+  /**
+   * A short fingerprint (first 8 characters) with a button that copies the full one.
+   *
+   * :param sha: "sha256-<hex>" or the bare hex.
+   * :return: A span.
+   */
+  static printNode(sha) {
+    const hex = String(sha || "").replace(/^sha256-/, "");
+    const node = App.make("span", "", "print");
+    if (!hex) {
+      node.textContent = "none";
+      return node;
+    }
+    const code = App.make("code", hex.slice(0, 8));
+    code.title = `sha256-${hex}`;
+    const copy = App.make("button", "copy", "copy");
+    copy.type = "button";
+    copy.title = "Copy the full fingerprint";
+    copy.addEventListener("click", async (event) => {
+      event.stopPropagation();
+      try {
+        await navigator.clipboard.writeText(`sha256-${hex}`);
+        copy.textContent = "copied";
+      } catch {
+        copy.textContent = "select it";
+      }
+      setTimeout(() => { copy.textContent = "copy"; }, 1500);
+    });
+    node.append(code, copy);
+    return node;
+  }
+
+  /**
+   * One change as a before/after diff: + added, - removed, ~ edited.
+   *
+   * :param change: A change record (from, to, notes).
+   * :return: A div.
+   */
+  static diffNode(change) {
+    const box = App.make("div", "", "diff");
+    const head = App.make("p", "", "diff-head");
+    head.append(App.make("span", `${String(change.at || "").slice(0, 10)}  before `), App.printNode(change.from), App.make("span", "  after "), App.printNode(change.to));
+    box.append(head);
+    const list = App.make("ul", "", "diff-lines");
+    const notes = change.notes && change.notes.length ? change.notes : ["the agent file was edited (wording or settings)"];
+    for (const note of notes) {
+      const [kind, rest = ""] = String(note).split(/:\s*(.*)/s);
+      let sign = "~";
+      let text = note;
+      if (/^agents added/.test(kind)) { sign = "+"; text = `agent ${rest}`; }
+      else if (/^agents removed/.test(kind)) { sign = "−"; text = `agent ${rest}`; }
+      else if (/^agents edited/.test(kind)) { sign = "~"; text = `agent ${rest} edited`; }
+      else if (/^new ways out/.test(kind)) { sign = "+"; text = `way out: ${rest}`; }
+      else if (/^ways out closed|^closed ways out/.test(kind)) { sign = "−"; text = `way out: ${rest}`; }
+      const line = App.make("li", "", `diff-${sign === "+" ? "add" : sign === "−" ? "del" : "mod"}`);
+      line.append(App.make("span", sign, "diff-sign"), App.make("span", ` ${text}`));
+      list.append(line);
+    }
+    box.append(list);
+    return box;
+  }
+
   static make(tag, text = "", className = "") {
     const node = document.createElement(tag);
     node.textContent = text;
@@ -198,6 +260,9 @@ export class App {
     }
     const body = App.el("#rows");
     body.replaceChildren();
+    const FOLD = 25;
+    const total = rows.length;
+    if (!App.showAllRows && total > FOLD) rows = rows.slice(0, FOLD);
     for (const row of rows) {
       const line = document.createElement("tr");
       line.tabIndex = 0;
@@ -213,7 +278,8 @@ export class App {
       const score = App.make("td", row.reachable ? `${record.score.passed}/${record.score.of}` : "n/a", "num");
       const reachCell = document.createElement("td");
       reachCell.append(App.badge(row.reachable ? row.reach : "unknown"));
-      const print = App.make("td", row.fingerprint ? row.fingerprint.slice(7, 17) : "none", "mono");
+      const print = App.make("td", "", "mono");
+      print.append(App.printNode(row.fingerprint));
       line.append(name, verdictCell, reachCell, score, print);
       const open = App.openReport.bind(null, row.networkUrl);
       line.addEventListener("click", open);
@@ -222,7 +288,18 @@ export class App {
       });
       body.append(line);
     }
-    App.el("#count").textContent = App.countLine(rows.length, App.catalog.sites.length, App.el("#f-fixtures")?.checked);
+    App.el("#count").textContent = App.countLine(total, App.catalog.sites.length, App.el("#f-fixtures")?.checked);
+    if (total > rows.length) {
+      const more = document.createElement("tr");
+      const cell = App.make("td", "");
+      cell.colSpan = 5;
+      const button = App.make("button", `Show all ${total} networks`, "ghost");
+      button.type = "button";
+      button.addEventListener("click", () => { App.showAllRows = true; App.renderTable(); });
+      cell.append(button);
+      more.append(cell);
+      body.append(more);
+    }
   }
 
   /**
@@ -266,7 +343,7 @@ export class App {
       head.append(App.badge(site.reach), App.make("span", ` ${site.score.passed} of ${site.score.of} file checks passed. ${site.agents.length} ${site.agents.length === 1 ? "agent" : "agents"}: ${site.agents.join(", ")}.`));
       box.append(banner, head, App.make("p", REACH[site.reach], "muted"));
       const print = App.make("p", "Fingerprint ", "muted");
-      print.append(App.make("code", `sha256-${site.sha256}`));
+      print.append(App.printNode(site.sha256));
       box.append(print);
       const pin = App.make("button", App.pins.all()[site.networkUrl]?.sha256 === site.sha256 ? "Pinned at this fingerprint" : "Pin this fingerprint");
       pin.type = "button";
@@ -339,9 +416,16 @@ export class App {
       box.append(App.make("h4", "Fingerprints seen"));
       const versions = document.createElement("ul");
       for (const version of summary.fingerprints) {
-        versions.append(App.make("li", `${version.fingerprint.slice(0, 23)}…  first seen ${version.firstSeen.slice(0, 10)}, last seen ${version.lastSeen.slice(0, 10)}`, "mono small"));
+        const line = App.make("li", "", "mono small");
+        line.append(App.printNode(version.fingerprint), App.make("span", `  first seen ${version.firstSeen.slice(0, 10)}, last seen ${version.lastSeen.slice(0, 10)}`));
+        versions.append(line);
       }
       box.append(versions);
+      const changes = App.catalog.changes.filter((change) => change.networkUrl === site.networkUrl);
+      if (changes.length) {
+        box.append(App.make("h4", "What changed, version to version"));
+        for (const change of changes) box.append(App.diffNode(change));
+      }
     }
   }
 

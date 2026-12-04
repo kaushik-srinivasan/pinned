@@ -113,7 +113,7 @@ export class PinGuard {
    *   declined; strict (default false) also declines partners that have no lock entry.
    * :return: A function that removes the guard.
    */
-  static install(engine, lock, { onBlock = null, strict = false, handOff = true } = {}) {
+  static install(engine, lock, { onBlock = null, strict = false, handOff = true, explain = null } = {}) {
     // Hand the verified bytes to the runtime instead of letting it fetch a second time.
     let restoreFetch = () => {};
     if (handOff && typeof globalThis.fetch === "function" && !globalThis.fetch.pinGuard) {
@@ -131,12 +131,20 @@ export class PinGuard {
       const results = await PinGuard.verifyHost(lock, info.peerOrigin);
       const blocked = results.some((result) => result.status === "mismatch") || (strict && results.length === 0);
       if (!blocked) return decision;
-      if (typeof onBlock === "function") onBlock({ host: info.peerOrigin, results });
       // Runtimes that read it report this instead of "the user declined"; others ignore it.
       const changed = results.find((result) => result.status === "mismatch");
+      let whatChanged = "";
+      if (changed && typeof explain === "function") {
+        try {
+          whatChanged = String((await explain(changed)) || "");
+        } catch {
+          whatChanged = "";
+        }
+      }
+      if (typeof onBlock === "function") onBlock({ host: info.peerOrigin, results, whatChanged });
       info.declineReason = "pin_mismatch";
       info.declineMessage = changed
-        ? `Blocked by Pin Guard on THIS site (the caller), not by the partner. It refused the call to the partner network ${info.peerLabel || ""} at ${info.peerOrigin}: that partner's own definition has changed since this site pinned it (pinned ${changed.expected}, now ${changed.actual}), so the partner's agents did not run and gave no answer. Tell the user, in these words or close to them, "this site's Pin Guard blocked <partner name>, because its published agents changed since this site last reviewed them", and that you could not answer that part this time. The change is to the partner, not to anything the user asked about.`
+        ? `Blocked by Pin Guard on THIS site (the caller), not by the partner. It refused the call to the partner network ${info.peerLabel || ""} at ${info.peerOrigin}: that partner's own definition has changed since this site pinned it (pinned ${changed.expected}, now ${changed.actual}), so the partner's agents did not run and gave no answer.${whatChanged ? ` What changed, according to the index: ${whatChanged}.` : ""} Tell the user, in these words or close to them, "this site's Pin Guard blocked <partner name>, because its published agents changed since this site last reviewed them", and that you could not answer that part this time. The change is to the partner, not to anything the user asked about.`
         : `This site's Pin Guard blocked the call to ${info.peerOrigin}: that partner is not in this site's lock file, so its agents did not run. Tell the user the partner was not called.`;
       return "decline";
     };

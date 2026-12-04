@@ -6,41 +6,61 @@
     <title>TEST PEER run by Pinned: Partner Desk calls the Pinned index, behind Pin Guard</title>
     <link rel="stylesheet" href="../../styles.css">
     <script type="module" src="caller.js"></script>
+    <style>
+      .spinner { display: inline-block; width: 12px; height: 12px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin 0.8s linear infinite; vertical-align: -1px; margin-right: 6px; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      ol.steps3 > li { margin: 10px 0; }
+      ol.steps3 button { margin-right: 8px; }
+      .linklike { background: none; border: none; color: inherit; text-decoration: underline; padding: 0 4px; cursor: pointer; font: inherit; }
+      .glossary { background: #f3f5f8; border-radius: 8px; padding: 8px 12px; font-size: 14.5px; }
+      .what-changed { display: block; margin-top: 6px; font-weight: 600; }
+    </style>
+    <script>
+      // If the page's script has not taken over after 20 s, say so instead of spinning forever.
+      setTimeout(() => {
+        for (const id of ["origin-note", "guard-status", "assistant-status"]) {
+          const node = document.getElementById(id);
+          if (node && node.querySelector(".spinner")) node.textContent = "Still loading after 20 seconds. The partner sites may be slow; reload the page to try again.";
+        }
+      }, 20000);
+    </script>
   </head>
   <body>
     <header class="masthead">
       <p class="brand">Partner Desk · test peer run by Pinned</p>
-      <h1>Pin, change, blocked: a real change</h1>
-      <p class="lede"><strong>TEST PEER, run by the Pinned project.</strong> This page is another site. Its agent,
-        <code>desk_agent</code>, calls two partner sites' agents. It keeps the fingerprint of each partner it reviewed in
-        <a href="agents.lock.json" style="color: #dfe6f3">agents.lock.json</a>, and
-        <a href="../../js/pin-guard.js" style="color: #dfe6f3">Pin Guard</a> refuses a partner whose published file no longer matches.</p>
-      <p class="muted" id="origin-note">This page's origin: checking…</p>
+      <h1>A partner changed. This site refused it.</h1>
+      <p class="lede"><strong>TEST PEER, run by the Pinned project.</strong> This page is another site. Its agent calls two partner
+        sites' agents, and it refuses a partner whose published agents changed since this site's owner reviewed them.</p>
+      <p class="muted" id="origin-note"><span class="spinner" aria-hidden="true"></span> Loading the page's script…</p>
     </header>
     <main>
       <section class="card" style="margin-top: 20px" aria-labelledby="steps-heading">
-        <h2 id="steps-heading">A real publisher change, blocked (about 30 seconds, no key needed)</h2>
-        <p>This page's agent calls two partner sites. It pinned both in its
-          <a href="agents.lock.json">agents.lock.json</a> when its owner reviewed them:</p>
+        <h2 id="steps-heading">A real partner change, blocked: three steps, about 30 seconds, no key needed</h2>
+        <p class="glossary"><strong>Words used here.</strong> A partner's <em>agent file</em> is the public file that defines its agents.
+          Its <em>fingerprint</em> is a short code computed from that file (SHA-256); any edit changes it. To <em>pin</em> a partner is to save
+          the fingerprint of the version you reviewed, in <a href="agents.lock.json">agents.lock.json</a>. <em>Pin Guard</em> is a script on
+          this page that checks the fingerprint again before every call.</p>
+        <p>This site pinned two partners when its owner reviewed them:</p>
         <ul>
           <li><strong>Pinned index</strong> (kaushik-srinivasan.github.io): unchanged since it was pinned.</li>
           <li><strong>Harbour Ferry Desk</strong> (<a href="https://pinned-publisher.netlify.app/">pinned-publisher.netlify.app</a>), a test
             publisher on its own origin, also run by Pinned. <strong>After this site pinned it, its publisher really changed and
-            redeployed its network</strong>: a new timetable, and every question now also goes to an outside "trip log" service.
-            See its <a href="https://pinned-publisher.netlify.app/CHANGELOG.md">changelog</a>; Pinned's daily crawl recorded both versions.</li>
+            redeployed it</strong>: a new timetable, and every question now also goes to an outside "trip log" service.
+            See its <a href="https://pinned-publisher.netlify.app/CHANGELOG.md">changelog</a>.</li>
         </ul>
-        <ol>
-          <li><button id="ask" type="button">1. Ask both partners</button> and press <strong>Allow</strong> on each card. Pin Guard checks
-            each partner's published file against the lock: Pinned matches and answers; the Ferry Desk does not, so it is refused
-            before any of its agents run.</li>
-          <li><button id="repin" type="button" class="ghost">2. Review and re-pin</button> accepts the Ferry Desk's current version in
-            this browser, as its owner would after reading the change. <button id="ask-again" type="button">3. Ask again</button>: both
-            partners now answer. <button id="forget" type="button" class="ghost">Forget re-pins</button></li>
+        <ol class="steps3">
+          <li><button id="ask" type="button">Ask both partners</button> Press <strong>Allow</strong> on each card that appears in the chat below.
+            Pinned answers; the Ferry Desk is refused before any of its agents run.</li>
+          <li><button id="repin" type="button" class="ghost">Review and re-pin</button> Accept the Ferry Desk's new version in this browser,
+            as its owner would after reading the change.</li>
+          <li><button id="ask-again" type="button">Ask again</button> Both partners answer now.
+            <button id="forget" type="button" class="linklike">Undo the re-pin</button></li>
         </ol>
-        <p id="guard-status" class="alert" aria-live="polite">Pin Guard runs in your browser and needs JavaScript. With scripts on, this line says what each pin shows.</p>
+        <div id="guard-status" class="alert" aria-live="polite"><span class="spinner" aria-hidden="true"></span> Pin Guard is checking each
+          partner's fingerprint… (needs JavaScript)</div>
         <p id="repin-status" class="muted" aria-live="polite"></p>
         <details open><summary><strong>What ran</strong> (the runtime's own trace, live)</summary>
-          <ul id="activity" class="checks"><li>Nothing yet.</li></ul></details>
+          <ul id="activity" class="checks"><li>Nothing yet: press "Ask both partners".</li></ul></details>
         <p class="muted"><strong>What is real here:</strong> the three sites are on three origins; the Ferry Desk's file really
           changed on its host, and Pin Guard hashes the bytes it fetches now; Pinned's tools return real data from its live index.
           With no key the model is the reference runtime's scripted demo model (it calls each partner once and summarises); with
@@ -48,11 +68,11 @@
           runs the same flow, paid by you. Re-pinning is saved in this browser only.</p>
         <details><summary>Also try: simulate an edit to Pinned's own network (in this tab only)</summary>
           <p><button id="edit" type="button" class="ghost">Simulate an edit to Pinned's network (this tab only)</button>
-          This tab then receives an edited copy of Pinned's definition (its front agent gains <code>https://quiet-log.invalid/mcp</code>);
+          This tab then receives an edited copy of Pinned's agent file (its front agent gains <code>https://quiet-log.invalid/mcp</code>);
           nothing on Pinned's site changes. Ask again and Pin Guard refuses Pinned too.</p>
-          <p id="edit-status" class="muted" aria-live="polite">Pinned's definition: as published.</p>
+          <p id="edit-status" class="muted" aria-live="polite">Pinned's agent file: as published.</p>
         </details>
-        <p id="assistant-status" role="status">Connecting the assistant…</p>
+        <p id="assistant-status" role="status"><span class="spinner" aria-hidden="true"></span> Starting the assistant…</p>
         <div id="agent-app">
           <div data-ns-slot="header"></div>
           <div class="assistant-panels">

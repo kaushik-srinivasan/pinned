@@ -1,10 +1,14 @@
 // The index's three reads as actions. The page registers them for its own assistant, and
 // bridge/bridge-actions.js shares the same ones with every other agent site. They return
 // only what the public index page shows.
-import { Catalog, REACH } from "./catalog.js";
+import { Catalog, REACH, VERDICTS } from "./catalog.js";
 
 /** Agents get plain verdict words only; the internal verdict key stays out of their answers. */
-const forAgents = (value) => JSON.parse(JSON.stringify(value, (key, item) => (key === "verdictId" ? undefined : item)));
+const forAgents = (value) => JSON.parse(JSON.stringify(value, (key, item) => {
+  if (key === "verdictId") return undefined;
+  // Any stray internal verdict key becomes its plain words.
+  return typeof item === "string" && Object.hasOwn(VERDICTS, item) ? VERDICTS[item] : item;
+}));
 
 export class IndexActions {
   /**
@@ -18,7 +22,7 @@ export class IndexActions {
     return [
       {
         name: "search_networks",
-        description: "Search the index of published agent networks on the open agentic web. Returns matching networks, safest first, each with its networkUrl, what it does, its verdict (safe_to_call, check_first, dont_call or cannot_call), its reach grade, how many published-file checks it passed, its agent count and its SHA-256 fingerprint. Lead with the verdict and the reach. The file-check count alone says nothing about safety. Reach grades, narrowest first: static, own, declared, undeclared. Reach says where a request given to the network could travel. It does not say whether the network can be called: callableFromOtherSites says that, and whyNotCallable gives the reason. Call it before recommending or naming any network, and again in each turn that needs it. Changes nothing.",
+        description: "Search the index of published agent networks on the open agentic web. Returns matching networks, safest first, each with its networkUrl, what it does, its verdict in plain words (Safe to call, Check first, Don't call or Can't be called; quote it as given), its reach grade, how many published-file checks it passed, its agent count and its SHA-256 fingerprint. Lead with the verdict and the reach. The file-check count alone says nothing about safety. Reach grades, narrowest first: static, own, declared, undeclared. Reach says where a request given to the network could travel. It does not say whether the network can be called: callableFromOtherSites says that, and whyNotCallable gives the reason. Call it before recommending or naming any network, and again in each turn that needs it. Changes nothing.",
         effect: "read",
         inputSchema: {
           type: "object",
@@ -77,7 +81,7 @@ export class IndexActions {
             limit: { type: "integer", minimum: 1, maximum: 50, description: "How many to return. Default 10." },
           },
         },
-        execute: async (args) => (await getCatalog()).recentChanges(args.limit),
+        execute: async (args) => forAgents((await getCatalog()).recentChanges(args.limit)),
         ...extra,
       },
     ];
