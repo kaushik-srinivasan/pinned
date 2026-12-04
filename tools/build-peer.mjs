@@ -33,7 +33,7 @@ const rewrite = (name, pairs) => {
   writeFileSync(join(out, name), text);
 };
 rewrite("caller.js", [["../../js/", "./js/"], ["../../runtime/", "./runtime/"]]);
-rewrite("index.html", [["../../styles.css", "styles.css"], ['href="../../js/pin-guard.js"', 'href="js/pin-guard.js"']]);
+rewrite("index.html", [["../../styles.css", "styles.css"]]);
 // Agent files readable from any origin, like GitHub Pages; and keep .well-known.
 writeFileSync(join(out, "_headers"), "/*\n  Access-Control-Allow-Origin: *\n");
 writeFileSync(join(out, ".nojekyll"), "");
