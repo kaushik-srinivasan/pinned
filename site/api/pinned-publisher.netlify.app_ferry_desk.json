@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
  "name": "Harbour Ferry Desk (TEST PUBLISHER)",
- "checkedAt": "2026-12-03T23:48:19.558Z",
+ "checkedAt": "2026-12-04T05:58:29.327Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
    "firstSeen": "2026-12-03T23:48:19.558Z",
-   "lastSeen": "2026-12-03T23:48:19.558Z"
+   "lastSeen": "2026-12-04T05:58:29.327Z"
   }
  ],
  "changedRecently": true,

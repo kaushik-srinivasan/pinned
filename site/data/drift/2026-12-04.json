@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-04",
+ "crawls": 1,
+ "counted": 1,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-04T06:01:52.602Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Safe to call to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-04T06:01:52.602Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "07dcdfcd9947f1828115606d25c18b257aa5ab6229e00a38815ebb775b6c2424",
+   "toSha": "2ee6053ff44cfb56a249c7ca2e7873558fc133249569e58e9fa7e33741e8663e"
+  }
+ ],
+ "outages": [],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

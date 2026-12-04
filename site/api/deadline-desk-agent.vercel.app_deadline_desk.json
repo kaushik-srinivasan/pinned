@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://deadline-desk-agent.vercel.app/deadline_desk",
  "name": "Deadline Desk",
- "checkedAt": "2026-12-03T23:47:56.606Z",
+ "checkedAt": "2026-12-04T05:57:50.533Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

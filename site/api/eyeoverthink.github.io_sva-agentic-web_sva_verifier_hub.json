@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub",
  "name": "SVA Open Agentic Web Node",
- "checkedAt": "2026-12-03T23:49:02.195Z",
+ "checkedAt": "2026-12-04T05:59:14.935Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-6226ee39bb2093e08a20c31d3fceae4168674d06cb8ebea90e6e14d043ce8703",
    "firstSeen": "2026-12-03T23:49:02.195Z",
-   "lastSeen": "2026-12-03T23:49:02.195Z"
+   "lastSeen": "2026-12-04T05:59:14.935Z"
   }
  ],
  "changedRecently": false,

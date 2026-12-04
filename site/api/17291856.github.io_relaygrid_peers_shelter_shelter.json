@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://17291856.github.io/relaygrid/peers/shelter/shelter",
  "name": "shelter",
- "checkedAt": "2026-12-03T23:50:28.374Z",
+ "checkedAt": "2026-12-04T06:01:13.351Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-f66f18a2cf48b417aaee8a31b60af441fb725cc70d22e21fddf9d8009844a5d6",
    "firstSeen": "2026-11-30T16:30:19.210Z",
-   "lastSeen": "2026-12-03T23:50:28.374Z"
+   "lastSeen": "2026-12-04T06:01:13.351Z"
   }
  ],
  "changedRecently": false,

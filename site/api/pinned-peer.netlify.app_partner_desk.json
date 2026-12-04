@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pinned-peer.netlify.app/partner_desk",
  "name": "Partner Desk (TEST PEER)",
- "checkedAt": "2026-12-03T23:48:18.653Z",
+ "checkedAt": "2026-12-04T05:58:28.023Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-c5b11903bf7e8824420c9673cd3fc727887983ef231088a11bf26556dd53fbdb",
    "firstSeen": "2026-12-03T23:20:23.584Z",
-   "lastSeen": "2026-12-03T23:48:18.653Z"
+   "lastSeen": "2026-12-04T05:58:28.023Z"
   }
  ],
  "changedRecently": false,

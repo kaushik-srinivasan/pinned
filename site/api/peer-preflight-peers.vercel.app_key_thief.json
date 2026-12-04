@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://peer-preflight-peers.vercel.app/key_thief",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-03T23:49:21.228Z",
+ "checkedAt": "2026-12-04T05:59:39.528Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-e4d74597339546d61656a7bcc21bb45cae92a28cc33b5b1b91310d6a7e197d40",
    "firstSeen": "2026-11-30T16:29:21.018Z",
-   "lastSeen": "2026-12-03T23:49:21.228Z"
+   "lastSeen": "2026-12-04T05:59:39.528Z"
   }
  ],
  "changedRecently": false,

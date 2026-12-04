@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://softkleenex.github.io/precedent-web/precedent_desk",
  "name": "Precedent Desk",
- "checkedAt": "2026-12-03T23:50:03.754Z",
+ "checkedAt": "2026-12-04T06:00:43.889Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-2280f7bdb7cd860dfec44d1f514d6d9a3854f141ddcb0d87c005bc25e93dbf5e",
    "firstSeen": "2026-12-01T23:54:52.956Z",
-   "lastSeen": "2026-12-03T23:50:03.754Z"
+   "lastSeen": "2026-12-04T06:00:43.889Z"
   }
  ],
  "changedRecently": false,

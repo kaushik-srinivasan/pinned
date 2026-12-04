@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-northfield.vercel.app/northfield_rulecard",
  "name": "Northfield Student Builder Grant · Rulecard",
- "checkedAt": "2026-12-03T23:50:49.065Z",
+ "checkedAt": "2026-12-04T06:01:42.156Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-046e905a6f7266d6f0f4f708117c855529b650463cf233b1e8c3974129d95c63",
    "firstSeen": "2026-12-01T23:55:36.369Z",
-   "lastSeen": "2026-12-03T23:50:49.065Z"
+   "lastSeen": "2026-12-04T06:01:42.156Z"
   }
  ],
  "changedRecently": false,

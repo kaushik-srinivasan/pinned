@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://commontable-occ.pages.dev/occ_desk",
  "name": "CommonTable official creditors desk",
- "checkedAt": "2026-12-03T23:48:57.450Z",
+ "checkedAt": "2026-12-04T05:59:11.202Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
    "firstSeen": "2026-12-03T23:21:16.793Z",
-   "lastSeen": "2026-12-03T23:48:57.450Z"
+   "lastSeen": "2026-12-04T05:59:11.202Z"
   }
  ],
  "changedRecently": false,
