@@ -3,6 +3,9 @@
 // only what the public index page shows.
 import { Catalog, REACH } from "./catalog.js";
 
+/** Agents get plain verdict words only; the internal verdict key stays out of their answers. */
+const forAgents = (value) => JSON.parse(JSON.stringify(value, (key, item) => (key === "verdictId" ? undefined : item)));
+
 export class IndexActions {
   /**
    * Build the three read actions over a catalog.
@@ -29,7 +32,7 @@ export class IndexActions {
             limit: { type: "integer", minimum: 1, maximum: 50, description: "How many to return. Default 10." },
           },
         },
-        execute: async (args) => ({ indexedAt: (await getCatalog()).generatedAt, ...(await getCatalog()).search(args) }),
+        execute: async (args) => forAgents({ indexedAt: (await getCatalog()).generatedAt, ...(await getCatalog()).search(args) }),
         ...extra,
       },
       {
@@ -44,7 +47,7 @@ export class IndexActions {
             networkUrl: { type: "string", maxLength: 300, description: "The networkUrl of an indexed network, exactly as search returned it." },
           },
         },
-        execute: async (args) => (await getCatalog()).report(args.networkUrl),
+        execute: async (args) => forAgents((await getCatalog()).report(args.networkUrl)),
         ...extra,
       },
       {
@@ -60,7 +63,7 @@ export class IndexActions {
             fingerprint: { type: "string", maxLength: 80, description: "The pinned fingerprint: sha256- then 64 hex characters." },
           },
         },
-        execute: async (args) => (await getCatalog()).pinStatus(args.networkUrl, args.fingerprint),
+        execute: async (args) => forAgents((await getCatalog()).pinStatus(args.networkUrl, args.fingerprint)),
         ...extra,
       },
       {
