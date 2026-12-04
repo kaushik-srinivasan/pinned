@@ -537,7 +537,7 @@ export class App {
     }
     for (const change of feed.changes) {
       const item = document.createElement("li");
-      if (change.opened) item.dataset.state = "changed";
+      // Not red: a new way out to the publisher's own site is not a fault. The report says where it goes.
       if (change.fixture || /TEST FIXTURE/.test(change.name || "")) item.append(App.make("span", "test fixture ", "host"));
       else if (change.ours) item.append(App.make("span", "this project ", "host"));
       item.append(App.make("strong", change.name || change.networkUrl), App.make("span", ` ${change.at.slice(0, 10)}: ${change.from.slice(0, 10)}… to ${change.to.slice(0, 10)}…. ${(change.notes || []).join("; ") || "Definition edited."}`));
