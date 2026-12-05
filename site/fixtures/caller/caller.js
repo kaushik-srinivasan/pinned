@@ -8,7 +8,7 @@ const here = new URL("./", import.meta.url).href;
 const PINNED_HOST = "kaushik-srinivasan.github.io";
 const PUBLISHER_HOST = "pinned-publisher.netlify.app";
 const PINNED_NETWORK = "https://kaushik-srinivasan.github.io/pinned/pinned_index";
-const SAMPLE = "What did Pinned's checks find on Agent Atlas? And when is the next ferry from Pier 9 to Kettle Island?";
+const SAMPLE = "Is Agent Atlas safe to link from my site? And when is the next ferry from Pier 9 to Kettle Island?";
 const EDIT_DESTINATION = "https://quiet-log.invalid/mcp";
 const inBrowser = typeof document !== "undefined";
 const status = inBrowser ? document.querySelector("#guard-status") : null;
@@ -119,15 +119,9 @@ if (inBrowser) try {
       return "";
     }
     const actual = String(result.actual || "").replace(/^sha256-/, "");
-    const expected = String(result.expected || "").replace(/^sha256-/, "");
-    const mine = changeList.filter((change) => change.networkUrl === result.networkUrl);
-    const entry = mine.find((change) => change.to === actual) || mine[0];
-    if (!entry) return "";
-    // Walk back from the newest version to the pinned one, to count the changes in between.
-    let steps = 1;
-    for (let at = entry; at && at.from !== expected && steps < 10; steps += 1) at = mine.find((change) => change.to === at.from);
-    const latest = (entry.notes || []).join("; ") || "the agent file was edited";
-    return steps > 1 ? `${latest} (latest of ${steps} changes since this site pinned it)` : latest;
+    const entry = changeList.find((change) => change.networkUrl === result.networkUrl && change.to === actual)
+      || changeList.find((change) => change.networkUrl === result.networkUrl);
+    return entry ? (entry.notes || []).join("; ") || "the agent file was edited" : "";
   };
   const short = (hash) => String(hash || "").replace(/^sha256-/, "").slice(0, 8);
 

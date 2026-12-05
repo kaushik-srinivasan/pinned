@@ -144,7 +144,7 @@ export class PinGuard {
       if (typeof onBlock === "function") onBlock({ host: info.peerOrigin, results, whatChanged });
       info.declineReason = "pin_mismatch";
       info.declineMessage = changed
-        ? `Blocked by Pin Guard on THIS site (the caller), not by the partner. It refused the call to the partner network ${info.peerLabel || ""} at ${info.peerOrigin}: that partner's own definition has changed since this site pinned it (pinned ${changed.expected}, now ${changed.actual}), so the partner's agents did not run and gave no answer.${whatChanged ? ` What changed, according to the index: ${whatChanged}.` : ""} Tell the user in exactly one sentence: "This site's Pin Guard stopped the call to <partner name>: its agents changed since this site pinned them, so it gave no answer." Add nothing else about this partner.`
+        ? `Blocked by Pin Guard on THIS site (the caller), not by the partner. It refused the call to the partner network ${info.peerLabel || ""} at ${info.peerOrigin}: that partner's own definition has changed since this site pinned it (pinned ${changed.expected}, now ${changed.actual}), so the partner's agents did not run and gave no answer.${whatChanged ? ` What changed, according to the index: ${whatChanged}.` : ""} Tell the user, in these words or close to them, "this site's Pin Guard blocked <partner name>, because its published agents changed since this site last reviewed them", and that you could not answer that part this time. The change is to the partner, not to anything the user asked about.`
         : `This site's Pin Guard blocked the call to ${info.peerOrigin}: that partner is not in this site's lock file, so its agents did not run. Tell the user the partner was not called.`;
       return "decline";
     };

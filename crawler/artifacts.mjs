@@ -15,8 +15,8 @@ export function xml(text) {
 }
 
 /**
- * What a network's badge says. "checks pass" is only ever shown for a network that passes
- * every check and whose fingerprint has not changed in the last week.
+ * What a network's badge says. "verified" is only ever shown for a network that is safe
+ * to call and whose fingerprint has not changed in the last week.
  *
  * :param site: The indexed record.
  * :param verdict: Its verdict key.
@@ -27,7 +27,7 @@ export function badgeState(site, verdict, lastChange = null, recent = false) {
   if (recent && lastChange) return { state: `changed ⚠ ${String(lastChange.at).slice(0, 10)}`, colour: BADGE_COLOURS.changed };
   if (!site.sha256) return { state: "unreadable", colour: BADGE_COLOURS.cannot_call };
   const hash = site.sha256.slice(0, 7);
-  if (verdict === "safe_to_call") return { state: `checks pass ✓ ${hash}`, colour: BADGE_COLOURS.safe_to_call };
+  if (verdict === "safe_to_call") return { state: `verified ✓ ${hash}`, colour: BADGE_COLOURS.safe_to_call };
   return { state: `${VERDICTS[verdict].toLowerCase()} · ${hash}`, colour: BADGE_COLOURS[verdict] };
 }
 

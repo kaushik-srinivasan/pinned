@@ -260,14 +260,7 @@ export class Vet {
     const key = (channel) => `${channel.kind} ${channel.destination}`;
     const oldChannels = new Set((before.channels || []).map(key));
     const opened = [...new Set((after.channels || []).map(key))].filter((item) => !oldChannels.has(item));
-    // Name the new tool and the agent that uses it, so a reader sees what the new way out is for.
-    const label = (item) => {
-      const channel = (after.channels || []).find((entry) => key(entry) === item);
-      const tools = channel?.tools?.length ? `tool ${channel.tools.join(", ")}` : "";
-      const who = channel?.agent ? `used by ${channel.agent}` : "";
-      return tools || who ? `${item} (${[tools, who].filter(Boolean).join(", ")})` : item;
-    };
-    if (opened.length) notes.push(`new ways out: ${opened.map(label).join("; ")}`);
+    if (opened.length) notes.push(`new ways out: ${opened.join("; ")}`);
     if (before.quiet === true && after.quiet === false) notes.push("was static only, now is not");
     return { notes, opened: opened.length > 0 };
   }

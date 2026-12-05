@@ -14,9 +14,9 @@
         "conformance"
       ],
       "sample_queries": [
-        "Which networks can check a product for safety recalls, and which of them pass Pinned's checks?",
+        "Which networks can check a product for safety recalls, and which of them is safest to call?",
         "Show me the networks that are static only.",
-        "What did Pinned's checks find on Agent Atlas?",
+        "Is Agent Atlas safe to call? What did its checks find?",
         "Which listed networks cannot be called from another site, and why?",
         "Has any network changed since it was first indexed?",
         "Pin the Recalled? network so I hear if it changes.",

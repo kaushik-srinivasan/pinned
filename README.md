@@ -70,7 +70,7 @@ Each report names every way out: kind, agent, destination.
 
 ## Verdicts
 
-Each network gets one plain verdict, and reach decides first: **Passes checks** (no way past
+Each network gets one plain verdict, and reach decides first: **Safe to call** (no way past
 its publisher's own site, no failed check), **Check first** (names outside origins its
 peer policy lists, or a check failed), **Don't call** (an undeclared way out), **Can't be
 called** (another site's browser cannot load it). A verdict is a reading of files, not a
@@ -85,7 +85,7 @@ reads with every caller:
 
 | Tool | Arguments | Returns |
 |---|---|---|
-| `website_search_networks` | `query`, `reach`, `minScore`, `reachableOnly`, `notCallable`, `limit` | networks, best-checked first, with verdict, reach and fingerprint |
+| `website_search_networks` | `query`, `reach`, `minScore`, `reachableOnly`, `notCallable`, `limit` | networks, safest first, with verdict, reach and fingerprint |
 | `website_get_network_report` | `networkUrl` | failed checks, every way out, links, fingerprint history, how to call it |
 | `website_get_pin_status` | `networkUrl`, `fingerprint` | `match`, `changed` or `unreadable`, and what a change opened |
 | `website_list_changes` | `limit` | the change feed |
@@ -135,7 +135,7 @@ https://kaushik-srinivasan.github.io/pinned/data/drift.json        this week's c
 [![Pinned](https://kaushik-srinivasan.github.io/pinned/badge/<slug>.svg)](https://kaushik-srinivasan.github.io/pinned/)
 ```
 
-The badge reads "pinned | checks pass ✓ 1a2b3c4" for a network that passes every check, and
+The badge reads "pinned | verified ✓ 1a2b3c4" for a network that is safe to call, and
 otherwise shows its verdict; both carry the first seven characters of the fingerprint. For a week
 after a network's definition changes it turns amber and shows the date of the change.
 Every file is served with `Access-Control-Allow-Origin: *`.

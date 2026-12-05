@@ -71,9 +71,9 @@ test("the published drift report matches the latest crawl", { skip: !existsSync(
   }
 });
 
-test("badges say checks pass only for a passing, unchanged network, and escape names", () => {
+test("badges say verified only for a safe, unchanged network, and escape names", () => {
   const site = { sha256: "0123456789abcdef" };
-  assert.deepEqual(badgeState(site, "safe_to_call").state, "checks pass ✓ 0123456");
+  assert.deepEqual(badgeState(site, "safe_to_call").state, "verified ✓ 0123456");
   assert.equal(badgeState(site, "dont_call").state, "don't call · 0123456");
   assert.equal(badgeState({}, "cannot_call").state, "unreadable");
   assert.match(badgeState(site, "safe_to_call", { at: "2026-12-03T05:00:00Z" }, true).state, /^changed ⚠ 2026-12-03$/);
