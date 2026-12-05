@@ -10,7 +10,7 @@ export const REACH = Object.freeze({
 });
 
 export const VERDICTS = Object.freeze({
-  safe_to_call: "Safe to call",
+  safe_to_call: "Passes checks",
   check_first: "Check first",
   dont_call: "Don't call",
   cannot_call: "Can't be called",
