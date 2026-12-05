@@ -265,6 +265,7 @@ body > dialog button { margin-right: 8px; }
 .lb-verdict.bad { background: #fbe4e1; color: #a3351c; }
 .lb-verdict.ok { background: #e3f3ec; color: #1e6b52; }
 .live-block .loading { margin: 4px 0; color: #44516b; }
+.lb-last { margin: 0 0 4px; font-size: 14px; color: #44516b; }
 .quick-steps { max-width: 980px; margin: 6px 0 0; }
 .quick-steps h2 { font-size: 20px; margin: 6px 0 4px; }
 .quick-steps ol { margin: 4px 0; padding-left: 22px; }

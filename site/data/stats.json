@@ -9,7 +9,7 @@
  "notCrossOrigin": 1,
  "changed": 17,
  "fingerprinted": 265,
- "safe": 163,
+ "passesChecks": 163,
  "dontCall": 16,
  "brokenCalls": 5,
  "generatedAt": "2026-12-05T15:38:37.475Z",

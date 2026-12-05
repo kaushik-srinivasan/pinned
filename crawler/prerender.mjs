@@ -72,7 +72,7 @@ rewrite("index.html", {
   harm: html(`${stats.dontCall} of the ${stats.total} agent networks Pinned watches`),
   stats: [
     tile(stats.total, "networks watched"),
-    tile(stats.safe, "pass every check"),
+    tile(stats.passesChecks ?? stats.safe, "pass every check"),
     tile(stats.dontCall, "don't call: can send requests somewhere it does not declare"),
     tile(drift.week.edits ?? drift.week.changes, `real edits by other publishers in ${drift.windowDays} days, plus ${drift.week.appeared ?? 0} networks newly listed →`, "drift.html"),
   ].join(""),
@@ -108,12 +108,28 @@ rewrite("drift.html", {
   "watch-rows": (drift.watchList || []).map((entry) => `<tr><td><strong>${html(entry.name)}</strong><span class="host">${html(entry.networkUrl)}</span></td><td>${html(`${entry.foundVia}${entry.own ? " (ours)" : ""}`)}</td><td class="mono small">${html(String(entry.checkedAt).slice(0, 16).replace("T", " "))}</td><td>${entry.readable ? "read OK" : "could not be read"}</td><td class="mono small">${entry.fingerprint ? html(`${String(entry.fingerprint).slice(0, 8)} (${entry.versions} ${entry.versions === 1 ? "version" : "versions"})`) : "none"}</td><td>${entry.lastChange ? html(String(entry.lastChange).slice(0, 10)) : "none yet"}</td></tr>`).join("\n"),
 });
 
+// The front page's live check, as of the last crawl (the script replaces it with a live check).
+{
+  const ferry = "https://pinned-publisher.netlify.app/ferry_desk";
+  const pin = "0ec6cf2b";
+  const record = catalog.find(ferry);
+  const now = String(record?.sha256 || "").replace(/^sha256-/, "").slice(0, 8);
+  const latest = (read("data/changes.json").changes || []).find((change) => change.networkUrl === ferry);
+  const notes = latest ? (latest.notes || []).join("; ") : "";
+  const text = !now
+    ? "Last known result: the ferry desk could not be read at the last crawl."
+    : now === pin
+      ? `Last known result (crawl of ${when(index.generatedAt)}): served ${now}, which matches the pin ${pin}. Pin Guard lets it through.`
+      : `Last known result (crawl of ${when(index.generatedAt)}): pinned ${pin}, served ${now}${notes ? `; latest change: ${notes}` : ""}. REFUSED: Pin Guard does not call it.`;
+  rewrite("index.html", { "live-fallback": html(text) });
+}
+
 // The trace page: every recorded step, shown in full.
 const trace = read("data/trace.json");
 const items = displayItems(trace);
 const list = (side) => items.filter((item) => item.side === side).map((item) => `<li data-kind="${html(item.kind)}" data-origin="${html(item.origin)}"><span class="who">${html(item.who)}</span><span>${html(item.text)}</span></li>`).join("\n");
 rewrite("trace.html", {
-  how: html(`recorded ${trace.recordedAt.slice(0, 16).replace("T", " ")} UTC on the model ${trace.model} via ${trace.router}. ${trace.how}`),
+  how: html(`recorded ${trace.recordedAt.slice(0, 16).replace("T", " ")} UTC on the model ${trace.model} via ${trace.router}. ${trace.how} Recorded before the verdict "safe to call" was renamed "Passes checks"; the visitor's question is shown as asked.`),
   "caller-note": html(`${trace.caller.name} at ${trace.caller.origin}, calling ${trace.partner.name} at ${trace.partner.origin}.`),
   "page-steps": list("page"),
   "agent-steps": list("agent"),

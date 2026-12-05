@@ -78,7 +78,7 @@ export class Catalog {
       notCrossOrigin: reachable.filter((site) => Catalog.failed(site, "manifest_cors") || Catalog.failed(site, "definition_cors")).length,
       changed: new Set(this.changes.map((change) => change.networkUrl)).size,
       fingerprinted: this.sites.filter((site) => site.sha256).length,
-      safe: this.sites.filter((site) => Catalog.verdict(site) === "safe_to_call").length,
+      passesChecks: this.sites.filter((site) => Catalog.verdict(site) === "safe_to_call").length,
       dontCall: this.sites.filter((site) => Catalog.verdict(site) === "dont_call").length,
       brokenCalls: this.sites.reduce((sum, site) => sum + (site.brokenCalls || []).length, 0),
       generatedAt: this.generatedAt,

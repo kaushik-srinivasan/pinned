@@ -188,7 +188,7 @@ export class App {
     box.replaceChildren();
     const items = [
       [stats.total, "networks watched"],
-      [stats.safe, "pass every check"],
+      [stats.passesChecks ?? stats.safe, "pass every check"],
       [stats.dontCall, "don't call: can send requests somewhere it does not declare"],
     ];
     for (const [value, label] of items) {

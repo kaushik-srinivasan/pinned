@@ -131,6 +131,52 @@ if (inBrowser) try {
   };
   const short = (hash) => String(hash || "").replace(/^sha256-/, "").slice(0, 8);
 
+  /** Every recorded change from the pinned version to the served one, oldest first. */
+  const chain = async (result) => {
+    try {
+      changeList = changeList || (await (await fetch(`https://${PINNED_HOST}/pinned/data/changes.json`, { cache: "no-store" })).json()).changes || [];
+    } catch {
+      return [];
+    }
+    const actual = short(result.actual);
+    const expected = short(result.expected);
+    const mine = changeList.filter((change) => change.networkUrl === result.networkUrl);
+    const steps = [];
+    let at = mine.find((change) => short(change.to) === actual);
+    while (at && steps.length < 10) {
+      steps.unshift(at);
+      if (short(at.from) === expected) break;
+      at = mine.find((change) => short(change.to) === short(at.from));
+    }
+    return steps;
+  };
+
+  /** Before/after view for the owner deciding whether to re-pin. */
+  const drawDiff = async (label, result) => {
+    const box = document.querySelector("#change-diff");
+    if (!box) return;
+    const steps = await chain(result);
+    box.replaceChildren();
+    const el = (tag, text = "", cls = "") => { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; };
+    box.append(el("h3", `Before you re-pin: what changed in ${label}`));
+    const cols = el("div", "", "cols");
+    cols.append(el("span", `Pinned (reviewed): ${short(result.expected)}`), el("span", "→"), el("span", `Served now: ${short(result.actual)}`));
+    box.append(cols);
+    if (!steps.length) box.append(el("p", "The index has no record of the steps in between; read the partner's files before re-pinning.", "muted"));
+    for (const step of steps) {
+      box.append(el("p", `${String(step.at).slice(0, 10)}: ${short(step.from)} → ${short(step.to)}`, "when"));
+      const list = el("ul");
+      for (const note of step.notes || []) {
+        for (const [prefix, sign, cls] of [["new ways out: ", "+ way out: ", "add"], ["agents added: ", "+ agent: ", "add"], ["agents edited: ", "~ agent edited: ", "mod"], ["agents removed: ", "- agent: ", "mod"]]) {
+          if (note.startsWith(prefix)) { note.slice(prefix.length).split("; ").forEach((part) => list.append(el("li", `${sign}${part}`, cls))); break; }
+          if (prefix === "agents removed: ") list.append(el("li", `~ ${note}`, "mod"));
+        }
+      }
+      box.append(list);
+    }
+    box.hidden = false;
+  };
+
   /** Check every pinned partner now and show the result, one line each. */
   const showPins = async () => {
     const lines = [];
@@ -141,12 +187,14 @@ if (inBrowser) try {
         if (result.status === "mismatch") {
           changed += 1;
           const notes = await whatChanged(result);
+          drawDiff(label, result);
           lines.push(`${label}: CHANGED since this site pinned it (fingerprint ${short(result.expected)} → ${short(result.actual)}${notes ? `; what changed: ${notes}` : ""}). Pin Guard will refuse it.`);
         } else lines.push(`${label}: matches the pin (${short(result.expected)}).`);
       }
     }
     status.className = changed ? "alert bad" : "alert good";
     status.textContent = `Pin Guard: on. ${lines.join(" ")}`;
+    if (!changed) document.querySelector("#change-diff")?.setAttribute("hidden", "");
     document.querySelector("#repin").disabled = !changed;
     return changed;
   };

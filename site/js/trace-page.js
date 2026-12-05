@@ -17,9 +17,11 @@ const LABELS = { page: "Page", user: "Visitor", consent: "Consent card", allowed
 export function displayItems(trace) {
   const callerHost = new URL(trace.caller.origin).host;
   const items = [];
+  // Recorded before the verdict was renamed; show today's words next to the old internal key.
+  const today = (text) => String(text ?? "").replace(/\bsafe_to_call\b/g, "Passes checks (the old internal key, safe_to_call, as recorded)");
   for (const step of trace.steps) {
     if (step.kind !== "trace") {
-      items.push({ side: "page", kind: step.kind, origin: "caller", who: LABELS[step.kind] || step.kind, text: step.text });
+      items.push({ side: "page", kind: step.kind, origin: "caller", who: LABELS[step.kind] || step.kind, text: today(step.text) });
       if (step.kind === "edit") items.push({ side: "agent", kind: "edit", origin: "pinned", who: "Pinned", text: "Definition changed. The caller's lock still holds the old fingerprint." });
       continue;
     }
@@ -40,7 +42,7 @@ export function displayItems(trace) {
 
 async function start() {
   const trace = await (await fetch(new URL("../data/trace.json", import.meta.url), { cache: "no-store" })).json();
-  document.querySelector("#how").textContent = `recorded ${trace.recordedAt.slice(0, 16).replace("T", " ")} UTC on the model ${trace.model} via ${trace.router}. ${trace.how}`;
+  document.querySelector("#how").textContent = `recorded ${trace.recordedAt.slice(0, 16).replace("T", " ")} UTC on the model ${trace.model} via ${trace.router}. ${trace.how} Recorded before the verdict "safe to call" was renamed "Passes checks"; the visitor's question is shown as asked.`;
   document.querySelector("#caller-note").textContent = `${trace.caller.name} at ${trace.caller.origin}, calling ${trace.partner.name} at ${trace.partner.origin}.`;
   const items = displayItems(trace);
   const lists = { page: document.querySelector("#page-steps"), agent: document.querySelector("#agent-steps") };

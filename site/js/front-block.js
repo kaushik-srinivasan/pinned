@@ -73,7 +73,11 @@ async function draw() {
     body.append(verdict);
     box.dataset.state = result.status === "match" ? "match" : "blocked";
   } catch (error) {
-    body.replaceChildren(make("p", `The live check could not finish (${error.message}). The test caller runs the same check: open it below.`, "muted"));
+    // Keep the last known result from the crawl; replace only the "checking" line.
+    const note = make("p", `The live check could not finish (${error.message}); the line above is the result from the last daily crawl. The test caller runs the same check: open it below.`, "muted");
+    const loading = body.querySelector(".loading");
+    if (loading) loading.replaceWith(note);
+    else body.append(note);
     box.dataset.state = "error";
   }
 }
