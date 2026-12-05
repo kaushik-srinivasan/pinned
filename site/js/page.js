@@ -567,7 +567,7 @@ export class App {
       const state = states[url];
       if (state) item.dataset.state = state;
       const label = { match: "unchanged", changed: "CHANGED", unreachable: "unreachable" }[state] || "not checked yet";
-      item.append(App.make("strong", pin.name || url), App.make("span", ` ${url}`, "mono small"), App.make("span", ` sha256-${pin.sha256.slice(0, 12)}…, pinned ${pin.pinnedAt.slice(0, 10)}: ${label} `));
+      item.append(App.make("strong", pin.name || url), App.make("span", ` ${url}`, "mono small"), App.make("span", " "), App.printNode(pin.sha256), App.make("span", ` pinned ${pin.pinnedAt.slice(0, 10)}: ${label} `));
       if (state === "changed" && App.pinNotes[url]?.length) {
         item.append(App.make("span", `What changed: ${App.pinNotes[url].join("; ")}. `, "pin-notes"));
       }
@@ -619,12 +619,18 @@ export class App {
       list.append(App.make("li", "No network has changed since it was first indexed. Each crawl compares every fingerprint with the last one and lists changes here.", "muted"));
       return;
     }
+    const seen = new Map();
     for (const change of feed.changes) {
+      const key = `${change.name}|${change.from}|${change.to}`;
+      if (seen.has(key)) seen.get(key).addresses += 1;
+      else seen.set(key, { ...change, addresses: 1 });
+    }
+    for (const change of seen.values()) {
       const item = document.createElement("li");
       // Not red: a new way out to the publisher's own site is not a fault. The report says where it goes.
       if (change.fixture || /TEST FIXTURE/.test(change.name || "")) item.append(App.make("span", "test fixture ", "host"));
       else if (change.ours) item.append(App.make("span", "this project ", "host"));
-      item.append(App.make("strong", change.name || change.networkUrl), App.make("span", ` ${change.at.slice(0, 10)}: ${change.from.slice(0, 10)}… to ${change.to.slice(0, 10)}…. ${(change.notes || []).join("; ") || "Definition edited."}`));
+      item.append(App.make("strong", change.name || change.networkUrl), App.make("span", ` ${change.at.slice(0, 10)}: `), App.make("code", change.from.slice(0, 8)), App.make("span", " → "), App.make("code", change.to.slice(0, 8)), App.make("span", `. ${(change.notes || []).join("; ") || "Definition edited."}${change.addresses > 1 ? ` (same change at ${change.addresses} addresses)` : ""}`));
       list.append(item);
     }
   }

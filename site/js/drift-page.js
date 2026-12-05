@@ -17,7 +17,7 @@ function changeItem(change) {
   item.append(make("strong", change.name || change.networkUrl), make("span", ` ${change.networkUrl}`, "mono small"));
   item.append(make("span", ` ${String(change.at).slice(0, 16).replace("T", " ")} UTC: `));
   item.append(make("span", change.items.map((entry) => entry.text).join("; ")));
-  if (change.fromSha || change.toSha) item.append(make("span", ` ${change.fromSha ? `sha256-${change.fromSha.slice(0, 12)}…` : "none"} to ${change.toSha ? `sha256-${change.toSha.slice(0, 12)}…` : "none"}`, "mono small"));
+  if (change.fromSha || change.toSha) item.append(make("span", ` ${change.fromSha ? change.fromSha.slice(0, 8) : "none"} → ${change.toSha ? change.toSha.slice(0, 8) : "none"}`, "mono small"));
   return item;
 }
 
@@ -35,7 +35,7 @@ function renderWatchList(list) {
       const name = make("td");
       name.append(make("strong", site.name), make("span", site.networkUrl, "host"));
       const status = site.readable ? "read OK" : "could not be read";
-      line.append(name, make("td", `${site.foundVia}${site.own ? " (ours)" : ""}`), make("td", String(site.checkedAt).slice(0, 16).replace("T", " "), "mono small"), make("td", status), make("td", site.fingerprint ? `${site.fingerprint}… (${site.versions} ${site.versions === 1 ? "version" : "versions"})` : "none", "mono small"), make("td", site.lastChange ? String(site.lastChange).slice(0, 10) : "none yet"));
+      line.append(name, make("td", `${site.foundVia}${site.own ? " (ours)" : ""}`), make("td", String(site.checkedAt).slice(0, 16).replace("T", " "), "mono small"), make("td", status), make("td", site.fingerprint ? `${String(site.fingerprint).slice(0, 8)} (${site.versions} ${site.versions === 1 ? "version" : "versions"})` : "none", "mono small"), make("td", site.lastChange ? String(site.lastChange).slice(0, 10) : "none yet"));
       rows.append(line);
     }
   };

@@ -70,7 +70,7 @@ export class Report {
         if (change.own) item.append(make("span", change.ours ? "this project " : "test fixture ", "host"));
         item.append(make("strong", change.name || change.networkUrl), make("span", ` ${change.networkUrl}`, "mono small"));
         item.append(make("span", ` ${change.at.slice(0, 10)}: ${(change.notes || []).join("; ") || "definition edited"}. `));
-        item.append(make("span", `sha256-${change.from.slice(0, 12)}… to sha256-${change.to.slice(0, 12)}…`, "mono small"));
+        item.append(make("span", `${change.from.slice(0, 8)} → ${change.to.slice(0, 8)}`, "mono small"));
         list.append(item);
       }
       card.append(list);
