@@ -17,7 +17,7 @@ export const VERDICTS = Object.freeze({
 });
 
 export const VERDICT_MEANING = Object.freeze({
-  safe_to_call: "Its published files give a request no way past its publisher's own site, and no file check failed.",
+  safe_to_call: "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
   check_first: "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
   dont_call: "It can pass a request to somewhere its own policy does not account for.",
   cannot_call: "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
