@@ -1,9 +1,9 @@
 {
  "networkUrl": "https://commontable-ethiopia.pages.dev/ministry_desk",
  "name": "CommonTable Ethiopia desk",
- "checkedAt": "2026-12-05T14:23:57.938Z",
+ "checkedAt": "2026-12-05T15:36:44.373Z",
  "verdict": "safe_to_call",
- "verdictText": "Safe to call",
+ "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
  "reach": "own",
  "callableFromOtherSites": true,
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-57f20b03c77ab033d138671bac863160ae5daa2ddcc3de247b9b2736f280d2a9",
    "firstSeen": "2026-12-03T23:21:18.174Z",
-   "lastSeen": "2026-12-05T14:23:57.938Z"
+   "lastSeen": "2026-12-05T15:36:44.373Z"
   }
  ],
  "changedRecently": false,

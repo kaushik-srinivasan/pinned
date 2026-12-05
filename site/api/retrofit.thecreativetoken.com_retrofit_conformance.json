@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://retrofit.thecreativetoken.com/retrofit_conformance",
  "name": "Retrofit assistant",
- "checkedAt": "2026-12-05T14:24:04.663Z",
+ "checkedAt": "2026-12-05T15:36:51.135Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-4bfb601c3d02d5d14b0cbd938397fcd5f37430f7ab82609575b7d9f4d03a8fb2",
    "firstSeen": "2026-11-30T16:28:56.942Z",
-   "lastSeen": "2026-12-05T14:24:04.663Z"
+   "lastSeen": "2026-12-05T15:36:51.135Z"
   }
  ],
  "changedRecently": false,

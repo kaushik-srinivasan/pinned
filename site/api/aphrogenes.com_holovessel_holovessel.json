@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
  "name": "Holovessel 络宇",
- "checkedAt": "2026-12-05T14:23:11.642Z",
+ "checkedAt": "2026-12-05T15:36:09.622Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-86ea0005c8e51c5ce62b25dbd9ee3e6de20ccdbb99b7e890c22c4511df3d96d1",
    "firstSeen": "2026-12-03T23:20:16.947Z",
-   "lastSeen": "2026-12-05T14:23:11.642Z"
+   "lastSeen": "2026-12-05T15:36:09.622Z"
   }
  ],
  "changedRecently": true,

@@ -85,7 +85,7 @@
     },
     {
      "kind": "verdict_changed",
-     "text": "verdict: Safe to call to Check first"
+     "text": "verdict: Passes checks to Check first"
     }
    ],
    "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
@@ -129,7 +129,7 @@
     },
     {
      "kind": "verdict_changed",
-     "text": "verdict: Check first to Safe to call"
+     "text": "verdict: Check first to Passes checks"
     }
    ],
    "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
@@ -157,7 +157,7 @@
     },
     {
      "kind": "verdict_changed",
-     "text": "verdict: Safe to call to Check first"
+     "text": "verdict: Passes checks to Check first"
     }
    ],
    "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
@@ -185,7 +185,7 @@
     },
     {
      "kind": "verdict_changed",
-     "text": "verdict: Check first to Safe to call"
+     "text": "verdict: Check first to Passes checks"
     }
    ],
    "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
@@ -213,7 +213,7 @@
     },
     {
      "kind": "verdict_changed",
-     "text": "verdict: Safe to call to Check first"
+     "text": "verdict: Passes checks to Check first"
     }
    ],
    "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
@@ -241,7 +241,7 @@
     },
     {
      "kind": "verdict_changed",
-     "text": "verdict: Check first to Safe to call"
+     "text": "verdict: Check first to Passes checks"
     }
    ],
    "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",

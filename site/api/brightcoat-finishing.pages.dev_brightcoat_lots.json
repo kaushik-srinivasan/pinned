@@ -1,9 +1,9 @@
 {
  "networkUrl": "https://brightcoat-finishing.pages.dev/brightcoat_lots",
  "name": "Brightcoat Finishing (Lot Trace Chain)",
- "checkedAt": "2026-12-05T14:23:42.002Z",
+ "checkedAt": "2026-12-05T15:36:31.665Z",
  "verdict": "safe_to_call",
- "verdictText": "Safe to call",
+ "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
  "reach": "own",
  "callableFromOtherSites": true,
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-506d2f6ff64cee5f34cbc386d61e74fe87bf8ae51f944ab7893270162be6e84b",
    "firstSeen": "2026-12-03T05:03:00.736Z",
-   "lastSeen": "2026-12-05T14:23:42.002Z"
+   "lastSeen": "2026-12-05T15:36:31.665Z"
   }
  ],
  "changedRecently": false,

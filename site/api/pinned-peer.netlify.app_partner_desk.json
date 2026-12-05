@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pinned-peer.netlify.app/partner_desk",
  "name": "Partner Desk (TEST PEER)",
- "checkedAt": "2026-12-05T14:23:19.222Z",
+ "checkedAt": "2026-12-05T15:36:16.663Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,7 +33,7 @@
    "what": "can hand the request to another site's agents"
   }
  ],
- "fingerprint": "sha256-bb6c9d499dd19650a1903b4b080a484d84dfe83b3791748049ca1a981bf056b8",
+ "fingerprint": "sha256-246c317af4c31019632d58a313a7a6287929edaffbcab6257027b81df93d3e2d",
  "fingerprints": [
   {
    "fingerprint": "sha256-c5b11903bf7e8824420c9673cd3fc727887983ef231088a11bf26556dd53fbdb",
@@ -44,10 +44,28 @@
    "fingerprint": "sha256-bb6c9d499dd19650a1903b4b080a484d84dfe83b3791748049ca1a981bf056b8",
    "firstSeen": "2026-12-05T14:23:19.222Z",
    "lastSeen": "2026-12-05T14:23:19.222Z"
+  },
+  {
+   "fingerprint": "sha256-246c317af4c31019632d58a313a7a6287929edaffbcab6257027b81df93d3e2d",
+   "firstSeen": "2026-12-05T15:36:16.663Z",
+   "lastSeen": "2026-12-05T15:36:16.663Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://pinned-peer.netlify.app/partner_desk",
+   "name": "Partner Desk (TEST PEER)",
+   "at": "2026-12-05T15:36:16.663Z",
+   "from": "bb6c9d499dd19650a1903b4b080a484d84dfe83b3791748049ca1a981bf056b8",
+   "to": "246c317af4c31019632d58a313a7a6287929edaffbcab6257027b81df93d3e2d",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: desk_agent"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://pinned-peer.netlify.app/partner_desk",
    "name": "Partner Desk (TEST PEER)",

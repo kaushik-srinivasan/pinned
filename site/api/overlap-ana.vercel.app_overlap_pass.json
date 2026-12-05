@@ -1,9 +1,9 @@
 {
  "networkUrl": "https://overlap-ana.vercel.app/overlap_pass",
  "name": "Overlap",
- "checkedAt": "2026-12-05T14:22:58.692Z",
+ "checkedAt": "2026-12-05T15:35:59.304Z",
  "verdict": "safe_to_call",
- "verdictText": "Safe to call",
+ "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
  "reach": "own",
  "callableFromOtherSites": true,
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-ab22d826f14f6dcb8d36870662b8c83c8a35d730c6cdb5bd52933d57d51d4618",
    "firstSeen": "2026-11-30T00:22:11.423Z",
-   "lastSeen": "2026-12-05T14:22:58.692Z"
+   "lastSeen": "2026-12-05T15:35:59.304Z"
   }
  ],
  "changedRecently": false,

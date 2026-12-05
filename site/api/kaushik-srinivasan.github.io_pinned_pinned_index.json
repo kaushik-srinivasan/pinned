@@ -1,9 +1,9 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
  "name": "Pinned (this index)",
- "checkedAt": "2026-12-05T14:23:16.238Z",
+ "checkedAt": "2026-12-05T15:36:14.877Z",
  "verdict": "safe_to_call",
- "verdictText": "Safe to call",
+ "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
  "reach": "own",
  "callableFromOtherSites": true,
@@ -20,7 +20,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
+ "fingerprint": "sha256-c25a8b8b2b697f123104a82105ed8320701ee014b37a0c2967d535de2a7ab881",
  "fingerprints": [
   {
    "fingerprint": "sha256-2f7d892e99c72f008881a6f1addbf637161444ab4ae65dabca950d6d783b6d23",
@@ -31,10 +31,28 @@
    "fingerprint": "sha256-524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
    "firstSeen": "2026-11-30T16:00:05.639Z",
    "lastSeen": "2026-12-05T14:23:16.238Z"
+  },
+  {
+   "fingerprint": "sha256-c25a8b8b2b697f123104a82105ed8320701ee014b37a0c2967d535de2a7ab881",
+   "firstSeen": "2026-12-05T15:36:14.877Z",
+   "lastSeen": "2026-12-05T15:36:14.877Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+   "name": "Pinned (this index)",
+   "at": "2026-12-05T15:36:14.877Z",
+   "from": "524e3321efba7362668b4b18b6647473cc66b947db90cac75c7757fbdd61eb9b",
+   "to": "c25a8b8b2b697f123104a82105ed8320701ee014b37a0c2967d535de2a7ab881",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: index_guide"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
    "name": "Pinned (this index)",

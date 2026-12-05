@@ -25,7 +25,7 @@
     },
     {
      "kind": "verdict_changed",
-     "text": "verdict: Safe to call to Check first"
+     "text": "verdict: Passes checks to Check first"
     }
    ],
    "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",

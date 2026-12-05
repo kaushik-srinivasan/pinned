@@ -1,9 +1,9 @@
 {
  "networkUrl": "https://citation-mirror.vercel.app/citation_mirror",
  "name": "Citation Mirror",
- "checkedAt": "2026-12-05T14:22:56.773Z",
+ "checkedAt": "2026-12-05T15:35:57.887Z",
  "verdict": "safe_to_call",
- "verdictText": "Safe to call",
+ "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
  "reach": "own",
  "callableFromOtherSites": true,
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-44f490fa593d4ca5472339a3dfc9c101b7650d0e82f8ba97afa5f7e865d724ef",
    "firstSeen": "2026-11-30T00:22:11.070Z",
-   "lastSeen": "2026-12-05T14:22:56.773Z"
+   "lastSeen": "2026-12-05T15:35:57.887Z"
   }
  ],
  "changedRecently": false,

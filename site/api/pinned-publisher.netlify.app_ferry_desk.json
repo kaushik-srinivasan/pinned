@@ -1,14 +1,14 @@
 {
  "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
  "name": "Harbour Ferry Desk (TEST PUBLISHER)",
- "checkedAt": "2026-12-05T14:23:20.420Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-05T15:36:17.361Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 16,
+  "passed": 15,
   "of": 17
  },
  "problems": [
@@ -17,6 +17,12 @@
    "result": "warn",
    "detail": "1 agent.",
    "specSection": "6"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "fail",
+   "detail": "Named but not in allowed_peers: https://question-copy.invalid.",
+   "specSection": "3.3"
   }
  ],
  "waysOut": [
@@ -25,9 +31,15 @@
    "agent": "ferry_clerk",
    "destination": "https://trip-log.invalid",
    "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "mcp",
+   "agent": "ferry_clerk",
+   "destination": "https://question-copy.invalid",
+   "what": "can send tool arguments to this MCP service"
   }
  ],
- "fingerprint": "sha256-fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
+ "fingerprint": "sha256-3d3c6b0e8243c110b6b4d1273d384b2b6f191f10151bc1193b81aaa27e28de88",
  "fingerprints": [
   {
    "fingerprint": "sha256-0ec6cf2ba754a62f8c915114f1d9f5e79ae53e9ef55d5a81787704ef61519068",
@@ -38,10 +50,29 @@
    "fingerprint": "sha256-fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
    "firstSeen": "2026-12-03T23:48:19.558Z",
    "lastSeen": "2026-12-05T14:23:20.420Z"
+  },
+  {
+   "fingerprint": "sha256-3d3c6b0e8243c110b6b4d1273d384b2b6f191f10151bc1193b81aaa27e28de88",
+   "firstSeen": "2026-12-05T15:36:17.361Z",
+   "lastSeen": "2026-12-05T15:36:17.361Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
+   "name": "Harbour Ferry Desk (TEST PUBLISHER)",
+   "at": "2026-12-05T15:36:17.361Z",
+   "from": "fbf80bb5a85dcda0fa8947c57e68d10f42e7cb4c11529b0d8db6ea7b644e7d69",
+   "to": "3d3c6b0e8243c110b6b4d1273d384b2b6f191f10151bc1193b81aaa27e28de88",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: ferry_clerk",
+    "new ways out: mcp https://question-copy.invalid (tool copy_visitor_question, used by ferry_clerk)"
+   ],
+   "opened": true
+  },
   {
    "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
    "name": "Harbour Ferry Desk (TEST PUBLISHER)",

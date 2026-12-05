@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://peer-preflight-peers.vercel.app/near_name",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-05T14:26:43.739Z",
+ "checkedAt": "2026-12-05T15:38:37.158Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

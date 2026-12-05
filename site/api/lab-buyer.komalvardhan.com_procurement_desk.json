@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lab-buyer.komalvardhan.com/procurement_desk",
  "name": "OpenRFQ Procurement Desk",
- "checkedAt": "2026-12-05T14:23:15.349Z",
+ "checkedAt": "2026-12-05T15:36:14.356Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -60,7 +60,7 @@
   {
    "fingerprint": "sha256-8b4506b90c1a6e384dbe48eb49a5052ba05088ec4cb97576ab26ad0d4e47d39c",
    "firstSeen": "2026-12-01T23:53:37.584Z",
-   "lastSeen": "2026-12-05T14:23:15.349Z"
+   "lastSeen": "2026-12-05T15:36:14.356Z"
   }
  ],
  "changedRecently": true,

@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T14:26:44.071Z",
- "networks": 266,
+ "generatedAt": "2026-12-05T15:38:37.475Z",
+ "networks": 271,
  "files": {
-  "index.json": "sha256-9a76b7688fcc6e2559ca6c3c482f3766f1bdcbcf6fa2dc373ee3515e33728481",
-  "history.json": "sha256-2e75900797bed3a0401e467f23dd5b1c553749864807f3e664f56dc1da0ace91",
-  "changes.json": "sha256-eae988290efb8fb5342a0e879fba514ed18c7c1f5273b011d59067392190c466",
-  "agents.lock.json": "sha256-0effbee0a0d61a9754f6ec2a455d7b075cb14fb1ec0c1ecf53ebd034f21c36f1"
+  "index.json": "sha256-4e05ee6f46cdbb583213a09e4f07291fbd0cb248d4645a23c4531d82abac3ce2",
+  "history.json": "sha256-c623de728413a0be7a60b827c7cdc80300fbb33a1895e3b839182154c4322588",
+  "changes.json": "sha256-fce4a1159bcd1805525bbe359e442e6d78236ddfa0245e0639f97803fab1691d",
+  "agents.lock.json": "sha256-da347632726fa1acebcbc43588f4bc70e10704b2d15a588353e04ade262c39d0"
  },
  "verify": "gh attestation verify agents.lock.json --repo kaushik-srinivasan/pinned"
 }

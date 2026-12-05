@@ -1,0 +1,53 @@
+{
+ "networkUrl": "https://soi-light-table.pages.dev/soi",
+ "name": "Soi",
+ "checkedAt": "2026-12-05T15:36:48.402Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "soi_guide",
+   "destination": "https://sending-rules-vn.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "soi_guide",
+   "destination": "https://receiving-rules-jp.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "soi_guide",
+   "destination": "https://ben-moi-manpower-demo.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://soi-light-table.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
+   "firstSeen": "2026-12-05T15:36:48.402Z",
+   "lastSeen": "2026-12-05T15:36:48.402Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/soi-light-table.pages.dev_soi.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

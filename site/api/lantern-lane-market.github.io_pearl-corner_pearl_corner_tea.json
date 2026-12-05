@@ -1,9 +1,9 @@
 {
  "networkUrl": "https://lantern-lane-market.github.io/pearl-corner/pearl_corner_tea",
  "name": "Pearl Corner Assistant",
- "checkedAt": "2026-12-05T14:24:14.541Z",
+ "checkedAt": "2026-12-05T15:36:58.200Z",
  "verdict": "safe_to_call",
- "verdictText": "Safe to call",
+ "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
  "reach": "own",
  "callableFromOtherSites": true,
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-f38de26758e91f1bb43944516134c34d9d54c7515b5e36caee011f4e7cbbed43",
    "firstSeen": "2026-11-30T16:29:06.604Z",
-   "lastSeen": "2026-12-05T14:24:14.541Z"
+   "lastSeen": "2026-12-05T15:36:58.200Z"
   }
  ],
  "changedRecently": false,
