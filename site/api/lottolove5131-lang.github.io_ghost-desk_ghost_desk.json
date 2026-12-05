@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lottolove5131-lang.github.io/ghost-desk/ghost_desk",
  "name": "Ghost Containers Desk Assistant",
- "checkedAt": "2026-12-04T06:00:39.195Z",
+ "checkedAt": "2026-12-05T14:25:22.531Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-eccc079a1a8f9db5b89f8069e79f932e7942ac132c561669b4a2767934d4af02",
    "firstSeen": "2026-12-01T23:54:49.904Z",
-   "lastSeen": "2026-12-04T06:00:39.195Z"
+   "lastSeen": "2026-12-05T14:25:22.531Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop",
  "name": "Harbor Shop Assistant",
- "checkedAt": "2026-12-04T06:00:40.648Z",
+ "checkedAt": "2026-12-05T14:25:24.198Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-e36ab3503c6b72a6d79f270123465f1ef241bf8da5fc47316a08b23720462d1d",
    "firstSeen": "2026-12-01T23:54:50.601Z",
-   "lastSeen": "2026-12-04T06:00:40.648Z"
+   "lastSeen": "2026-12-05T14:25:24.198Z"
   }
  ],
  "changedRecently": false,

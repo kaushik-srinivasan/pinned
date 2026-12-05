@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T06:01:52.602Z",
+ "generatedAt": "2026-12-05T14:26:44.071Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "files": {
   "lock": "../data/agents.lock.json",
@@ -91,6 +91,10 @@
   "https://commontable-imf.pages.dev/imf_desk": "commontable-imf.pages.dev_imf_desk",
   "https://agent-porter-site.vercel.app/agent_porter": "agent-porter-site.vercel.app_agent_porter",
   "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub": "eyeoverthink.github.io_sva-agentic-web_sva_verifier_hub",
+  "https://webinstudio-plugins.github.io/recalldesk/recall_desk": "webinstudio-plugins.github.io_recalldesk_recall_desk",
+  "https://one-notice.sweet-mode-34ca.workers.dev/one_notice": "one-notice.sweet-mode-34ca.workers.dev_one_notice",
+  "https://connectknot.com/verified/knot_verified": "connectknot.com_verified_knot_verified",
+  "https://knot-verified-concierge.pages.dev/resilient_concierge": "knot-verified-concierge.pages.dev_resilient_concierge",
   "https://retrofit.thecreativetoken.com/retrofit_conformance": "retrofit.thecreativetoken.com_retrofit_conformance",
   "https://boond-shop.boond-shop.workers.dev/boond": "boond-shop.boond-shop.workers.dev_boond",
   "https://rule-in-force.onrender.com/rule_in_force": "rule-in-force.onrender.com_rule_in_force",
@@ -266,6 +270,9 @@
   "https://trust-hub-llm.2738777.workers.dev/harbor_mirror/harbor_mirror": "trust-hub-llm.2738777.workers.dev_harbor_mirror_harbor_mirror",
   "https://pricing-beacon-mcp.vercel.app/mcp": "pricing-beacon-mcp.vercel.app_mcp",
   "https://joyy28879-netizen.github.io/indie-arcade-agentic/asset_foundry": "joyy28879-netizen.github.io_indie-arcade-agentic_asset_foundry",
+  "https://one-notice-council.sweet-mode-34ca.workers.dev/quillhaven_town_council": "one-notice-council.sweet-mode-34ca.workers.dev_quillhaven_town_council",
+  "https://one-notice-utility.sweet-mode-34ca.workers.dev/brindle_water_and_power": "one-notice-utility.sweet-mode-34ca.workers.dev_brindle_water_and_power",
+  "https://one-notice-clinic.sweet-mode-34ca.workers.dev/quillhaven_family_clinic": "one-notice-clinic.sweet-mode-34ca.workers.dev_quillhaven_family_clinic",
   "https://demo-denied.thecreativetoken.com/none": "demo-denied.thecreativetoken.com_none",
   "https://peer-preflight-peers.vercel.app/near_name": "peer-preflight-peers.vercel.app_near_name"
  }

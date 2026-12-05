@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://knot-verified-concierge.pages.dev/resilient_concierge",
+ "name": "Resilient Open Web Concierge",
+ "checkedAt": "2026-12-05T14:24:03.084Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "resilient_router",
+   "destination": "https://connectknot.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://knot-verified-concierge.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-b7d01eac58cdeb6beadd04e36dcf8d8c3da5eda07d2447e76d6f142348d58688",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b7d01eac58cdeb6beadd04e36dcf8d8c3da5eda07d2447e76d6f142348d58688",
+   "firstSeen": "2026-12-05T14:24:03.084Z",
+   "lastSeen": "2026-12-05T14:24:03.084Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/knot-verified-concierge.pages.dev_resilient_concierge.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

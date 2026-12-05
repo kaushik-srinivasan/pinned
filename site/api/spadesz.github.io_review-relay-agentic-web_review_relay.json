@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://spadesz.github.io/review-relay-agentic-web/review_relay",
  "name": "Review Relay",
- "checkedAt": "2026-12-04T06:00:12.800Z",
+ "checkedAt": "2026-12-05T14:24:58.819Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-9a082b1266307534691d2ae86ef88e2cda1f9f3adf0a4bcf5bc9626c517a42bd",
    "firstSeen": "2026-11-30T16:29:44.375Z",
-   "lastSeen": "2026-12-04T06:00:12.800Z"
+   "lastSeen": "2026-12-05T14:24:58.819Z"
   }
  ],
  "changedRecently": false,

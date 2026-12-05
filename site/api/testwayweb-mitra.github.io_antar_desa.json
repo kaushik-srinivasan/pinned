@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://testwayweb-mitra.github.io/antar_desa",
  "name": "Antar Desa",
- "checkedAt": "2026-12-04T06:00:17.757Z",
+ "checkedAt": "2026-12-05T14:25:03.823Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-3e72a6b632cebd48eea5b42847744f15f8ed555bebbbcd7c695d5e72c561088c",
    "firstSeen": "2026-12-01T23:54:38.918Z",
-   "lastSeen": "2026-12-04T06:00:17.757Z"
+   "lastSeen": "2026-12-05T14:25:03.823Z"
   }
  ],
  "changedRecently": false,

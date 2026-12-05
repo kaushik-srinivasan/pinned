@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pnrs.is-a.dev/experiences/metropass_experiences",
  "name": "MetroPass Experiences",
- "checkedAt": "2026-12-04T05:59:08.567Z",
+ "checkedAt": "2026-12-05T14:23:54.145Z",
  "verdict": "safe_to_call",
  "verdictText": "Safe to call",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-73f005524850c972c2cf62002b29d0fb348f4a2a6e77309294695f607e07c430",
    "firstSeen": "2026-12-03T23:21:14.261Z",
-   "lastSeen": "2026-12-04T05:59:08.567Z"
+   "lastSeen": "2026-12-05T14:23:54.145Z"
   }
  ],
  "changedRecently": false,

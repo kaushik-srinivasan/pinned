@@ -1,0 +1,53 @@
+{
+ "networkUrl": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
+ "name": "One Notice",
+ "checkedAt": "2026-12-05T14:24:01.475Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "rules_reader",
+   "destination": "https://one-notice-council.sweet-mode-34ca.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "rules_reader",
+   "destination": "https://one-notice-utility.sweet-mode-34ca.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "rules_reader",
+   "destination": "https://one-notice-clinic.sweet-mode-34ca.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://one-notice.sweet-mode-34ca.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9c6c633399f0d078c468ef12126cb4293cf1a0d6846adfd2c785952942a6997e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9c6c633399f0d078c468ef12126cb4293cf1a0d6846adfd2c785952942a6997e",
+   "firstSeen": "2026-12-05T14:24:01.475Z",
+   "lastSeen": "2026-12-05T14:24:01.475Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/one-notice.sweet-mode-34ca.workers.dev_one_notice.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

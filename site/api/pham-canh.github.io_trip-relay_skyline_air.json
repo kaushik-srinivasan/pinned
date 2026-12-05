@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pham-canh.github.io/trip-relay/skyline_air",
  "name": "Trip Relay",
- "checkedAt": "2026-12-04T05:58:05.765Z",
+ "checkedAt": "2026-12-05T14:23:04.946Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-96a038309384f707bd5af5274859cc0716ac3747f4d40d70d4d0930aabe18d8b",
    "firstSeen": "2026-11-30T00:22:12.796Z",
-   "lastSeen": "2026-12-04T05:58:05.765Z"
+   "lastSeen": "2026-12-05T14:23:04.946Z"
   }
  ],
  "changedRecently": false,
