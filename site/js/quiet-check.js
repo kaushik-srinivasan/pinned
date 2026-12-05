@@ -99,6 +99,7 @@ export class QuietCheck {
         kind: "mcp",
         agent: agentName,
         destination: QuietCheck.originOf(tool.url, base) || String(tool.url || "unknown service"),
+        tools: Array.isArray(tool.tools) ? tool.tools.map(String).slice(0, 5) : [],
         what: "can send tool arguments to this MCP service",
       };
     }

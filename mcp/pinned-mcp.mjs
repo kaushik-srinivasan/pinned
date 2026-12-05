@@ -81,7 +81,7 @@ const TOOLS = [
   {
     name: "get_verdict",
     title: "Pinned's verdict on a network",
-    description: "Safe to call / Check first / Don't call / Can't be called, with reach, file checks, problems and ways out, from the last crawl.",
+    description: "Passes checks / Check first / Don't call / Can't be called, with reach, file checks, problems and ways out, from the last crawl.",
     inputSchema: { type: "object", properties: { networkUrl: { type: "string" } }, required: ["networkUrl"] },
   },
   {

@@ -72,7 +72,7 @@ rewrite("index.html", {
   harm: html(`${stats.dontCall} of the ${stats.total} agent networks Pinned watches`),
   stats: [
     tile(stats.total, "networks watched"),
-    tile(stats.safe, "safe to call"),
+    tile(stats.safe, "pass every check"),
     tile(stats.dontCall, "don't call: can send requests somewhere it does not declare"),
     tile(drift.week.edits ?? drift.week.changes, `real edits by other publishers in ${drift.windowDays} days, plus ${drift.week.appeared ?? 0} networks newly listed →`, "drift.html"),
   ].join(""),
