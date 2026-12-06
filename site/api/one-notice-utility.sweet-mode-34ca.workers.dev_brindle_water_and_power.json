@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://one-notice-utility.sweet-mode-34ca.workers.dev/brindle_water_and_power",
  "name": "Brindle Water and Power Assistant",
- "checkedAt": "2026-12-05T15:38:33.711Z",
+ "checkedAt": "2026-12-06T14:28:28.101Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-d78eb9810fd3ee382fc0180116817acba7bd7c4a9c07f9a70274245dffeaaa71",
    "firstSeen": "2026-12-05T14:26:41.912Z",
-   "lastSeen": "2026-12-05T15:38:33.711Z"
+   "lastSeen": "2026-12-06T14:28:28.101Z"
   }
  ],
  "changedRecently": false,

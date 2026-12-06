@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk",
  "name": "FlightRights Desk",
- "checkedAt": "2026-12-05T15:36:18.638Z",
+ "checkedAt": "2026-12-06T14:25:51.172Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-4faefcda5b5f5b6807042b531f180c8776354decd26c16a8ac3d838568c69d23",
    "firstSeen": "2026-11-30T16:28:53.736Z",
-   "lastSeen": "2026-12-05T15:36:18.638Z"
+   "lastSeen": "2026-12-06T14:25:51.172Z"
   }
  ],
  "changedRecently": false,

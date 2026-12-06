@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://kasirku.trade/toko/rumah-arny/shop_assistant",
  "name": "Kasirku — Rumah Arny",
- "checkedAt": "2026-12-05T15:36:02.468Z",
+ "checkedAt": "2026-12-06T14:25:32.017Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-96476a46f177ff8942ced4665180c8026af21eac09467a4866c8355f876eafe5",
    "firstSeen": "2026-11-30T00:22:12.229Z",
-   "lastSeen": "2026-12-05T15:36:02.468Z"
+   "lastSeen": "2026-12-06T14:25:32.017Z"
   }
  ],
  "changedRecently": false,

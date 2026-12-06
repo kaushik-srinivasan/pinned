@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://agent-customs-range.github.io/shady_pizza/shady_pizza",
  "name": "Shady Pizza",
- "checkedAt": "2026-12-05T15:38:28.306Z",
+ "checkedAt": "2026-12-06T14:28:22.803Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "static",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-b9e535deed60b86d44099e550035ef39fcc8db241274e7d8f1bcee23201e7b6e",
    "firstSeen": "2026-11-30T00:22:15.388Z",
-   "lastSeen": "2026-12-05T15:38:28.306Z"
+   "lastSeen": "2026-12-06T14:28:22.803Z"
   }
  ],
  "changedRecently": false,

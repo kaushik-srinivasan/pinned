@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk",
  "name": "QuakeShield Desk",
- "checkedAt": "2026-12-05T15:36:37.667Z",
+ "checkedAt": "2026-12-06T14:26:13.970Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-fe4f4ffa62fc600bfcf8323084b265f2edce395f7fdec704f31e8b6f88bdc5b8",
    "firstSeen": "2026-12-03T23:21:10.304Z",
-   "lastSeen": "2026-12-05T15:36:37.667Z"
+   "lastSeen": "2026-12-06T14:26:13.970Z"
   }
  ],
  "changedRecently": false,

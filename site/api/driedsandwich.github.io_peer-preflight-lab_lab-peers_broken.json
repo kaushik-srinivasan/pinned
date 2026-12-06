@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/broken",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-05T15:38:10.174Z",
+ "checkedAt": "2026-12-06T14:28:02.307Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-610091f515c28c3bcd9cdf647f2f5f146f60d89470203eb1973cba46195a8dab",
    "firstSeen": "2026-11-30T16:30:22.628Z",
-   "lastSeen": "2026-12-05T15:38:10.174Z"
+   "lastSeen": "2026-12-06T14:28:02.307Z"
   }
  ],
  "changedRecently": false,

@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://rulecard-lantern.vercel.app/lantern_rulecard",
  "name": "Lantern Indie Game Jam · Rulecard",
- "checkedAt": "2026-12-05T15:38:25.751Z",
+ "checkedAt": "2026-12-06T14:28:19.193Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "static",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-77ebaa45dbbc22de646362b34cd0ea71cc83f3eb275b2f8f510417e651d11234",
    "firstSeen": "2026-12-01T23:55:35.788Z",
-   "lastSeen": "2026-12-05T15:38:25.751Z"
+   "lastSeen": "2026-12-06T14:28:19.193Z"
   }
  ],
  "changedRecently": false,

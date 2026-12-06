@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://oc-unitn-node.github.io/unitn_networks",
+ "name": "UniTrento – International Office (unofficial) – Opportunity Kit",
+ "checkedAt": "2026-12-06T14:28:31.291Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "unitn_networks_node",
+   "destination": "https://oc-trento-node.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://oc-unitn-node.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a4c31d41f736296066511e762f4384ea7807dbcc8d8a7daf6e8e08d7ef52ac43",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a4c31d41f736296066511e762f4384ea7807dbcc8d8a7daf6e8e08d7ef52ac43",
+   "firstSeen": "2026-12-06T14:28:31.291Z",
+   "lastSeen": "2026-12-06T14:28:31.291Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/oc-unitn-node.github.io_unitn_networks.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

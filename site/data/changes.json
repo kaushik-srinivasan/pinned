@@ -1,6 +1,56 @@
 {
  "changes": [
   {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-06T14:26:00.790Z",
+   "from": "1ad5c45dfb87893664fcd038bf997eaaf4ea5bba84d024aa53d15fdc6b6ee8ef",
+   "to": "871d14d1b372fbad0459284e92675637178315c769e830c22386b4c5aba29ab2",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://pinned-peer.netlify.app/partner_desk",
+   "name": "Partner Desk (TEST PEER)",
+   "at": "2026-12-06T14:25:48.606Z",
+   "from": "246c317af4c31019632d58a313a7a6287929edaffbcab6257027b81df93d3e2d",
+   "to": "ac65b3f4d57217b27b794175a2fb78808350473b50f808884845f31e185e7361",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: desk_agent"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk",
+   "name": "Partner Desk (TEST PEER)",
+   "at": "2026-12-06T14:25:47.732Z",
+   "from": "246c317af4c31019632d58a313a7a6287929edaffbcab6257027b81df93d3e2d",
+   "to": "ac65b3f4d57217b27b794175a2fb78808350473b50f808884845f31e185e7361",
+   "fixture": false,
+   "ours": true,
+   "notes": [
+    "agents edited: desk_agent"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-06T14:25:47.233Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
    "name": "Harbour Ferry Desk (TEST PUBLISHER)",
    "at": "2026-12-05T15:36:17.361Z",

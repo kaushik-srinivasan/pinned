@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://peer-preflight-peers.vercel.app/honest",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-05T15:37:07.406Z",
+ "checkedAt": "2026-12-06T14:26:51.134Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "static",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-b18c08725fcf08a8e6e6f2cfdfe1e5a9de935c0821b0edb689b833ca3c311766",
    "firstSeen": "2026-11-30T16:29:20.586Z",
-   "lastSeen": "2026-12-05T15:37:07.406Z"
+   "lastSeen": "2026-12-06T14:26:51.134Z"
   }
  ],
  "changedRecently": false,

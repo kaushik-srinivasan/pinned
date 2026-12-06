@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://pham-canh.github.io./harbor_hotel",
  "name": "Harbor Hotel Assistant",
- "checkedAt": "2026-12-05T15:37:39.009Z",
+ "checkedAt": "2026-12-06T14:27:26.877Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-caf94852b93ace91b32482b80e3ffb97cc70f7a4ca9411f596c2a53ce5ef2086",
    "firstSeen": "2026-11-30T00:22:17.528Z",
-   "lastSeen": "2026-12-05T15:37:39.009Z"
+   "lastSeen": "2026-12-06T14:27:26.877Z"
   }
  ],
  "changedRecently": false,

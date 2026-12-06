@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
  "name": "Gatehouse",
- "checkedAt": "2026-12-05T15:36:26.756Z",
+ "checkedAt": "2026-12-06T14:26:00.790Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -33,7 +33,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-1ad5c45dfb87893664fcd038bf997eaaf4ea5bba84d024aa53d15fdc6b6ee8ef",
+ "fingerprint": "sha256-871d14d1b372fbad0459284e92675637178315c769e830c22386b4c5aba29ab2",
  "fingerprints": [
   {
    "fingerprint": "sha256-a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
@@ -59,10 +59,26 @@
    "fingerprint": "sha256-1ad5c45dfb87893664fcd038bf997eaaf4ea5bba84d024aa53d15fdc6b6ee8ef",
    "firstSeen": "2026-12-05T14:23:35.899Z",
    "lastSeen": "2026-12-05T15:36:26.756Z"
+  },
+  {
+   "fingerprint": "sha256-871d14d1b372fbad0459284e92675637178315c769e830c22386b4c5aba29ab2",
+   "firstSeen": "2026-12-06T14:26:00.790Z",
+   "lastSeen": "2026-12-06T14:26:00.790Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-06T14:26:00.790Z",
+   "from": "1ad5c45dfb87893664fcd038bf997eaaf4ea5bba84d024aa53d15fdc6b6ee8ef",
+   "to": "871d14d1b372fbad0459284e92675637178315c769e830c22386b4c5aba29ab2",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
   {
    "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
    "name": "Gatehouse",

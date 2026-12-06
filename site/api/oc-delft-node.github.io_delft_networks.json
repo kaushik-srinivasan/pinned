@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://oc-delft-node.github.io/delft_networks",
+ "name": "TU Delft – opportunities (unofficial) – Opportunity Kit",
+ "checkedAt": "2026-12-06T14:28:32.529Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "delft_networks_node",
+   "destination": "https://oc-trento-node.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "delft_networks_node",
+   "destination": "https://oc-rogue-test.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://oc-delft-node.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-c958caffe54f0bac7fef6b15bb3e55cb23efce61a469849cac84f8f56b680295",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c958caffe54f0bac7fef6b15bb3e55cb23efce61a469849cac84f8f56b680295",
+   "firstSeen": "2026-12-06T14:28:32.529Z",
+   "lastSeen": "2026-12-06T14:28:32.529Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/oc-delft-node.github.io_delft_networks.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

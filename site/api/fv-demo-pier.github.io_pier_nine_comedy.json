@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://fv-demo-pier.github.io/pier_nine_comedy",
  "name": "Pier Nine Comedy Assistant",
- "checkedAt": "2026-12-05T15:38:23.204Z",
+ "checkedAt": "2026-12-06T14:28:16.125Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-635191bbaec5d93686b9d7706b0a53b6a850bf6fb7fafee0bea412286dd75b40",
    "firstSeen": "2026-12-01T23:55:32.848Z",
-   "lastSeen": "2026-12-05T15:38:23.204Z"
+   "lastSeen": "2026-12-06T14:28:16.125Z"
   }
  ],
  "changedRecently": false,

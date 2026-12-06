@@ -1,0 +1,59 @@
+{
+ "networkUrl": "https://opportunity-compass.github.io/opportunity_compass",
+ "name": "Opportunity Compass",
+ "checkedAt": "2026-12-06T14:26:28.732Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "compass_assistant",
+   "destination": "https://deadline-desk-agent.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "call_source_checker",
+   "destination": "https://oc-unitn-node.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "call_source_checker",
+   "destination": "https://oc-trento-node.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "call_source_checker",
+   "destination": "https://oc-delft-node.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://opportunity-compass.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-5663e0026dedcf076964d66fe1d9701267f5790b3ed3f591184feab254b7cc70",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-5663e0026dedcf076964d66fe1d9701267f5790b3ed3f591184feab254b7cc70",
+   "firstSeen": "2026-12-06T14:26:28.732Z",
+   "lastSeen": "2026-12-06T14:26:28.732Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/opportunity-compass.github.io_opportunity_compass.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

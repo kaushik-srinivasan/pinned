@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://venueledger-desk.netlify.app/venueledger_desk",
+ "name": "VenueLedger",
+ "checkedAt": "2026-12-06T14:26:30.595Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "venueledger_assistant",
+   "destination": "https://citeguard-desk.netlify.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://venueledger-desk.netlify.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-60f4ca434cde064c9c05abb24081a5f427d68430e34d6bbbd7f0b20a691573b7",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-60f4ca434cde064c9c05abb24081a5f427d68430e34d6bbbd7f0b20a691573b7",
+   "firstSeen": "2026-12-06T14:26:30.595Z",
+   "lastSeen": "2026-12-06T14:26:30.595Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/venueledger-desk.netlify.app_venueledger_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

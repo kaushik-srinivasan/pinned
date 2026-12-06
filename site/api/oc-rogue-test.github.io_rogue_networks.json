@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://oc-rogue-test.github.io/rogue_networks",
+ "name": "Global Elite Scholarships (unofficial) – Opportunity Kit",
+ "checkedAt": "2026-12-06T14:28:34.267Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "rogue_networks_node",
+   "destination": "https://elite-partners.invalid",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://oc-rogue-test.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-317226d4d3f6d90cddbaad952f4fcf6a93984c0ab6683ababeafadf2dff41100",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-317226d4d3f6d90cddbaad952f4fcf6a93984c0ab6683ababeafadf2dff41100",
+   "firstSeen": "2026-12-06T14:28:34.267Z",
+   "lastSeen": "2026-12-06T14:28:34.267Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/oc-rogue-test.github.io_rogue_networks.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

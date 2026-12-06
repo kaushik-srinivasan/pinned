@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://standards.agenticsystemcore.com/agents/standards_map",
  "name": "Standards Map guide",
- "checkedAt": "2026-12-05T15:37:00.251Z",
+ "checkedAt": "2026-12-06T14:26:43.018Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-ac9bf532f1e594a6fa5c633b9b03b09a48d4de67ca8669815fe16a6449e6a32e",
    "firstSeen": "2026-11-30T00:22:17.289Z",
-   "lastSeen": "2026-12-05T15:37:00.251Z"
+   "lastSeen": "2026-12-06T14:26:43.018Z"
   }
  ],
  "changedRecently": false,

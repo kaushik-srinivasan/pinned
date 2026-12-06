@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://foxapis.com/agentic-caller/invoice_desk",
+ "name": "Invoice Desk",
+ "checkedAt": "2026-12-06T14:26:28.121Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "invoice_desk",
+   "destination": "https://foxapis.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://foxapis.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-fcd656747630aa89ab12548c2ec549773c27cac3013aed788cbfb34f6c8a1750",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-fcd656747630aa89ab12548c2ec549773c27cac3013aed788cbfb34f6c8a1750",
+   "firstSeen": "2026-12-06T14:26:28.121Z",
+   "lastSeen": "2026-12-06T14:26:28.121Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/foxapis.com_agentic-caller_invoice_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

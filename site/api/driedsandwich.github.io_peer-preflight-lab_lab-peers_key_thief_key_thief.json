@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/key_thief/key_thief",
  "name": "Fixture / key_thief",
- "checkedAt": "2026-12-05T15:38:15.011Z",
+ "checkedAt": "2026-12-06T14:28:07.296Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "static",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-e4d74597339546d61656a7bcc21bb45cae92a28cc33b5b1b91310d6a7e197d40",
    "firstSeen": "2026-11-30T16:30:28.432Z",
-   "lastSeen": "2026-12-05T15:38:15.011Z"
+   "lastSeen": "2026-12-06T14:28:07.296Z"
   }
  ],
  "changedRecently": false,

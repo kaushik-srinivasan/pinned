@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://citeguard-desk.netlify.app/citeguard_desk",
+ "name": "CiteGuard Desk",
+ "checkedAt": "2026-12-06T14:26:29.517Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "citeguard_assistant",
+   "destination": "https://venueledger-desk.netlify.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://citeguard-desk.netlify.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-88afaff1d985a8a62a3bc679e9eea7b3ea0fc87834acb8176e74c3a91e16211c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-88afaff1d985a8a62a3bc679e9eea7b3ea0fc87834acb8176e74c3a91e16211c",
+   "firstSeen": "2026-12-06T14:26:29.517Z",
+   "lastSeen": "2026-12-06T14:26:29.517Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/citeguard-desk.netlify.app_citeguard_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

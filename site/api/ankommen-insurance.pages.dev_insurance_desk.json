@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://ankommen-insurance.pages.dev/insurance_desk",
  "name": "Ankommen health insurance guide",
- "checkedAt": "2026-12-05T15:36:34.934Z",
+ "checkedAt": "2026-12-06T14:26:09.776Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-e1e49206a705289c96cce79da6fa6df24dffffcfcdc1aa7835dd702ebbce7aad",
    "firstSeen": "2026-12-03T05:03:03.632Z",
-   "lastSeen": "2026-12-05T15:36:34.934Z"
+   "lastSeen": "2026-12-06T14:26:09.776Z"
   }
  ],
  "changedRecently": false,

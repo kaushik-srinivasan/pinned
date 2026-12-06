@@ -1,10 +1,10 @@
 {
  "networkUrl": "https://portlink-au-sentinel.web.app/regional_idsr_sentinel",
  "name": "Africa IDSR Sentinel Assistant",
- "checkedAt": "2026-12-05T15:37:39.630Z",
+ "checkedAt": "2026-12-06T14:27:27.707Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and no file check failed.",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-9b1bdd0a72b2fc713d064cb70d0c9874f88a3147ba779ace51c90107d85367eb",
    "firstSeen": "2026-11-30T16:29:58.363Z",
-   "lastSeen": "2026-12-05T15:37:39.630Z"
+   "lastSeen": "2026-12-06T14:27:27.707Z"
   }
  ],
  "changedRecently": false,

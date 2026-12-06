@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:38:37.475Z",
+ "generatedAt": "2026-12-06T14:28:34.710Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "files": {
   "lock": "../data/agents.lock.json",
@@ -93,10 +93,15 @@
   "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub": "eyeoverthink.github.io_sva-agentic-web_sva_verifier_hub",
   "https://webinstudio-plugins.github.io/recalldesk/recall_desk": "webinstudio-plugins.github.io_recalldesk_recall_desk",
   "https://one-notice.sweet-mode-34ca.workers.dev/one_notice": "one-notice.sweet-mode-34ca.workers.dev_one_notice",
-  "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard": "xgbtxy.github.io_open-agentic-guard_open_agentic_guard",
-  "https://soi-light-table.pages.dev/soi": "soi-light-table.pages.dev_soi",
   "https://connectknot.com/verified/knot_verified": "connectknot.com_verified_knot_verified",
   "https://knot-verified-concierge.pages.dev/resilient_concierge": "knot-verified-concierge.pages.dev_resilient_concierge",
+  "https://soi-light-table.pages.dev/soi": "soi-light-table.pages.dev_soi",
+  "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard": "xgbtxy.github.io_open-agentic-guard_open_agentic_guard",
+  "https://foxapis.com/agentic/counterparty_check": "foxapis.com_agentic_counterparty_check",
+  "https://foxapis.com/agentic-caller/invoice_desk": "foxapis.com_agentic-caller_invoice_desk",
+  "https://opportunity-compass.github.io/opportunity_compass": "opportunity-compass.github.io_opportunity_compass",
+  "https://citeguard-desk.netlify.app/citeguard_desk": "citeguard-desk.netlify.app_citeguard_desk",
+  "https://venueledger-desk.netlify.app/venueledger_desk": "venueledger-desk.netlify.app_venueledger_desk",
   "https://retrofit.thecreativetoken.com/retrofit_conformance": "retrofit.thecreativetoken.com_retrofit_conformance",
   "https://boond-shop.boond-shop.workers.dev/boond": "boond-shop.boond-shop.workers.dev_boond",
   "https://rule-in-force.onrender.com/rule_in_force": "rule-in-force.onrender.com_rule_in_force",
@@ -278,7 +283,11 @@
   "https://sending-rules-vn.pages.dev/sending_rules_vn": "sending-rules-vn.pages.dev_sending_rules_vn",
   "https://receiving-rules-jp.pages.dev/receiving_rules_jp": "receiving-rules-jp.pages.dev_receiving_rules_jp",
   "https://ben-moi-manpower-demo.pages.dev/ben_moi_manpower": "ben-moi-manpower-demo.pages.dev_ben_moi_manpower",
+  "https://oc-unitn-node.github.io/unitn_networks": "oc-unitn-node.github.io_unitn_networks",
+  "https://oc-trento-node.github.io/trento_networks": "oc-trento-node.github.io_trento_networks",
+  "https://oc-delft-node.github.io/delft_networks": "oc-delft-node.github.io_delft_networks",
   "https://demo-denied.thecreativetoken.com/none": "demo-denied.thecreativetoken.com_none",
-  "https://peer-preflight-peers.vercel.app/near_name": "peer-preflight-peers.vercel.app_near_name"
+  "https://peer-preflight-peers.vercel.app/near_name": "peer-preflight-peers.vercel.app_near_name",
+  "https://oc-rogue-test.github.io/rogue_networks": "oc-rogue-test.github.io_rogue_networks"
  }
 }
