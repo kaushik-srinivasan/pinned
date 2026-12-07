@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-07",
+ "crawls": 1,
+ "counted": 15,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk",
+   "name": "FlightRights Desk",
+   "origin": "https://xianshishiyitouzhu-blip.github.io",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: flight_rights_concierge, eligibility_analyst, evidence_auditor, claim_drafter (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "fbf0bdb6f2aa38b06cbe47236e9dd873e8ee92b8951c55f197ca314ebc6dbabd"
+  },
+  {
+   "networkUrl": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas",
+   "name": "MailAuth Atlas",
+   "origin": "https://xianshishiyitouzhu-blip.github.io",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: postmaster_front, dns_record_analyst, spoof_threat_auditor, dns_remediation_architect (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "a97b8805b433bb3ed331c8117618d54aa62b08c2d88e4f71afa312c873542d5b"
+  },
+  {
+   "networkUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "name": "PantryGuard Desk",
+   "origin": "https://taffy92.github.io",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: pantryguard_assistant, food_safety_specialist (found through: proposed for the public list in pull request #163)"
+    }
+   ],
+   "toSha": "3e153bacacdd1b61cc62ed197176f8e6b7fa80cac2c7421722d55891524b92cb"
+  },
+  {
+   "networkUrl": "https://agent.28usc1782.com/get_my_discovery",
+   "name": "Get My Discovery",
+   "origin": "https://agent.28usc1782.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: discovery_intake (found through: proposed for the public list in pull request #162)"
+    }
+   ],
+   "toSha": "d40776e3faa32fbc77ecd509ab572fa5a24322360d1c4140f0e148387dd9ebbc"
+  },
+  {
+   "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "name": "Estate & Elder Law Attorney Directory",
+   "origin": "https://agent.leatherlawoffice.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: attorney_finder (found through: proposed for the public list in pull request #162)"
+    }
+   ],
+   "toSha": "3391e5e71b3c7affd80d8231c94c483448a066e5e234f3d6ba60d09010e5ec4b"
+  },
+  {
+   "networkUrl": "https://lex.banksyai.com/lex_ny_research",
+   "name": "Lex.NY",
+   "origin": "https://lex.banksyai.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: ny_law_researcher (found through: proposed for the public list in pull request #162)"
+    }
+   ],
+   "toSha": "a46ff54be7131a7573053ccd7f70746da06f2296e0836f8e0abaa8d7d57b397d"
+  },
+  {
+   "networkUrl": "https://img.banksyai.com/image_maker",
+   "name": "Banksy AI Image Maker",
+   "origin": "https://img.banksyai.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: image_maker (found through: proposed for the public list in pull request #162)"
+    }
+   ],
+   "toSha": "583281747c8e563d925c6b70086ac84a4f484c0304d59cf216b783250dc200b7"
+  },
+  {
+   "networkUrl": "https://agents.banksyai.com/agent_hub",
+   "name": "Banksy AI Agent Hub",
+   "origin": "https://agents.banksyai.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: hub_router (found through: proposed for the public list in pull request #162)"
+    }
+   ],
+   "toSha": "bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654"
+  },
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "origin": "https://conveyor-pizza.pages.dev",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: little_oven_assistant (found through: proposed for the public list in pull request #160)"
+    }
+   ],
+   "toSha": "b805ebe470c8fd90d52cb7ad945dd9368541d6e1b68a3ec8a548d563a6c91205"
+  },
+  {
+   "networkUrl": "https://conveyor-courier.pages.dev/courier_dispatch",
+   "name": "Conveyor Courier",
+   "origin": "https://conveyor-courier.pages.dev",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: courier_desk_assistant (found through: proposed for the public list in pull request #160)"
+    }
+   ],
+   "toSha": "d5b0daec3639188cccec45f7b2dca4eda6c63e84d4c4f020ce8ad37d8a66bb84"
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "origin": "https://aphrogenes.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: fufu, fumeae_sky"
+    }
+   ],
+   "fromSha": "86ea0005c8e51c5ce62b25dbd9ee3e6de20ccdbb99b7e890c22c4511df3d96d1",
+   "toSha": "3cf4247c0973fefc12a963c7a37d0b82f8e78a421bb4dbb5b40570af9c98d796"
+  },
+  {
+   "networkUrl": "https://foxapis.com/agentic/counterparty_check",
+   "name": "Counterparty Check",
+   "origin": "https://foxapis.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: counterparty_desk, records_reader"
+    }
+   ],
+   "fromSha": "43d4efb4944faac8483ea3dedcea72d94a86c7cf29e53fed3e486aabd4ada814",
+   "toSha": "3feb66e1416aef8b9950ad428a327b8bf5c4afe4a265c37623234a1fec88a818"
+  },
+  {
+   "networkUrl": "https://foxapis.com/agentic-caller/invoice_desk",
+   "name": "Invoice Desk",
+   "origin": "https://foxapis.com",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: invoice_desk"
+    }
+   ],
+   "fromSha": "fcd656747630aa89ab12548c2ec549773c27cac3013aed788cbfb34f6c8a1750",
+   "toSha": "766e3deef55a0fbc2d1b95a0c2ba2ed6cd2d8cc6d1169368aac0402c08607107"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "871d14d1b372fbad0459284e92675637178315c769e830c22386b4c5aba29ab2",
+   "toSha": "f32211e63c1e1561f6b7acc42cae911968fe444d78e799642a9f380f0524cfad"
+  },
+  {
+   "networkUrl": "https://opportunity-compass.github.io/opportunity_compass",
+   "name": "Opportunity Compass",
+   "origin": "https://opportunity-compass.github.io",
+   "at": "2026-12-07T17:04:32.387Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "5663e0026dedcf076964d66fe1d9701267f5790b3ed3f591184feab254b7cc70",
+   "toSha": "3ee7b7841d25b2b901cebe3348534d23f775f5b7cfd217d347e22f85bc89e78c"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://testwayweb-mitra.github.io/antar_desa",
+   "name": "Antar Desa",
+   "at": "2026-12-07T17:04:32.387Z",
+   "state": "unreadable",
+   "own": false
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

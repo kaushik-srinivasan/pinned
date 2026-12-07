@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini",
  "name": "Sambal Ibu Tini",
- "checkedAt": "2026-12-06T14:27:36.374Z",
+ "checkedAt": "2026-12-07T17:03:16.344Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d",
    "firstSeen": "2026-12-03T05:04:09.745Z",
-   "lastSeen": "2026-12-06T14:27:36.374Z"
+   "lastSeen": "2026-12-07T17:03:16.344Z"
   }
  ],
  "changedRecently": true,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://sending-rules-vn.pages.dev/sending_rules_vn",
  "name": "Sending-Side Rules Desk: Vietnam (unofficial)",
- "checkedAt": "2026-12-06T14:28:29.340Z",
+ "checkedAt": "2026-12-07T17:04:22.832Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-bfe1c4524c958d9dc4d7b80cba687fc7f6f0ff12614007d00679f37caf8d87a5",
    "firstSeen": "2026-12-05T15:38:34.915Z",
-   "lastSeen": "2026-12-06T14:28:29.340Z"
+   "lastSeen": "2026-12-07T17:04:22.832Z"
   }
  ],
  "changedRecently": false,

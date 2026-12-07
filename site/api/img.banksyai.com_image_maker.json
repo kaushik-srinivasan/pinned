@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://img.banksyai.com/image_maker",
+ "name": "Banksy AI Image Maker",
+ "checkedAt": "2026-12-07T17:01:20.935Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://img.banksyai.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-583281747c8e563d925c6b70086ac84a4f484c0304d59cf216b783250dc200b7",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-583281747c8e563d925c6b70086ac84a4f484c0304d59cf216b783250dc200b7",
+   "firstSeen": "2026-12-07T17:01:20.935Z",
+   "lastSeen": "2026-12-07T17:01:20.935Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/img.banksyai.com_image_maker.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

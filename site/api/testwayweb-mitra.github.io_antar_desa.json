@@ -1,33 +1,38 @@
 {
  "networkUrl": "https://testwayweb-mitra.github.io/antar_desa",
  "name": "Antar Desa",
- "checkedAt": "2026-12-06T14:27:19.548Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
- "callableFromOtherSites": true,
+ "checkedAt": "2026-12-07T17:03:00.990Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
  "fileChecks": {
-  "passed": 16,
-  "of": 17
+  "passed": 2,
+  "of": 5
  },
  "problems": [
   {
-   "check": "The network has two or more agents",
-   "result": "warn",
-   "detail": "1 agent.",
-   "specSection": "6"
-  }
- ],
- "waysOut": [
+   "check": "agent-manifest.json is readable at the site base",
+   "result": "fail",
+   "detail": "No readable manifest at https://testwayweb-mitra.github.io/agent-manifest.json.",
+   "specSection": "3.3"
+  },
   {
-   "kind": "bridge",
-   "agent": "*",
-   "destination": "https://testwayweb-mitra.github.io",
-   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "No definition URL.",
+   "specSection": "3.3"
   }
  ],
- "fingerprint": "sha256-3e72a6b632cebd48eea5b42847744f15f8ed555bebbbcd7c695d5e72c561088c",
+ "waysOut": [],
+ "fingerprint": null,
  "fingerprints": [
   {
    "fingerprint": "sha256-3e72a6b632cebd48eea5b42847744f15f8ed555bebbbcd7c695d5e72c561088c",

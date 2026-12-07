@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://agents.banksyai.com/agent_hub",
+ "name": "Banksy AI Agent Hub",
+ "checkedAt": "2026-12-07T17:01:25.275Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://img.banksyai.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://lex.banksyai.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://agent.leatherlawoffice.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://agent.28usc1782.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://ankommen-bank.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://flightrights-desk.bedir-ai.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://agents.banksyai.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654",
+   "firstSeen": "2026-12-07T17:01:25.275Z",
+   "lastSeen": "2026-12-07T17:01:25.275Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agents.banksyai.com_agent_hub.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

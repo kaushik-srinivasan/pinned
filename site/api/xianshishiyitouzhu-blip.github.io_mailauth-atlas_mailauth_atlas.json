@@ -1,0 +1,114 @@
+{
+ "networkUrl": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas",
+ "name": "MailAuth Atlas",
+ "checkedAt": "2026-12-07T17:01:11.530Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "postmaster_front names rfc_mail_verifier; postmaster_front names shutdown_clerk; postmaster_front names agent_customs; postmaster_front names agent_atlas; postmaster_front names nanda_seal_verifier; postmaster_front names wwaw_guide",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "The peer policy is open: any origin may be contacted.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "postmaster_front",
+   "destination": "rfc_mail_verifier",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "postmaster_front",
+   "destination": "shutdown_clerk",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "postmaster_front",
+   "destination": "agent_customs",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "postmaster_front",
+   "destination": "agent_atlas",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "postmaster_front",
+   "destination": "nanda_seal_verifier",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "postmaster_front",
+   "destination": "wwaw_guide",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "mcp",
+   "agent": "dns_record_analyst",
+   "destination": "https://xianshishiyitouzhu-blip.github.io",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "mcp",
+   "agent": "dns_record_analyst",
+   "destination": "https://xianshishiyitouzhu-blip.github.io",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "mcp",
+   "agent": "dns_record_analyst",
+   "destination": "https://xianshishiyitouzhu-blip.github.io",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "mcp",
+   "agent": "spoof_threat_auditor",
+   "destination": "https://xianshishiyitouzhu-blip.github.io",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "mcp",
+   "agent": "dns_remediation_architect",
+   "destination": "https://xianshishiyitouzhu-blip.github.io",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://xianshishiyitouzhu-blip.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a97b8805b433bb3ed331c8117618d54aa62b08c2d88e4f71afa312c873542d5b",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a97b8805b433bb3ed331c8117618d54aa62b08c2d88e4f71afa312c873542d5b",
+   "firstSeen": "2026-12-07T17:01:11.530Z",
+   "lastSeen": "2026-12-07T17:01:11.530Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/xianshishiyitouzhu-blip.github.io_mailauth-atlas_mailauth_atlas.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

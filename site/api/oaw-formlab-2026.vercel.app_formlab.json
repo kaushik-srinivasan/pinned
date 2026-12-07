@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://oaw-formlab-2026.vercel.app/formlab",
  "name": "FormLab",
- "checkedAt": "2026-12-06T14:27:02.027Z",
+ "checkedAt": "2026-12-07T17:02:39.924Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-1eff7b72da63204f56498d007c4b0722e08f9105e841336023b17b5993f26f4f",
    "firstSeen": "2026-11-30T16:29:32.238Z",
-   "lastSeen": "2026-12-06T14:27:02.027Z"
+   "lastSeen": "2026-12-07T17:02:39.924Z"
   }
  ],
  "changedRecently": false,

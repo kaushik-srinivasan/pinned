@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tang-vu.github.io/can-i-upgrade/peer/plugin_catalogue",
  "name": "React plugin catalogue",
- "checkedAt": "2026-12-06T14:27:47.562Z",
+ "checkedAt": "2026-12-07T17:03:29.319Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-c15873764a5e24e00d592b754e9ec70cbee46cc418b99f50a29f722b79b161d8",
    "firstSeen": "2026-12-01T23:55:05.807Z",
-   "lastSeen": "2026-12-06T14:27:47.562Z"
+   "lastSeen": "2026-12-07T17:03:29.319Z"
   }
  ],
  "changedRecently": false,

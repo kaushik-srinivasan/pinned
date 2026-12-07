@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://peer-preflight-peers.vercel.app/depth_2",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-06T14:26:49.930Z",
+ "checkedAt": "2026-12-07T17:02:28.376Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-4a3b889620df0cb3844e91813e782166888fbc1cdffdc01aebe5151dd9b6373c",
    "firstSeen": "2026-11-30T16:29:19.322Z",
-   "lastSeen": "2026-12-06T14:26:49.930Z"
+   "lastSeen": "2026-12-07T17:02:28.376Z"
   }
  ],
  "changedRecently": false,

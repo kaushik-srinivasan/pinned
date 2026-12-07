@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://citeguard-desk.netlify.app/citeguard_desk",
  "name": "CiteGuard Desk",
- "checkedAt": "2026-12-06T14:26:29.517Z",
+ "checkedAt": "2026-12-07T17:01:04.226Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-88afaff1d985a8a62a3bc679e9eea7b3ea0fc87834acb8176e74c3a91e16211c",
    "firstSeen": "2026-12-06T14:26:29.517Z",
-   "lastSeen": "2026-12-06T14:26:29.517Z"
+   "lastSeen": "2026-12-07T17:01:04.226Z"
   }
  ],
  "changedRecently": false,

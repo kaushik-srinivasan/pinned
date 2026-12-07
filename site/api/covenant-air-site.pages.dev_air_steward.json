@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://covenant-air-site.pages.dev/air_steward",
  "name": "Taipei air stations (demo republication)",
- "checkedAt": "2026-12-06T14:27:50.815Z",
+ "checkedAt": "2026-12-07T17:03:32.490Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-4d25bc03e4ccb1823cf7ad9834511fd3943a90f663fc209724910e4532ff9d4c",
    "firstSeen": "2026-12-01T23:55:08.341Z",
-   "lastSeen": "2026-12-06T14:27:50.815Z"
+   "lastSeen": "2026-12-07T17:03:32.490Z"
   }
  ],
  "changedRecently": false,

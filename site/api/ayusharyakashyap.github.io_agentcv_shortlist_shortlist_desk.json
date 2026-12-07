@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ayusharyakashyap.github.io/agentcv/shortlist/shortlist_desk",
  "name": "Shortlist",
- "checkedAt": "2026-12-06T14:27:30.898Z",
+ "checkedAt": "2026-12-07T17:03:11.601Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-359750346beffa94037f6067536c442539effff6f0df2801f44a514451213f8d",
    "firstSeen": "2026-12-01T23:54:48.948Z",
-   "lastSeen": "2026-12-06T14:27:30.898Z"
+   "lastSeen": "2026-12-07T17:03:11.601Z"
   }
  ],
  "changedRecently": false,

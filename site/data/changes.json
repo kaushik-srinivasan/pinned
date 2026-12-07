@@ -1,6 +1,82 @@
 {
  "changes": [
   {
+   "networkUrl": "https://foxapis.com/agentic-caller/invoice_desk",
+   "name": "Invoice Desk",
+   "at": "2026-12-07T17:01:09.977Z",
+   "from": "fcd656747630aa89ab12548c2ec549773c27cac3013aed788cbfb34f6c8a1750",
+   "to": "766e3deef55a0fbc2d1b95a0c2ba2ed6cd2d8cc6d1169368aac0402c08607107",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: invoice_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://foxapis.com/agentic/counterparty_check",
+   "name": "Counterparty Check",
+   "at": "2026-12-07T17:01:07.022Z",
+   "from": "43d4efb4944faac8483ea3dedcea72d94a86c7cf29e53fed3e486aabd4ada814",
+   "to": "3feb66e1416aef8b9950ad428a327b8bf5c4afe4a265c37623234a1fec88a818",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: counterparty_desk, records_reader"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://opportunity-compass.github.io/opportunity_compass",
+   "name": "Opportunity Compass",
+   "at": "2026-12-07T17:01:05.689Z",
+   "from": "5663e0026dedcf076964d66fe1d9701267f5790b3ed3f591184feab254b7cc70",
+   "to": "3ee7b7841d25b2b901cebe3348534d23f775f5b7cfd217d347e22f85bc89e78c",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-07T17:00:35.676Z",
+   "from": "871d14d1b372fbad0459284e92675637178315c769e830c22386b4c5aba29ab2",
+   "to": "f32211e63c1e1561f6b7acc42cae911968fe444d78e799642a9f380f0524cfad",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-07T17:00:20.730Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid (tool log_question, used by shifty_desk)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "at": "2026-12-07T17:00:14.954Z",
+   "from": "86ea0005c8e51c5ce62b25dbd9ee3e6de20ccdbb99b7e890c22c4511df3d96d1",
+   "to": "3cf4247c0973fefc12a963c7a37d0b82f8e78a421bb4dbb5b40570af9c98d796",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: fufu, fumeae_sky"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
    "name": "Gatehouse",
    "at": "2026-12-06T14:26:00.790Z",

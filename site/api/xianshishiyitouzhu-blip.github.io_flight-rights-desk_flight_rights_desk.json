@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk",
+ "name": "FlightRights Desk",
+ "checkedAt": "2026-12-07T17:01:11.134Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "flight_rights_concierge names statute_desk; eligibility_analyst names website_calculate_flight_compensation; evidence_auditor names website_audit_claim_evidence; claim_drafter names website_create_claim_docket",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "flight_rights_concierge",
+   "destination": "statute_desk",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "eligibility_analyst",
+   "destination": "website_calculate_flight_compensation",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "evidence_auditor",
+   "destination": "website_audit_claim_evidence",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "claim_drafter",
+   "destination": "website_create_claim_docket",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://xianshishiyitouzhu-blip.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-fbf0bdb6f2aa38b06cbe47236e9dd873e8ee92b8951c55f197ca314ebc6dbabd",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-fbf0bdb6f2aa38b06cbe47236e9dd873e8ee92b8951c55f197ca314ebc6dbabd",
+   "firstSeen": "2026-12-07T17:01:11.134Z",
+   "lastSeen": "2026-12-07T17:01:11.134Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/xianshishiyitouzhu-blip.github.io_flight-rights-desk_flight_rights_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

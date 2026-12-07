@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://opportunity-compass.github.io/opportunity_compass",
  "name": "Opportunity Compass",
- "checkedAt": "2026-12-06T14:26:28.732Z",
+ "checkedAt": "2026-12-07T17:01:05.689Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -44,16 +44,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-5663e0026dedcf076964d66fe1d9701267f5790b3ed3f591184feab254b7cc70",
+ "fingerprint": "sha256-3ee7b7841d25b2b901cebe3348534d23f775f5b7cfd217d347e22f85bc89e78c",
  "fingerprints": [
   {
    "fingerprint": "sha256-5663e0026dedcf076964d66fe1d9701267f5790b3ed3f591184feab254b7cc70",
    "firstSeen": "2026-12-06T14:26:28.732Z",
    "lastSeen": "2026-12-06T14:26:28.732Z"
+  },
+  {
+   "fingerprint": "sha256-3ee7b7841d25b2b901cebe3348534d23f775f5b7cfd217d347e22f85bc89e78c",
+   "firstSeen": "2026-12-07T17:01:05.689Z",
+   "lastSeen": "2026-12-07T17:01:05.689Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://opportunity-compass.github.io/opportunity_compass",
+   "name": "Opportunity Compass",
+   "at": "2026-12-07T17:01:05.689Z",
+   "from": "5663e0026dedcf076964d66fe1d9701267f5790b3ed3f591184feab254b7cc70",
+   "to": "3ee7b7841d25b2b901cebe3348534d23f775f5b7cfd217d347e22f85bc89e78c",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/opportunity-compass.github.io_opportunity_compass.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

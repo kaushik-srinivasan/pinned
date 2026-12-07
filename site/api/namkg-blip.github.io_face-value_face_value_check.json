@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://namkg-blip.github.io/face-value/face_value_check",
  "name": "Face Value",
- "checkedAt": "2026-12-06T14:26:04.676Z",
+ "checkedAt": "2026-12-07T17:00:39.625Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-fd0cbf582566c5635af2640873d913a5171455a9077539ff68e95998fba88b8c",
    "firstSeen": "2026-12-01T23:53:55.620Z",
-   "lastSeen": "2026-12-06T14:26:04.676Z"
+   "lastSeen": "2026-12-07T17:00:39.625Z"
   }
  ],
  "changedRecently": false,
