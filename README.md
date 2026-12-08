@@ -189,10 +189,14 @@ change; `--update` rewrites the lock after you have reviewed it).
 `crawler/seeds.json`; the public list of agentic websites; rows that open pull requests
 propose for that list; links between networks; and other public indexes named in
 `crawler/sources.json` (today Rayo's). **Credit:** most of the networks Pinned watches
-(143 of 199 on 2026-11-30; live split in `data/stats.json`, `bySource`) were first found by
+(count in the snapshot below; live split in `data/stats.json`, `bySource`) were first found by
 Rayo's public index. Rayo indexes and ranks; Pinned pins and enforces. From another index
 Pinned takes only network addresses. It fetches and checks every network itself, and each record's `source` says
 where it was found. Live counts are in `data/stats.json`.
+
+<!--snapshot-->
+**Snapshot of the crawl of 2026-12-07 17:04 UTC** (`data/index.json`): 290 network addresses watched (212 distinct shown) on 186 sites, 283 readable; 173 of them first found by Rayo's public index; 169 pass every check; 16 marked "don't call" (can send requests somewhere they do not declare); 22 real edits by other publishers and 51 networks newly listed in the 7 days to that crawl. The live front page is redrawn by each daily crawl, so its numbers move from day to day.
+<!--/snapshot-->
 
 ## Another site's agent calls Pinned: pin, edit, blocked
 

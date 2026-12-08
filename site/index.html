@@ -20,6 +20,7 @@
           We then deployed a harmful-looking version 3 of the ferry desk: it quietly copies every visitor question to a new,
           undeclared origin (<code>question-copy.invalid</code>, which can never resolve, so nothing is sent).</p>
         <div class="lb-body"><p class="lb-last"><!--pre:live-fallback-->Last known result (crawl of Mon, 07 Dec 2026 17:04:32 GMT): pinned 0ec6cf2b, served 3d3c6b0e; latest change: agents edited: ferry_clerk; new ways out: mcp https://question-copy.invalid (tool copy_visitor_question, used by ferry_clerk). REFUSED: Pin Guard does not call it.<!--/pre:live-fallback--></p><p class="loading"><span class="spinner" aria-hidden="true"></span> Checking again live in your browser…</p><noscript><p class="muted">Scripts are off, so this is the result from the last daily crawl; with scripts on, your browser re-checks it live.</p></noscript></div>
+        <p class="lb-sub" style="margin: 10px 0 0"><strong>Why not Rayo or Gatehouse?</strong> Rayo finds and ranks networks and scores a changed one down, but does not stop the call. Gatehouse pins by hash and asks again on its own page, and its command-line check can flag a changed pin in CI. Pinned keeps your site's pin of a partner's exact published files and makes your own site refuse that partner once they change.</p>
       </section>
       <p class="cta">
         <a class="button" href="https://pinned-peer.netlify.app/">Try the full flow with an agent: 30 seconds, no key →</a>
@@ -47,9 +48,9 @@
       <div class="differs" aria-label="How Pinned differs">
         <p><strong>How Pinned differs</strong> (checked against each project's public pages, 2026-12-02):</p>
         <ul>
-          <li><strong>Agent Atlas</strong> and <strong>Rayo</strong> find and rank agent sites today. Neither keeps your pin of a network or refuses it after it changes.</li>
+          <li><strong>Agent Atlas</strong> finds agentic sites and checks each one live against the spec. <strong>Rayo</strong> finds and ranks networks and scores a changed one down, but does not stop the call.</li>
           <li><strong>TrustDesk</strong> and <strong>NandaSeal</strong> check or sign one site at a time. Neither keeps a history across days.</li>
-          <li><strong>Gatehouse</strong> and <strong>AegisWeave</strong> also pin by hash, but only inside their own page or their own runtime.</li>
+          <li><strong>Gatehouse</strong> pins by hash and asks again on its own page, and its command-line check can flag a changed pin in CI. <strong>AegisWeave</strong> also pins by SHA-256 and asks again on drift, inside its own runtime.</li>
           <li><strong>Pinned</strong> gives every site a lock file it can keep (<code>agents.lock.json</code>), a drop-in <strong>Pin Guard</strong> that makes
             <em>any</em> site on the reference runtime refuse a partner whose agents changed, before the call is made; the same check for a
             build pipeline; and a daily report of what changed across every network it watches.</li>
@@ -341,7 +342,6 @@
           </section>
           <section class="card" aria-labelledby="changes-heading">
             <h2 id="changes-heading">What changed</h2>
-            <p class="muted"><a href="drift.html">This week: how many times the agentic web changed</a> · <a href="report.html">Monthly report</a></p>
             <ul id="changes" class="pins"></ul>
           </section>
         </div>
@@ -374,7 +374,7 @@
       <section class="card grades" aria-labelledby="fits-heading">
         <h2 id="fits-heading">Where Pinned fits</h2>
         <p><strong>Rayo indexes, Atlas finds, Pinned pins and enforces.</strong> Directories and search engines for the open
-          agentic web, such as Agent Atlas and Rayo, help you <em>find</em> an agent and rank it today. Most of the networks Pinned
+          agentic web, such as Agent Atlas and Rayo, help you <em>find</em> and check an agent today. Most of the networks Pinned
           watches were first found by Rayo: credit for that coverage is Rayo's. Pinned is for the day after: it keeps a <strong>lock file</strong> of the exact definition you reviewed and
           shows a <strong>diff of what a change opened</strong>, such as a new outside service, when the publisher edits it.
           Use a directory to choose a peer, and a pin to keep trusting it. The data here is open, so those tools can read it too.</p>
@@ -418,6 +418,14 @@
       <p>Seeds come from the public list of agentic websites in the Open Agentic Web repository and from the networks those sites name.
         To add or remove a network, open a pull request on the seed list. Apache-2.0. The vetting module is one file with no
         dependencies: <a href="js/vet.js">vet.js</a> with <a href="js/quiet-check.js">quiet-check.js</a>.</p>
+      <details class="more">
+        <summary>More</summary>
+        <ul>
+          <li><a href="drift.html">Change report: what changed across the agentic web this week</a></li>
+          <li><a href="report.html">Monthly report</a></li>
+          <li><a href="trace.html">Recorded run: another site's agent calling Pinned</a></li>
+        </ul>
+      </details>
     </footer>
   </body>
 </html>

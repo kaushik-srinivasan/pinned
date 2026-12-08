@@ -47,5 +47,8 @@ has not changed yet. One browser runs at a time and closes itself.
 
 - Watch it once: the address bar is not in a screencast, so say the site URL in the
   YouTube description.
+- Put this line in the YouTube description: "Narration is a stock text-to-speech voice; the
+  organisers confirmed TTS voice-over is allowed (forum thread 45978,
+  https://cognizant-agenticweb.devpost.com/forum_topics/45978-clarification-does-a-voiceover-tool-is-fine-office-hour-q-a-allow-ai-tts-narration-in-the-demo-video)."
 - Length under 1:55. Captions readable. No key or personal detail on screen.
 - YouTube title: `Pinned: know an agent before you call it, know when it changes`. Public.
