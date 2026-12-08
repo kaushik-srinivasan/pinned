@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agents.banksyai.com/agent_hub",
  "name": "Banksy AI Agent Hub",
- "checkedAt": "2026-12-07T17:01:25.275Z",
+ "checkedAt": "2026-12-08T16:44:55.156Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -57,22 +57,72 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://ankommen-registration.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://ankommen-insurance.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://chen931222.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://foxapis.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "hub_router",
+   "destination": "https://endpoint-primer.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://agents.banksyai.com",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654",
+ "fingerprint": "sha256-551087a179152b601102f612464081a3a6b52e3f9f818c330f393ae63ddb6efb",
  "fingerprints": [
   {
    "fingerprint": "sha256-bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654",
    "firstSeen": "2026-12-07T17:01:25.275Z",
    "lastSeen": "2026-12-07T17:01:25.275Z"
+  },
+  {
+   "fingerprint": "sha256-551087a179152b601102f612464081a3a6b52e3f9f818c330f393ae63ddb6efb",
+   "firstSeen": "2026-12-08T16:44:55.156Z",
+   "lastSeen": "2026-12-08T16:44:55.156Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://agents.banksyai.com/agent_hub",
+   "name": "Banksy AI Agent Hub",
+   "at": "2026-12-08T16:44:55.156Z",
+   "from": "bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654",
+   "to": "551087a179152b601102f612464081a3a6b52e3f9f818c330f393ae63ddb6efb",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: hub_router",
+    "new ways out: network https://ankommen-registration.pages.dev (used by hub_router); network https://ankommen-insurance.pages.dev (used by hub_router); network https://chen931222.github.io (used by hub_router); network https://foxapis.com (used by hub_router); network https://endpoint-primer.pages.dev (used by hub_router)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agents.banksyai.com_agent_hub.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

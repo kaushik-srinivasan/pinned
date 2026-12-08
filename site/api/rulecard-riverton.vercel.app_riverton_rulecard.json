@@ -1,28 +1,56 @@
 {
  "networkUrl": "https://rulecard-riverton.vercel.app/riverton_rulecard",
  "name": "Riverton Open Data Challenge · Rulecard",
- "checkedAt": "2026-12-07T17:04:06.309Z",
+ "checkedAt": "2026-12-08T16:47:18.286Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "static",
+ "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 17,
   "of": 17
  },
  "problems": [],
- "waysOut": [],
- "fingerprint": "sha256-355a52c1eec8ecccf5ff3d679031cb6f675df968ed8f162fede8e67026fd5466",
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rulecard-riverton.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6d56dd2cef285049c2374d27f2157458ec435140dbfa02eab1ad847e216790e4",
  "fingerprints": [
   {
    "fingerprint": "sha256-355a52c1eec8ecccf5ff3d679031cb6f675df968ed8f162fede8e67026fd5466",
    "firstSeen": "2026-12-01T23:55:36.976Z",
    "lastSeen": "2026-12-07T17:04:06.309Z"
+  },
+  {
+   "fingerprint": "sha256-6d56dd2cef285049c2374d27f2157458ec435140dbfa02eab1ad847e216790e4",
+   "firstSeen": "2026-12-08T16:47:18.286Z",
+   "lastSeen": "2026-12-08T16:47:18.286Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://rulecard-riverton.vercel.app/riverton_rulecard",
+   "name": "Riverton Open Data Challenge · Rulecard",
+   "at": "2026-12-08T16:47:18.286Z",
+   "from": "355a52c1eec8ecccf5ff3d679031cb6f675df968ed8f162fede8e67026fd5466",
+   "to": "6d56dd2cef285049c2374d27f2157458ec435140dbfa02eab1ad847e216790e4",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk, eligibility_officer",
+    "new ways out: bridge https://rulecard-riverton.vercel.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-riverton.vercel.app_riverton_rulecard.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

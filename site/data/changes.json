@@ -1,6 +1,192 @@
 {
  "changes": [
   {
+   "networkUrl": "https://rulecard-riverton.vercel.app/riverton_rulecard",
+   "name": "Riverton Open Data Challenge · Rulecard",
+   "at": "2026-12-08T16:47:18.286Z",
+   "from": "355a52c1eec8ecccf5ff3d679031cb6f675df968ed8f162fede8e67026fd5466",
+   "to": "6d56dd2cef285049c2374d27f2157458ec435140dbfa02eab1ad847e216790e4",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk, eligibility_officer",
+    "new ways out: bridge https://rulecard-riverton.vercel.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://rulecard-northfield.vercel.app/northfield_rulecard",
+   "name": "Northfield Student Builder Grant · Rulecard",
+   "at": "2026-12-08T16:47:17.163Z",
+   "from": "046e905a6f7266d6f0f4f708117c855529b650463cf233b1e8c3974129d95c63",
+   "to": "340f42df28fcc5aafb09ffc22ede28e36e84b4d6ffcfdff58e8478475a1fb45a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk, eligibility_officer",
+    "new ways out: bridge https://rulecard-northfield.vercel.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://rulecard-lantern.vercel.app/lantern_rulecard",
+   "name": "Lantern Indie Game Jam · Rulecard",
+   "at": "2026-12-08T16:47:16.067Z",
+   "from": "77ebaa45dbbc22de646362b34cd0ea71cc83f3eb275b2f8f510417e651d11234",
+   "to": "04c755760286e96ef47e89cc66849697bb8fcc0f75b2a030bace934c61e1a407",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk, eligibility_officer",
+    "new ways out: bridge https://rulecard-lantern.vercel.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "name": "Rulecard Desk",
+   "at": "2026-12-08T16:46:33.328Z",
+   "from": "a78ba66f26aea80996d59fc7be3f732892a7fe373d6e91922181acfc68f758c5",
+   "to": "f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: desk_assistant",
+    "new ways out: network https://rulecard-agenticweb.vercel.app (used by desk_assistant); network https://rulecard-hackout.vercel.app (used by desk_assistant); network https://rulecard-teensinai.vercel.app (used by desk_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop",
+   "name": "Harbor Shop Assistant",
+   "at": "2026-12-08T16:46:30.666Z",
+   "from": "e36ab3503c6b72a6d79f270123465f1ef241bf8da5fc47316a08b23720462d1d",
+   "to": "a198863f52c395ee74a15c4e12898f93d6dc769d8c974111f9cad796921d4c4d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: shop_assistant",
+    "new ways out: network https://payalone.tech (used by shop_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://rulecard-harborline.vercel.app/harborline_rulecard",
+   "name": "Harborline Climate Hack · Rulecard",
+   "at": "2026-12-08T16:45:29.627Z",
+   "from": "231e4173c0a49aaddef860556c89ac4611afff7b6e10824ef88c084ef255cae5",
+   "to": "5fb18495a50219b7aeccdafcf9a5f09f5f775e7a3aa80eada4081a9ab168a576",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk, eligibility_officer",
+    "new ways out: bridge https://rulecard-harborline.vercel.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "name": "PantryGuard Desk",
+   "at": "2026-12-08T16:44:55.852Z",
+   "from": "3e153bacacdd1b61cc62ed197176f8e6b7fa80cac2c7421722d55891524b92cb",
+   "to": "5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: pantryguard_assistant",
+    "new ways out: network https://taffy92.github.io (used by pantryguard_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://agents.banksyai.com/agent_hub",
+   "name": "Banksy AI Agent Hub",
+   "at": "2026-12-08T16:44:55.156Z",
+   "from": "bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654",
+   "to": "551087a179152b601102f612464081a3a6b52e3f9f818c330f393ae63ddb6efb",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: hub_router",
+    "new ways out: network https://ankommen-registration.pages.dev (used by hub_router); network https://ankommen-insurance.pages.dev (used by hub_router); network https://chen931222.github.io (used by hub_router); network https://foxapis.com (used by hub_router); network https://endpoint-primer.pages.dev (used by hub_router)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://img.banksyai.com/image_maker",
+   "name": "Banksy AI Image Maker",
+   "at": "2026-12-08T16:44:54.041Z",
+   "from": "583281747c8e563d925c6b70086ac84a4f484c0304d59cf216b783250dc200b7",
+   "to": "4f5f597c8be79cbfa0ac3322640968b5dc831b6fe51a3cd4e6417eb73f8fbd61",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: image_maker"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://lex.banksyai.com/lex_ny_research",
+   "name": "Lex.NY",
+   "at": "2026-12-08T16:44:52.377Z",
+   "from": "a46ff54be7131a7573053ccd7f70746da06f2296e0836f8e0abaa8d7d57b397d",
+   "to": "9ec913dac58a4b4ce0c8ce1a471e35abe0fd689b5e77d20da091abdf1268f876",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "name": "Estate & Elder Law Attorney Directory",
+   "at": "2026-12-08T16:44:51.391Z",
+   "from": "3391e5e71b3c7affd80d8231c94c483448a066e5e234f3d6ba60d09010e5ec4b",
+   "to": "b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://agent.28usc1782.com/get_my_discovery",
+   "name": "Get My Discovery",
+   "at": "2026-12-08T16:44:50.398Z",
+   "from": "d40776e3faa32fbc77ecd509ab572fa5a24322360d1c4140f0e148387dd9ebbc",
+   "to": "021bcacb9bbfd2ce0cca922e100317fda2c3ac22ed0d35bfebc5999122f5f795",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-08T16:44:06.794Z",
+   "from": "f32211e63c1e1561f6b7acc42cae911968fe444d78e799642a9f380f0524cfad",
+   "to": "ffe03d43e85e70d87c686bb53a9e7b1929f2a6aacdd1ecbee5118ac95026dd4c",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-08T16:43:48.711Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://foxapis.com/agentic-caller/invoice_desk",
    "name": "Invoice Desk",
    "at": "2026-12-07T17:01:09.977Z",

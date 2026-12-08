@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://conveyor-courier.pages.dev/courier_dispatch",
  "name": "Conveyor Courier",
- "checkedAt": "2026-12-07T17:01:27.457Z",
+ "checkedAt": "2026-12-08T16:44:49.170Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-d5b0daec3639188cccec45f7b2dca4eda6c63e84d4c4f020ce8ad37d8a66bb84",
    "firstSeen": "2026-12-07T17:01:27.457Z",
-   "lastSeen": "2026-12-07T17:01:27.457Z"
+   "lastSeen": "2026-12-08T16:44:49.170Z"
   }
  ],
  "changedRecently": false,

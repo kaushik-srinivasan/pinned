@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://covenant-clinic-site.pages.dev/clinic_steward",
  "name": "Northside Clinics (sample)",
- "checkedAt": "2026-12-07T17:03:33.070Z",
+ "checkedAt": "2026-12-08T16:47:02.007Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-506839cf9b3e0360b6ec3276c62cc4730a5b477c8431b7c41391cc8c5d45c475",
    "firstSeen": "2026-12-01T23:55:09.117Z",
-   "lastSeen": "2026-12-07T17:03:33.070Z"
+   "lastSeen": "2026-12-08T16:47:02.007Z"
   }
  ],
  "changedRecently": false,

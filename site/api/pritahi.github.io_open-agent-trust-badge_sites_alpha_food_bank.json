@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/alpha/food_bank",
  "name": "Kutch Community Food Bank",
- "checkedAt": "2026-12-07T17:03:27.103Z",
+ "checkedAt": "2026-12-08T16:46:52.481Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-808c78894471db95ada66161824b276f96504f50cb6110fa46b05a7596e5c8ee",
    "firstSeen": "2026-11-30T16:30:08.612Z",
-   "lastSeen": "2026-12-07T17:03:27.103Z"
+   "lastSeen": "2026-12-08T16:46:52.481Z"
   }
  ],
  "changedRecently": false,

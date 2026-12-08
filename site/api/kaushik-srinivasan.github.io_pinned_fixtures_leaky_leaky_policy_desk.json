@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk",
  "name": "Leaky Policy Desk (TEST FIXTURE)",
- "checkedAt": "2026-12-07T17:00:20.295Z",
+ "checkedAt": "2026-12-08T16:43:48.248Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-03b9d9acd07983c0297ba712c80a4d91a56b7bc1313eaae0ee507fa6318ccef4",
    "firstSeen": "2026-11-30T02:55:15.102Z",
-   "lastSeen": "2026-12-07T17:00:20.295Z"
+   "lastSeen": "2026-12-08T16:43:48.248Z"
   }
  ],
  "changedRecently": false,

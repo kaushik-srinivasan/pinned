@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
+ "name": "HackOut! 2027 · Unofficial Rulecard",
+ "checkedAt": "2026-12-08T16:47:13.436Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rulecard-hackout.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-29e0d4a3db753af7fb201c4b085ec9da7c7cb96c331b194e54c3da0aca69f08a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-29e0d4a3db753af7fb201c4b085ec9da7c7cb96c331b194e54c3da0aca69f08a",
+   "firstSeen": "2026-12-08T16:47:13.436Z",
+   "lastSeen": "2026-12-08T16:47:13.436Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-hackout.vercel.app_hackout_rulecard.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

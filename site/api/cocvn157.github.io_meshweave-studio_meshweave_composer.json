@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cocvn157.github.io/meshweave-studio/meshweave_composer",
  "name": "MeshWeave Studio",
- "checkedAt": "2026-12-07T16:59:58.162Z",
+ "checkedAt": "2026-12-08T16:43:25.348Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-7db6be0e2773dcb6095cff778f8996a514ab3a49c5dbaf0792d804368a01ab25",
    "firstSeen": "2026-11-30T00:22:10.649Z",
-   "lastSeen": "2026-12-07T16:59:58.162Z"
+   "lastSeen": "2026-12-08T16:43:25.348Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://taffy92.github.io/additive-atlas/additive_atlas",
+ "name": "AdditiveAtlas",
+ "checkedAt": "2026-12-08T16:44:56.488Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "additive_atlas_oracle",
+   "destination": "https://taffy92.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://taffy92.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
+   "firstSeen": "2026-12-08T16:44:56.488Z",
+   "lastSeen": "2026-12-08T16:44:56.488Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/taffy92.github.io_additive-atlas_additive_atlas.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

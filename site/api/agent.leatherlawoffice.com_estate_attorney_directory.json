@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
  "name": "Estate & Elder Law Attorney Directory",
- "checkedAt": "2026-12-07T17:01:16.665Z",
+ "checkedAt": "2026-12-08T16:44:51.391Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,16 +33,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-3391e5e71b3c7affd80d8231c94c483448a066e5e234f3d6ba60d09010e5ec4b",
+ "fingerprint": "sha256-b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
  "fingerprints": [
   {
    "fingerprint": "sha256-3391e5e71b3c7affd80d8231c94c483448a066e5e234f3d6ba60d09010e5ec4b",
    "firstSeen": "2026-12-07T17:01:16.665Z",
    "lastSeen": "2026-12-07T17:01:16.665Z"
+  },
+  {
+   "fingerprint": "sha256-b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
+   "firstSeen": "2026-12-08T16:44:51.391Z",
+   "lastSeen": "2026-12-08T16:44:51.391Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "name": "Estate & Elder Law Attorney Directory",
+   "at": "2026-12-08T16:44:51.391Z",
+   "from": "3391e5e71b3c7affd80d8231c94c483448a066e5e234f3d6ba60d09010e5ec4b",
+   "to": "b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agent.leatherlawoffice.com_estate_attorney_directory.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

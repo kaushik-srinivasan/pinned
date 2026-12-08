@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://open-agentic-web.vercel.app/peers/trust_verifier",
  "name": "OpenScout Peer Trust Verifier",
- "checkedAt": "2026-12-07T17:03:31.745Z",
+ "checkedAt": "2026-12-08T16:46:58.819Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-b9b03b9d8b263a5d9c96dff2ecc148876de8f1ea6d70810ce642fd0fce7e383d",
    "firstSeen": "2026-11-30T16:30:11.249Z",
-   "lastSeen": "2026-12-07T17:03:31.745Z"
+   "lastSeen": "2026-12-08T16:46:58.819Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ankommen-registration.pages.dev/registration_desk",
  "name": "Ankommen registration guide",
- "checkedAt": "2026-12-07T17:00:44.559Z",
+ "checkedAt": "2026-12-08T16:44:18.337Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-f246084ca88f468120a1decaf4efca51b2002c4154f0ba3614e0f450e159feb6",
    "firstSeen": "2026-12-03T05:03:02.983Z",
-   "lastSeen": "2026-12-07T17:00:44.559Z"
+   "lastSeen": "2026-12-08T16:44:18.337Z"
   }
  ],
  "changedRecently": false,

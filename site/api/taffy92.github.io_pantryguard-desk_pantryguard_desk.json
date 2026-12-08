@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
  "name": "PantryGuard Desk",
- "checkedAt": "2026-12-07T17:01:12.019Z",
+ "checkedAt": "2026-12-08T16:44:55.852Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -16,6 +16,12 @@
   {
    "kind": "network",
    "agent": "pantryguard_assistant",
+   "destination": "https://taffy92.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "pantryguard_assistant",
    "destination": "https://webinstudio-plugins.github.io",
    "what": "can hand the request to another site's agents"
   },
@@ -26,16 +32,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-3e153bacacdd1b61cc62ed197176f8e6b7fa80cac2c7421722d55891524b92cb",
+ "fingerprint": "sha256-5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
  "fingerprints": [
   {
    "fingerprint": "sha256-3e153bacacdd1b61cc62ed197176f8e6b7fa80cac2c7421722d55891524b92cb",
    "firstSeen": "2026-12-07T17:01:12.019Z",
    "lastSeen": "2026-12-07T17:01:12.019Z"
+  },
+  {
+   "fingerprint": "sha256-5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
+   "firstSeen": "2026-12-08T16:44:55.852Z",
+   "lastSeen": "2026-12-08T16:44:55.852Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "name": "PantryGuard Desk",
+   "at": "2026-12-08T16:44:55.852Z",
+   "from": "3e153bacacdd1b61cc62ed197176f8e6b7fa80cac2c7421722d55891524b92cb",
+   "to": "5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: pantryguard_assistant",
+    "new ways out: network https://taffy92.github.io (used by pantryguard_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/taffy92.github.io_pantryguard-desk_pantryguard_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

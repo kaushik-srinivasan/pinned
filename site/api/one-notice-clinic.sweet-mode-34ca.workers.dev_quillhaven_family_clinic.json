@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://one-notice-clinic.sweet-mode-34ca.workers.dev/quillhaven_family_clinic",
  "name": "Quillhaven Family Clinic Assistant",
- "checkedAt": "2026-12-07T17:04:21.488Z",
+ "checkedAt": "2026-12-08T16:45:49.715Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-7a87518f12ebeee134d3a91064aa3c44b5958c149d6889a2912bd2f445d19687",
    "firstSeen": "2026-12-05T14:26:42.679Z",
-   "lastSeen": "2026-12-07T17:04:21.488Z"
+   "lastSeen": "2026-12-08T16:45:49.715Z"
   }
  ],
  "changedRecently": false,

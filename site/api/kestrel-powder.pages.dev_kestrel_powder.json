@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kestrel-powder.pages.dev/kestrel_powder",
  "name": "Kestrel Powder Co. (Lot Trace Chain)",
- "checkedAt": "2026-12-07T17:00:42.393Z",
+ "checkedAt": "2026-12-08T16:44:15.516Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-992b7a3cd38b7627d668fa8501343e199203338e533e253bb7ef573397c119e5",
    "firstSeen": "2026-12-03T05:03:01.312Z",
-   "lastSeen": "2026-12-07T17:00:42.393Z"
+   "lastSeen": "2026-12-08T16:44:15.516Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
  "name": "Synthetic Panel",
- "checkedAt": "2026-12-07T17:02:05.995Z",
+ "checkedAt": "2026-12-08T16:45:12.372Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
    "firstSeen": "2026-11-30T16:29:05.995Z",
-   "lastSeen": "2026-12-07T17:02:05.995Z"
+   "lastSeen": "2026-12-08T16:45:12.372Z"
   }
  ],
  "changedRecently": false,

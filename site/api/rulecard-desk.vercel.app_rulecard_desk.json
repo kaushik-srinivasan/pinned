@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
  "name": "Rulecard Desk",
- "checkedAt": "2026-12-07T17:03:15.284Z",
+ "checkedAt": "2026-12-08T16:46:33.328Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -29,25 +29,25 @@
   {
    "kind": "network",
    "agent": "desk_assistant",
+   "destination": "https://rulecard-agenticweb.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
+   "destination": "https://rulecard-hackout.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
+   "destination": "https://rulecard-teensinai.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "desk_assistant",
    "destination": "https://rulecard-harborline.vercel.app",
-   "what": "can hand the request to another site's agents"
-  },
-  {
-   "kind": "network",
-   "agent": "desk_assistant",
-   "destination": "https://rulecard-northfield.vercel.app",
-   "what": "can hand the request to another site's agents"
-  },
-  {
-   "kind": "network",
-   "agent": "desk_assistant",
-   "destination": "https://rulecard-riverton.vercel.app",
-   "what": "can hand the request to another site's agents"
-  },
-  {
-   "kind": "network",
-   "agent": "desk_assistant",
-   "destination": "https://rulecard-lantern.vercel.app",
    "what": "can hand the request to another site's agents"
   },
   {
@@ -69,16 +69,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-a78ba66f26aea80996d59fc7be3f732892a7fe373d6e91922181acfc68f758c5",
+ "fingerprint": "sha256-f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
  "fingerprints": [
   {
    "fingerprint": "sha256-a78ba66f26aea80996d59fc7be3f732892a7fe373d6e91922181acfc68f758c5",
    "firstSeen": "2026-12-01T23:54:52.313Z",
    "lastSeen": "2026-12-07T17:03:15.284Z"
+  },
+  {
+   "fingerprint": "sha256-f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
+   "firstSeen": "2026-12-08T16:46:33.328Z",
+   "lastSeen": "2026-12-08T16:46:33.328Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "name": "Rulecard Desk",
+   "at": "2026-12-08T16:46:33.328Z",
+   "from": "a78ba66f26aea80996d59fc7be3f732892a7fe373d6e91922181acfc68f758c5",
+   "to": "f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: desk_assistant",
+    "new ways out: network https://rulecard-agenticweb.vercel.app (used by desk_assistant); network https://rulecard-hackout.vercel.app (used by desk_assistant); network https://rulecard-teensinai.vercel.app (used by desk_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-desk.vercel.app_rulecard_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

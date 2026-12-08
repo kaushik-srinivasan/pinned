@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pay-alone-hybrid.vercel.app/agent/pay_alone",
  "name": "Pay Alone Assistant",
- "checkedAt": "2026-12-07T17:03:57.693Z",
+ "checkedAt": "2026-12-08T16:47:35.272Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -30,7 +30,7 @@
   {
    "fingerprint": "sha256-08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
    "firstSeen": "2026-12-03T05:04:40.657Z",
-   "lastSeen": "2026-12-07T17:03:57.693Z"
+   "lastSeen": "2026-12-08T16:47:35.272Z"
   }
  ],
  "changedRecently": true,

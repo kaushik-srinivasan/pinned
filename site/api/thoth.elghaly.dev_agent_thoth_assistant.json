@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://thoth.elghaly.dev/agent/thoth_assistant",
  "name": "Thoth Assistant",
- "checkedAt": "2026-12-07T17:04:04.191Z",
+ "checkedAt": "2026-12-08T16:47:47.126Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

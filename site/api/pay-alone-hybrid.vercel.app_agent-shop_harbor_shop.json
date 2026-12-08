@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop",
  "name": "Harbor Shop Assistant",
- "checkedAt": "2026-12-07T17:03:13.340Z",
+ "checkedAt": "2026-12-08T16:46:30.666Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -23,7 +23,7 @@
   {
    "kind": "network",
    "agent": "shop_assistant",
-   "destination": "https://usepayalone.tech",
+   "destination": "https://payalone.tech",
    "what": "can hand the request to another site's agents"
   },
   {
@@ -33,16 +33,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-e36ab3503c6b72a6d79f270123465f1ef241bf8da5fc47316a08b23720462d1d",
+ "fingerprint": "sha256-a198863f52c395ee74a15c4e12898f93d6dc769d8c974111f9cad796921d4c4d",
  "fingerprints": [
   {
    "fingerprint": "sha256-e36ab3503c6b72a6d79f270123465f1ef241bf8da5fc47316a08b23720462d1d",
    "firstSeen": "2026-12-01T23:54:50.601Z",
    "lastSeen": "2026-12-07T17:03:13.340Z"
+  },
+  {
+   "fingerprint": "sha256-a198863f52c395ee74a15c4e12898f93d6dc769d8c974111f9cad796921d4c4d",
+   "firstSeen": "2026-12-08T16:46:30.666Z",
+   "lastSeen": "2026-12-08T16:46:30.666Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop",
+   "name": "Harbor Shop Assistant",
+   "at": "2026-12-08T16:46:30.666Z",
+   "from": "e36ab3503c6b72a6d79f270123465f1ef241bf8da5fc47316a08b23720462d1d",
+   "to": "a198863f52c395ee74a15c4e12898f93d6dc769d8c974111f9cad796921d4c4d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: shop_assistant",
+    "new ways out: network https://payalone.tech (used by shop_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pay-alone-hybrid.vercel.app_agent-shop_harbor_shop.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

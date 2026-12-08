@@ -1,28 +1,56 @@
 {
  "networkUrl": "https://rulecard-lantern.vercel.app/lantern_rulecard",
  "name": "Lantern Indie Game Jam · Rulecard",
- "checkedAt": "2026-12-07T17:04:04.974Z",
+ "checkedAt": "2026-12-08T16:47:16.067Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "static",
+ "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 17,
   "of": 17
  },
  "problems": [],
- "waysOut": [],
- "fingerprint": "sha256-77ebaa45dbbc22de646362b34cd0ea71cc83f3eb275b2f8f510417e651d11234",
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rulecard-lantern.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-04c755760286e96ef47e89cc66849697bb8fcc0f75b2a030bace934c61e1a407",
  "fingerprints": [
   {
    "fingerprint": "sha256-77ebaa45dbbc22de646362b34cd0ea71cc83f3eb275b2f8f510417e651d11234",
    "firstSeen": "2026-12-01T23:55:35.788Z",
    "lastSeen": "2026-12-07T17:04:04.974Z"
+  },
+  {
+   "fingerprint": "sha256-04c755760286e96ef47e89cc66849697bb8fcc0f75b2a030bace934c61e1a407",
+   "firstSeen": "2026-12-08T16:47:16.067Z",
+   "lastSeen": "2026-12-08T16:47:16.067Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://rulecard-lantern.vercel.app/lantern_rulecard",
+   "name": "Lantern Indie Game Jam · Rulecard",
+   "at": "2026-12-08T16:47:16.067Z",
+   "from": "77ebaa45dbbc22de646362b34cd0ea71cc83f3eb275b2f8f510417e651d11234",
+   "to": "04c755760286e96ef47e89cc66849697bb8fcc0f75b2a030bace934c61e1a407",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk, eligibility_officer",
+    "new ways out: bridge https://rulecard-lantern.vercel.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-lantern.vercel.app_lantern_rulecard.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

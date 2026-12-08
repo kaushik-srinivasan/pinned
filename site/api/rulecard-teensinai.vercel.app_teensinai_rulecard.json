@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://rulecard-teensinai.vercel.app/teensinai_rulecard",
+ "name": "Teens in AI Global Challenge 2027 · Unofficial Rulecard",
+ "checkedAt": "2026-12-08T16:47:14.556Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rulecard-teensinai.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-0493cd9d7d282527d45fb7098defebea4dd1f1e72ce92254266068260f045c76",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0493cd9d7d282527d45fb7098defebea4dd1f1e72ce92254266068260f045c76",
+   "firstSeen": "2026-12-08T16:47:14.556Z",
+   "lastSeen": "2026-12-08T16:47:14.556Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-teensinai.vercel.app_teensinai_rulecard.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://worldwideagenticweb.org/worldwide_agentic_web_widget",
+ "name": "World Wide Agentic Web",
+ "checkedAt": "2026-12-08T16:46:47.097Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "mcp",
+   "agent": "homepage_researcher",
+   "destination": "https://worldwideagenticweb.org",
+   "what": "can send tool arguments to this MCP service"
+  }
+ ],
+ "fingerprint": "sha256-966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+   "firstSeen": "2026-12-08T16:46:47.097Z",
+   "lastSeen": "2026-12-08T16:46:47.097Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/worldwideagenticweb.org_worldwide_agentic_web_widget.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

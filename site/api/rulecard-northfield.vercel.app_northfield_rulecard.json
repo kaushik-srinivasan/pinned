@@ -1,28 +1,56 @@
 {
  "networkUrl": "https://rulecard-northfield.vercel.app/northfield_rulecard",
  "name": "Northfield Student Builder Grant · Rulecard",
- "checkedAt": "2026-12-07T17:04:05.658Z",
+ "checkedAt": "2026-12-08T16:47:17.163Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "static",
+ "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 17,
   "of": 17
  },
  "problems": [],
- "waysOut": [],
- "fingerprint": "sha256-046e905a6f7266d6f0f4f708117c855529b650463cf233b1e8c3974129d95c63",
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rulecard-northfield.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-340f42df28fcc5aafb09ffc22ede28e36e84b4d6ffcfdff58e8478475a1fb45a",
  "fingerprints": [
   {
    "fingerprint": "sha256-046e905a6f7266d6f0f4f708117c855529b650463cf233b1e8c3974129d95c63",
    "firstSeen": "2026-12-01T23:55:36.369Z",
    "lastSeen": "2026-12-07T17:04:05.658Z"
+  },
+  {
+   "fingerprint": "sha256-340f42df28fcc5aafb09ffc22ede28e36e84b4d6ffcfdff58e8478475a1fb45a",
+   "firstSeen": "2026-12-08T16:47:17.163Z",
+   "lastSeen": "2026-12-08T16:47:17.163Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://rulecard-northfield.vercel.app/northfield_rulecard",
+   "name": "Northfield Student Builder Grant · Rulecard",
+   "at": "2026-12-08T16:47:17.163Z",
+   "from": "046e905a6f7266d6f0f4f708117c855529b650463cf233b1e8c3974129d95c63",
+   "to": "340f42df28fcc5aafb09ffc22ede28e36e84b4d6ffcfdff58e8478475a1fb45a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk, eligibility_officer",
+    "new ways out: bridge https://rulecard-northfield.vercel.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-northfield.vercel.app_northfield_rulecard.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

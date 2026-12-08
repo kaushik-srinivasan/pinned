@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3/depth_3",
  "name": "Fixture / depth_3",
- "checkedAt": "2026-12-07T17:03:49.981Z",
+ "checkedAt": "2026-12-08T16:47:25.015Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-d7e2f0ce1fc533c0121d16436c0d37665b86f2f732ec823ff5ff4259f9f1a999",
    "firstSeen": "2026-11-30T16:30:25.821Z",
-   "lastSeen": "2026-12-07T17:03:49.981Z"
+   "lastSeen": "2026-12-08T16:47:25.015Z"
   }
  ],
  "changedRecently": false,

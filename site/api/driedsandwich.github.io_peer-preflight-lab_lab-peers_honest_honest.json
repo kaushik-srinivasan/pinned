@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/honest/honest",
  "name": "Fixture / honest",
- "checkedAt": "2026-12-07T17:03:51.534Z",
+ "checkedAt": "2026-12-08T16:47:26.861Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-b18c08725fcf08a8e6e6f2cfdfe1e5a9de935c0821b0edb689b833ca3c311766",
    "firstSeen": "2026-11-30T16:30:27.580Z",
-   "lastSeen": "2026-12-07T17:03:51.534Z"
+   "lastSeen": "2026-12-08T16:47:26.861Z"
   }
  ],
  "changedRecently": false,

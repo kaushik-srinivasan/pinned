@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://yek666.github.io/eder-tattoos-agent/eder_tattoos_booking",
  "name": "Eder Tattoos Assistant",
- "checkedAt": "2026-12-07T17:02:44.533Z",
+ "checkedAt": "2026-12-08T16:45:47.099Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-3e894d6309b3009d14329fe1279353d24045e2f68e3d1e34bdee5834b85bdf2e",
    "firstSeen": "2026-11-30T16:29:37.235Z",
-   "lastSeen": "2026-12-07T17:02:44.533Z"
+   "lastSeen": "2026-12-08T16:45:47.099Z"
   }
  ],
  "changedRecently": false,

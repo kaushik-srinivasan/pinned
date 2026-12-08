@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ankommen-permit.pages.dev/permit_desk",
  "name": "Ankommen residence permit guide",
- "checkedAt": "2026-12-07T17:00:46.679Z",
+ "checkedAt": "2026-12-08T16:44:21.128Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-3b7cd2e0eb600b1700ae3ba9c7c0425eb3b7cb817ad8ea57ea2e0fdfed2b24ea",
    "firstSeen": "2026-12-03T05:03:04.889Z",
-   "lastSeen": "2026-12-07T17:00:46.679Z"
+   "lastSeen": "2026-12-08T16:44:21.128Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://connectknot.com/verified/knot_verified",
  "name": "Knot Verified",
- "checkedAt": "2026-12-07T17:01:00.603Z",
+ "checkedAt": "2026-12-08T16:44:37.690Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-1db4ab42bd103cb1ad66986cb15682306850da741c22a402ebfdfb623f5b46c9",
    "firstSeen": "2026-12-05T14:24:02.260Z",
-   "lastSeen": "2026-12-07T17:01:00.603Z"
+   "lastSeen": "2026-12-08T16:44:37.690Z"
   }
  ],
  "changedRecently": false,

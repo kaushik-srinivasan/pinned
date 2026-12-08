@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent.28usc1782.com/get_my_discovery",
  "name": "Get My Discovery",
- "checkedAt": "2026-12-07T17:01:13.870Z",
+ "checkedAt": "2026-12-08T16:44:50.398Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,16 +33,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-d40776e3faa32fbc77ecd509ab572fa5a24322360d1c4140f0e148387dd9ebbc",
+ "fingerprint": "sha256-021bcacb9bbfd2ce0cca922e100317fda2c3ac22ed0d35bfebc5999122f5f795",
  "fingerprints": [
   {
    "fingerprint": "sha256-d40776e3faa32fbc77ecd509ab572fa5a24322360d1c4140f0e148387dd9ebbc",
    "firstSeen": "2026-12-07T17:01:13.870Z",
    "lastSeen": "2026-12-07T17:01:13.870Z"
+  },
+  {
+   "fingerprint": "sha256-021bcacb9bbfd2ce0cca922e100317fda2c3ac22ed0d35bfebc5999122f5f795",
+   "firstSeen": "2026-12-08T16:44:50.398Z",
+   "lastSeen": "2026-12-08T16:44:50.398Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://agent.28usc1782.com/get_my_discovery",
+   "name": "Get My Discovery",
+   "at": "2026-12-08T16:44:50.398Z",
+   "from": "d40776e3faa32fbc77ecd509ab572fa5a24322360d1c4140f0e148387dd9ebbc",
+   "to": "021bcacb9bbfd2ce0cca922e100317fda2c3ac22ed0d35bfebc5999122f5f795",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agent.28usc1782.com_get_my_discovery.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

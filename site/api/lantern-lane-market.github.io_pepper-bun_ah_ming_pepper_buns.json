@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lantern-lane-market.github.io/pepper-bun/ah_ming_pepper_buns",
  "name": "Ah-Ming Pepper Buns Assistant",
- "checkedAt": "2026-12-07T17:02:06.941Z",
+ "checkedAt": "2026-12-08T16:45:13.819Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-7eaef29dc6e9b5c8a302a2beb6de6f3cda91829e70a3d54d4980c9dc7f0c70b8",
    "firstSeen": "2026-11-30T16:29:07.111Z",
-   "lastSeen": "2026-12-07T17:02:06.941Z"
+   "lastSeen": "2026-12-08T16:45:13.819Z"
   }
  ],
  "changedRecently": false,

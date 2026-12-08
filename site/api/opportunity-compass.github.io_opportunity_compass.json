@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://opportunity-compass.github.io/opportunity_compass",
  "name": "Opportunity Compass",
- "checkedAt": "2026-12-07T17:01:05.689Z",
+ "checkedAt": "2026-12-08T16:44:43.516Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -54,7 +54,7 @@
   {
    "fingerprint": "sha256-3ee7b7841d25b2b901cebe3348534d23f775f5b7cfd217d347e22f85bc89e78c",
    "firstSeen": "2026-12-07T17:01:05.689Z",
-   "lastSeen": "2026-12-07T17:01:05.689Z"
+   "lastSeen": "2026-12-08T16:44:43.516Z"
   }
  ],
  "changedRecently": true,

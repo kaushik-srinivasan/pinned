@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk",
  "name": "FlightRights Desk",
- "checkedAt": "2026-12-07T17:01:11.134Z",
+ "checkedAt": "2026-12-08T16:44:46.302Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-fbf0bdb6f2aa38b06cbe47236e9dd873e8ee92b8951c55f197ca314ebc6dbabd",
    "firstSeen": "2026-12-07T17:01:11.134Z",
-   "lastSeen": "2026-12-07T17:01:11.134Z"
+   "lastSeen": "2026-12-08T16:44:46.302Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://soi-light-table.pages.dev/soi",
  "name": "Soi",
- "checkedAt": "2026-12-07T17:01:02.970Z",
+ "checkedAt": "2026-12-08T16:44:39.850Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
    "firstSeen": "2026-12-05T15:36:48.402Z",
-   "lastSeen": "2026-12-07T17:01:02.970Z"
+   "lastSeen": "2026-12-08T16:44:39.850Z"
   }
  ],
  "changedRecently": false,

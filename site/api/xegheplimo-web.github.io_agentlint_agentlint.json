@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://xegheplimo-web.github.io/agentlint/agentlint",
  "name": "🐴 AgentLint",
- "checkedAt": "2026-12-07T17:02:43.990Z",
+ "checkedAt": "2026-12-08T16:45:46.379Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-78ba6cebd63c927f8f79fcf10bd4a66c9e3b68616e81f60a83188f2c19a23a05",
    "firstSeen": "2026-11-30T16:29:36.666Z",
-   "lastSeen": "2026-12-07T17:02:43.990Z"
+   "lastSeen": "2026-12-08T16:45:46.379Z"
   }
  ],
  "changedRecently": false,

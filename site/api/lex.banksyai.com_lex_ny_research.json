@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lex.banksyai.com/lex_ny_research",
  "name": "Lex.NY",
- "checkedAt": "2026-12-07T17:01:18.532Z",
+ "checkedAt": "2026-12-08T16:44:52.377Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -27,16 +27,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-a46ff54be7131a7573053ccd7f70746da06f2296e0836f8e0abaa8d7d57b397d",
+ "fingerprint": "sha256-9ec913dac58a4b4ce0c8ce1a471e35abe0fd689b5e77d20da091abdf1268f876",
  "fingerprints": [
   {
    "fingerprint": "sha256-a46ff54be7131a7573053ccd7f70746da06f2296e0836f8e0abaa8d7d57b397d",
    "firstSeen": "2026-12-07T17:01:18.532Z",
    "lastSeen": "2026-12-07T17:01:18.532Z"
+  },
+  {
+   "fingerprint": "sha256-9ec913dac58a4b4ce0c8ce1a471e35abe0fd689b5e77d20da091abdf1268f876",
+   "firstSeen": "2026-12-08T16:44:52.377Z",
+   "lastSeen": "2026-12-08T16:44:52.377Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://lex.banksyai.com/lex_ny_research",
+   "name": "Lex.NY",
+   "at": "2026-12-08T16:44:52.377Z",
+   "from": "a46ff54be7131a7573053ccd7f70746da06f2296e0836f8e0abaa8d7d57b397d",
+   "to": "9ec913dac58a4b4ce0c8ce1a471e35abe0fd689b5e77d20da091abdf1268f876",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lex.banksyai.com_lex_ny_research.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }
