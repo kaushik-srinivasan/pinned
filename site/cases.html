@@ -4,17 +4,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Real changes Pinned recorded: Pinned</title>
-    <meta name="description" content="Three real changes to published agent networks, recorded by Pinned's daily crawl, with dates and fingerprints.">
+    <meta name="description" content="Three worked examples of changes to published agent networks, then every edit Pinned's daily crawl has recorded, with dates and fingerprints.">
     <link rel="stylesheet" href="styles.css">
+    <style>pre.diff { background: #f3f5f8; padding: 10px 12px; border-radius: 8px; overflow-x: auto; font-size: 13px; line-height: 1.5; } .dadd { color: #1e6b52; } .ddel { color: #a3351c; } .dmod { color: #8a5a00; }</style>
+    <script type="module" src="js/cases-page.js"></script>
   </head>
   <body>
     <header class="masthead">
       <p class="brand"><a href="./" style="color: inherit">Pinned</a></p>
       <h1>Real changes, recorded</h1>
-      <p class="lede">Three changes to other publishers' agent networks that Pinned's daily crawl recorded, with the date, the
-        fingerprint before and after, and which sites call the network. These are facts from published files. A change is
-        not a fault: publishers improve their agents all the time. The point is that every site calling them ran the new
-        version without being told.</p>
+      <p class="lede">Three worked examples of changes to other publishers' agent networks that Pinned's daily crawl recorded, with the
+        date, the fingerprint before and after, and which sites call the network, followed by every edit recorded so far. These are
+        facts from published files. A change is not a fault: publishers improve their agents all the time. The point is that a site
+        calling a network that changed gets no signal that it did, unless it checks. Times are the crawl in which the change was
+        first seen.</p>
     </header>
     <main>
       <section class="card" style="margin-top: 20px">
@@ -25,8 +28,8 @@
             were removed; <code>homepage_researcher</code> was added; <code>worldwide_agentic_web_guide</code> was edited; a new MCP service on
             its own site (<code>https://worldwideagenticweb.org</code>) was added. Pinned's verdict moved from "Can't be called" to "Check first".</li>
           <li><strong>Fingerprint:</strong> <code>b12b45f3</code> to <code>966b9e4e</code>, seen in the crawl of
-            2026-12-01 23:53 UTC. The live file still hashed to <code>966b9e4e</code> on 2026-12-04.</li>
-          <li><strong>Who calls it:</strong> 2 indexed networks (Shutdown Clerk and ArcadeGuild).</li>
+            2026-12-01 23:55 UTC. The live file still hashed to <code>966b9e4e</code> on 2026-12-04 (and in the 2026-12-08 crawl).</li>
+          <li><strong>Who calls it:</strong> 2 indexed networks as of 2026-12-04 (Shutdown Clerk and ArcadeGuild); 2 in the 2026-12-08 index.</li>
         </ul>
       </section>
       <section class="card" style="margin-top: 20px">
@@ -36,9 +39,10 @@
           <li><strong>What changed:</strong> the agent <code>deadline_desk_assistant</code> was edited. No agent was added or removed, and no
             new way out was opened.</li>
           <li><strong>Fingerprint:</strong> <code>56dacd21</code> to <code>4ef30869</code>, seen in the crawl of
-            2026-12-01 23:54 UTC. Still <code>4ef30869</code> on 2026-12-04.</li>
-          <li><strong>Who calls it:</strong> 5 indexed networks, among them VoiceLoom, Bounty Desk and Lingo Bridge. Whenever one of them
-            calls it, it now gets the edited instructions.</li>
+            2026-12-01 23:55 UTC. Still <code>4ef30869</code> on 2026-12-04; edited again in the crawl of 2026-12-05 14:26 UTC
+            (<code>4ef30869</code> to <code>6c299b91</code>, in the list below).</li>
+          <li><strong>Who calls it:</strong> 5 indexed networks as of 2026-12-04, among them VoiceLoom, Bounty Desk and Lingo Bridge
+            (6 in the 2026-12-08 index). Whenever one of them calls it, it now gets the edited agent definition.</li>
         </ul>
       </section>
       <section class="card" style="margin-top: 20px">
@@ -48,9 +52,71 @@
           <li><strong>What changed:</strong> the agents <code>pay_alone_assistant</code> and <code>limits_and_receipts</code> were edited, the
             same way at both addresses: the two files are byte for byte the same before and after.</li>
           <li><strong>Fingerprint:</strong> <code>196ff489</code> to <code>08afac49</code> at both addresses, seen in
-            the crawl of 2026-12-03 05:03 UTC. Both still <code>08afac49</code> on 2026-12-04.</li>
-          <li><strong>Who calls it:</strong> one indexed network (Harbor Shop Assistant).</li>
+            the crawl of 2026-12-03 05:04 UTC. Both still <code>08afac49</code> on 2026-12-04.</li>
+          <li><strong>Who calls it:</strong> one indexed network as of 2026-12-04 (Harbor Shop Assistant). By 2026-12-08 that network had itself changed to call
+            <code>payalone.tech</code> instead, and no indexed network called either address.</li>
         </ul>
+      </section>
+      <section class="card" style="margin-top: 20px">
+        <h2>What changed between versions</h2>
+        <p>Every edit to an existing network that the crawl has recorded so far (<!--pre:diff-count-->35 edits<!--/pre:diff-count-->), newest first. Each block shows what the crawl saw
+          differ between the two versions: <span class="dadd">+</span> added, <span class="ddel">-</span> removed,
+          <span class="dmod">~</span> edited. Only edits by other publishers are listed: <!--pre:diff-note-->31 changes on this project's own networks and test fixtures, and 61 first listings (a network appearing in the index, not an edit), are left out<!--/pre:diff-note-->.
+          Again, a change is not a fault: most of these are a publisher improving its agent.
+          The record names the agents, ways out and partners that changed, but not the wording of an edit, so an edited agent
+          is shown as edited and nothing more. Source: <a href="data/drift.json">data/drift.json</a>, which comes from the committed crawls.</p>
+        <div id="diff-view"><!--pre:diff-view--><h3>2026-12-08: 13 edits</h3><ul class="pins"><li><strong>Banksy AI Agent Hub</strong> <span class="host">https://agents.banksyai.com/agent_hub</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">bae7052e</span> to <span class="mono">551087a1</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: hub_router</span>
+<span class="dadd">+ new ways out: network https://ankommen-registration.pages.dev</span>
+<span class="dadd">+ new ways out: network https://ankommen-insurance.pages.dev</span>
+<span class="dadd">+ new ways out: network https://chen931222.github.io</span>
+<span class="dadd">+ new ways out: network https://foxapis.com</span>
+<span class="dadd">+ new ways out: network https://endpoint-primer.pages.dev</span>
+<span class="dadd">+ now calls: https://ankommen-registration.pages.dev/registration_desk</span>
+<span class="dadd">+ now calls: https://ankommen-insurance.pages.dev/insurance_desk</span>
+<span class="dadd">+ now calls: https://chen931222.github.io/recalled/recall_check</span>
+<span class="dadd">+ now calls: https://foxapis.com/agentic/counterparty_check</span>
+<span class="dadd">+ now calls: https://endpoint-primer.pages.dev/endpoint_primer</span></pre></li><li><strong>PantryGuard Desk</strong> <span class="host">https://taffy92.github.io/pantryguard-desk/pantryguard_desk</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">3e153bac</span> to <span class="mono">5b531b03</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: pantryguard_assistant</span>
+<span class="dadd">+ new ways out: network https://taffy92.github.io</span>
+<span class="dadd">+ now calls: https://taffy92.github.io/additive-atlas/additive_atlas</span></pre></li><li><strong>Harborline Climate Hack · Rulecard</strong> <span class="host">https://rulecard-harborline.vercel.app/harborline_rulecard</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">231e4173</span> to <span class="mono">5fb18495</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: rules_desk</span>
+<span class="dmod">~ agents edited: eligibility_officer</span>
+<span class="dadd">+ new ways out: bridge https://rulecard-harborline.vercel.app</span>
+<span class="dmod">~ reach: static to own</span></pre></li><li><strong>Harbor Shop Assistant</strong> <span class="host">https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">e36ab350</span> to <span class="mono">a198863f</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: shop_assistant</span>
+<span class="dadd">+ new ways out: network https://payalone.tech</span>
+<span class="ddel">- ways out closed: network https://usepayalone.tech</span>
+<span class="dadd">+ now calls: https://payalone.tech/agent/pay_alone</span>
+<span class="ddel">- no longer calls: https://usepayalone.tech/agent/pay_alone</span></pre></li><li><strong>Rulecard Desk</strong> <span class="host">https://rulecard-desk.vercel.app/rulecard_desk</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">a78ba66f</span> to <span class="mono">f12a68b0</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: desk_assistant</span>
+<span class="dadd">+ new ways out: network https://rulecard-agenticweb.vercel.app</span>
+<span class="dadd">+ new ways out: network https://rulecard-hackout.vercel.app</span>
+<span class="dadd">+ new ways out: network https://rulecard-teensinai.vercel.app</span>
+<span class="ddel">- ways out closed: network https://rulecard-northfield.vercel.app</span>
+<span class="ddel">- ways out closed: network https://rulecard-riverton.vercel.app</span>
+<span class="ddel">- ways out closed: network https://rulecard-lantern.vercel.app</span>
+<span class="dadd">+ now calls: https://rulecard-agenticweb.vercel.app/agenticweb_rulecard</span>
+<span class="dadd">+ now calls: https://rulecard-hackout.vercel.app/hackout_rulecard</span>
+<span class="dadd">+ now calls: https://rulecard-teensinai.vercel.app/teensinai_rulecard</span>
+<span class="ddel">- no longer calls: https://rulecard-northfield.vercel.app/northfield_rulecard</span>
+<span class="ddel">- no longer calls: https://rulecard-riverton.vercel.app/riverton_rulecard</span>
+<span class="ddel">- no longer calls: https://rulecard-lantern.vercel.app/lantern_rulecard</span></pre></li><li><strong>Lantern Indie Game Jam · Rulecard</strong> <span class="host">https://rulecard-lantern.vercel.app/lantern_rulecard</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">77ebaa45</span> to <span class="mono">04c75576</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: rules_desk</span>
+<span class="dmod">~ agents edited: eligibility_officer</span>
+<span class="dadd">+ new ways out: bridge https://rulecard-lantern.vercel.app</span>
+<span class="dmod">~ reach: static to own</span></pre></li><li><strong>Northfield Student Builder Grant · Rulecard</strong> <span class="host">https://rulecard-northfield.vercel.app/northfield_rulecard</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">046e905a</span> to <span class="mono">340f42df</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: rules_desk</span>
+<span class="dmod">~ agents edited: eligibility_officer</span>
+<span class="dadd">+ new ways out: bridge https://rulecard-northfield.vercel.app</span>
+<span class="dmod">~ reach: static to own</span></pre></li><li><strong>Riverton Open Data Challenge · Rulecard</strong> <span class="host">https://rulecard-riverton.vercel.app/riverton_rulecard</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">355a52c1</span> to <span class="mono">6d56dd2c</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: rules_desk</span>
+<span class="dmod">~ agents edited: eligibility_officer</span>
+<span class="dadd">+ new ways out: bridge https://rulecard-riverton.vercel.app</span>
+<span class="dmod">~ reach: static to own</span></pre></li><li><strong>Banksy AI Image Maker</strong> <span class="host">https://img.banksyai.com/image_maker</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">58328174</span> to <span class="mono">4f5f597c</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: image_maker</span></pre></li><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">f32211e6</span> to <span class="mono">ffe03d43</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Get My Discovery</strong> <span class="host">https://agent.28usc1782.com/get_my_discovery</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">d40776e3</span> to <span class="mono">021bcacb</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Estate &amp; Elder Law Attorney Directory</strong> <span class="host">https://agent.leatherlawoffice.com/estate_attorney_directory</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">3391e5e7</span> to <span class="mono">b9b4b1ea</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Lex.NY</strong> <span class="host">https://lex.banksyai.com/lex_ny_research</span><span class="small">seen in the crawl of 2026-12-08 16:47 UTC, fingerprint <span class="mono">a46ff54b</span> to <span class="mono">9ec913da</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-07: 5 edits</h3><ul class="pins"><li><strong>Holovessel 络宇</strong> <span class="host">https://aphrogenes.com/holovessel/holovessel</span><span class="small">seen in the crawl of 2026-12-07 17:04 UTC, fingerprint <span class="mono">86ea0005</span> to <span class="mono">3cf4247c</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: fufu</span>
+<span class="dmod">~ agents edited: fumeae_sky</span></pre></li><li><strong>Counterparty Check</strong> <span class="host">https://foxapis.com/agentic/counterparty_check</span><span class="small">seen in the crawl of 2026-12-07 17:04 UTC, fingerprint <span class="mono">43d4efb4</span> to <span class="mono">3feb66e1</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: counterparty_desk</span>
+<span class="dmod">~ agents edited: records_reader</span></pre></li><li><strong>Invoice Desk</strong> <span class="host">https://foxapis.com/agentic-caller/invoice_desk</span><span class="small">seen in the crawl of 2026-12-07 17:04 UTC, fingerprint <span class="mono">fcd65674</span> to <span class="mono">766e3dee</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: invoice_desk</span></pre></li><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-07 17:04 UTC, fingerprint <span class="mono">871d14d1</span> to <span class="mono">f32211e6</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Opportunity Compass</strong> <span class="host">https://opportunity-compass.github.io/opportunity_compass</span><span class="small">seen in the crawl of 2026-12-07 17:04 UTC, fingerprint <span class="mono">5663e002</span> to <span class="mono">3ee7b784</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-06: 1 edit</h3><ul class="pins"><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-06 14:28 UTC, fingerprint <span class="mono">1ad5c45d</span> to <span class="mono">871d14d1</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-05: 3 edits</h3><ul class="pins"><li><strong>Agent Porter</strong> <span class="host">https://agent-porter-site.vercel.app/agent_porter</span><span class="small">seen in the crawl of 2026-12-05 14:26 UTC, fingerprint <span class="mono">e3dada37</span> to <span class="mono">2157165b</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: porter_assistant</span></pre></li><li><strong>Deadline Desk Assistant</strong> <span class="host">https://deadline-desk-agent.pages.dev/deadline_desk</span><span class="small">seen in the crawl of 2026-12-05 14:26 UTC, fingerprint <span class="mono">4ef30869</span> to <span class="mono">6c299b91</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: deadline_desk_assistant</span></pre></li><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-05 14:26 UTC, fingerprint <span class="mono">2ee6053f</span> to <span class="mono">1ad5c45d</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-04: 1 edit</h3><ul class="pins"><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-04 06:01 UTC, fingerprint <span class="mono">07dcdfcd</span> to <span class="mono">2ee6053f</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-03: 8 edits</h3><ul class="pins"><li><strong>Holovessel 络宇</strong> <span class="host">https://aphrogenes.com/holovessel/holovessel</span><span class="small">seen in the crawl of 2026-12-03 23:23 UTC, fingerprint <span class="mono">41485dd5</span> to <span class="mono">86ea0005</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: fufu</span></pre></li><li><strong>Petri</strong> <span class="host">https://petri-agents.vercel.app/petri</span><span class="small">seen in the crawl of 2026-12-03 05:04 UTC, fingerprint <span class="mono">8b808b42</span> to <span class="mono">fe8289b6</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: petri_guide</span></pre></li><li><strong>Pay Alone Assistant</strong> <span class="host">https://usepayalone.tech/agent/pay_alone</span><span class="small">seen in the crawl of 2026-12-03 05:04 UTC, fingerprint <span class="mono">196ff489</span> to <span class="mono">08afac49</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: pay_alone_assistant</span>
+<span class="dmod">~ agents edited: limits_and_receipts</span></pre></li><li><strong>Laundry Kilat</strong> <span class="host">https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry</span><span class="small">seen in the crawl of 2026-12-03 05:04 UTC, fingerprint <span class="mono">cbf20c6a</span> to <span class="mono">e6ec9473</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: asisten_laundry</span></pre></li><li><strong>Kios Digital</strong> <span class="host">https://testwayweb3.github.io/Hackathon/toko-3/toko_digital</span><span class="small">seen in the crawl of 2026-12-03 05:04 UTC, fingerprint <span class="mono">7cc07df8</span> to <span class="mono">f30f4289</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: asisten_digital</span></pre></li><li><strong>Pay Alone Assistant</strong> <span class="host">https://pay-alone-hybrid.vercel.app/agent/pay_alone</span><span class="small">seen in the crawl of 2026-12-03 05:04 UTC, fingerprint <span class="mono">196ff489</span> to <span class="mono">08afac49</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: pay_alone_assistant</span>
+<span class="dmod">~ agents edited: limits_and_receipts</span></pre></li><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-03 05:04 UTC, fingerprint <span class="mono">5edca0af</span> to <span class="mono">07dcdfcd</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Sambal Ibu Tini</strong> <span class="host">https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini</span><span class="small">seen in the crawl of 2026-12-03 05:04 UTC, fingerprint <span class="mono">ae53fa3f</span> to <span class="mono">d6aa6eaa</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-01: 4 edits</h3><ul class="pins"><li><strong>The Open Agentic Web Challenge</strong> <span class="host">https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget</span><span class="small">seen in the crawl of 2026-12-01 23:55 UTC, fingerprint <span class="mono">b12b45f3</span> to <span class="mono">966b9e4e</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: homepage_researcher</span>
+<span class="ddel">- agents removed: initiative_guide</span>
+<span class="ddel">- agents removed: challenge_guide</span>
+<span class="ddel">- agents removed: participation_guide</span>
+<span class="dmod">~ agents edited: worldwide_agentic_web_guide</span>
+<span class="dadd">+ new ways out: mcp https://worldwideagenticweb.org</span>
+<span class="dmod">~ reach: static to own</span>
+<span class="dmod">~ verdict: Can't be called to Check first</span></pre></li><li><strong>OpenRFQ Procurement Desk</strong> <span class="host">https://lab-buyer.komalvardhan.com/procurement_desk</span><span class="small">seen in the crawl of 2026-12-01 23:55 UTC, fingerprint <span class="mono">1b6fcb3b</span> to <span class="mono">8b4506b9</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: rfq_writer</span></pre></li><li><strong>Deadline Desk Assistant</strong> <span class="host">https://deadline-desk-agent.pages.dev/deadline_desk</span><span class="small">seen in the crawl of 2026-12-01 23:55 UTC, fingerprint <span class="mono">56dacd21</span> to <span class="mono">4ef30869</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: deadline_desk_assistant</span></pre></li><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-01 23:55 UTC, fingerprint <span class="mono">a47f7d49</span> to <span class="mono">5edca0af</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><!--/pre:diff-view--></div>
       </section>
       <section class="card" style="margin-top: 20px">
         <h2>Check it yourself</h2>

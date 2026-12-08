@@ -176,10 +176,13 @@ the runtime itself.
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: kaushik-srinivasan/pinned@main
+- uses: kaushik-srinivasan/pinned@c46845d2042cbd5edabd77006642cad54e1f4771
   with:
     lockfile: agents.lock.json
 ```
+
+The full commit fixes Pinned's own code. The Action also runs `actions/setup-node@v4`, which is a
+moving tag, so the step is pinned in what Pinned wrote, not in everything it runs.
 
 Or without the Action: `node tools/check-lock.mjs agents.lock.json` (exit code 1 on a
 change; `--update` rewrites the lock after you have reviewed it).

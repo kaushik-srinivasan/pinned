@@ -30,8 +30,8 @@
         <h2 id="qs-title">Add Pin Guard to your agent site in 3 steps</h2>
         <ol>
           <li><strong>Pin</strong> the partners you reviewed: one line each in <code>agents.lock.json</code> (URL and fingerprint).</li>
-          <li><strong>Guard</strong>: after <code>boot()</code>, call <code>PinGuard.install(engine, lock)</code>. A changed partner is refused before it runs, and your agent is told why.</li>
-          <li><strong>Check in CI</strong>: <code>uses: kaushik-srinivasan/pinned@main</code> fails the build when a partner changes.</li>
+          <li><strong>Guard</strong>: read the lock first, then <code>boot()</code>, then call <code>PinGuard.install(engine, lock)</code>. A changed partner is refused before it runs, and your agent is told why.</li>
+          <li><strong>Check in CI</strong>: <code>uses: kaushik-srinivasan/pinned@c46845d…</code> (a full commit, so Pinned's own code is fixed) fails the build when a partner changes.</li>
         </ol>
         <p><a href="add.html">The 3 steps with code →</a></p>
       </section>
@@ -397,7 +397,7 @@
           its network was found. <a href="data/stats.json">Live counts</a>.</p>
         <p><strong>Enforce a pin.</strong> <a href="js/pin-guard.js">pin-guard.js</a> is a drop-in for sites on the reference runtime:
           it declines a partner whose definition no longer matches your lock file. The same check runs in CI as a GitHub Action,
-          <code>kaushik-srinivasan/pinned@main</code>.</p>
+          <code>kaushik-srinivasan/pinned@c46845d2042cbd5edabd77006642cad54e1f4771</code> (a full commit, not a moving branch).</p>
       </section>
 
       <section id="assistant" class="assistant card" aria-labelledby="assistant-heading">

@@ -15,6 +15,7 @@ import { Catalog, VERDICTS, VERDICT_MEANING } from "../site/js/catalog.js";
 import { displayItems } from "../site/js/trace-page.js";
 import { App } from "../site/js/page.js";
 import { Drift } from "../site/js/drift.js";
+import { DiffView } from "../site/js/diff-view.js";
 
 const site = resolve(dirname(fileURLToPath(import.meta.url)), "../site");
 const read = (path) => JSON.parse(readFileSync(join(site, path), "utf8"));
@@ -123,6 +124,14 @@ rewrite("drift.html", {
       : `Last known result (crawl of ${when(index.generatedAt)}): pinned ${pin}, served ${now}${notes ? `; latest change: ${notes}` : ""}. REFUSED: Pin Guard does not call it.`;
   rewrite("index.html", { "live-fallback": html(text) });
 }
+
+// The cases page: the diff view of every recorded edit.
+const diff = DiffView.summary(drift.days);
+rewrite("cases.html", {
+  "diff-view": DiffView.html(drift.days),
+  "diff-note": html(`${diff.own} ${diff.own === 1 ? "change" : "changes"} on this project's own networks and test fixtures, and ${diff.firstListings} first ${diff.firstListings === 1 ? "listing" : "listings"} (a network appearing in the index, not an edit), are left out`),
+  "diff-count": html(`${diff.edits} ${diff.edits === 1 ? "edit" : "edits"}`),
+});
 
 // The trace page: every recorded step, shown in full.
 const trace = read("data/trace.json");

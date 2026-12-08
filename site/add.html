@@ -21,31 +21,72 @@
         <ol class="steps">
           <li><h2>Save the partners you reviewed in <code>agents.lock.json</code></h2>
             <p>One line per partner network: its URL and its fingerprint. Take the fingerprint from the partner's report in
-              <a href="./">the index</a>, from Pinned's published <a href="data/agents.lock.json">data/agents.lock.json</a>, or copy
-              <a href="https://github.com/kaushik-srinivasan/pinned/blob/main/tools/check-lock.mjs">check-lock.mjs</a> and let it write the file
-              after you have read the partner's files:</p>
+              <a href="./">the index</a>, from Pinned's published <a href="data/agents.lock.json">data/agents.lock.json</a>, or let
+              <a href="https://github.com/kaushik-srinivasan/pinned/blob/main/tools/check-lock.mjs">check-lock.mjs</a> write the file
+              after you have read the partner's files. The script imports <code>../site/js/pin-guard.js</code> and
+              <code>../site/js/quiet-check.js</code>, so run it from a clone of the Pinned repository (or copy the <code>tools/</code>
+              and <code>site/js/</code> folders together), not as a single file:</p>
             <pre>{
   "https://kaushik-srinivasan.github.io/pinned/pinned_index": "sha256-c25a8b8b2b697f123104a82105ed8320701ee014b37a0c2967d535de2a7ab881"
 }</pre>
-            <pre>node check-lock.mjs agents.lock.json --update   # writes today's fingerprints; review first</pre>
-            <p>Put the file next to your <code>agent-manifest.json</code>.</p></li>
+            <pre>node tools/check-lock.mjs agents.lock.json --update   # writes today's fingerprints; review first</pre>
+            <p><code>--update</code> only rewrites partners already listed in the file, and only those that differ. An empty
+              <code>{}</code> stays empty: list each partner with a placeholder fingerprint (<code>sha256-0</code>) first, then run it.
+              Put the file next to your <code>agent-manifest.json</code>.</p></li>
           <li><h2>Install Pin Guard after the runtime boots</h2>
-            <p>Copy <a href="js/pin-guard.js">pin-guard.js</a> and <a href="js/quiet-check.js">quiet-check.js</a> into your site, then:</p>
-            <pre>import { PinGuard } from "./pin-guard.js";
+            <p>Copy <a href="js/pin-guard.js">pin-guard.js</a> and <a href="js/quiet-check.js">quiet-check.js</a> into your site, both beside the page
+              that uses them (<code>pin-guard.js</code> imports <code>./quiet-check.js</code>). Then:</p>
+            <pre id="pin-snippet">&lt;p id="pin-notice" role="alert" hidden&gt;&lt;/p&gt;
+&lt;script type="module"&gt;
+  import { boot } from "./runtime/index.js";
+  import { PinGuard } from "./pin-guard.js";
 
-const booted = await boot("#agent-app", { originUrl: here });
-const lock = await (await fetch("./agents.lock.json", { cache: "no-store" })).json();
-PinGuard.install(booted.engine, lock, {
-  onBlock: ({ host }) =&gt; showNotice(`${host} changed since you pinned it, so it was not called.`),
-});</pre>
+  // Shows the refusal to your visitor. Replace it with your own banner if you have one.
+  const showNotice = (text) => {
+    const notice = document.querySelector("#pin-notice");
+    notice.textContent = text;
+    notice.hidden = false;
+  };
+
+  const here = new URL("./", location.href).href;   // your site's own address
+
+  // Read the lock BEFORE the agent starts. If it cannot be read, the agent is not started:
+  // an unchecked agent is worse than a stopped one.
+  let lock = null;
+  try {
+    const response = await fetch(new URL("./agents.lock.json", here), { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    lock = await response.json();
+  } catch {
+    showNotice("This agent is off: its lock file could not be read, so calls to partners cannot be checked.");
+  }
+
+  if (lock) {
+    const booted = await boot("#agent-app", {
+      originUrl: here,
+      sandboxWorkerUrl: new URL("./runtime/sandbox-worker.js", here).href,
+    });
+    PinGuard.install(booted.engine, lock, {
+      onBlock: ({ host }) =&gt; showNotice(`${host} no longer matches what you pinned, so it was not called.`),
+    });
+  }
+&lt;/script&gt;</pre>
+            <p>This is a whole snippet: paste it into the page that holds your <code>#agent-app</code> element, next to the runtime's
+              <code>runtime/</code> folder. Nothing in it is left for you to define.
+              The guard is installed in the same step as the boot, with nothing awaited in between.</p>
             <p>From then on, every call to another site is checked at the consent step, including hosts the visitor chose "Always
-              allow" for. A changed partner is declined before it runs, and your agent is told why. The guard hands the runtime the
-              exact bytes it checked, so there is no second fetch.</p></li>
+              allow" for. A changed partner is declined before it runs, and your agent is told why. A partner that cannot be read
+              counts as changed. A partner that is not in your lock file is let through unless you pass <code>strict: true</code> to
+              <code>PinGuard.install</code>. The guard hands the runtime the exact bytes it checked, so there is no second fetch.</p></li>
           <li><h2>Check the lock in CI</h2>
             <p>Fail your build when a partner changes, so you find out before your visitors do:</p>
-            <pre>- uses: kaushik-srinivasan/pinned@main
+            <pre id="pin-ci">- uses: actions/checkout@v4
+- uses: kaushik-srinivasan/pinned@c46845d2042cbd5edabd77006642cad54e1f4771
   with:
     lockfile: agents.lock.json</pre>
+            <p>The reference is a full commit of the Pinned repository, not <code>@main</code>, so Pinned's own code in the check is
+              fixed. (The Action also runs <code>actions/setup-node@v4</code>, a moving tag, which is not pinned.) To update it, look at <a href="https://github.com/kaushik-srinivasan/pinned/commits/main">the commits</a>
+              and replace the hash on purpose.</p>
             <p>When it fails, read what changed (the index shows each change), and run <code>check-lock.mjs --update</code> once you accept it.</p></li>
         </ol>
         <p>See it working: <a href="https://pinned-peer.netlify.app/">a test site that pins two partners</a>; one of them really changed after
