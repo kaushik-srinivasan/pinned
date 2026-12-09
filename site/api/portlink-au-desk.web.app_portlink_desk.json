@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://portlink-au-desk.web.app/portlink_desk",
  "name": "PortLink Desk Assistant",
- "checkedAt": "2026-12-08T16:46:32.117Z",
+ "checkedAt": "2026-12-09T19:01:50.668Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-76a9315c12c62d8ad0ea30cd07fcf1c8b75e8051dac40aa317cf3086173acfde",
    "firstSeen": "2026-11-30T16:30:01.493Z",
-   "lastSeen": "2026-12-08T16:46:32.117Z"
+   "lastSeen": "2026-12-09T19:01:50.668Z"
   }
  ],
  "changedRecently": false,

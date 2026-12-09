@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
  "name": "The Open Agentic Web Challenge",
- "checkedAt": "2026-12-08T16:43:16.688Z",
+ "checkedAt": "2026-12-09T18:59:08.065Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -27,7 +27,7 @@
    "what": "can send tool arguments to this MCP service"
   }
  ],
- "fingerprint": "sha256-966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+ "fingerprint": "sha256-aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
  "fingerprints": [
   {
    "fingerprint": "sha256-b12b45f3f5a37588097c739b9fe342944adc382522495f85414aa0a2c41c6b43",
@@ -38,10 +38,28 @@
    "fingerprint": "sha256-966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
    "firstSeen": "2026-12-01T23:53:16.076Z",
    "lastSeen": "2026-12-08T16:43:16.688Z"
+  },
+  {
+   "fingerprint": "sha256-aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
+   "firstSeen": "2026-12-09T18:59:08.065Z",
+   "lastSeen": "2026-12-09T18:59:08.065Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+   "name": "The Open Agentic Web Challenge",
+   "at": "2026-12-09T18:59:08.065Z",
+   "from": "966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+   "to": "aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: homepage_researcher"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
    "name": "The Open Agentic Web Challenge",

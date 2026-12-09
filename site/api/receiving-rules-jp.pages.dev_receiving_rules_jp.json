@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://receiving-rules-jp.pages.dev/receiving_rules_jp",
  "name": "Receiving-Side Rules Desk: Japan (unofficial)",
- "checkedAt": "2026-12-08T16:46:39.182Z",
+ "checkedAt": "2026-12-09T19:01:56.712Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-2bf0817a5cc25fb7b8d11d850fe96b774878a6cd86e6901ea991674d9cc0281b",
    "firstSeen": "2026-12-05T15:38:35.542Z",
-   "lastSeen": "2026-12-08T16:46:39.182Z"
+   "lastSeen": "2026-12-09T19:01:56.712Z"
   }
  ],
  "changedRecently": false,

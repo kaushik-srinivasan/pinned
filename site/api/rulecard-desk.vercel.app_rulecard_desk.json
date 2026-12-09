@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
  "name": "Rulecard Desk",
- "checkedAt": "2026-12-08T16:46:33.328Z",
+ "checkedAt": "2026-12-09T19:01:51.460Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -69,7 +69,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
+ "fingerprint": "sha256-6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d",
  "fingerprints": [
   {
    "fingerprint": "sha256-a78ba66f26aea80996d59fc7be3f732892a7fe373d6e91922181acfc68f758c5",
@@ -80,10 +80,28 @@
    "fingerprint": "sha256-f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
    "firstSeen": "2026-12-08T16:46:33.328Z",
    "lastSeen": "2026-12-08T16:46:33.328Z"
+  },
+  {
+   "fingerprint": "sha256-6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d",
+   "firstSeen": "2026-12-09T19:01:51.460Z",
+   "lastSeen": "2026-12-09T19:01:51.460Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "name": "Rulecard Desk",
+   "at": "2026-12-09T19:01:51.460Z",
+   "from": "f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
+   "to": "6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: desk_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
    "name": "Rulecard Desk",

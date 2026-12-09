@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pecopeko.github.io/aegisweave/aegisweave_hub",
  "name": "AegisWeave",
- "checkedAt": "2026-12-08T16:43:30.722Z",
+ "checkedAt": "2026-12-09T18:59:17.637Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-4094123948e834d33b6153fb139f64dea457c0e7cccb161293ff6bfd8b0d71a6",
    "firstSeen": "2026-11-30T00:22:11.558Z",
-   "lastSeen": "2026-12-08T16:43:30.722Z"
+   "lastSeen": "2026-12-09T18:59:17.637Z"
   }
  ],
  "changedRecently": false,

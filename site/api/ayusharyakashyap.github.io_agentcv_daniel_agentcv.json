@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ayusharyakashyap.github.io/agentcv/daniel/agentcv",
  "name": "Daniel Tan (fictional sample) · AgentCV",
- "checkedAt": "2026-12-08T16:45:59.585Z",
+ "checkedAt": "2026-12-09T19:01:21.974Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-983cad1fc7e59b5315f65e3363dc816f527830eea9d3b22f3f8b25a10675f20b",
    "firstSeen": "2026-12-01T23:54:30.354Z",
-   "lastSeen": "2026-12-08T16:45:59.585Z"
+   "lastSeen": "2026-12-09T19:01:21.974Z"
   }
  ],
  "changedRecently": false,

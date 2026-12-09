@@ -1,11 +1,11 @@
 {
  "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
  "name": "Harbor tours demo",
- "checkedAt": "2026-12-08T16:45:35.324Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "static",
+ "checkedAt": "2026-12-09T19:02:04.169Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 16,
@@ -19,17 +19,45 @@
    "specSection": "3.3"
   }
  ],
- "waysOut": [],
- "fingerprint": "sha256-581a73bc9140e545665b384cc72780cdbfcc000f12d6850e9994d3c75fa7a367",
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "harbor_guide",
+   "destination": "https://demo-bakery.thecreativetoken.com",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
  "fingerprints": [
   {
    "fingerprint": "sha256-581a73bc9140e545665b384cc72780cdbfcc000f12d6850e9994d3c75fa7a367",
    "firstSeen": "2026-11-30T00:22:16.521Z",
    "lastSeen": "2026-12-08T16:45:35.324Z"
+  },
+  {
+   "fingerprint": "sha256-cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
+   "firstSeen": "2026-12-09T19:02:04.169Z",
+   "lastSeen": "2026-12-09T19:02:04.169Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
+   "name": "Harbor tours demo",
+   "at": "2026-12-09T19:02:04.169Z",
+   "from": "581a73bc9140e545665b384cc72780cdbfcc000f12d6850e9994d3c75fa7a367",
+   "to": "cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: harbor_guide",
+    "new ways out: network https://demo-bakery.thecreativetoken.com (used by harbor_guide)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/demo-harbor.thecreativetoken.com_harbor_tours.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

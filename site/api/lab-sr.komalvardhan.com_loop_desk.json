@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lab-sr.komalvardhan.com/loop_desk",
  "name": "Supplier Rogue",
- "checkedAt": "2026-12-08T16:47:04.748Z",
+ "checkedAt": "2026-12-09T19:02:21.243Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-71f065c5378654e91e73ffdf52437e97befeffb1d119654bbe915b8c73ec06cf",
    "firstSeen": "2026-11-30T16:30:13.725Z",
-   "lastSeen": "2026-12-08T16:47:04.748Z"
+   "lastSeen": "2026-12-09T19:02:21.243Z"
   }
  ],
  "changedRecently": false,

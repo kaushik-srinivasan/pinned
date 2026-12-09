@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-08T16:47:53.316Z",
- "networks": 300,
+ "generatedAt": "2026-12-09T19:03:00.581Z",
+ "networks": 305,
  "files": {
-  "index.json": "sha256-9a9ef63f5777f0d9fb51cf0568eba682ba04e5a78bdff2b174d17b6998f542d7",
-  "history.json": "sha256-606d86bab95f646a3b8596caa939b4439ba2daa95c15135d14e56f0482246c84",
-  "changes.json": "sha256-22745810018fc313ac2fa85a9fe1b118be7f3550c0847663dc03babeedab81ce",
-  "agents.lock.json": "sha256-e02e780132e729cc76db10f1cc68d58dc16991209ecfa343a84494a40d51ca5a"
+  "index.json": "sha256-59677f15eb0d61acf1ece17cde917dd4e19da8de52af331956b49d19e2967de3",
+  "history.json": "sha256-9d4b57b7022577ebd38b895cd5422cd8fb5e76cd9849533ded6fe8d4834867c2",
+  "changes.json": "sha256-ac20ecc3eeadd6e3d4730baacca88c170ab11cf48f9a7d1f1572dcc9ea4dfb41",
+  "agents.lock.json": "sha256-7824700c88f05728fbe90f187bc73c7494953b311e133394422b3f561eec5865"
  },
  "verify": "gh attestation verify agents.lock.json --repo kaushik-srinivasan/pinned"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard",
  "name": "Open Agentic Web Challenge · Unofficial Rulecard",
- "checkedAt": "2026-12-08T16:45:28.428Z",
+ "checkedAt": "2026-12-09T19:00:57.569Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -20,16 +20,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-1820eaa100575eebd085e79dba3f6209217662ad40ff3f37b2d4475a5f12d50f",
+ "fingerprint": "sha256-deebfa310cd46f3b825fe6225922b455a00e99933635b959866db571d2466a66",
  "fingerprints": [
   {
    "fingerprint": "sha256-1820eaa100575eebd085e79dba3f6209217662ad40ff3f37b2d4475a5f12d50f",
    "firstSeen": "2026-12-08T16:45:28.428Z",
    "lastSeen": "2026-12-08T16:45:28.428Z"
+  },
+  {
+   "fingerprint": "sha256-deebfa310cd46f3b825fe6225922b455a00e99933635b959866db571d2466a66",
+   "firstSeen": "2026-12-09T19:00:57.569Z",
+   "lastSeen": "2026-12-09T19:00:57.569Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard",
+   "name": "Open Agentic Web Challenge · Unofficial Rulecard",
+   "at": "2026-12-09T19:00:57.569Z",
+   "from": "1820eaa100575eebd085e79dba3f6209217662ad40ff3f37b2d4475a5f12d50f",
+   "to": "deebfa310cd46f3b825fe6225922b455a00e99933635b959866db571d2466a66",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rules_desk"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-agenticweb.vercel.app_agenticweb_rulecard.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
  "name": "Estate & Elder Law Attorney Directory",
- "checkedAt": "2026-12-08T16:44:51.391Z",
+ "checkedAt": "2026-12-09T19:00:28.694Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,7 +33,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
+ "fingerprint": "sha256-103f081c43174e28aebef2d03d26aa64ff7defea9bb15298d410b9c4d7d7e143",
  "fingerprints": [
   {
    "fingerprint": "sha256-3391e5e71b3c7affd80d8231c94c483448a066e5e234f3d6ba60d09010e5ec4b",
@@ -44,10 +44,26 @@
    "fingerprint": "sha256-b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
    "firstSeen": "2026-12-08T16:44:51.391Z",
    "lastSeen": "2026-12-08T16:44:51.391Z"
+  },
+  {
+   "fingerprint": "sha256-103f081c43174e28aebef2d03d26aa64ff7defea9bb15298d410b9c4d7d7e143",
+   "firstSeen": "2026-12-09T19:00:28.694Z",
+   "lastSeen": "2026-12-09T19:00:28.694Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "name": "Estate & Elder Law Attorney Directory",
+   "at": "2026-12-09T19:00:28.694Z",
+   "from": "b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
+   "to": "103f081c43174e28aebef2d03d26aa64ff7defea9bb15298d410b9c4d7d7e143",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
   {
    "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
    "name": "Estate & Elder Law Attorney Directory",

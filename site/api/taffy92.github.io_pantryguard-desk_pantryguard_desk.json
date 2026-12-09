@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
  "name": "PantryGuard Desk",
- "checkedAt": "2026-12-08T16:44:55.852Z",
+ "checkedAt": "2026-12-09T19:00:32.284Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -42,7 +42,7 @@
   {
    "fingerprint": "sha256-5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
    "firstSeen": "2026-12-08T16:44:55.852Z",
-   "lastSeen": "2026-12-08T16:44:55.852Z"
+   "lastSeen": "2026-12-09T19:00:32.284Z"
   }
  ],
  "changedRecently": true,

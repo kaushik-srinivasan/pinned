@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
  "name": "RecallDesk",
- "checkedAt": "2026-12-08T16:44:36.007Z",
+ "checkedAt": "2026-12-09T19:00:16.961Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-fd827ad83b04965697410a7d42106066823e3cfcc97e66eedeb944e367ca5c10",
    "firstSeen": "2026-12-05T14:24:00.576Z",
-   "lastSeen": "2026-12-08T16:44:36.007Z"
+   "lastSeen": "2026-12-09T19:00:16.961Z"
   }
  ],
  "changedRecently": false,

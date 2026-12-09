@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://q1960314.github.io/cabinet-studio/cabinet_studio_assistant",
  "name": "Cabinet Studio Assistant",
- "checkedAt": "2026-12-08T16:45:31.791Z",
+ "checkedAt": "2026-12-09T19:00:59.387Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-68aac808373c4ecc01f0920c3a8ef04534bc844015c8f77e63d4ea52339b158e",
    "firstSeen": "2026-11-30T16:29:24.536Z",
-   "lastSeen": "2026-12-08T16:45:31.791Z"
+   "lastSeen": "2026-12-09T19:00:59.387Z"
   }
  ],
  "changedRecently": false,

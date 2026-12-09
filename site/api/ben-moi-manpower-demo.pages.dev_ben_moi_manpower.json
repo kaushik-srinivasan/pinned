@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ben-moi-manpower-demo.pages.dev/ben_moi_manpower",
  "name": "Bến Mới Manpower (fictional)",
- "checkedAt": "2026-12-08T16:45:48.543Z",
+ "checkedAt": "2026-12-09T19:01:11.720Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-c32c7d989aeae1ca09c460b326e9e972ba9aa94234988ed90afc541905d8b704",
    "firstSeen": "2026-12-05T15:38:36.141Z",
-   "lastSeen": "2026-12-08T16:45:48.543Z"
+   "lastSeen": "2026-12-09T19:01:11.720Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://knot-verified-concierge.pages.dev/resilient_concierge",
  "name": "Resilient Open Web Concierge",
- "checkedAt": "2026-12-08T16:44:38.761Z",
+ "checkedAt": "2026-12-09T19:00:19.334Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-b7d01eac58cdeb6beadd04e36dcf8d8c3da5eda07d2447e76d6f142348d58688",
    "firstSeen": "2026-12-05T14:24:03.084Z",
-   "lastSeen": "2026-12-08T16:44:38.761Z"
+   "lastSeen": "2026-12-09T19:00:19.334Z"
   }
  ],
  "changedRecently": false,

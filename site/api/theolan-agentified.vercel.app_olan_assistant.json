@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://theolan-agentified.vercel.app/olan_assistant",
+ "name": "The Olan Alum-int Assistant",
+ "checkedAt": "2026-12-09T19:00:34.008Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://theolan-agentified.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6712df5612f42666926382d613b27d2f2cdb2d3a23f93dfa515812e66cd8489f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-6712df5612f42666926382d613b27d2f2cdb2d3a23f93dfa515812e66cd8489f",
+   "firstSeen": "2026-12-09T19:00:34.008Z",
+   "lastSeen": "2026-12-09T19:00:34.008Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/theolan-agentified.vercel.app_olan_assistant.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

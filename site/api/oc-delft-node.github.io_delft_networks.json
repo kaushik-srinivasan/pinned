@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://oc-delft-node.github.io/delft_networks",
  "name": "TU Delft – opportunities (unofficial) – Opportunity Kit",
- "checkedAt": "2026-12-08T16:47:39.595Z",
+ "checkedAt": "2026-12-09T19:02:47.683Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-c958caffe54f0bac7fef6b15bb3e55cb23efce61a469849cac84f8f56b680295",
    "firstSeen": "2026-12-06T14:28:32.529Z",
-   "lastSeen": "2026-12-08T16:47:39.595Z"
+   "lastSeen": "2026-12-09T19:02:47.683Z"
   }
  ],
  "changedRecently": false,

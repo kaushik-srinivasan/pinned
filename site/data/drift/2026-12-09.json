@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-09",
+ "crawls": 1,
+ "counted": 23,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
+   "name": "Harbor tours demo",
+   "origin": "https://demo-harbor.thecreativetoken.com",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: harbor_guide"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://demo-bakery.thecreativetoken.com"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "581a73bc9140e545665b384cc72780cdbfcc000f12d6850e9994d3c75fa7a367",
+   "toSha": "cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b"
+  },
+  {
+   "networkUrl": "https://theolan-agentified.vercel.app/olan_assistant",
+   "name": "The Olan Alum-int Assistant",
+   "origin": "https://theolan-agentified.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: olan_assistant (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "6712df5612f42666926382d613b27d2f2cdb2d3a23f93dfa515812e66cd8489f"
+  },
+  {
+   "networkUrl": "https://agentify-wizard.vercel.app/wizard_assistant",
+   "name": "Agentify Wizard",
+   "origin": "https://agentify-wizard.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: wizard_assistant (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "32a031122220d33aa631ebcdda85c4eff49ac151098ecabb63397ae8bd40c38c"
+  },
+  {
+   "networkUrl": "https://changgi.github.io/reading-desk/reading_desk",
+   "name": "Reading Desk",
+   "origin": "https://changgi.github.io",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: reading_desk_guide, lacuna_analyst, catalog_finder (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "549afdea15bf672826bc80b7c4801cd96159901b6f351f88db5defc7c3e3063e"
+  },
+  {
+   "networkUrl": "https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com",
+   "name": "demo-bakery.thecreativetoken.com assistant",
+   "origin": "https://demo-bakery.thecreativetoken.com",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: site_guide (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "b94db89f189d888018aa92d05ed07a6a3da068a7b5b6534c406ec53ea1a6b21a"
+  },
+  {
+   "networkUrl": "https://holding-rights.vercel.app/holding_rights",
+   "name": "소장처 권리 안내소 · Holding Rights Desk",
+   "origin": "https://holding-rights.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: rights_desk (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "93719ee4aae9d4455e6e46c90a045305549adf89670849d0ab983fd4a8641914"
+  },
+  {
+   "networkUrl": "https://payalone.tech/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "origin": "https://payalone.tech",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_removed",
+     "text": "agents removed: limits_and_receipts, scam_guard"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: pay_alone_assistant, payment_helper"
+    }
+   ],
+   "fromSha": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
+   "toSha": "0dfe1558cb8dda0e80e63459fb03a41cdde786ac5a2aae7363324132ce68e094"
+  },
+  {
+   "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+   "name": "The Open Agentic Web Challenge",
+   "origin": "https://worldwideagenticweb.org",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: homepage_researcher"
+    }
+   ],
+   "fromSha": "966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+   "toSha": "aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887"
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "origin": "https://aphrogenes.com",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: fufu, fumeae_space"
+    }
+   ],
+   "fromSha": "3cf4247c0973fefc12a963c7a37d0b82f8e78a421bb4dbb5b40570af9c98d796",
+   "toSha": "1dbe24ee0e3a7641d843ae7279770bdce34726543bde234291d950becc07a150"
+  },
+  {
+   "networkUrl": "https://soi-light-table.pages.dev/soi",
+   "name": "Soi",
+   "origin": "https://soi-light-table.pages.dev",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: soi_guide, term_reader"
+    }
+   ],
+   "fromSha": "f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
+   "toSha": "ff3d5e73841a98a3552e0ac744b99396403fd594816685ff4519e74211c54b3e"
+  },
+  {
+   "networkUrl": "https://agents.banksyai.com/agent_hub",
+   "name": "Banksy AI Agent Hub",
+   "origin": "https://agents.banksyai.com",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: hub_router"
+    }
+   ],
+   "fromSha": "551087a179152b601102f612464081a3a6b52e3f9f818c330f393ae63ddb6efb",
+   "toSha": "95d4cea9cd4eef7f926e6950d026a8bc20cc9066cade621b2ff7981a7d49728c"
+  },
+  {
+   "networkUrl": "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard",
+   "name": "Open Agentic Web Challenge · Unofficial Rulecard",
+   "origin": "https://rulecard-agenticweb.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: rules_desk"
+    }
+   ],
+   "fromSha": "1820eaa100575eebd085e79dba3f6209217662ad40ff3f37b2d4475a5f12d50f",
+   "toSha": "deebfa310cd46f3b825fe6225922b455a00e99933635b959866db571d2466a66"
+  },
+  {
+   "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "name": "Rulecard Desk",
+   "origin": "https://rulecard-desk.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: desk_assistant"
+    }
+   ],
+   "fromSha": "f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
+   "toSha": "6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d"
+  },
+  {
+   "networkUrl": "https://worldwideagenticweb.org/worldwide_agentic_web_widget",
+   "name": "World Wide Agentic Web",
+   "origin": "https://worldwideagenticweb.org",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: homepage_researcher"
+    }
+   ],
+   "fromSha": "966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+   "toSha": "aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887"
+  },
+  {
+   "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
+   "name": "HackOut! 2027 · Unofficial Rulecard",
+   "origin": "https://rulecard-hackout.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: rules_desk"
+    }
+   ],
+   "fromSha": "29e0d4a3db753af7fb201c4b085ec9da7c7cb96c331b194e54c3da0aca69f08a",
+   "toSha": "c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353"
+  },
+  {
+   "networkUrl": "https://rulecard-teensinai.vercel.app/teensinai_rulecard",
+   "name": "Teens in AI Global Challenge 2027 · Unofficial Rulecard",
+   "origin": "https://rulecard-teensinai.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: rules_desk"
+    }
+   ],
+   "fromSha": "0493cd9d7d282527d45fb7098defebea4dd1f1e72ce92254266068260f045c76",
+   "toSha": "5be9213744f5940f641ba6b028a4f2342bf4349d8598a128546b5b01048dd69d"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "ffe03d43e85e70d87c686bb53a9e7b1929f2a6aacdd1ecbee5118ac95026dd4c",
+   "toSha": "0c8dc0d580e3910c6ac62478755ff20a8dda0038c9b521cdca8bc7d57f77eace"
+  },
+  {
+   "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "name": "Estate & Elder Law Attorney Directory",
+   "origin": "https://agent.leatherlawoffice.com",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
+   "toSha": "103f081c43174e28aebef2d03d26aa64ff7defea9bb15298d410b9c4d7d7e143"
+  },
+  {
+   "networkUrl": "https://lex.banksyai.com/lex_ny_research",
+   "name": "Lex.NY",
+   "origin": "https://lex.banksyai.com",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "9ec913dac58a4b4ce0c8ce1a471e35abe0fd689b5e77d20da091abdf1268f876",
+   "toSha": "9c7035512af88516aac75d5a644242eea76e6b0caa0a80db6b063f3c68ddf995"
+  },
+  {
+   "networkUrl": "https://rulecard-harborline.vercel.app/harborline_rulecard",
+   "name": "Harborline Climate Hack · Rulecard",
+   "origin": "https://rulecard-harborline.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "5fb18495a50219b7aeccdafcf9a5f09f5f775e7a3aa80eada4081a9ab168a576",
+   "toSha": "2947c19495df53ffde69c7259153eba34b3a962f548a5a207fbb24c6e51e3449"
+  },
+  {
+   "networkUrl": "https://rulecard-lantern.vercel.app/lantern_rulecard",
+   "name": "Lantern Indie Game Jam · Rulecard",
+   "origin": "https://rulecard-lantern.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "04c755760286e96ef47e89cc66849697bb8fcc0f75b2a030bace934c61e1a407",
+   "toSha": "793d28e2b8e8b661eedb781249b7df8c181484a8d7485ba826905f78553db6dd"
+  },
+  {
+   "networkUrl": "https://rulecard-northfield.vercel.app/northfield_rulecard",
+   "name": "Northfield Student Builder Grant · Rulecard",
+   "origin": "https://rulecard-northfield.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "340f42df28fcc5aafb09ffc22ede28e36e84b4d6ffcfdff58e8478475a1fb45a",
+   "toSha": "9e03630bd87365ae2825f31f3fee6028ae0eb462fd3365444618c85d4b9a4d5d"
+  },
+  {
+   "networkUrl": "https://rulecard-riverton.vercel.app/riverton_rulecard",
+   "name": "Riverton Open Data Challenge · Rulecard",
+   "origin": "https://rulecard-riverton.vercel.app",
+   "at": "2026-12-09T19:03:00.581Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "6d56dd2cef285049c2374d27f2157458ec435140dbfa02eab1ad847e216790e4",
+   "toSha": "627d779376e6031c5c57b93b534c09b160ae0f55df01182fae403f5f72e3dc60"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+   "name": "Pinned (this index)",
+   "at": "2026-12-09T19:03:00.581Z",
+   "state": "unreadable",
+   "own": true
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://oc-trento-node.github.io/trento_networks",
  "name": "University of Trento – DISI opportunities (unofficial) – Opportunity Kit",
- "checkedAt": "2026-12-08T16:46:07.301Z",
+ "checkedAt": "2026-12-09T19:01:27.443Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-79e64b142165d7937c7cce78583ba258caa43a6de932ae75c4216a0e8ba77811",
    "firstSeen": "2026-12-06T14:28:31.947Z",
-   "lastSeen": "2026-12-08T16:46:07.301Z"
+   "lastSeen": "2026-12-09T19:01:27.443Z"
   }
  ],
  "changedRecently": false,

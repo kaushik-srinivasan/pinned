@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://machmoon.github.io/speciate/speciate_lab",
  "name": "Speciate",
- "checkedAt": "2026-12-08T16:44:05.528Z",
+ "checkedAt": "2026-12-09T18:59:46.043Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-302af69d29a96343a4cfc3cc2c7a05e1d39d052bb65cffa89ba472c0b5b34896",
    "firstSeen": "2026-11-30T16:28:44.926Z",
-   "lastSeen": "2026-12-08T16:44:05.528Z"
+   "lastSeen": "2026-12-09T18:59:46.043Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,53 @@
+{
+ "networkUrl": "https://changgi.github.io/reading-desk/reading_desk",
+ "name": "Reading Desk",
+ "checkedAt": "2026-12-09T19:00:35.200Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "reading_desk_guide",
+   "destination": "https://holding-rights.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "mcp",
+   "agent": "lacuna_analyst",
+   "destination": "https://archive-tools.archives.ai.kr",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "mcp",
+   "agent": "catalog_finder",
+   "destination": "https://archive-tools.archives.ai.kr",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://changgi.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-549afdea15bf672826bc80b7c4801cd96159901b6f351f88db5defc7c3e3063e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-549afdea15bf672826bc80b7c4801cd96159901b6f351f88db5defc7c3e3063e",
+   "firstSeen": "2026-12-09T19:00:35.200Z",
+   "lastSeen": "2026-12-09T19:00:35.200Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/changgi.github.io_reading-desk_reading_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

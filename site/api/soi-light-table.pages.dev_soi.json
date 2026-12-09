@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://soi-light-table.pages.dev/soi",
  "name": "Soi",
- "checkedAt": "2026-12-08T16:44:39.850Z",
+ "checkedAt": "2026-12-09T19:00:19.954Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,16 +38,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
+ "fingerprint": "sha256-ff3d5e73841a98a3552e0ac744b99396403fd594816685ff4519e74211c54b3e",
  "fingerprints": [
   {
    "fingerprint": "sha256-f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
    "firstSeen": "2026-12-05T15:36:48.402Z",
    "lastSeen": "2026-12-08T16:44:39.850Z"
+  },
+  {
+   "fingerprint": "sha256-ff3d5e73841a98a3552e0ac744b99396403fd594816685ff4519e74211c54b3e",
+   "firstSeen": "2026-12-09T19:00:19.954Z",
+   "lastSeen": "2026-12-09T19:00:19.954Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://soi-light-table.pages.dev/soi",
+   "name": "Soi",
+   "at": "2026-12-09T19:00:19.954Z",
+   "from": "f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
+   "to": "ff3d5e73841a98a3552e0ac744b99396403fd594816685ff4519e74211c54b3e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: soi_guide, term_reader"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/soi-light-table.pages.dev_soi.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

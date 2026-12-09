@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas",
  "name": "MailAuth Atlas",
- "checkedAt": "2026-12-08T16:44:46.837Z",
+ "checkedAt": "2026-12-09T19:00:25.746Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -104,7 +104,7 @@
   {
    "fingerprint": "sha256-a97b8805b433bb3ed331c8117618d54aa62b08c2d88e4f71afa312c873542d5b",
    "firstSeen": "2026-12-07T17:01:11.530Z",
-   "lastSeen": "2026-12-08T16:44:46.837Z"
+   "lastSeen": "2026-12-09T19:00:25.746Z"
   }
  ],
  "changedRecently": false,

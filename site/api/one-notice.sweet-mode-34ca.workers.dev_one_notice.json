@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
  "name": "One Notice",
- "checkedAt": "2026-12-08T16:44:36.889Z",
+ "checkedAt": "2026-12-09T19:00:17.684Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-9c6c633399f0d078c468ef12126cb4293cf1a0d6846adfd2c785952942a6997e",
    "firstSeen": "2026-12-05T14:24:01.475Z",
-   "lastSeen": "2026-12-08T16:44:36.889Z"
+   "lastSeen": "2026-12-09T19:00:17.684Z"
   }
  ],
  "changedRecently": false,

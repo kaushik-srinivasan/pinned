@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://patterns.agenticsystemcore.com/agents/pattern_cards",
  "name": "Systems Graph guide",
- "checkedAt": "2026-12-08T16:45:15.245Z",
+ "checkedAt": "2026-12-09T19:00:46.016Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-5e8a84244bbb1246745d072f17df57d8fecaa54f48b211c2716da7a32e97e099",
    "firstSeen": "2026-11-30T00:22:16.851Z",
-   "lastSeen": "2026-12-08T16:45:15.245Z"
+   "lastSeen": "2026-12-09T19:00:46.016Z"
   }
  ],
  "changedRecently": false,

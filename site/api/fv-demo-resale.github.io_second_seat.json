@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://fv-demo-resale.github.io/second_seat",
  "name": "Second Seat Assistant",
- "checkedAt": "2026-12-08T16:46:24.937Z",
+ "checkedAt": "2026-12-09T19:01:45.763Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-9c99c07bc4c202791382a831503d0b222e6a0e3fd3647cec10317c4c13685611",
    "firstSeen": "2026-12-01T23:54:47.288Z",
-   "lastSeen": "2026-12-08T16:46:24.937Z"
+   "lastSeen": "2026-12-09T19:01:45.763Z"
   }
  ],
  "changedRecently": false,

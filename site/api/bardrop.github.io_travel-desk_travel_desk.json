@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://bardrop.github.io/travel-desk/travel_desk",
  "name": "Travel Desk",
- "checkedAt": "2026-12-08T16:45:38.359Z",
+ "checkedAt": "2026-12-09T19:01:03.693Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-db343f49664e1e55fe692f48946752582a88a22557f65517e4d2c42958f35e06",
    "firstSeen": "2026-11-30T16:29:29.640Z",
-   "lastSeen": "2026-12-08T16:45:38.359Z"
+   "lastSeen": "2026-12-09T19:01:03.693Z"
   }
  ],
  "changedRecently": false,

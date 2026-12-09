@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com",
+ "name": "demo-bakery.thecreativetoken.com assistant",
+ "checkedAt": "2026-12-09T19:01:18.219Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://demo-bakery.thecreativetoken.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-b94db89f189d888018aa92d05ed07a6a3da068a7b5b6534c406ec53ea1a6b21a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b94db89f189d888018aa92d05ed07a6a3da068a7b5b6534c406ec53ea1a6b21a",
+   "firstSeen": "2026-12-09T19:01:18.219Z",
+   "lastSeen": "2026-12-09T19:01:18.219Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/demo-bakery.thecreativetoken.com_site_demo_bakery_thecreativetoken_com.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,26 +1,26 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
  "name": "Pinned (this index)",
- "checkedAt": "2026-12-08T16:43:47.733Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
- "callableFromOtherSites": true,
+ "checkedAt": "2026-12-09T18:59:33.559Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
  "fileChecks": {
-  "passed": 17,
-  "of": 17
+  "passed": 6,
+  "of": 7
  },
- "problems": [],
- "waysOut": [
+ "problems": [
   {
-   "kind": "bridge",
-   "agent": "*",
-   "destination": "https://kaushik-srinivasan.github.io",
-   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "The definition could not be read as JSON.",
+   "specSection": "3.3"
   }
  ],
- "fingerprint": "sha256-c25a8b8b2b697f123104a82105ed8320701ee014b37a0c2967d535de2a7ab881",
+ "waysOut": [],
+ "fingerprint": null,
  "fingerprints": [
   {
    "fingerprint": "sha256-2f7d892e99c72f008881a6f1addbf637161444ab4ae65dabca950d6d783b6d23",
