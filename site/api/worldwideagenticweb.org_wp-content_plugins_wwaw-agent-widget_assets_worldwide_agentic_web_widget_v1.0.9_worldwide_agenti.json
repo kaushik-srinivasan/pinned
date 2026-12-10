@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
  "name": "The Open Agentic Web Challenge",
- "checkedAt": "2026-12-09T18:59:08.065Z",
+ "checkedAt": "2026-12-10T20:53:32.363Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -42,7 +42,7 @@
   {
    "fingerprint": "sha256-aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
    "firstSeen": "2026-12-09T18:59:08.065Z",
-   "lastSeen": "2026-12-09T18:59:08.065Z"
+   "lastSeen": "2026-12-10T20:53:32.363Z"
   }
  ],
  "changedRecently": true,

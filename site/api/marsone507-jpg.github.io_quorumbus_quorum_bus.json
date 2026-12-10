@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://marsone507-jpg.github.io/quorumbus/quorum_bus",
+ "name": "QuorumBus",
+ "checkedAt": "2026-12-10T20:55:10.804Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://marsone507-jpg.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6632f4807f349f10f9a5fe575cb33e1dd97b0a42678794f95e989701d188d34a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-6632f4807f349f10f9a5fe575cb33e1dd97b0a42678794f95e989701d188d34a",
+   "firstSeen": "2026-12-10T20:55:10.804Z",
+   "lastSeen": "2026-12-10T20:55:10.804Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/marsone507-jpg.github.io_quorumbus_quorum_bus.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

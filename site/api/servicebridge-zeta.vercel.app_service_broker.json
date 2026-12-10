@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://servicebridge-zeta.vercel.app/service_broker",
+ "name": "ServiceBridge",
+ "checkedAt": "2026-12-10T20:55:15.414Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "service_broker_front",
+   "destination": "https://lingo-bridge-271272218381.us-central1.run.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://servicebridge-zeta.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-cfb7fdf82c7bfa6a16cc98d200e634f2db54c9ab734e569d71d7b884e94e5369",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-cfb7fdf82c7bfa6a16cc98d200e634f2db54c9ab734e569d71d7b884e94e5369",
+   "firstSeen": "2026-12-10T20:55:15.414Z",
+   "lastSeen": "2026-12-10T20:55:15.414Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/servicebridge-zeta.vercel.app_service_broker.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

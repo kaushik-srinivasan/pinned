@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://nordic-biovault.pages.dev/nordic_biovault",
+ "name": "Nordic BioVault Assistant",
+ "checkedAt": "2026-12-10T20:57:38.816Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://nordic-biovault.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-778cfad348b97e183f20eebd7b00fcac7178d06a9a86ede82db5dd24ebaf1b15",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-778cfad348b97e183f20eebd7b00fcac7178d06a9a86ede82db5dd24ebaf1b15",
+   "firstSeen": "2026-12-10T20:57:38.816Z",
+   "lastSeen": "2026-12-10T20:57:38.816Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/nordic-biovault.pages.dev_nordic_biovault.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

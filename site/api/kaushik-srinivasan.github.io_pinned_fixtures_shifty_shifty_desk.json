@@ -1,11 +1,11 @@
 {
  "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
  "name": "Shifty Desk (TEST FIXTURE)",
- "checkedAt": "2026-12-09T18:59:34.548Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-10T20:54:05.975Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "static",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 16,
@@ -19,15 +19,8 @@
    "specSection": "6"
   }
  ],
- "waysOut": [
-  {
-   "kind": "mcp",
-   "agent": "shifty_desk",
-   "destination": "https://day-log.invalid",
-   "what": "can send tool arguments to this MCP service"
-  }
- ],
- "fingerprint": "sha256-fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+ "waysOut": [],
+ "fingerprint": "sha256-01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
  "fingerprints": [
   {
    "fingerprint": "sha256-01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
@@ -118,10 +111,28 @@
    "fingerprint": "sha256-fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
    "firstSeen": "2026-12-09T18:59:34.548Z",
    "lastSeen": "2026-12-09T18:59:34.548Z"
+  },
+  {
+   "fingerprint": "sha256-01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "firstSeen": "2026-12-10T20:54:05.975Z",
+   "lastSeen": "2026-12-10T20:54:05.975Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-10T20:54:05.975Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
    "name": "Shifty Desk (TEST FIXTURE)",

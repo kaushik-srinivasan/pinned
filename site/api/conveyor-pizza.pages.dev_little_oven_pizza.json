@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
  "name": "Little Oven Pizza (Conveyor)",
- "checkedAt": "2026-12-09T19:00:26.435Z",
+ "checkedAt": "2026-12-10T20:55:00.565Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,16 +33,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-b805ebe470c8fd90d52cb7ad945dd9368541d6e1b68a3ec8a548d563a6c91205",
+ "fingerprint": "sha256-441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
  "fingerprints": [
   {
    "fingerprint": "sha256-b805ebe470c8fd90d52cb7ad945dd9368541d6e1b68a3ec8a548d563a6c91205",
    "firstSeen": "2026-12-07T17:01:26.793Z",
    "lastSeen": "2026-12-09T19:00:26.435Z"
+  },
+  {
+   "fingerprint": "sha256-441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
+   "firstSeen": "2026-12-10T20:55:00.565Z",
+   "lastSeen": "2026-12-10T20:55:00.565Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "at": "2026-12-10T20:55:00.565Z",
+   "from": "b805ebe470c8fd90d52cb7ad945dd9368541d6e1b68a3ec8a548d563a6c91205",
+   "to": "441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: little_oven_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/conveyor-pizza.pages.dev_little_oven_pizza.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

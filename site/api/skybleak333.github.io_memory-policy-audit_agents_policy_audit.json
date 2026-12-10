@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
  "name": "Memory Policy Audit",
- "checkedAt": "2026-12-09T18:59:19.140Z",
+ "checkedAt": "2026-12-10T20:53:46.567Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -20,16 +20,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-2b101feb61fc4f17cf9f57dd8b61aa98d324300a21a55ca196d37b3f24494e62",
+ "fingerprint": "sha256-eeae61e0a683f0861f68f2ba8ad11c647a061191f9f85f7a5044553030d01824",
  "fingerprints": [
   {
    "fingerprint": "sha256-2b101feb61fc4f17cf9f57dd8b61aa98d324300a21a55ca196d37b3f24494e62",
    "firstSeen": "2026-11-30T00:22:12.071Z",
    "lastSeen": "2026-12-09T18:59:19.140Z"
+  },
+  {
+   "fingerprint": "sha256-eeae61e0a683f0861f68f2ba8ad11c647a061191f9f85f7a5044553030d01824",
+   "firstSeen": "2026-12-10T20:53:46.567Z",
+   "lastSeen": "2026-12-10T20:53:46.567Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
+   "name": "Memory Policy Audit",
+   "at": "2026-12-10T20:53:46.567Z",
+   "from": "2b101feb61fc4f17cf9f57dd8b61aa98d324300a21a55ca196d37b3f24494e62",
+   "to": "eeae61e0a683f0861f68f2ba8ad11c647a061191f9f85f7a5044553030d01824",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: policy_assistant, refund_policy_reader"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/skybleak333.github.io_memory-policy-audit_agents_policy_audit.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

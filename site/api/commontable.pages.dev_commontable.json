@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://commontable.pages.dev/commontable",
  "name": "CommonTable",
- "checkedAt": "2026-12-09T19:00:11.199Z",
+ "checkedAt": "2026-12-10T20:54:45.098Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-992a3a7c21d38f64232826fb81e7e93dd931c33b41462cedebc99834de61aa37",
    "firstSeen": "2026-12-03T23:21:16.077Z",
-   "lastSeen": "2026-12-09T19:00:11.199Z"
+   "lastSeen": "2026-12-10T20:54:45.098Z"
   }
  ],
  "changedRecently": false,

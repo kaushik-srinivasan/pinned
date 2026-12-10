@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://taffy92.github.io/additive-atlas/additive_atlas",
  "name": "AdditiveAtlas",
- "checkedAt": "2026-12-09T19:00:33.298Z",
+ "checkedAt": "2026-12-10T20:55:07.284Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -33,16 +33,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
+ "fingerprint": "sha256-ba7f93bda5081b5112eae9681e69b9acf2b6b6f8b1c6b545f375ea346f384b07",
  "fingerprints": [
   {
    "fingerprint": "sha256-9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
    "firstSeen": "2026-12-08T16:44:56.488Z",
    "lastSeen": "2026-12-09T19:00:33.298Z"
+  },
+  {
+   "fingerprint": "sha256-ba7f93bda5081b5112eae9681e69b9acf2b6b6f8b1c6b545f375ea346f384b07",
+   "firstSeen": "2026-12-10T20:55:07.284Z",
+   "lastSeen": "2026-12-10T20:55:07.284Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://taffy92.github.io/additive-atlas/additive_atlas",
+   "name": "AdditiveAtlas",
+   "at": "2026-12-10T20:55:07.284Z",
+   "from": "9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
+   "to": "ba7f93bda5081b5112eae9681e69b9acf2b6b6f8b1c6b545f375ea346f384b07",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: additive_atlas_oracle"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/taffy92.github.io_additive-atlas_additive_atlas.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

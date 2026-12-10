@@ -1,6 +1,145 @@
 {
  "changes": [
   {
+   "networkUrl": "https://lab-sb.komalvardhan.com/supplier_b",
+   "name": "Supplier B",
+   "at": "2026-12-10T20:57:18.263Z",
+   "from": "5639dbd19b38e8094784ad3bd1381b7ca2cdcf6245666b355a7944f5c7519127",
+   "to": "a8f93c4d798fec3c42e74e92cb9ac06beb3135a374e0b2ac4198f58093a5bc14",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: sales_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing",
+   "name": "Supplier A",
+   "at": "2026-12-10T20:57:17.600Z",
+   "from": "27626278d5fa2a152844b07482a2b5e2ddadd56e8302be3669333fb1d7a8eff8",
+   "to": "f542393d6e31321f8e436a2b967259de26477f5486f7a853eced8338c4faf749",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: billing_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a",
+   "name": "Supplier A",
+   "at": "2026-12-10T20:57:17.100Z",
+   "from": "143fd589f1506e1c65449a5a45d3f8874faee89696a9e8b9e6f0b4caa57d9b4b",
+   "to": "3e7499951ed78f961a054d0f3edb08ece45a863c38917139993af375367e2aae",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: sales_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://taffy92.github.io/additive-atlas/additive_atlas",
+   "name": "AdditiveAtlas",
+   "at": "2026-12-10T20:55:07.284Z",
+   "from": "9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
+   "to": "ba7f93bda5081b5112eae9681e69b9acf2b6b6f8b1c6b545f375ea346f384b07",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: additive_atlas_oracle"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "name": "PantryGuard Desk",
+   "at": "2026-12-10T20:55:05.523Z",
+   "from": "5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
+   "to": "0d0ec48d94dc61c9e13811d406f51bafe8638a161905402156ce6e96dd1a1ba1",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://agents.banksyai.com/agent_hub",
+   "name": "Banksy AI Agent Hub",
+   "at": "2026-12-10T20:55:04.773Z",
+   "from": "95d4cea9cd4eef7f926e6950d026a8bc20cc9066cade621b2ff7981a7d49728c",
+   "to": "151fb63b0375d333e4b5af806d3687b182a8881de4add8c2e085db11d4de8d0e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: hub_router"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "at": "2026-12-10T20:55:00.565Z",
+   "from": "b805ebe470c8fd90d52cb7ad945dd9368541d6e1b68a3ec8a548d563a6c91205",
+   "to": "441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: little_oven_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-10T20:54:24.626Z",
+   "from": "0c8dc0d580e3910c6ac62478755ff20a8dda0038c9b521cdca8bc7d57f77eace",
+   "to": "4a7c277623f414ee09f096fa22c6c0435bf8963a0f53998cb40e3cf790c5fc5b",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-10T20:54:05.975Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "at": "2026-12-10T20:53:58.169Z",
+   "from": "1dbe24ee0e3a7641d843ae7279770bdce34726543bde234291d950becc07a150",
+   "to": "2d4493c173962b631305ee384b57c24807fe03b1bb85e2294de63d0a6fc49c16",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: fufu"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
+   "name": "Memory Policy Audit",
+   "at": "2026-12-10T20:53:46.567Z",
+   "from": "2b101feb61fc4f17cf9f57dd8b61aa98d324300a21a55ca196d37b3f24494e62",
+   "to": "eeae61e0a683f0861f68f2ba8ad11c647a061191f9f85f7a5044553030d01824",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: policy_assistant, refund_policy_reader"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://rulecard-riverton.vercel.app/riverton_rulecard",
    "name": "Riverton Open Data Challenge · Rulecard",
    "at": "2026-12-09T19:02:31.928Z",

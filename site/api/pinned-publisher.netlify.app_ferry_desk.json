@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pinned-publisher.netlify.app/ferry_desk",
  "name": "Harbour Ferry Desk (TEST PUBLISHER)",
- "checkedAt": "2026-12-09T18:59:36.823Z",
+ "checkedAt": "2026-12-10T20:54:09.103Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -54,7 +54,7 @@
   {
    "fingerprint": "sha256-3d3c6b0e8243c110b6b4d1273d384b2b6f191f10151bc1193b81aaa27e28de88",
    "firstSeen": "2026-12-05T15:36:17.361Z",
-   "lastSeen": "2026-12-09T18:59:36.823Z"
+   "lastSeen": "2026-12-10T20:54:09.103Z"
   }
  ],
  "changedRecently": true,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agents.banksyai.com/agent_hub",
  "name": "Banksy AI Agent Hub",
- "checkedAt": "2026-12-09T19:00:31.632Z",
+ "checkedAt": "2026-12-10T20:55:04.773Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -93,7 +93,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-95d4cea9cd4eef7f926e6950d026a8bc20cc9066cade621b2ff7981a7d49728c",
+ "fingerprint": "sha256-151fb63b0375d333e4b5af806d3687b182a8881de4add8c2e085db11d4de8d0e",
  "fingerprints": [
   {
    "fingerprint": "sha256-bae7052ee8e8b5c07f619e2aa14e45855a9d24f6ee27cc2814504d99391cb654",
@@ -109,10 +109,28 @@
    "fingerprint": "sha256-95d4cea9cd4eef7f926e6950d026a8bc20cc9066cade621b2ff7981a7d49728c",
    "firstSeen": "2026-12-09T19:00:31.632Z",
    "lastSeen": "2026-12-09T19:00:31.632Z"
+  },
+  {
+   "fingerprint": "sha256-151fb63b0375d333e4b5af806d3687b182a8881de4add8c2e085db11d4de8d0e",
+   "firstSeen": "2026-12-10T20:55:04.773Z",
+   "lastSeen": "2026-12-10T20:55:04.773Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://agents.banksyai.com/agent_hub",
+   "name": "Banksy AI Agent Hub",
+   "at": "2026-12-10T20:55:04.773Z",
+   "from": "95d4cea9cd4eef7f926e6950d026a8bc20cc9066cade621b2ff7981a7d49728c",
+   "to": "151fb63b0375d333e4b5af806d3687b182a8881de4add8c2e085db11d4de8d0e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: hub_router"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://agents.banksyai.com/agent_hub",
    "name": "Banksy AI Agent Hub",

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://oaw-accessrelay-2026.vercel.app/accessrelay",
  "name": "AccessRelay",
- "checkedAt": "2026-12-09T19:01:18.707Z",
+ "checkedAt": "2026-12-10T20:56:31.702Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-fad514aed997092c5ab6c86cd6ed73b140b4664f3b129f13586d4a0d53de17b8",
    "firstSeen": "2026-11-30T16:29:39.029Z",
-   "lastSeen": "2026-12-09T19:01:18.707Z"
+   "lastSeen": "2026-12-10T20:56:31.702Z"
   }
  ],
  "changedRecently": false,

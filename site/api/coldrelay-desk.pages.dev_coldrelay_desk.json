@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+ "name": "ColdRelay Desk",
+ "checkedAt": "2026-12-10T20:55:12.507Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "coldrelay_desk_orchestrator",
+   "destination": "https://nordic-biovault.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "coldrelay_desk_orchestrator",
+   "destination": "https://meridian-pharmahub.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "coldrelay_desk_orchestrator",
+   "destination": "https://cryoroute-carrier.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://coldrelay-desk.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
+   "firstSeen": "2026-12-10T20:55:12.507Z",
+   "lastSeen": "2026-12-10T20:55:12.507Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/coldrelay-desk.pages.dev_coldrelay_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

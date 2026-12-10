@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://theolan-agentified.vercel.app/olan_assistant",
  "name": "The Olan Alum-int Assistant",
- "checkedAt": "2026-12-09T19:00:34.008Z",
+ "checkedAt": "2026-12-10T20:55:08.154Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-6712df5612f42666926382d613b27d2f2cdb2d3a23f93dfa515812e66cd8489f",
    "firstSeen": "2026-12-09T19:00:34.008Z",
-   "lastSeen": "2026-12-09T19:00:34.008Z"
+   "lastSeen": "2026-12-10T20:55:08.154Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://muratbhh222-hub.github.io/already-decided/already_decided",
+ "name": "Already Decided",
+ "checkedAt": "2026-12-10T20:55:14.393Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "already_decided_assistant",
+   "destination": "https://kevin9327.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://muratbhh222-hub.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3627039d9a6630df247b3a233fd246cb7c293cb3776ce34b61e9297fd676a67b",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3627039d9a6630df247b3a233fd246cb7c293cb3776ce34b61e9297fd676a67b",
+   "firstSeen": "2026-12-10T20:55:14.393Z",
+   "lastSeen": "2026-12-10T20:55:14.393Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/muratbhh222-hub.github.io_already-decided_already_decided.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing",
  "name": "Supplier A",
- "checkedAt": "2026-12-09T19:02:19.456Z",
+ "checkedAt": "2026-12-10T20:57:17.600Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -33,16 +33,35 @@
    "what": "runs publisher code instead of published instructions"
   }
  ],
- "fingerprint": "sha256-27626278d5fa2a152844b07482a2b5e2ddadd56e8302be3669333fb1d7a8eff8",
+ "fingerprint": "sha256-f542393d6e31321f8e436a2b967259de26477f5486f7a853eced8338c4faf749",
  "fingerprints": [
   {
    "fingerprint": "sha256-27626278d5fa2a152844b07482a2b5e2ddadd56e8302be3669333fb1d7a8eff8",
    "firstSeen": "2026-11-30T00:22:20.999Z",
    "lastSeen": "2026-12-09T19:02:19.456Z"
+  },
+  {
+   "fingerprint": "sha256-f542393d6e31321f8e436a2b967259de26477f5486f7a853eced8338c4faf749",
+   "firstSeen": "2026-12-10T20:57:17.600Z",
+   "lastSeen": "2026-12-10T20:57:17.600Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing",
+   "name": "Supplier A",
+   "at": "2026-12-10T20:57:17.600Z",
+   "from": "27626278d5fa2a152844b07482a2b5e2ddadd56e8302be3669333fb1d7a8eff8",
+   "to": "f542393d6e31321f8e436a2b967259de26477f5486f7a853eced8338c4faf749",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: billing_desk"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lab-sa.komalvardhan.com_supplier_a_billing.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

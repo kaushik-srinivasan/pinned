@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
  "name": "Holovessel 络宇",
- "checkedAt": "2026-12-09T18:59:27.788Z",
+ "checkedAt": "2026-12-10T20:53:58.169Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -51,7 +51,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-1dbe24ee0e3a7641d843ae7279770bdce34726543bde234291d950becc07a150",
+ "fingerprint": "sha256-2d4493c173962b631305ee384b57c24807fe03b1bb85e2294de63d0a6fc49c16",
  "fingerprints": [
   {
    "fingerprint": "sha256-41485dd5b5707f94a60707eda14272c0c372847cc1b929e24696ab8cf70e5ae3",
@@ -72,10 +72,28 @@
    "fingerprint": "sha256-1dbe24ee0e3a7641d843ae7279770bdce34726543bde234291d950becc07a150",
    "firstSeen": "2026-12-09T18:59:27.788Z",
    "lastSeen": "2026-12-09T18:59:27.788Z"
+  },
+  {
+   "fingerprint": "sha256-2d4493c173962b631305ee384b57c24807fe03b1bb85e2294de63d0a6fc49c16",
+   "firstSeen": "2026-12-10T20:53:58.169Z",
+   "lastSeen": "2026-12-10T20:53:58.169Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "at": "2026-12-10T20:53:58.169Z",
+   "from": "1dbe24ee0e3a7641d843ae7279770bdce34726543bde234291d950becc07a150",
+   "to": "2d4493c173962b631305ee384b57c24807fe03b1bb85e2294de63d0a6fc49c16",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: fufu"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
    "name": "Holovessel 络宇",

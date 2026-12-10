@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agentify-wizard.vercel.app/wizard_assistant",
  "name": "Agentify Wizard",
- "checkedAt": "2026-12-09T19:00:34.502Z",
+ "checkedAt": "2026-12-10T20:55:08.822Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-32a031122220d33aa631ebcdda85c4eff49ac151098ecabb63397ae8bd40c38c",
    "firstSeen": "2026-12-09T19:00:34.502Z",
-   "lastSeen": "2026-12-09T19:00:34.502Z"
+   "lastSeen": "2026-12-10T20:55:08.822Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
+ "name": "SolarSense Desk",
+ "checkedAt": "2026-12-10T20:55:16.100Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "solarsense_advisor",
+   "destination": "https://carbonpulse-oracle-262249810904.us-central1.run.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "solarsense_advisor",
+   "destination": "https://webinstudio-plugins.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://taffy92.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-94f6cf0c36d22a2c3ca1c0950064e3ef68399f2f410686a53c68aae7b940eb8c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-94f6cf0c36d22a2c3ca1c0950064e3ef68399f2f410686a53c68aae7b940eb8c",
+   "firstSeen": "2026-12-10T20:55:16.100Z",
+   "lastSeen": "2026-12-10T20:55:16.100Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/taffy92.github.io_solarsense-desk_solarsense_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

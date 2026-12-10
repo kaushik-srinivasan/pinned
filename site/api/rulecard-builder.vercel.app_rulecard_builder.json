@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://rulecard-builder.vercel.app/rulecard_builder",
+ "name": "Rulecard Builder",
+ "checkedAt": "2026-12-10T20:57:00.843Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rulecard-builder.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-157d3831f0f49473485c6dc61608e3f6a3517724a8cad5f4be8e4490b2b62216",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-157d3831f0f49473485c6dc61608e3f6a3517724a8cad5f4be8e4490b2b62216",
+   "firstSeen": "2026-12-10T20:57:00.843Z",
+   "lastSeen": "2026-12-10T20:57:00.843Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rulecard-builder.vercel.app_rulecard_builder.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://holding-rights.vercel.app/holding_rights",
  "name": "소장처 권리 안내소 · Holding Rights Desk",
- "checkedAt": "2026-12-09T19:01:43.564Z",
+ "checkedAt": "2026-12-10T20:55:48.920Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-93719ee4aae9d4455e6e46c90a045305549adf89670849d0ab983fd4a8641914",
    "firstSeen": "2026-12-09T19:01:43.564Z",
-   "lastSeen": "2026-12-09T19:01:43.564Z"
+   "lastSeen": "2026-12-10T20:55:48.920Z"
   }
  ],
  "changedRecently": false,

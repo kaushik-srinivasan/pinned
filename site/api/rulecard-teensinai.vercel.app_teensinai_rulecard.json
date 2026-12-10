@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-teensinai.vercel.app/teensinai_rulecard",
  "name": "Teens in AI Global Challenge 2027 · Unofficial Rulecard",
- "checkedAt": "2026-12-09T19:02:29.855Z",
+ "checkedAt": "2026-12-10T20:57:42.910Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -30,7 +30,7 @@
   {
    "fingerprint": "sha256-5be9213744f5940f641ba6b028a4f2342bf4349d8598a128546b5b01048dd69d",
    "firstSeen": "2026-12-09T19:02:29.855Z",
-   "lastSeen": "2026-12-09T19:02:29.855Z"
+   "lastSeen": "2026-12-10T20:57:42.910Z"
   }
  ],
  "changedRecently": true,

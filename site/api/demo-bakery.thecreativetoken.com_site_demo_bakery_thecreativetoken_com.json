@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com",
  "name": "demo-bakery.thecreativetoken.com assistant",
- "checkedAt": "2026-12-09T19:01:18.219Z",
+ "checkedAt": "2026-12-10T20:56:20.995Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-b94db89f189d888018aa92d05ed07a6a3da068a7b5b6534c406ec53ea1a6b21a",
    "firstSeen": "2026-12-09T19:01:18.219Z",
-   "lastSeen": "2026-12-09T19:01:18.219Z"
+   "lastSeen": "2026-12-10T20:56:20.995Z"
   }
  ],
  "changedRecently": false,

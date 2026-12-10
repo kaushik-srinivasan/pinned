@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://one-notice-council.sweet-mode-34ca.workers.dev/quillhaven_town_council",
  "name": "Quillhaven Town Council Assistant",
- "checkedAt": "2026-12-09T19:01:13.284Z",
+ "checkedAt": "2026-12-10T20:56:23.595Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-416ef36a45d4550d07d000689f19fc1ebaec053da7ab62e5e08a2ff4d6cecf53",
    "firstSeen": "2026-12-05T14:26:41.227Z",
-   "lastSeen": "2026-12-09T19:01:13.284Z"
+   "lastSeen": "2026-12-10T20:56:23.595Z"
   }
  ],
  "changedRecently": false,

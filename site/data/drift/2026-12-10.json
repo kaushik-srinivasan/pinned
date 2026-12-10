@@ -1,0 +1,419 @@
+{
+ "date": "2026-12-10",
+ "crawls": 1,
+ "counted": 24,
+ "changes": [
+  {
+   "networkUrl": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh",
+   "name": "cf-x402-mcp Agentware Hub",
+   "origin": "https://cf-x402-mcp.yan8925298.workers.dev",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: agentware_concierge, ops_auditor, market_oracle (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "c7c0ddb36f2bc31b3484a629c45aff1a45d5504849f7f903b701fed1421e2468"
+  },
+  {
+   "networkUrl": "https://marsone507-jpg.github.io/quorumbus/quorum_bus",
+   "name": "QuorumBus",
+   "origin": "https://marsone507-jpg.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: quorum_dispatcher, adversarial_reviewer (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "6632f4807f349f10f9a5fe575cb33e1dd97b0a42678794f95e989701d188d34a"
+  },
+  {
+   "networkUrl": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator",
+   "name": "EuroStudy & Mobility Agentic Navigator",
+   "origin": "https://luj704209-coder.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: navigator_concierge (found through: proposed for the public list in pull request #189)"
+    }
+   ],
+   "toSha": "416fdefd9d6dc8486dd42b621a911e8cc8cd870f0578ffe461acc125adc1d6ed"
+  },
+  {
+   "networkUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "name": "ColdRelay Desk",
+   "origin": "https://coldrelay-desk.pages.dev",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: coldrelay_desk_orchestrator (found through: proposed for the public list in pull request #185)"
+    }
+   ],
+   "toSha": "ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914"
+  },
+  {
+   "networkUrl": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
+   "name": "KeyCheck",
+   "origin": "https://aidless.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: rental_assistant, budget_checker (found through: proposed for the public list in pull request #184)"
+    }
+   ],
+   "toSha": "f29ab471700cc5eb701a091ed07f556496e3ec407351125ea3109b566489e78c"
+  },
+  {
+   "networkUrl": "https://muratbhh222-hub.github.io/already-decided/already_decided",
+   "name": "Already Decided",
+   "origin": "https://muratbhh222-hub.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: already_decided_assistant (found through: proposed for the public list in pull request #183)"
+    }
+   ],
+   "toSha": "3627039d9a6630df247b3a233fd246cb7c293cb3776ce34b61e9297fd676a67b"
+  },
+  {
+   "networkUrl": "https://servicebridge-zeta.vercel.app/service_broker",
+   "name": "ServiceBridge",
+   "origin": "https://servicebridge-zeta.vercel.app",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: service_broker_front, site_extractor, quote_calculator (found through: proposed for the public list in pull request #182)"
+    }
+   ],
+   "toSha": "cfb7fdf82c7bfa6a16cc98d200e634f2db54c9ab734e569d71d7b884e94e5369"
+  },
+  {
+   "networkUrl": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
+   "name": "SolarSense Desk",
+   "origin": "https://taffy92.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: solarsense_advisor, pv_economics_specialist (found through: proposed for the public list in pull request #181)"
+    }
+   ],
+   "toSha": "94f6cf0c36d22a2c3ca1c0950064e3ef68399f2f410686a53c68aae7b940eb8c"
+  },
+  {
+   "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
+   "name": "CryoRoute Carrier Assistant",
+   "origin": "https://cryoroute-carrier.pages.dev",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: cryoroute_carrier_guide (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "f9236afc648d5baed264ab0b3b311c80e5ef70704ef112d94407dd8a6dff1acc"
+  },
+  {
+   "networkUrl": "https://meridian-pharmahub.pages.dev/meridian_pharmahub",
+   "name": "Meridian PharmaHub Assistant",
+   "origin": "https://meridian-pharmahub.pages.dev",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: meridian_pharmahub_guide (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "42594dad083d3459a2a55fb8a1624dc948635cfb4f62acfe6c1150ef2ba387b4"
+  },
+  {
+   "networkUrl": "https://app.payalone.tech/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "origin": "https://app.payalone.tech",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: pay_alone_assistant, payment_helper, limits_and_receipts, scam_guard (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a"
+  },
+  {
+   "networkUrl": "https://rulecard-builder.vercel.app/rulecard_builder",
+   "name": "Rulecard Builder",
+   "origin": "https://rulecard-builder.vercel.app",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: rulecard_drafter (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "157d3831f0f49473485c6dc61608e3f6a3517724a8cad5f4be8e4490b2b62216"
+  },
+  {
+   "networkUrl": "https://nordic-biovault.pages.dev/nordic_biovault",
+   "name": "Nordic BioVault Assistant",
+   "origin": "https://nordic-biovault.pages.dev",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: nordic_biovault_guide (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "778cfad348b97e183f20eebd7b00fcac7178d06a9a86ede82db5dd24ebaf1b15"
+  },
+  {
+   "networkUrl": "https://usepayalone.tech/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "origin": "https://usepayalone.tech",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_removed",
+     "text": "no longer listed where it was found (found in Rayo's public index)"
+    }
+   ],
+   "fromSha": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to static"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Passes checks"
+    }
+   ],
+   "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "toSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957"
+  },
+  {
+   "networkUrl": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
+   "name": "Memory Policy Audit",
+   "origin": "https://skybleak333.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: policy_assistant, refund_policy_reader"
+    }
+   ],
+   "fromSha": "2b101feb61fc4f17cf9f57dd8b61aa98d324300a21a55ca196d37b3f24494e62",
+   "toSha": "eeae61e0a683f0861f68f2ba8ad11c647a061191f9f85f7a5044553030d01824"
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "origin": "https://aphrogenes.com",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: fufu"
+    }
+   ],
+   "fromSha": "1dbe24ee0e3a7641d843ae7279770bdce34726543bde234291d950becc07a150",
+   "toSha": "2d4493c173962b631305ee384b57c24807fe03b1bb85e2294de63d0a6fc49c16"
+  },
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "origin": "https://conveyor-pizza.pages.dev",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: little_oven_assistant"
+    }
+   ],
+   "fromSha": "b805ebe470c8fd90d52cb7ad945dd9368541d6e1b68a3ec8a548d563a6c91205",
+   "toSha": "441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287"
+  },
+  {
+   "networkUrl": "https://agents.banksyai.com/agent_hub",
+   "name": "Banksy AI Agent Hub",
+   "origin": "https://agents.banksyai.com",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: hub_router"
+    }
+   ],
+   "fromSha": "95d4cea9cd4eef7f926e6950d026a8bc20cc9066cade621b2ff7981a7d49728c",
+   "toSha": "151fb63b0375d333e4b5af806d3687b182a8881de4add8c2e085db11d4de8d0e"
+  },
+  {
+   "networkUrl": "https://taffy92.github.io/additive-atlas/additive_atlas",
+   "name": "AdditiveAtlas",
+   "origin": "https://taffy92.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: additive_atlas_oracle"
+    }
+   ],
+   "fromSha": "9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
+   "toSha": "ba7f93bda5081b5112eae9681e69b9acf2b6b6f8b1c6b545f375ea346f384b07"
+  },
+  {
+   "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a",
+   "name": "Supplier A",
+   "origin": "https://lab-sa.komalvardhan.com",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: sales_desk"
+    }
+   ],
+   "fromSha": "143fd589f1506e1c65449a5a45d3f8874faee89696a9e8b9e6f0b4caa57d9b4b",
+   "toSha": "3e7499951ed78f961a054d0f3edb08ece45a863c38917139993af375367e2aae"
+  },
+  {
+   "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing",
+   "name": "Supplier A",
+   "origin": "https://lab-sa.komalvardhan.com",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: billing_desk"
+    }
+   ],
+   "fromSha": "27626278d5fa2a152844b07482a2b5e2ddadd56e8302be3669333fb1d7a8eff8",
+   "toSha": "f542393d6e31321f8e436a2b967259de26477f5486f7a853eced8338c4faf749"
+  },
+  {
+   "networkUrl": "https://lab-sb.komalvardhan.com/supplier_b",
+   "name": "Supplier B",
+   "origin": "https://lab-sb.komalvardhan.com",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: sales_desk"
+    }
+   ],
+   "fromSha": "5639dbd19b38e8094784ad3bd1381b7ca2cdcf6245666b355a7944f5c7519127",
+   "toSha": "a8f93c4d798fec3c42e74e92cb9ac06beb3135a374e0b2ac4198f58093a5bc14"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "0c8dc0d580e3910c6ac62478755ff20a8dda0038c9b521cdca8bc7d57f77eace",
+   "toSha": "4a7c277623f414ee09f096fa22c6c0435bf8963a0f53998cb40e3cf790c5fc5b"
+  },
+  {
+   "networkUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "name": "PantryGuard Desk",
+   "origin": "https://taffy92.github.io",
+   "at": "2026-12-10T20:58:13.880Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
+   "toSha": "0d0ec48d94dc61c9e13811d406f51bafe8638a161905402156ce6e96dd1a1ba1"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+   "name": "Pinned (this index)",
+   "at": "2026-12-10T20:58:13.880Z",
+   "state": "readable again",
+   "own": true
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

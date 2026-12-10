@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ledenti.github.io/trois-nombres/three_numbers",
  "name": "Three Numbers",
- "checkedAt": "2026-12-09T18:59:11.524Z",
+ "checkedAt": "2026-12-10T20:53:36.144Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-57447cbdbf7e162c8669fc4cca57faa864ea3612856d8ed3b3f6066a104c42d5",
    "firstSeen": "2026-11-30T00:22:09.630Z",
-   "lastSeen": "2026-12-09T18:59:11.524Z"
+   "lastSeen": "2026-12-10T20:53:36.144Z"
   }
  ],
  "changedRecently": false,

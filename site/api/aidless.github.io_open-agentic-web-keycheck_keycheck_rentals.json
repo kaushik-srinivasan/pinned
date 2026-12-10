@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
+ "name": "KeyCheck",
+ "checkedAt": "2026-12-10T20:55:13.491Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "rental_assistant",
+   "destination": "https://sainath998.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://aidless.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f29ab471700cc5eb701a091ed07f556496e3ec407351125ea3109b566489e78c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f29ab471700cc5eb701a091ed07f556496e3ec407351125ea3109b566489e78c",
+   "firstSeen": "2026-12-10T20:55:13.491Z",
+   "lastSeen": "2026-12-10T20:55:13.491Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/aidless.github.io_open-agentic-web-keycheck_keycheck_rentals.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

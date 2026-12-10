@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://undercover-target.yablokolabs.com/undercover_approval_v1",
  "name": "Harbor & Ledger Test Target",
- "checkedAt": "2026-12-09T19:01:39.720Z",
+ "checkedAt": "2026-12-10T20:56:49.116Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-cb55121174ba7133ad454aac854d409643e23d24776fdc02bbbe6ad7b787d0b8",
    "firstSeen": "2026-11-30T16:29:53.482Z",
-   "lastSeen": "2026-12-09T19:01:39.720Z"
+   "lastSeen": "2026-12-10T20:56:49.116Z"
   }
  ],
  "changedRecently": false,

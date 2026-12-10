@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://foxapis.com/agentic/counterparty_check",
  "name": "Counterparty Check",
- "checkedAt": "2026-12-09T19:00:24.125Z",
+ "checkedAt": "2026-12-10T20:54:57.842Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -30,7 +30,7 @@
   {
    "fingerprint": "sha256-3feb66e1416aef8b9950ad428a327b8bf5c4afe4a265c37623234a1fec88a818",
    "firstSeen": "2026-12-07T17:01:07.022Z",
-   "lastSeen": "2026-12-09T19:00:24.125Z"
+   "lastSeen": "2026-12-10T20:54:57.842Z"
   }
  ],
  "changedRecently": true,

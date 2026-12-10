@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator",
+ "name": "EuroStudy & Mobility Agentic Navigator",
+ "checkedAt": "2026-12-10T20:55:11.654Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "navigator_concierge",
+   "destination": "https://deadline-desk-agent.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://luj704209-coder.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-416fdefd9d6dc8486dd42b621a911e8cc8cd870f0578ffe461acc125adc1d6ed",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-416fdefd9d6dc8486dd42b621a911e8cc8cd870f0578ffe461acc125adc1d6ed",
+   "firstSeen": "2026-12-10T20:55:11.654Z",
+   "lastSeen": "2026-12-10T20:55:11.654Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/luj704209-coder.github.io_eurostudy-oaw-navigator_eurostudy_navigator.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

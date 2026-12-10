@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://trust-hub-llm.2738777.workers.dev/harbor_notice_board/harbor_notice_board",
  "name": "Harbor Notice Board (demo partner)",
- "checkedAt": "2026-12-09T19:02:55.447Z",
+ "checkedAt": "2026-12-10T20:58:09.038Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-0c712b66dad4dc3f64018f953db3aeec38a61cbfd0471ec36fcf8526b2766678",
    "firstSeen": "2026-11-30T16:30:40.157Z",
-   "lastSeen": "2026-12-09T19:02:55.447Z"
+   "lastSeen": "2026-12-10T20:58:09.038Z"
   }
  ],
  "changedRecently": false,
