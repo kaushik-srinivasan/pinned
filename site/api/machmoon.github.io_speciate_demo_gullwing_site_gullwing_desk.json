@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://machmoon.github.io/speciate/demo/gullwing_site/gullwing_desk",
  "name": "Gullwing Ferries Assistant",
- "checkedAt": "2026-12-10T20:56:34.497Z",
+ "checkedAt": "2026-12-11T22:01:40.339Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-3a26db5fe1cc23b17c34a6a210f75e9b140a67d9ce9f2603aaea60647c0eb5bf",
    "firstSeen": "2026-12-01T23:54:58.815Z",
-   "lastSeen": "2026-12-10T20:56:34.497Z"
+   "lastSeen": "2026-12-11T22:01:40.339Z"
   }
  ],
  "changedRecently": false,

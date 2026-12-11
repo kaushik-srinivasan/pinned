@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch",
+ "name": "Dalbit Express",
+ "checkedAt": "2026-12-11T21:59:55.391Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "dalbit_dispatcher",
+   "destination": "https://piaryyoon-ux.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://piaryyoon-ux.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-b1240ee03d366fdfe43b9d21ffade5ae414a0ca185c12008ef020f23ba716099",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b1240ee03d366fdfe43b9d21ffade5ae414a0ca185c12008ef020f23ba716099",
+   "firstSeen": "2026-12-11T21:59:55.391Z",
+   "lastSeen": "2026-12-11T21:59:55.391Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/piaryyoon-ux.github.io_dalbit-express_dalbit_dispatch.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

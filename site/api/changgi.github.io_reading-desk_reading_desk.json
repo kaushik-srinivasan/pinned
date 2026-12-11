@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://changgi.github.io/reading-desk/reading_desk",
  "name": "Reading Desk",
- "checkedAt": "2026-12-10T20:55:09.525Z",
+ "checkedAt": "2026-12-11T21:59:47.775Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-549afdea15bf672826bc80b7c4801cd96159901b6f351f88db5defc7c3e3063e",
    "firstSeen": "2026-12-09T19:00:35.200Z",
-   "lastSeen": "2026-12-10T20:55:09.525Z"
+   "lastSeen": "2026-12-11T21:59:47.775Z"
   }
  ],
  "changedRecently": false,

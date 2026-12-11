@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://foxapis.com/agentic-caller/invoice_desk",
  "name": "Invoice Desk",
- "checkedAt": "2026-12-10T20:54:58.368Z",
+ "checkedAt": "2026-12-11T21:59:34.868Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-766e3deef55a0fbc2d1b95a0c2ba2ed6cd2d8cc6d1169368aac0402c08607107",
    "firstSeen": "2026-12-07T17:01:09.977Z",
-   "lastSeen": "2026-12-10T20:54:58.368Z"
+   "lastSeen": "2026-12-11T21:59:34.868Z"
   }
  ],
  "changedRecently": true,

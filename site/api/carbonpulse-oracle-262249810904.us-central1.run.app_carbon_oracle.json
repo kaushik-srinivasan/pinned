@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle",
  "name": "CarbonPulse Oracle",
- "checkedAt": "2026-12-10T20:54:38.249Z",
+ "checkedAt": "2026-12-11T21:59:14.069Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-7dd1ee488b16a0852453ea880250b563d452f6fe1bd973645748f122466678e8",
    "firstSeen": "2026-12-03T05:03:07.176Z",
-   "lastSeen": "2026-12-10T20:54:38.249Z"
+   "lastSeen": "2026-12-11T21:59:14.069Z"
   }
  ],
  "changedRecently": false,

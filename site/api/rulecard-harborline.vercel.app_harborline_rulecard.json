@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-harborline.vercel.app/harborline_rulecard",
  "name": "Harborline Climate Hack · Rulecard",
- "checkedAt": "2026-12-10T20:55:54.957Z",
+ "checkedAt": "2026-12-11T22:00:20.535Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -35,7 +35,7 @@
   {
    "fingerprint": "sha256-2947c19495df53ffde69c7259153eba34b3a962f548a5a207fbb24c6e51e3449",
    "firstSeen": "2026-12-09T19:00:58.192Z",
-   "lastSeen": "2026-12-10T20:55:54.957Z"
+   "lastSeen": "2026-12-11T22:00:20.535Z"
   }
  ],
  "changedRecently": true,

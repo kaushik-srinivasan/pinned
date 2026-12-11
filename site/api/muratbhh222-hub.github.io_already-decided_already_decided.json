@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://muratbhh222-hub.github.io/already-decided/already_decided",
  "name": "Already Decided",
- "checkedAt": "2026-12-10T20:55:14.393Z",
+ "checkedAt": "2026-12-11T21:59:52.139Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-3627039d9a6630df247b3a233fd246cb7c293cb3776ce34b61e9297fd676a67b",
    "firstSeen": "2026-12-10T20:55:14.393Z",
-   "lastSeen": "2026-12-10T20:55:14.393Z"
+   "lastSeen": "2026-12-11T21:59:52.139Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
  "name": "Lot Trace Chain — Ridgeline Enclosures",
- "checkedAt": "2026-12-10T20:54:30.008Z",
+ "checkedAt": "2026-12-11T21:59:05.865Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-e4ce4295f328cbbb198ebd40e5445a867eeef43b3a5a333f756ff846110c8b95",
    "firstSeen": "2026-12-03T05:02:59.978Z",
-   "lastSeen": "2026-12-10T20:54:30.008Z"
+   "lastSeen": "2026-12-11T21:59:05.865Z"
   }
  ],
  "changedRecently": false,

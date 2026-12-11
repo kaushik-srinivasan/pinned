@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent.28usc1782.com/get_my_discovery",
  "name": "Get My Discovery",
- "checkedAt": "2026-12-10T20:55:02.013Z",
+ "checkedAt": "2026-12-11T21:59:39.226Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-021bcacb9bbfd2ce0cca922e100317fda2c3ac22ed0d35bfebc5999122f5f795",
    "firstSeen": "2026-12-08T16:44:50.398Z",
-   "lastSeen": "2026-12-10T20:55:02.013Z"
+   "lastSeen": "2026-12-11T21:59:39.226Z"
   }
  ],
  "changedRecently": true,

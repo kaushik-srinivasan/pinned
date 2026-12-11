@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/unit-converter/unit_converter",
  "name": "Field Units",
- "checkedAt": "2026-12-10T20:57:12.061Z",
+ "checkedAt": "2026-12-11T22:01:43.394Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-6c246b7256045d768f2633cc15e049e833936b6f06b4c04fd8403a4323f3882e",
    "firstSeen": "2026-11-30T16:30:07.545Z",
-   "lastSeen": "2026-12-10T20:57:12.061Z"
+   "lastSeen": "2026-12-11T22:01:43.394Z"
   }
  ],
  "changedRecently": false,

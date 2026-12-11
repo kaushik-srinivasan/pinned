@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard",
  "name": "Open Agentic Web Challenge · Unofficial Rulecard",
- "checkedAt": "2026-12-10T20:55:53.953Z",
+ "checkedAt": "2026-12-11T22:00:19.493Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -30,7 +30,7 @@
   {
    "fingerprint": "sha256-deebfa310cd46f3b825fe6225922b455a00e99933635b959866db571d2466a66",
    "firstSeen": "2026-12-09T19:00:57.569Z",
-   "lastSeen": "2026-12-10T20:55:53.953Z"
+   "lastSeen": "2026-12-11T22:00:19.493Z"
   }
  ],
  "changedRecently": true,

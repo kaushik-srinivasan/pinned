@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://servicebridge-zeta.vercel.app/service_broker",
  "name": "ServiceBridge",
- "checkedAt": "2026-12-10T20:55:15.414Z",
+ "checkedAt": "2026-12-11T21:59:51.452Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -26,16 +26,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-cfb7fdf82c7bfa6a16cc98d200e634f2db54c9ab734e569d71d7b884e94e5369",
+ "fingerprint": "sha256-19a4f50621e066470cb700fdd1f769afd3ea00b11ec18dac920b1ce6803df879",
  "fingerprints": [
   {
    "fingerprint": "sha256-cfb7fdf82c7bfa6a16cc98d200e634f2db54c9ab734e569d71d7b884e94e5369",
    "firstSeen": "2026-12-10T20:55:15.414Z",
    "lastSeen": "2026-12-10T20:55:15.414Z"
+  },
+  {
+   "fingerprint": "sha256-19a4f50621e066470cb700fdd1f769afd3ea00b11ec18dac920b1ce6803df879",
+   "firstSeen": "2026-12-11T21:59:51.452Z",
+   "lastSeen": "2026-12-11T21:59:51.452Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://servicebridge-zeta.vercel.app/service_broker",
+   "name": "ServiceBridge",
+   "at": "2026-12-11T21:59:51.452Z",
+   "from": "cfb7fdf82c7bfa6a16cc98d200e634f2db54c9ab734e569d71d7b884e94e5369",
+   "to": "19a4f50621e066470cb700fdd1f769afd3ea00b11ec18dac920b1ce6803df879",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/servicebridge-zeta.vercel.app_service_broker.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

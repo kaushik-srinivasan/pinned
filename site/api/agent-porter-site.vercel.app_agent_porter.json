@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent-porter-site.vercel.app/agent_porter",
  "name": "Agent Porter",
- "checkedAt": "2026-12-10T20:54:48.059Z",
+ "checkedAt": "2026-12-11T21:59:24.467Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-2157165b33658a9d62831bb7b02e3a5b04eb200d2660527f27441cd01221974a",
    "firstSeen": "2026-12-05T14:23:59.164Z",
-   "lastSeen": "2026-12-10T20:54:48.059Z"
+   "lastSeen": "2026-12-11T21:59:24.467Z"
   }
  ],
  "changedRecently": true,

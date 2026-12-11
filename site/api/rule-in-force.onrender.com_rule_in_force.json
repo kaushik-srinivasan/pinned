@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rule-in-force.onrender.com/rule_in_force",
  "name": "Rule in force Assistant",
- "checkedAt": "2026-12-10T20:55:25.000Z",
+ "checkedAt": "2026-12-11T22:00:15.586Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-a8875e7c961c3dcfa45d4c4c02e54ad05904d750852058f5f006501b88f26b6d",
    "firstSeen": "2026-11-30T00:22:15.861Z",
-   "lastSeen": "2026-12-10T20:55:25.000Z"
+   "lastSeen": "2026-12-11T22:00:15.586Z"
   }
  ],
  "changedRecently": false,

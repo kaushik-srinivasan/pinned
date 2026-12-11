@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
  "name": "Harbor tours demo",
- "checkedAt": "2026-12-10T20:57:03.748Z",
+ "checkedAt": "2026-12-11T22:01:30.162Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
    "firstSeen": "2026-12-09T19:02:04.169Z",
-   "lastSeen": "2026-12-10T20:57:03.748Z"
+   "lastSeen": "2026-12-11T22:01:30.162Z"
   }
  ],
  "changedRecently": true,

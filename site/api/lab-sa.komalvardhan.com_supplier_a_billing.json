@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing",
  "name": "Supplier A",
- "checkedAt": "2026-12-10T20:57:17.600Z",
+ "checkedAt": "2026-12-11T22:02:18.401Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-f542393d6e31321f8e436a2b967259de26477f5486f7a853eced8338c4faf749",
    "firstSeen": "2026-12-10T20:57:17.600Z",
-   "lastSeen": "2026-12-10T20:57:17.600Z"
+   "lastSeen": "2026-12-11T22:02:18.401Z"
   }
  ],
  "changedRecently": true,

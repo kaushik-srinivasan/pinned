@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://crumb-and-kettle-pi.vercel.app/crumb_and_kettle",
  "name": "Crumb & Kettle Bakery Assistant",
- "checkedAt": "2026-12-10T20:55:28.470Z",
+ "checkedAt": "2026-12-11T21:59:59.860Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-87af02b6f60e5db77c910ebb40c2d7037be0d038347a9b4d8292491c10d6a973",
    "firstSeen": "2026-11-30T16:29:41.468Z",
-   "lastSeen": "2026-12-10T20:55:28.470Z"
+   "lastSeen": "2026-12-11T21:59:59.860Z"
   }
  ],
  "changedRecently": false,

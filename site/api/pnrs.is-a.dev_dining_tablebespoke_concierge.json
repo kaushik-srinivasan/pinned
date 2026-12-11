@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pnrs.is-a.dev/dining/tablebespoke_concierge",
  "name": "tablebespoke_concierge",
- "checkedAt": "2026-12-10T20:57:16.064Z",
+ "checkedAt": "2026-12-11T22:01:47.463Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -33,16 +33,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-a684bc154840b10e199564c2a5d3fc2095e46a85267290ab01b9c4d1e798f5f2",
+ "fingerprint": "sha256-3ab4b1910d8bbf99fbcf788f2eac73761beef2eb4ba462a24c1891362e172cf6",
  "fingerprints": [
   {
    "fingerprint": "sha256-a684bc154840b10e199564c2a5d3fc2095e46a85267290ab01b9c4d1e798f5f2",
    "firstSeen": "2026-12-08T16:46:54.715Z",
    "lastSeen": "2026-12-10T20:57:16.064Z"
+  },
+  {
+   "fingerprint": "sha256-3ab4b1910d8bbf99fbcf788f2eac73761beef2eb4ba462a24c1891362e172cf6",
+   "firstSeen": "2026-12-11T22:01:47.463Z",
+   "lastSeen": "2026-12-11T22:01:47.463Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://pnrs.is-a.dev/dining/tablebespoke_concierge",
+   "name": "tablebespoke_concierge",
+   "at": "2026-12-11T22:01:47.463Z",
+   "from": "a684bc154840b10e199564c2a5d3fc2095e46a85267290ab01b9c4d1e798f5f2",
+   "to": "3ab4b1910d8bbf99fbcf788f2eac73761beef2eb4ba462a24c1891362e172cf6",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: dining_sommelier"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pnrs.is-a.dev_dining_tablebespoke_concierge.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

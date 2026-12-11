@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory",
  "name": "Estate & Elder Law Attorney Directory",
- "checkedAt": "2026-12-10T20:55:02.680Z",
+ "checkedAt": "2026-12-11T21:59:40.413Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -48,7 +48,7 @@
   {
    "fingerprint": "sha256-103f081c43174e28aebef2d03d26aa64ff7defea9bb15298d410b9c4d7d7e143",
    "firstSeen": "2026-12-09T19:00:28.694Z",
-   "lastSeen": "2026-12-10T20:55:02.680Z"
+   "lastSeen": "2026-12-11T21:59:40.413Z"
   }
  ],
  "changedRecently": true,

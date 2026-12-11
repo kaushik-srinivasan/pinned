@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk",
  "name": "ColdRelay Desk",
- "checkedAt": "2026-12-10T20:55:12.507Z",
+ "checkedAt": "2026-12-11T21:59:53.951Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
    "firstSeen": "2026-12-10T20:55:12.507Z",
-   "lastSeen": "2026-12-10T20:55:12.507Z"
+   "lastSeen": "2026-12-11T21:59:53.951Z"
   }
  ],
  "changedRecently": false,

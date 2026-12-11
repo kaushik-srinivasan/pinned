@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh",
  "name": "cf-x402-mcp Agentware Hub",
- "checkedAt": "2026-12-10T20:55:10.202Z",
+ "checkedAt": "2026-12-11T21:59:48.618Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-c7c0ddb36f2bc31b3484a629c45aff1a45d5504849f7f903b701fed1421e2468",
    "firstSeen": "2026-12-10T20:55:10.202Z",
-   "lastSeen": "2026-12-10T20:55:10.202Z"
+   "lastSeen": "2026-12-11T21:59:48.618Z"
   }
  ],
  "changedRecently": false,

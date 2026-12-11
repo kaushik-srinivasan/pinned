@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://montbaga.github.io/agent-customs/agent_customs",
  "name": "Agent Customs",
- "checkedAt": "2026-12-10T20:53:34.800Z",
+ "checkedAt": "2026-12-11T21:58:16.545Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-583ccbd1217c9c4a6ceeb0f204353b16fc305cc065b0dcf5ffd3ba88122a1137",
    "firstSeen": "2026-11-30T00:22:09.330Z",
-   "lastSeen": "2026-12-10T20:53:34.800Z"
+   "lastSeen": "2026-12-11T21:58:16.545Z"
   }
  ],
  "changedRecently": false,

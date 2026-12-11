@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://worldwideagenticweb.org/worldwide_agentic_web_widget",
  "name": "World Wide Agentic Web",
- "checkedAt": "2026-12-10T20:56:52.883Z",
+ "checkedAt": "2026-12-11T22:01:10.373Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -30,7 +30,7 @@
   {
    "fingerprint": "sha256-aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
    "firstSeen": "2026-12-09T19:02:05.460Z",
-   "lastSeen": "2026-12-10T20:56:52.883Z"
+   "lastSeen": "2026-12-11T22:01:10.373Z"
   }
  ],
  "changedRecently": true,

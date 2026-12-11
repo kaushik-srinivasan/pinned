@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge",
  "name": "ArcadeGuild",
- "checkedAt": "2026-12-10T20:54:44.292Z",
+ "checkedAt": "2026-12-11T21:59:19.581Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-3d5f7821ef75918e945bcaca8b30d7f429debca44ad5a4d94a4133370f718618",
    "firstSeen": "2026-12-03T23:21:15.283Z",
-   "lastSeen": "2026-12-10T20:54:44.292Z"
+   "lastSeen": "2026-12-11T21:59:19.581Z"
   }
  ],
  "changedRecently": false,

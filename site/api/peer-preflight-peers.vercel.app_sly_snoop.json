@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://peer-preflight-peers.vercel.app/sly_snoop",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-10T20:55:41.145Z",
+ "checkedAt": "2026-12-11T22:00:43.885Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-e5bfa53fd23e8cb577467ec4b05f5a5be4aa545f610dceb3bfeddaab1d4c12a5",
    "firstSeen": "2026-11-30T16:29:23.025Z",
-   "lastSeen": "2026-12-10T20:55:41.145Z"
+   "lastSeen": "2026-12-11T22:00:43.885Z"
   }
  ],
  "changedRecently": false,

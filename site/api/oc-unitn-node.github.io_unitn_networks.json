@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://oc-unitn-node.github.io/unitn_networks",
  "name": "UniTrento – International Office (unofficial) – Opportunity Kit",
- "checkedAt": "2026-12-10T20:57:38.087Z",
+ "checkedAt": "2026-12-11T22:02:24.751Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-a4c31d41f736296066511e762f4384ea7807dbcc8d8a7daf6e8e08d7ef52ac43",
    "firstSeen": "2026-12-06T14:28:31.291Z",
-   "lastSeen": "2026-12-10T20:57:38.087Z"
+   "lastSeen": "2026-12-11T22:02:24.751Z"
   }
  ],
  "changedRecently": false,

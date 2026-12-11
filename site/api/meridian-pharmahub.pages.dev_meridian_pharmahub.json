@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://meridian-pharmahub.pages.dev/meridian_pharmahub",
  "name": "Meridian PharmaHub Assistant",
- "checkedAt": "2026-12-10T20:55:44.768Z",
+ "checkedAt": "2026-12-11T22:00:06.306Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-42594dad083d3459a2a55fb8a1624dc948635cfb4f62acfe6c1150ef2ba387b4",
    "firstSeen": "2026-12-10T20:55:44.768Z",
-   "lastSeen": "2026-12-10T20:55:44.768Z"
+   "lastSeen": "2026-12-11T22:00:06.306Z"
   }
  ],
  "changedRecently": false,

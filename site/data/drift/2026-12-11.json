@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-11",
+ "crawls": 1,
+ "counted": 9,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch",
+   "name": "Dalbit Express",
+   "origin": "https://piaryyoon-ux.github.io",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: dalbit_dispatcher, parcel_guard (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "b1240ee03d366fdfe43b9d21ffade5ae414a0ca185c12008ef020f23ba716099"
+  },
+  {
+   "networkUrl": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
+   "name": "Bandal Market",
+   "origin": "https://piaryyoon-ux.github.io",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: bandal_market_assistant (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "43ce34d06732c290cf354a99fe01e363fa6f38342666c05f28852114c24eb9d2"
+  },
+  {
+   "networkUrl": "https://aphrogenes.com/holovessel/holovessel",
+   "name": "Holovessel 络宇",
+   "origin": "https://aphrogenes.com",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: fufu"
+    }
+   ],
+   "fromSha": "2d4493c173962b631305ee384b57c24807fe03b1bb85e2294de63d0a6fc49c16",
+   "toSha": "f4a470a5a28a482d8bc78364866ec238aba524f51385c89f27bf449edd98e773"
+  },
+  {
+   "networkUrl": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+   "name": "TripSteward Concierge",
+   "origin": "https://pnrs.is-a.dev",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: travel_concierge"
+    }
+   ],
+   "fromSha": "08ce20c3f9d5d127066d4be6bbe615bb360a1c4baa853a661c3725b25f6ac25f",
+   "toSha": "dee63912ad114c3ac8d37df7417ca7000585f3a5d051ebf74a2af2bbd2a94ef0"
+  },
+  {
+   "networkUrl": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+   "name": "CityGlide Autonomous Fleet",
+   "origin": "https://pnrs.is-a.dev",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: transfer_dispatcher"
+    }
+   ],
+   "fromSha": "ebb6b371b7593ddb7d98e9f20379b72960f67849ed5f3382f10d42ddfdbbcd53",
+   "toSha": "dd22e02e77a02d30a43335f44d5590416a906a9ea394d150d9c7a4d176c92df2"
+  },
+  {
+   "networkUrl": "https://pnrs.is-a.dev/experiences/metropass_experiences",
+   "name": "MetroPass Experiences",
+   "origin": "https://pnrs.is-a.dev",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: experience_curator"
+    }
+   ],
+   "fromSha": "73f005524850c972c2cf62002b29d0fb348f4a2a6e77309294695f607e07c430",
+   "toSha": "4846d175cd681bdbb49a5f938ac01ddaeaafead9ab8785e84ac4b968079a09ab"
+  },
+  {
+   "networkUrl": "https://pnrs.is-a.dev/dining/tablebespoke_concierge",
+   "name": "tablebespoke_concierge",
+   "origin": "https://pnrs.is-a.dev",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: dining_sommelier"
+    }
+   ],
+   "fromSha": "a684bc154840b10e199564c2a5d3fc2095e46a85267290ab01b9c4d1e798f5f2",
+   "toSha": "3ab4b1910d8bbf99fbcf788f2eac73761beef2eb4ba462a24c1891362e172cf6"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "4a7c277623f414ee09f096fa22c6c0435bf8963a0f53998cb40e3cf790c5fc5b",
+   "toSha": "65f8fd33676a9c69a2a573f92c2331d68504979273dfb95cf7826acc498585a2"
+  },
+  {
+   "networkUrl": "https://servicebridge-zeta.vercel.app/service_broker",
+   "name": "ServiceBridge",
+   "origin": "https://servicebridge-zeta.vercel.app",
+   "at": "2026-12-11T22:02:57.551Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "cfb7fdf82c7bfa6a16cc98d200e634f2db54c9ab734e569d71d7b884e94e5369",
+   "toSha": "19a4f50621e066470cb700fdd1f769afd3ea00b11ec18dac920b1ce6803df879"
+  }
+ ],
+ "outages": [],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
+ "name": "Bandal Market",
+ "checkedAt": "2026-12-11T21:59:55.888Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "bandal_market_assistant",
+   "destination": "https://piaryyoon-ux.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://piaryyoon-ux.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-43ce34d06732c290cf354a99fe01e363fa6f38342666c05f28852114c24eb9d2",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-43ce34d06732c290cf354a99fe01e363fa6f38342666c05f28852114c24eb9d2",
+   "firstSeen": "2026-12-11T21:59:55.888Z",
+   "lastSeen": "2026-12-11T21:59:55.888Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/piaryyoon-ux.github.io_bandal-market_bandal_market.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

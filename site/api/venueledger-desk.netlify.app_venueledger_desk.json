@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://venueledger-desk.netlify.app/venueledger_desk",
  "name": "VenueLedger",
- "checkedAt": "2026-12-10T20:54:55.941Z",
+ "checkedAt": "2026-12-11T21:59:32.472Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-60f4ca434cde064c9c05abb24081a5f427d68430e34d6bbbd7f0b20a691573b7",
    "firstSeen": "2026-12-06T14:26:30.595Z",
-   "lastSeen": "2026-12-10T20:54:55.941Z"
+   "lastSeen": "2026-12-11T21:59:32.472Z"
   }
  ],
  "changedRecently": false,

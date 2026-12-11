@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
  "name": "KeyCheck",
- "checkedAt": "2026-12-10T20:55:13.491Z",
+ "checkedAt": "2026-12-11T21:59:52.896Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-f29ab471700cc5eb701a091ed07f556496e3ec407351125ea3109b566489e78c",
    "firstSeen": "2026-12-10T20:55:13.491Z",
-   "lastSeen": "2026-12-10T20:55:13.491Z"
+   "lastSeen": "2026-12-11T21:59:52.896Z"
   }
  ],
  "changedRecently": false,

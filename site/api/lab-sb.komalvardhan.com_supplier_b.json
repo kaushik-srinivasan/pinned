@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lab-sb.komalvardhan.com/supplier_b",
  "name": "Supplier B",
- "checkedAt": "2026-12-10T20:57:18.263Z",
+ "checkedAt": "2026-12-11T22:01:49.455Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-a8f93c4d798fec3c42e74e92cb9ac06beb3135a374e0b2ac4198f58093a5bc14",
    "firstSeen": "2026-12-10T20:57:18.263Z",
-   "lastSeen": "2026-12-10T20:57:18.263Z"
+   "lastSeen": "2026-12-11T22:01:49.455Z"
   }
  ],
  "changedRecently": true,

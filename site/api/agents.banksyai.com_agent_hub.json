@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agents.banksyai.com/agent_hub",
  "name": "Banksy AI Agent Hub",
- "checkedAt": "2026-12-10T20:55:04.773Z",
+ "checkedAt": "2026-12-11T21:59:43.607Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -113,7 +113,7 @@
   {
    "fingerprint": "sha256-151fb63b0375d333e4b5af806d3687b182a8881de4add8c2e085db11d4de8d0e",
    "firstSeen": "2026-12-10T20:55:04.773Z",
-   "lastSeen": "2026-12-10T20:55:04.773Z"
+   "lastSeen": "2026-12-11T21:59:43.607Z"
   }
  ],
  "changedRecently": true,

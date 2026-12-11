@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://peer-preflight-peers.vercel.app/greedy",
  "name": "Foundation Lab / Peer collection",
- "checkedAt": "2026-12-10T20:55:38.487Z",
+ "checkedAt": "2026-12-11T22:00:40.990Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-aa9d0d37ed296e86cad6738cae77f31e400c973174fc0f8d9d8d044bd54fa977",
    "firstSeen": "2026-11-30T16:29:20.173Z",
-   "lastSeen": "2026-12-10T20:55:38.487Z"
+   "lastSeen": "2026-12-11T22:00:40.990Z"
   }
  ],
  "changedRecently": false,

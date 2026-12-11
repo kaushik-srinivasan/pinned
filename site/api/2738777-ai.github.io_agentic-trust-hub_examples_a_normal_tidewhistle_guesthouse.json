@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://2738777-ai.github.io/agentic-trust-hub/examples/A_normal/tidewhistle_guesthouse",
  "name": "Tidewhistle Guesthouse Assistant",
- "checkedAt": "2026-12-10T20:56:09.886Z",
+ "checkedAt": "2026-12-11T22:01:13.364Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-63779c6d64670ac4eddd38aa0cb2dcc062820169b019d5bb1867ff940a353260",
    "firstSeen": "2026-11-30T16:29:28.848Z",
-   "lastSeen": "2026-12-10T20:56:09.886Z"
+   "lastSeen": "2026-12-11T22:01:13.364Z"
   }
  ],
  "changedRecently": false,

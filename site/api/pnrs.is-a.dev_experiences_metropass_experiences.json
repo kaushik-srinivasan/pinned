@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pnrs.is-a.dev/experiences/metropass_experiences",
  "name": "MetroPass Experiences",
- "checkedAt": "2026-12-10T20:54:43.337Z",
+ "checkedAt": "2026-12-11T21:59:18.614Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -33,16 +33,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-73f005524850c972c2cf62002b29d0fb348f4a2a6e77309294695f607e07c430",
+ "fingerprint": "sha256-4846d175cd681bdbb49a5f938ac01ddaeaafead9ab8785e84ac4b968079a09ab",
  "fingerprints": [
   {
    "fingerprint": "sha256-73f005524850c972c2cf62002b29d0fb348f4a2a6e77309294695f607e07c430",
    "firstSeen": "2026-12-03T23:21:14.261Z",
    "lastSeen": "2026-12-10T20:54:43.337Z"
+  },
+  {
+   "fingerprint": "sha256-4846d175cd681bdbb49a5f938ac01ddaeaafead9ab8785e84ac4b968079a09ab",
+   "firstSeen": "2026-12-11T21:59:18.614Z",
+   "lastSeen": "2026-12-11T21:59:18.614Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://pnrs.is-a.dev/experiences/metropass_experiences",
+   "name": "MetroPass Experiences",
+   "at": "2026-12-11T21:59:18.614Z",
+   "from": "73f005524850c972c2cf62002b29d0fb348f4a2a6e77309294695f607e07c430",
+   "to": "4846d175cd681bdbb49a5f938ac01ddaeaafead9ab8785e84ac4b968079a09ab",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: experience_curator"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pnrs.is-a.dev_experiences_metropass_experiences.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lex.banksyai.com/lex_ny_research",
  "name": "Lex.NY",
- "checkedAt": "2026-12-10T20:55:03.339Z",
+ "checkedAt": "2026-12-11T21:59:41.336Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -42,7 +42,7 @@
   {
    "fingerprint": "sha256-9c7035512af88516aac75d5a644242eea76e6b0caa0a80db6b063f3c68ddf995",
    "firstSeen": "2026-12-09T19:00:29.572Z",
-   "lastSeen": "2026-12-10T20:55:03.339Z"
+   "lastSeen": "2026-12-11T21:59:41.336Z"
   }
  ],
  "changedRecently": true,

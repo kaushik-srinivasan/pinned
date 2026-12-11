@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ryannb01.github.io/DeckCast/quiz_generator",
  "name": "DeckCast",
- "checkedAt": "2026-12-10T20:56:15.163Z",
+ "checkedAt": "2026-12-11T22:01:23.207Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-05ffc9d8ad00dccad02a053ca68f97863a1cc7e23b414f948233bbd707d07170",
    "firstSeen": "2026-11-30T16:29:33.258Z",
-   "lastSeen": "2026-12-10T20:56:15.163Z"
+   "lastSeen": "2026-12-11T22:01:23.207Z"
   }
  ],
  "changedRecently": false,
