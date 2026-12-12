@@ -1,18 +1,49 @@
 {
  "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
  "name": "Synthetic Panel",
- "checkedAt": "2026-12-11T22:00:31.047Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
+ "checkedAt": "2026-12-12T20:46:33.470Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 17,
+  "passed": 15,
   "of": 17
  },
- "problems": [],
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_panel_state, website_set_variants, website_score_reactions",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_panel_state, website_set_variants, website_score_reactions.",
+   "specSection": "2.2"
+  }
+ ],
  "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_panel_state",
+   "destination": "website_get_panel_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_variants",
+   "destination": "website_set_variants",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_score_reactions",
+   "destination": "website_score_reactions",
+   "what": "runs publisher code instead of published instructions"
+  },
   {
    "kind": "bridge",
    "agent": "*",
@@ -20,16 +51,37 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
+ "fingerprint": "sha256-5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
  "fingerprints": [
   {
    "fingerprint": "sha256-18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
    "firstSeen": "2026-11-30T16:29:05.995Z",
    "lastSeen": "2026-12-11T22:00:31.047Z"
+  },
+  {
+   "fingerprint": "sha256-5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+   "firstSeen": "2026-12-12T20:46:33.470Z",
+   "lastSeen": "2026-12-12T20:46:33.470Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "name": "Synthetic Panel",
+   "at": "2026-12-12T20:46:33.470Z",
+   "from": "18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
+   "to": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_panel_state, website_set_variants, website_score_reactions",
+    "agents edited: panel_moderator",
+    "new ways out: code website_get_panel_state (used by website_get_panel_state); code website_set_variants (used by website_set_variants); code website_score_reactions (used by website_score_reactions)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/startupbros-com.github.io_synthetic-panel-agent_synthetic_panel.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

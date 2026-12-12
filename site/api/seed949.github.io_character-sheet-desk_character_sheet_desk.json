@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://seed949.github.io/character-sheet-desk/character_sheet_desk",
+ "name": "Character Sheet Desk",
+ "checkedAt": "2026-12-12T20:48:38.625Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://seed949.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d",
+   "firstSeen": "2026-12-12T20:48:38.625Z",
+   "lastSeen": "2026-12-12T20:48:38.625Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/seed949.github.io_character-sheet-desk_character_sheet_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

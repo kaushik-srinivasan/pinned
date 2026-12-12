@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://registry-reader.pages.dev/registry_reader",
+ "name": "Registry Reader",
+ "checkedAt": "2026-12-12T20:46:00.271Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_explain_registry_entries, website_read_pasted_registry, website_get_reader_state",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_explain_registry_entries, website_read_pasted_registry, website_get_reader_state.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_explain_registry_entries",
+   "destination": "website_explain_registry_entries",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_read_pasted_registry",
+   "destination": "website_read_pasted_registry",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_reader_state",
+   "destination": "website_get_reader_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://registry-reader.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a8d308fd8cab3b1b916c2637deb3a24101c760392d9dc6462fc0019423132729",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a8d308fd8cab3b1b916c2637deb3a24101c760392d9dc6462fc0019423132729",
+   "firstSeen": "2026-12-12T20:46:00.271Z",
+   "lastSeen": "2026-12-12T20:46:00.271Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/registry-reader.pages.dev_registry_reader.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

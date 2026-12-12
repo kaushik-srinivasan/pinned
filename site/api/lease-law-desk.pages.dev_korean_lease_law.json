@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://lease-law-desk.pages.dev/korean_lease_law",
+ "name": "Lease Law Desk",
+ "checkedAt": "2026-12-12T20:45:59.540Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_find_lease_law, website_get_small_tenant_table",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_find_lease_law, website_get_small_tenant_table.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_find_lease_law",
+   "destination": "website_find_lease_law",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_small_tenant_table",
+   "destination": "website_get_small_tenant_table",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lease-law-desk.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ae6e45374c9ec4edaf9bc18322d8cfb016e0d41e342197dba4f31bb3dca0ceb0",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ae6e45374c9ec4edaf9bc18322d8cfb016e0d41e342197dba4f31bb3dca0ceb0",
+   "firstSeen": "2026-12-12T20:45:59.540Z",
+   "lastSeen": "2026-12-12T20:45:59.540Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lease-law-desk.pages.dev_korean_lease_law.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

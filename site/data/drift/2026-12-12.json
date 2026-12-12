@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-12",
+ "crawls": 1,
+ "counted": 9,
+ "changes": [
+  {
+   "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "name": "Synthetic Panel",
+   "origin": "https://startupbros-com.github.io",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_get_panel_state, website_set_variants, website_score_reactions"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: panel_moderator"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_get_panel_state; code website_set_variants; code website_score_reactions"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Don't call"
+    }
+   ],
+   "fromSha": "18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
+   "toSha": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303"
+  },
+  {
+   "networkUrl": "https://seed949.github.io/dramadesk/dramadesk",
+   "name": "DramaDesk",
+   "origin": "https://seed949.github.io",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: dramadesk_assistant, story_architect, dialogue_coach, continuity_checker (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16"
+  },
+  {
+   "networkUrl": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "name": "ShiftRelay",
+   "origin": "https://mohamed-oda245.github.io",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: shiftrelay_assistant, shiftrelay_brief (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "71e30ac834dd66b7149d1da3110e34efb648a60371fb563f5f80224f54fba633"
+  },
+  {
+   "networkUrl": "https://jeonse-guard.pages.dev/jeonse_guard",
+   "name": "Jeonse Guard · 보증금 지킴이",
+   "origin": "https://jeonse-guard.pages.dev",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: jeonse_guard_assistant, special_terms_drafter, website_get_checker_state, website_fill_checker, website_assess_lease, website_get_rule_tables, website_get_special_terms (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "0a79a2e25146b22dbeb3c0b5aef63abc1dc57f836af183c7facab1ffa54f2b35"
+  },
+  {
+   "networkUrl": "https://lease-law-desk.pages.dev/korean_lease_law",
+   "name": "Lease Law Desk",
+   "origin": "https://lease-law-desk.pages.dev",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: lease_law_guide, website_find_lease_law, website_get_small_tenant_table (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "ae6e45374c9ec4edaf9bc18322d8cfb016e0d41e342197dba4f31bb3dca0ceb0"
+  },
+  {
+   "networkUrl": "https://registry-reader.pages.dev/registry_reader",
+   "name": "Registry Reader",
+   "origin": "https://registry-reader.pages.dev",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: registry_explainer, website_explain_registry_entries, website_read_pasted_registry, website_get_reader_state (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "a8d308fd8cab3b1b916c2637deb3a24101c760392d9dc6462fc0019423132729"
+  },
+  {
+   "networkUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+   "name": "OpenWeb Trust & Discovery Hub",
+   "origin": "https://openweb-trust-hub-493778987621.us-central1.run.app",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: trust_discovery_concierge, protocol_adapter_specialist (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "ef5d99167352ab960a0c23df78679f4827eed02324ad596da3c55f56515e803d"
+  },
+  {
+   "networkUrl": "https://seed949.github.io/character-sheet-desk/character_sheet_desk",
+   "name": "Character Sheet Desk",
+   "origin": "https://seed949.github.io",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: character_sheet_assistant (found through: named by DramaDesk)"
+    }
+   ],
+   "toSha": "8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to static"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Passes checks"
+    }
+   ],
+   "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "toSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-12T20:48:40.299Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "65f8fd33676a9c69a2a573f92c2331d68504979273dfb95cf7826acc498585a2",
+   "toSha": "f45afb8ad25dc5d7abdc2da91994a297ea06c9c2afec7328f538498faa7772f5"
+  }
+ ],
+ "outages": [],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

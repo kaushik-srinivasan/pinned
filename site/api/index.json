@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T22:02:57.551Z",
+ "generatedAt": "2026-12-12T20:48:40.299Z",
  "about": "networkUrl -> slug. Fetch api/<slug>.json for one network, badge/<slug>.svg for its badge.",
  "files": {
   "lock": "../data/agents.lock.json",
@@ -128,6 +128,12 @@
   "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator": "luj704209-coder.github.io_eurostudy-oaw-navigator_eurostudy_navigator",
   "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch": "piaryyoon-ux.github.io_dalbit-express_dalbit_dispatch",
   "https://piaryyoon-ux.github.io/bandal-market/bandal_market": "piaryyoon-ux.github.io_bandal-market_bandal_market",
+  "https://seed949.github.io/dramadesk/dramadesk": "seed949.github.io_dramadesk_dramadesk",
+  "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover": "mohamed-oda245.github.io_shiftrelay_shiftrelay_handover",
+  "https://jeonse-guard.pages.dev/jeonse_guard": "jeonse-guard.pages.dev_jeonse_guard",
+  "https://lease-law-desk.pages.dev/korean_lease_law": "lease-law-desk.pages.dev_korean_lease_law",
+  "https://registry-reader.pages.dev/registry_reader": "registry-reader.pages.dev_registry_reader",
+  "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub": "openweb-trust-hub-493778987621.us-central1.run.app_openweb_trust_hub",
   "https://oc-trento-node.github.io/trento_networks": "oc-trento-node.github.io_trento_networks",
   "https://ayusharyakashyap.github.io/agentcv/ayush/agentcv": "ayusharyakashyap.github.io_agentcv_ayush_agentcv",
   "https://ayusharyakashyap.github.io/agentcv/daniel/agentcv": "ayusharyakashyap.github.io_agentcv_daniel_agentcv",
@@ -326,6 +332,7 @@
   "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_mirror/harbor_mirror": "2738777-ai.github.io_agentic-trust-hub_worker_partners_harbor_mirror_harbor_mirror",
   "https://trust-hub-llm.2738777.workers.dev/harbor_mirror/harbor_mirror": "trust-hub-llm.2738777.workers.dev_harbor_mirror_harbor_mirror",
   "https://pricing-beacon-mcp.vercel.app/mcp": "pricing-beacon-mcp.vercel.app_mcp",
+  "https://seed949.github.io/character-sheet-desk/character_sheet_desk": "seed949.github.io_character-sheet-desk_character_sheet_desk",
   "https://peer-preflight-peers.vercel.app/near_name": "peer-preflight-peers.vercel.app_near_name",
   "https://demo-denied.thecreativetoken.com/none": "demo-denied.thecreativetoken.com_none"
  }

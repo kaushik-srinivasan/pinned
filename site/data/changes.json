@@ -1,6 +1,45 @@
 {
  "changes": [
   {
+   "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "name": "Synthetic Panel",
+   "at": "2026-12-12T20:46:33.470Z",
+   "from": "18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
+   "to": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_panel_state, website_set_variants, website_score_reactions",
+    "agents edited: panel_moderator",
+    "new ways out: code website_get_panel_state (used by website_get_panel_state); code website_set_variants (used by website_set_variants); code website_score_reactions (used by website_score_reactions)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-12T20:45:08.123Z",
+   "from": "65f8fd33676a9c69a2a573f92c2331d68504979273dfb95cf7826acc498585a2",
+   "to": "f45afb8ad25dc5d7abdc2da91994a297ea06c9c2afec7328f538498faa7772f5",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-12T20:44:51.157Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://pnrs.is-a.dev/dining/tablebespoke_concierge",
    "name": "tablebespoke_concierge",
    "at": "2026-12-11T22:01:47.463Z",

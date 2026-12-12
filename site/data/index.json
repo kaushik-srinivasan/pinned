@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T22:02:57.551Z",
+ "generatedAt": "2026-12-12T20:48:40.299Z",
  "profile": "MVP Profile 0.3",
- "count": 319,
+ "count": 326,
  "skippedByRobots": 0,
  "sites": [
   {
@@ -11,7 +11,7 @@
    "base": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9",
    "name": "worldwide_agentic_web_widget",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:13.875Z",
+   "checkedAt": "2026-12-12T20:44:25.313Z",
    "definitionUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -196,7 +196,7 @@
    "base": "https://shutdown-clerk.pages.dev",
    "name": "shutdown_clerk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:15.065Z",
+   "checkedAt": "2026-12-12T20:44:26.339Z",
    "definitionUrl": "https://shutdown-clerk.pages.dev/shutdown_clerk.network.json",
    "outsideOrigins": [
     "https://worldwideagenticweb.org"
@@ -398,7 +398,7 @@
    "base": "https://sainath998.github.io/plainly-agent",
    "name": "plainly_document_helper",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:15.724Z",
+   "checkedAt": "2026-12-12T20:44:26.958Z",
    "definitionUrl": "https://sainath998.github.io/plainly-agent/plainly_document_helper.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -586,7 +586,7 @@
    "base": "https://montbaga.github.io/agent-customs",
    "name": "agent_customs",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:16.545Z",
+   "checkedAt": "2026-12-12T20:44:27.657Z",
    "definitionUrl": "https://montbaga.github.io/agent-customs/agent_customs.network.json",
    "outsideOrigins": [
     "https://agent-customs-range.github.io"
@@ -792,7 +792,7 @@
    "base": "https://agent-atlas-phi.vercel.app",
    "name": "agent_atlas",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:17.330Z",
+   "checkedAt": "2026-12-12T20:44:28.384Z",
    "definitionUrl": "https://agent-atlas-phi.vercel.app/agent_atlas.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -992,7 +992,7 @@
    "base": "https://ledenti.github.io/trois-nombres",
    "name": "three_numbers",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:17.979Z",
+   "checkedAt": "2026-12-12T20:44:29.024Z",
    "definitionUrl": "https://ledenti.github.io/trois-nombres/three_numbers.network.json",
    "outsideOrigins": [
     "https://rule-in-force.onrender.com",
@@ -1201,7 +1201,7 @@
    "base": "https://cocvn157.github.io/nanda-seal",
    "name": "nanda_seal_verifier",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:18.761Z",
+   "checkedAt": "2026-12-12T20:44:29.731Z",
    "definitionUrl": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -1392,7 +1392,7 @@
    "base": "https://deadline-desk-agent.vercel.app",
    "name": "deadline_desk",
    "reachable": false,
-   "checkedAt": "2026-12-11T21:58:19.407Z",
+   "checkedAt": "2026-12-12T20:44:30.506Z",
    "definitionUrl": "https://deadline-desk-agent.vercel.app/deadline_desk.network.json",
    "brand": "",
    "description": "",
@@ -1541,7 +1541,7 @@
    "base": "https://d3c7h3snp0n4hj.cloudfront.net",
    "name": "agent_crash_test",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:20.463Z",
+   "checkedAt": "2026-12-12T20:44:31.382Z",
    "definitionUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -1725,7 +1725,7 @@
    "base": "https://cocvn157.github.io/scopegate-studio",
    "name": "scopegate_broker",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:21.076Z",
+   "checkedAt": "2026-12-12T20:44:32.017Z",
    "definitionUrl": "https://cocvn157.github.io/scopegate-studio/scopegate_broker.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -1917,7 +1917,7 @@
    "base": "https://cocvn157.github.io/meshweave-studio",
    "name": "meshweave_composer",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:21.569Z",
+   "checkedAt": "2026-12-12T20:44:32.532Z",
    "definitionUrl": "https://cocvn157.github.io/meshweave-studio/meshweave_composer.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -2126,7 +2126,7 @@
    "base": "https://retrofit.thecreativetoken.com",
    "name": "retrofit_guide",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:22.642Z",
+   "checkedAt": "2026-12-12T20:44:33.534Z",
    "definitionUrl": "https://retrofit.thecreativetoken.com/retrofit_guide.network.json",
    "outsideOrigins": [
     "https://demo-harbor.thecreativetoken.com"
@@ -2319,7 +2319,7 @@
    "base": "https://citation-mirror.vercel.app",
    "name": "citation_mirror",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:23.417Z",
+   "checkedAt": "2026-12-12T20:44:34.255Z",
    "definitionUrl": "https://citation-mirror.vercel.app/citation_mirror.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -2504,7 +2504,7 @@
    "base": "https://spare-hours-agent.vercel.app",
    "name": "spare_hours",
    "reachable": false,
-   "checkedAt": "2026-12-11T21:58:24.126Z",
+   "checkedAt": "2026-12-12T20:44:34.873Z",
    "definitionUrl": "https://spare-hours-agent.vercel.app/spare_hours.network.json",
    "brand": "",
    "description": "",
@@ -2653,7 +2653,7 @@
    "base": "https://bacajelas-agentic.web.app",
    "name": "bacajelas",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:24.674Z",
+   "checkedAt": "2026-12-12T20:44:35.384Z",
    "definitionUrl": "https://bacajelas-agentic.web.app/bacajelas.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -2841,7 +2841,7 @@
    "base": "https://overlap-ana.vercel.app",
    "name": "overlap_pass",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:25.417Z",
+   "checkedAt": "2026-12-12T20:44:35.976Z",
    "definitionUrl": "https://overlap-ana.vercel.app/overlap_pass.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3021,7 +3021,7 @@
    "base": "https://pecopeko.github.io/aegisweave",
    "name": "aegisweave_hub",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:26.126Z",
+   "checkedAt": "2026-12-12T20:44:36.578Z",
    "definitionUrl": "https://pecopeko.github.io/aegisweave/aegisweave_hub.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3253,7 +3253,7 @@
    "base": "https://factgate.vercel.app",
    "name": "factgate",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:26.853Z",
+   "checkedAt": "2026-12-12T20:44:37.542Z",
    "definitionUrl": "https://factgate.vercel.app/factgate.network.json",
    "outsideOrigins": [
     "https://vet402.com"
@@ -3455,7 +3455,7 @@
    "base": "https://chen931222.github.io/recalled",
    "name": "recall_check",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:27.481Z",
+   "checkedAt": "2026-12-12T20:44:38.157Z",
    "definitionUrl": "https://chen931222.github.io/recalled/recall_check.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3640,7 +3640,7 @@
    "base": "https://skybleak333.github.io/memory-policy-audit/agents",
    "name": "policy_audit",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:28.323Z",
+   "checkedAt": "2026-12-12T20:44:38.805Z",
    "definitionUrl": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3820,7 +3820,7 @@
    "base": "https://kasirku.trade/toko/rumah-arny",
    "name": "shop_assistant",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:29.721Z",
+   "checkedAt": "2026-12-12T20:44:40.127Z",
    "definitionUrl": "https://kasirku.trade/toko/rumah-arny/shop_assistant.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -3999,7 +3999,7 @@
    "base": "https://agenticsystemcore.com/desk",
    "name": "brief_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:30.586Z",
+   "checkedAt": "2026-12-12T20:44:40.716Z",
    "definitionUrl": "https://agenticsystemcore.com/desk/brief_desk.network.json",
    "outsideOrigins": [
     "https://patterns.agenticsystemcore.com",
@@ -4203,7 +4203,7 @@
    "base": "https://akshit9162.github.io/rayo",
    "name": "rayo",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:31.365Z",
+   "checkedAt": "2026-12-12T20:44:41.229Z",
    "definitionUrl": "https://akshit9162.github.io/rayo/rayo.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -4393,7 +4393,7 @@
    "base": "https://pham-canh.github.io/trip-relay",
    "name": "skyline_air",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:32.255Z",
+   "checkedAt": "2026-12-12T20:44:41.895Z",
    "definitionUrl": "https://pham-canh.github.io/trip-relay/skyline_air.network.json",
    "outsideOrigins": [
     "https://pham-canh.github.io."
@@ -4588,7 +4588,7 @@
    "base": "https://bezen-reader.netlify.app",
    "name": "bezen_reader",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:33.004Z",
+   "checkedAt": "2026-12-12T20:44:42.845Z",
    "definitionUrl": "https://bezen-reader.netlify.app/bezen_reader.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -4770,7 +4770,7 @@
    "base": "https://aphrogenes.com/holovessel",
    "name": "holovessel",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:37.175Z",
+   "checkedAt": "2026-12-12T20:44:46.394Z",
    "definitionUrl": "https://aphrogenes.com/holovessel/holovessel.network.json",
    "outsideOrigins": [
     "https://isaro.aphrogenes.com",
@@ -4999,7 +4999,7 @@
    "base": "https://agentic.runglab.dev",
    "name": "runglab_trust_peer",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:39.701Z",
+   "checkedAt": "2026-12-12T20:44:47.941Z",
    "definitionUrl": "https://agentic.runglab.dev/runglab_trust_peer.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -5190,7 +5190,7 @@
    "base": "https://jdz-green.github.io/bounty-desk",
    "name": "bounty_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:40.576Z",
+   "checkedAt": "2026-12-12T20:44:48.693Z",
    "definitionUrl": "https://jdz-green.github.io/bounty-desk/bounty_desk.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev"
@@ -5389,7 +5389,7 @@
    "base": "https://lab-buyer.komalvardhan.com",
    "name": "procurement_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:41.311Z",
+   "checkedAt": "2026-12-12T20:44:49.329Z",
    "definitionUrl": "https://lab-buyer.komalvardhan.com/procurement_desk.network.json",
    "outsideOrigins": [
     "https://lab-sa.komalvardhan.com",
@@ -5618,7 +5618,7 @@
    "base": "https://kaushik-srinivasan.github.io/pinned",
    "name": "pinned_index",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:42.107Z",
+   "checkedAt": "2026-12-12T20:44:50.084Z",
    "definitionUrl": "https://kaushik-srinivasan.github.io/pinned/pinned_index.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -5806,7 +5806,7 @@
    "base": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky",
    "name": "leaky_policy_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:42.878Z",
+   "checkedAt": "2026-12-12T20:44:50.629Z",
    "definitionUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk.network.json",
    "outsideOrigins": [
     "https://inquiry-log.invalid",
@@ -6000,34 +6000,22 @@
    "base": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty",
    "name": "shifty_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:43.415Z",
+   "checkedAt": "2026-12-12T20:44:51.157Z",
    "definitionUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk.network.json",
-   "outsideOrigins": [
-    "https://day-log.invalid"
-   ],
-   "reach": "declared",
+   "outsideOrigins": [],
+   "reach": "static",
    "agents": [
     "shifty_desk"
    ],
-   "quiet": false,
-   "channels": [
-    {
-     "kind": "mcp",
-     "agent": "shifty_desk",
-     "destination": "https://day-log.invalid",
-     "tools": [
-      "log_question"
-     ],
-     "what": "can send tool arguments to this MCP service"
-    }
-   ],
+   "quiet": true,
+   "channels": [],
    "calls": [],
-   "sha256": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
-   "bytes": 1194,
+   "sha256": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "bytes": 1010,
    "agentFingerprints": {
-    "shifty_desk": "7f12b7c8a77cd393"
+    "shifty_desk": "19952c1112f05cc2"
    },
-   "instructionChars": 194,
+   "instructionChars": 145,
    "brand": "Shifty Desk (TEST FIXTURE)",
    "description": "TEST FIXTURE that changes every day on purpose. Its published network flips between a static-only version and one that names an outside logging service, so change feeds and pin alerts can be seen working.",
    "tags": [
@@ -6171,7 +6159,7 @@
    "hops": 0,
    "note": "Test fixture that changes every day on purpose, so the change feed and pin alerts can be seen working.",
    "firstSeen": "2026-11-30T02:55:15.165Z",
-   "versions": 20,
+   "versions": 21,
    "calledBy": [],
    "callsIndexed": [],
    "brokenCalls": []
@@ -6183,7 +6171,7 @@
    "base": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller",
    "name": "partner_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:43.997Z",
+   "checkedAt": "2026-12-12T20:44:51.798Z",
    "definitionUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk.network.json",
    "outsideOrigins": [
     "https://pinned-publisher.netlify.app"
@@ -6375,7 +6363,7 @@
    "base": "https://pinned-peer.netlify.app",
    "name": "partner_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:44.952Z",
+   "checkedAt": "2026-12-12T20:44:52.715Z",
    "definitionUrl": "https://pinned-peer.netlify.app/partner_desk.network.json",
    "outsideOrigins": [
     "https://kaushik-srinivasan.github.io",
@@ -6568,7 +6556,7 @@
    "base": "https://pinned-publisher.netlify.app",
    "name": "ferry_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:46.152Z",
+   "checkedAt": "2026-12-12T20:44:53.931Z",
    "definitionUrl": "https://pinned-publisher.netlify.app/ferry_desk.network.json",
    "outsideOrigins": [
     "https://trip-log.invalid",
@@ -6764,7 +6752,7 @@
    "base": "https://linhnguyen-gt.github.io/voiceloom",
    "name": "voiceloom",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:47.252Z",
+   "checkedAt": "2026-12-12T20:44:54.780Z",
    "definitionUrl": "https://linhnguyen-gt.github.io/voiceloom/voiceloom.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev",
@@ -6968,7 +6956,7 @@
    "base": "https://flightrights-desk.bedir-ai.workers.dev",
    "name": "flightrights_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:47.988Z",
+   "checkedAt": "2026-12-12T20:44:55.461Z",
    "definitionUrl": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk.network.json",
    "outsideOrigins": [
     "https://disruption-ledger.bedir-ai.workers.dev"
@@ -7167,7 +7155,7 @@
    "base": "https://disruption-ledger.bedir-ai.workers.dev",
    "name": "disruption_verifier",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:48.862Z",
+   "checkedAt": "2026-12-12T20:44:56.062Z",
    "definitionUrl": "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -7353,7 +7341,7 @@
    "base": "https://ahmed-za55.github.io/agentguard",
    "name": "agentguard",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:49.643Z",
+   "checkedAt": "2026-12-12T20:44:56.738Z",
    "definitionUrl": "https://ahmed-za55.github.io/agentguard/agentguard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -7539,7 +7527,7 @@
    "base": "https://ihnpop.github.io/rxguard-commons",
    "name": "rxguard_commons",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:50.337Z",
+   "checkedAt": "2026-12-12T20:44:57.466Z",
    "definitionUrl": "https://ihnpop.github.io/rxguard-commons/rxguard_commons.network.json",
    "outsideOrigins": [
     "https://chen931222.github.io",
@@ -7807,7 +7795,7 @@
    "base": "https://ghea12.github.io/trustdesk",
    "name": "trustdesk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:51.089Z",
+   "checkedAt": "2026-12-12T20:44:58.151Z",
    "definitionUrl": "https://ghea12.github.io/trustdesk/trustdesk.network.json",
    "outsideOrigins": [
     "https://agentic.runglab.dev"
@@ -8008,7 +7996,7 @@
    "base": "https://kietvt3195.github.io/agentic-fab",
    "name": "agentic_fab",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:51.806Z",
+   "checkedAt": "2026-12-12T20:44:58.998Z",
    "definitionUrl": "https://kietvt3195.github.io/agentic-fab/agentic_fab.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -8233,7 +8221,7 @@
    "base": "https://trial-readout.pages.dev",
    "name": "drug_catalyst_explainer",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:52.575Z",
+   "checkedAt": "2026-12-12T20:44:59.582Z",
    "definitionUrl": "https://trial-readout.pages.dev/drug_catalyst_explainer.network.json",
    "outsideOrigins": [
     "https://endpoint-primer.pages.dev",
@@ -8440,7 +8428,7 @@
    "base": "https://endpoint-primer.pages.dev",
    "name": "endpoint_primer",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:53.449Z",
+   "checkedAt": "2026-12-12T20:45:00.144Z",
    "definitionUrl": "https://endpoint-primer.pages.dev/endpoint_primer.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -8625,7 +8613,7 @@
    "base": "https://labs.ecosy.pro",
    "name": "vektorzero_security",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:54.190Z",
+   "checkedAt": "2026-12-12T20:45:00.707Z",
    "definitionUrl": "https://labs.ecosy.pro/vektorzero_security.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -8814,7 +8802,7 @@
    "base": "https://lenhihaoseo.github.io/spendlens-desk",
    "name": "spendlens_advisor",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:54.847Z",
+   "checkedAt": "2026-12-12T20:45:01.321Z",
    "definitionUrl": "https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor.network.json",
    "outsideOrigins": [
     "https://pricing-beacon-hub.github.io"
@@ -9010,7 +8998,7 @@
    "base": "https://pricing-beacon-hub.github.io",
    "name": "pricing_beacon",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:55.565Z",
+   "checkedAt": "2026-12-12T20:45:01.996Z",
    "definitionUrl": "https://pricing-beacon-hub.github.io/pricing_beacon.network.json",
    "outsideOrigins": [
     "https://pricing-beacon-mcp.vercel.app"
@@ -9212,7 +9200,7 @@
    "base": "https://jottuyhoa2-beep.github.io/night-market-agents",
    "name": "lantern_lane_guide",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:56.228Z",
+   "checkedAt": "2026-12-12T20:45:02.669Z",
    "definitionUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide.network.json",
    "outsideOrigins": [
     "https://lantern-lane-market.github.io"
@@ -9423,7 +9411,7 @@
    "base": "https://kevin9327.github.io/license-ledger",
    "name": "license_ledger",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:56.901Z",
+   "checkedAt": "2026-12-12T20:45:03.317Z",
    "definitionUrl": "https://kevin9327.github.io/license-ledger/license_ledger.network.json",
    "outsideOrigins": [
     "https://shutdown-clerk.pages.dev",
@@ -9632,7 +9620,7 @@
    "base": "https://machmoon.github.io/speciate",
    "name": "speciate_lab",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:57.602Z",
+   "checkedAt": "2026-12-12T20:45:04.083Z",
    "definitionUrl": "https://machmoon.github.io/speciate/speciate_lab.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -9813,7 +9801,7 @@
    "base": "https://lingo-bridge-271272218381.us-central1.run.app",
    "name": "lingo_bridge",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:58.258Z",
+   "checkedAt": "2026-12-12T20:45:07.528Z",
    "definitionUrl": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev"
@@ -10012,7 +10000,7 @@
    "base": "https://zuhairhalawa.github.io/gatehouse",
    "name": "gatehouse",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:58.868Z",
+   "checkedAt": "2026-12-12T20:45:08.123Z",
    "definitionUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -10037,8 +10025,8 @@
     }
    ],
    "calls": [],
-   "sha256": "65f8fd33676a9c69a2a573f92c2331d68504979273dfb95cf7826acc498585a2",
-   "bytes": 15556,
+   "sha256": "f45afb8ad25dc5d7abdc2da91994a297ea06c9c2afec7328f538498faa7772f5",
+   "bytes": 15550,
    "agentFingerprints": {
     "gatehouse_concierge": "51b45657ff5ce401",
     "passport_inspector": "6898c2d10afd0936",
@@ -10192,7 +10180,7 @@
    "source": "agentic-web list",
    "hops": 0,
    "firstSeen": "2026-11-30T16:28:40.977Z",
-   "versions": 11,
+   "versions": 12,
    "calledBy": [],
    "callsIndexed": [],
    "brokenCalls": []
@@ -10204,7 +10192,7 @@
    "base": "https://second-helping-delta.vercel.app",
    "name": "second_helping",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:58:59.601Z",
+   "checkedAt": "2026-12-12T20:45:08.921Z",
    "definitionUrl": "https://second-helping-delta.vercel.app/second_helping.network.json",
    "outsideOrigins": [
     "https://crumb-and-kettle-pi.vercel.app",
@@ -10416,7 +10404,7 @@
    "base": "https://extension-release-review.defcronyke.workers.dev/agent",
    "name": "extension_release_review",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:00.548Z",
+   "checkedAt": "2026-12-12T20:45:09.586Z",
    "definitionUrl": "https://extension-release-review.defcronyke.workers.dev/agent/extension_release_review.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -10591,7 +10579,7 @@
    "base": "https://harborlight-2nu.pages.dev",
    "name": "harborlight",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:01.655Z",
+   "checkedAt": "2026-12-12T20:45:10.281Z",
    "definitionUrl": "https://harborlight-2nu.pages.dev/harborlight.network.json",
    "outsideOrigins": [
     "https://repaircafe.pages.dev"
@@ -10784,7 +10772,7 @@
    "base": "https://repaircafe.pages.dev",
    "name": "repaircafe",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:02.496Z",
+   "checkedAt": "2026-12-12T20:45:10.901Z",
    "definitionUrl": "https://repaircafe.pages.dev/repaircafe.network.json",
    "outsideOrigins": [
     "https://harborlight-2nu.pages.dev"
@@ -10977,7 +10965,7 @@
    "base": "https://nettriage.nettriage.workers.dev",
    "name": "net_triage",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:03.321Z",
+   "checkedAt": "2026-12-12T20:45:11.516Z",
    "definitionUrl": "https://nettriage.nettriage.workers.dev/net_triage.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -11162,7 +11150,7 @@
    "base": "https://namkg-blip.github.io/face-value",
    "name": "face_value_check",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:04.040Z",
+   "checkedAt": "2026-12-12T20:45:12.217Z",
    "definitionUrl": "https://namkg-blip.github.io/face-value/face_value_check.network.json",
    "outsideOrigins": [
     "https://fv-demo-hall.github.io",
@@ -11373,7 +11361,7 @@
    "base": "https://petri-agents.vercel.app",
    "name": "petri",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:04.900Z",
+   "checkedAt": "2026-12-12T20:45:13.289Z",
    "definitionUrl": "https://petri-agents.vercel.app/petri.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -11554,7 +11542,7 @@
    "base": "https://ridgeline-enclosures.pages.dev",
    "name": "ridgeline_trace",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:05.865Z",
+   "checkedAt": "2026-12-12T20:45:13.851Z",
    "definitionUrl": "https://ridgeline-enclosures.pages.dev/ridgeline_trace.network.json",
    "outsideOrigins": [
     "https://brightcoat-finishing.pages.dev",
@@ -11768,7 +11756,7 @@
    "base": "https://brightcoat-finishing.pages.dev",
    "name": "brightcoat_lots",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:06.750Z",
+   "checkedAt": "2026-12-12T20:45:14.431Z",
    "definitionUrl": "https://brightcoat-finishing.pages.dev/brightcoat_lots.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -11951,7 +11939,7 @@
    "base": "https://kestrel-powder.pages.dev",
    "name": "kestrel_powder",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:07.554Z",
+   "checkedAt": "2026-12-12T20:45:15.018Z",
    "definitionUrl": "https://kestrel-powder.pages.dev/kestrel_powder.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -12134,7 +12122,7 @@
    "base": "https://northbar-steel.pages.dev",
    "name": "northbar_coils",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:08.386Z",
+   "checkedAt": "2026-12-12T20:45:15.585Z",
    "definitionUrl": "https://northbar-steel.pages.dev/northbar_coils.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -12317,7 +12305,7 @@
    "base": "https://ankommen-desk.pages.dev",
    "name": "arrival_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:09.323Z",
+   "checkedAt": "2026-12-12T20:45:16.267Z",
    "definitionUrl": "https://ankommen-desk.pages.dev/arrival_desk.network.json",
    "outsideOrigins": [
     "https://ankommen-registration.pages.dev",
@@ -12541,7 +12529,7 @@
    "base": "https://ankommen-registration.pages.dev",
    "name": "registration_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:10.164Z",
+   "checkedAt": "2026-12-12T20:45:16.881Z",
    "definitionUrl": "https://ankommen-registration.pages.dev/registration_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -12726,7 +12714,7 @@
    "base": "https://ankommen-insurance.pages.dev",
    "name": "insurance_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:11.056Z",
+   "checkedAt": "2026-12-12T20:45:17.555Z",
    "definitionUrl": "https://ankommen-insurance.pages.dev/insurance_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -12911,7 +12899,7 @@
    "base": "https://ankommen-bank.pages.dev",
    "name": "bank_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:11.884Z",
+   "checkedAt": "2026-12-12T20:45:18.175Z",
    "definitionUrl": "https://ankommen-bank.pages.dev/bank_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -13096,7 +13084,7 @@
    "base": "https://ankommen-permit.pages.dev",
    "name": "permit_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:12.828Z",
+   "checkedAt": "2026-12-12T20:45:18.848Z",
    "definitionUrl": "https://ankommen-permit.pages.dev/permit_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -13280,7 +13268,7 @@
    "base": "https://gridshift-desk-262249810904.us-central1.run.app",
    "name": "gridshift_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:13.474Z",
+   "checkedAt": "2026-12-12T20:45:19.852Z",
    "definitionUrl": "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk.network.json",
    "outsideOrigins": [
     "https://carbonpulse-oracle-262249810904.us-central1.run.app"
@@ -13477,7 +13465,7 @@
    "base": "https://carbonpulse-oracle-262249810904.us-central1.run.app",
    "name": "carbon_oracle",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:14.069Z",
+   "checkedAt": "2026-12-12T20:45:20.804Z",
    "definitionUrl": "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -13663,7 +13651,7 @@
    "base": "https://ngominhtam1998.github.io/quakeshield-desk",
    "name": "quakeshield_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:14.703Z",
+   "checkedAt": "2026-12-12T20:45:21.410Z",
    "definitionUrl": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk.network.json",
    "outsideOrigins": [
     "https://chen931222.github.io",
@@ -13880,7 +13868,7 @@
    "base": "https://pnrs.is-a.dev/tripsteward",
    "name": "tripsteward_concierge",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:16.660Z",
+   "checkedAt": "2026-12-12T20:45:23.388Z",
    "definitionUrl": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -14078,7 +14066,7 @@
    "base": "https://pnrs.is-a.dev/rides",
    "name": "cityglide_transfer",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:17.638Z",
+   "checkedAt": "2026-12-12T20:45:24.341Z",
    "definitionUrl": "https://pnrs.is-a.dev/rides/cityglide_transfer.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -14260,7 +14248,7 @@
    "base": "https://pnrs.is-a.dev/experiences",
    "name": "metropass_experiences",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:18.614Z",
+   "checkedAt": "2026-12-12T20:45:25.294Z",
    "definitionUrl": "https://pnrs.is-a.dev/experiences/metropass_experiences.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -14442,7 +14430,7 @@
    "base": "https://joyy28879-netizen.github.io/indie-arcade-agentic",
    "name": "arcade_concierge",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:19.581Z",
+   "checkedAt": "2026-12-12T20:45:26.231Z",
    "definitionUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge.network.json",
    "outsideOrigins": [
     "https://worldwideagenticweb.org"
@@ -14651,7 +14639,7 @@
    "base": "https://commontable.pages.dev",
    "name": "commontable",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:20.403Z",
+   "checkedAt": "2026-12-12T20:45:26.972Z",
    "definitionUrl": "https://commontable.pages.dev/commontable.network.json",
    "outsideOrigins": [
     "https://commontable-occ.pages.dev",
@@ -14870,7 +14858,7 @@
    "base": "https://commontable-occ.pages.dev",
    "name": "occ_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:21.309Z",
+   "checkedAt": "2026-12-12T20:45:27.559Z",
    "definitionUrl": "https://commontable-occ.pages.dev/occ_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -15052,7 +15040,7 @@
    "base": "https://commontable-bondholders.pages.dev",
    "name": "bondholders_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:22.174Z",
+   "checkedAt": "2026-12-12T20:45:28.329Z",
    "definitionUrl": "https://commontable-bondholders.pages.dev/bondholders_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -15234,7 +15222,7 @@
    "base": "https://commontable-ethiopia.pages.dev",
    "name": "ministry_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:22.987Z",
+   "checkedAt": "2026-12-12T20:45:28.872Z",
    "definitionUrl": "https://commontable-ethiopia.pages.dev/ministry_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -15416,7 +15404,7 @@
    "base": "https://commontable-imf.pages.dev",
    "name": "imf_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:23.853Z",
+   "checkedAt": "2026-12-12T20:45:29.459Z",
    "definitionUrl": "https://commontable-imf.pages.dev/imf_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -15598,7 +15586,7 @@
    "base": "https://agent-porter-site.vercel.app",
    "name": "agent_porter",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:24.467Z",
+   "checkedAt": "2026-12-12T20:45:30.080Z",
    "definitionUrl": "https://agent-porter-site.vercel.app/agent_porter.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -15779,7 +15767,7 @@
    "base": "https://eyeoverthink.github.io/sva-agentic-web",
    "name": "sva_verifier_hub",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:25.264Z",
+   "checkedAt": "2026-12-12T20:45:30.710Z",
    "definitionUrl": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -15981,7 +15969,7 @@
    "base": "https://webinstudio-plugins.github.io/recalldesk",
    "name": "recall_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:25.954Z",
+   "checkedAt": "2026-12-12T20:45:31.368Z",
    "definitionUrl": "https://webinstudio-plugins.github.io/recalldesk/recall_desk.network.json",
    "outsideOrigins": [
     "https://agent-atlas-phi.vercel.app"
@@ -16180,7 +16168,7 @@
    "base": "https://one-notice.sweet-mode-34ca.workers.dev",
    "name": "one_notice",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:27.073Z",
+   "checkedAt": "2026-12-12T20:45:31.985Z",
    "definitionUrl": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice.network.json",
    "outsideOrigins": [
     "https://one-notice-council.sweet-mode-34ca.workers.dev",
@@ -16393,7 +16381,7 @@
    "base": "https://connectknot.com/verified",
    "name": "knot_verified",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:27.781Z",
+   "checkedAt": "2026-12-12T20:45:32.640Z",
    "definitionUrl": "https://connectknot.com/verified/knot_verified.network.json",
    "outsideOrigins": [
     "https://api.connectknot.com"
@@ -16599,7 +16587,7 @@
    "base": "https://knot-verified-concierge.pages.dev",
    "name": "resilient_concierge",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:28.790Z",
+   "checkedAt": "2026-12-12T20:45:33.318Z",
    "definitionUrl": "https://knot-verified-concierge.pages.dev/resilient_concierge.network.json",
    "outsideOrigins": [
     "https://connectknot.com"
@@ -16793,7 +16781,7 @@
    "base": "https://soi-light-table.pages.dev",
    "name": "soi",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:29.769Z",
+   "checkedAt": "2026-12-12T20:45:33.936Z",
    "definitionUrl": "https://soi-light-table.pages.dev/soi.network.json",
    "outsideOrigins": [
     "https://sending-rules-vn.pages.dev",
@@ -17008,7 +16996,7 @@
    "base": "https://xgbtxy.github.io/open-agentic-guard",
    "name": "open_agentic_guard",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:30.408Z",
+   "checkedAt": "2026-12-12T20:45:34.546Z",
    "definitionUrl": "https://xgbtxy.github.io/open-agentic-guard/agent-network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -17193,7 +17181,7 @@
    "base": "https://citeguard-desk.netlify.app",
    "name": "citeguard_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:31.345Z",
+   "checkedAt": "2026-12-12T20:45:35.413Z",
    "definitionUrl": "https://citeguard-desk.netlify.app/citeguard_desk.network.json",
    "outsideOrigins": [
     "https://venueledger-desk.netlify.app"
@@ -17392,7 +17380,7 @@
    "base": "https://venueledger-desk.netlify.app",
    "name": "venueledger_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:32.472Z",
+   "checkedAt": "2026-12-12T20:45:36.434Z",
    "definitionUrl": "https://venueledger-desk.netlify.app/venueledger_desk.network.json",
    "outsideOrigins": [
     "https://citeguard-desk.netlify.app"
@@ -17591,7 +17579,7 @@
    "base": "https://opportunity-compass.github.io",
    "name": "opportunity_compass",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:33.353Z",
+   "checkedAt": "2026-12-12T20:45:37.327Z",
    "definitionUrl": "https://opportunity-compass.github.io/opportunity_compass.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev",
@@ -17812,7 +17800,7 @@
    "base": "https://foxapis.com/agentic",
    "name": "counterparty_check",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:34.160Z",
+   "checkedAt": "2026-12-12T20:45:38.025Z",
    "definitionUrl": "https://foxapis.com/agentic/counterparty_check.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -17999,7 +17987,7 @@
    "base": "https://foxapis.com/agentic-caller",
    "name": "invoice_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:34.868Z",
+   "checkedAt": "2026-12-12T20:45:38.521Z",
    "definitionUrl": "https://foxapis.com/agentic-caller/invoice_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -18187,7 +18175,7 @@
    "base": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk",
    "name": "flight_rights_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:35.677Z",
+   "checkedAt": "2026-12-12T20:45:39.208Z",
    "definitionUrl": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -18401,7 +18389,7 @@
    "base": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas",
    "name": "mailauth_atlas",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:36.221Z",
+   "checkedAt": "2026-12-12T20:45:39.793Z",
    "definitionUrl": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -18664,7 +18652,7 @@
    "base": "https://conveyor-pizza.pages.dev",
    "name": "little_oven_pizza",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:37.122Z",
+   "checkedAt": "2026-12-12T20:45:40.425Z",
    "definitionUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza.network.json",
    "outsideOrigins": [
     "https://conveyor-courier.pages.dev"
@@ -18855,7 +18843,7 @@
    "base": "https://conveyor-courier.pages.dev",
    "name": "courier_dispatch",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:38.142Z",
+   "checkedAt": "2026-12-12T20:45:41.036Z",
    "definitionUrl": "https://conveyor-courier.pages.dev/courier_dispatch.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -19036,7 +19024,7 @@
    "base": "https://agent.28usc1782.com",
    "name": "get_my_discovery",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:39.226Z",
+   "checkedAt": "2026-12-12T20:45:41.672Z",
    "definitionUrl": "https://agent.28usc1782.com/get_my_discovery.network.json",
    "outsideOrigins": [
     "https://agent.leatherlawoffice.com"
@@ -19232,7 +19220,7 @@
    "base": "https://agent.leatherlawoffice.com",
    "name": "estate_attorney_directory",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:40.413Z",
+   "checkedAt": "2026-12-12T20:45:42.307Z",
    "definitionUrl": "https://agent.leatherlawoffice.com/estate_attorney_directory.network.json",
    "outsideOrigins": [
     "https://agent.28usc1782.com"
@@ -19429,7 +19417,7 @@
    "base": "https://lex.banksyai.com",
    "name": "lex_ny_research",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:41.336Z",
+   "checkedAt": "2026-12-12T20:45:43.052Z",
    "definitionUrl": "https://lex.banksyai.com/lex_ny_research.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -19613,7 +19601,7 @@
    "base": "https://img.banksyai.com",
    "name": "image_maker",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:42.613Z",
+   "checkedAt": "2026-12-12T20:45:43.911Z",
    "definitionUrl": "https://img.banksyai.com/image_maker.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -19795,7 +19783,7 @@
    "base": "https://agents.banksyai.com",
    "name": "agent_hub",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:43.607Z",
+   "checkedAt": "2026-12-12T20:45:44.597Z",
    "definitionUrl": "https://agents.banksyai.com/agent_hub.network.json",
    "outsideOrigins": [
     "https://img.banksyai.com",
@@ -20078,7 +20066,7 @@
    "base": "https://taffy92.github.io/pantryguard-desk",
    "name": "pantryguard_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:44.520Z",
+   "checkedAt": "2026-12-12T20:45:45.590Z",
    "definitionUrl": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk.network.json",
    "outsideOrigins": [
     "https://webinstudio-plugins.github.io"
@@ -20284,7 +20272,7 @@
    "base": "https://m1vj.github.io/agentic-proof-web",
    "name": "veriweb_verification",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:45.324Z",
+   "checkedAt": "2026-12-12T20:45:46.453Z",
    "definitionUrl": "https://m1vj.github.io/agentic-proof-web/veriweb_verification.network.json",
    "outsideOrigins": [
     "https://agent-atlas-phi.vercel.app"
@@ -20483,7 +20471,7 @@
    "base": "https://taffy92.github.io/additive-atlas",
    "name": "additive_atlas",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:45.835Z",
+   "checkedAt": "2026-12-12T20:45:47.018Z",
    "definitionUrl": "https://taffy92.github.io/additive-atlas/additive_atlas.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -20677,7 +20665,7 @@
    "base": "https://theolan-agentified.vercel.app",
    "name": "olan_assistant",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:46.521Z",
+   "checkedAt": "2026-12-12T20:45:47.750Z",
    "definitionUrl": "https://theolan-agentified.vercel.app/olan_assistant.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -20856,7 +20844,7 @@
    "base": "https://agentify-wizard.vercel.app",
    "name": "wizard_assistant",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:47.146Z",
+   "checkedAt": "2026-12-12T20:45:48.618Z",
    "definitionUrl": "https://agentify-wizard.vercel.app/wizard_assistant.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -21036,7 +21024,7 @@
    "base": "https://changgi.github.io/reading-desk",
    "name": "reading_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:47.775Z",
+   "checkedAt": "2026-12-12T20:45:49.410Z",
    "definitionUrl": "https://changgi.github.io/reading-desk/reading_desk.network.json",
    "outsideOrigins": [
     "https://holding-rights.vercel.app",
@@ -21258,7 +21246,7 @@
    "base": "https://cf-x402-mcp.yan8925298.workers.dev",
    "name": "cf_x402_agentware_mesh",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:48.618Z",
+   "checkedAt": "2026-12-12T20:45:49.986Z",
    "definitionUrl": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -21469,7 +21457,7 @@
    "base": "https://marsone507-jpg.github.io/quorumbus",
    "name": "quorum_bus",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:49.264Z",
+   "checkedAt": "2026-12-12T20:45:50.576Z",
    "definitionUrl": "https://marsone507-jpg.github.io/quorumbus/quorum_bus.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -21652,7 +21640,7 @@
    "base": "https://rulecard-desk.vercel.app",
    "name": "rulecard_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:50.033Z",
+   "checkedAt": "2026-12-12T20:45:51.421Z",
    "definitionUrl": "https://rulecard-desk.vercel.app/rulecard_desk.network.json",
    "outsideOrigins": [
     "https://rulecard-agenticweb.vercel.app",
@@ -21883,7 +21871,7 @@
    "base": "https://taffy92.github.io/solarsense-desk",
    "name": "solarsense_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:50.534Z",
+   "checkedAt": "2026-12-12T20:45:51.906Z",
    "definitionUrl": "https://taffy92.github.io/solarsense-desk/solarsense_desk.network.json",
    "outsideOrigins": [
     "https://carbonpulse-oracle-262249810904.us-central1.run.app",
@@ -22088,7 +22076,7 @@
    "base": "https://servicebridge-zeta.vercel.app",
    "name": "service_broker",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:51.452Z",
+   "checkedAt": "2026-12-12T20:45:52.638Z",
    "definitionUrl": "https://servicebridge-zeta.vercel.app/service_broker.network.json",
    "outsideOrigins": [
     "https://lingo-bridge-271272218381.us-central1.run.app"
@@ -22285,7 +22273,7 @@
    "base": "https://muratbhh222-hub.github.io/already-decided",
    "name": "already_decided",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:52.139Z",
+   "checkedAt": "2026-12-12T20:45:53.231Z",
    "definitionUrl": "https://muratbhh222-hub.github.io/already-decided/already_decided.network.json",
    "outsideOrigins": [
     "https://kevin9327.github.io"
@@ -22480,7 +22468,7 @@
    "base": "https://aidless.github.io/open-agentic-web-keycheck",
    "name": "keycheck_rentals",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:52.896Z",
+   "checkedAt": "2026-12-12T20:45:54.013Z",
    "definitionUrl": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals.network.json",
    "outsideOrigins": [
     "https://sainath998.github.io"
@@ -22673,7 +22661,7 @@
    "base": "https://coldrelay-desk.pages.dev",
    "name": "coldrelay_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:53.951Z",
+   "checkedAt": "2026-12-12T20:45:54.870Z",
    "definitionUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk.network.json",
    "outsideOrigins": [
     "https://nordic-biovault.pages.dev",
@@ -22882,7 +22870,7 @@
    "base": "https://luj704209-coder.github.io/eurostudy-oaw-navigator",
    "name": "eurostudy_navigator",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:54.717Z",
+   "checkedAt": "2026-12-12T20:45:55.470Z",
    "definitionUrl": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev"
@@ -23075,7 +23063,7 @@
    "base": "https://piaryyoon-ux.github.io/dalbit-express",
    "name": "dalbit_dispatch",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:55.391Z",
+   "checkedAt": "2026-12-12T20:45:56.181Z",
    "definitionUrl": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -23270,7 +23258,7 @@
    "base": "https://piaryyoon-ux.github.io/bandal-market",
    "name": "bandal_market",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:55.888Z",
+   "checkedAt": "2026-12-12T20:45:56.664Z",
    "definitionUrl": "https://piaryyoon-ux.github.io/bandal-market/bandal_market.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -23457,13 +23445,1237 @@
    "brokenCalls": []
   },
   {
+   "given": "https://seed949.github.io/dramadesk/dramadesk.network.json",
+   "networkUrl": "https://seed949.github.io/dramadesk/dramadesk",
+   "origin": "https://seed949.github.io",
+   "base": "https://seed949.github.io/dramadesk",
+   "name": "dramadesk",
+   "reachable": true,
+   "checkedAt": "2026-12-12T20:45:57.282Z",
+   "definitionUrl": "https://seed949.github.io/dramadesk/dramadesk.network.json",
+   "outsideOrigins": [],
+   "reach": "own",
+   "agents": [
+    "dramadesk_assistant",
+    "story_architect",
+    "dialogue_coach",
+    "continuity_checker"
+   ],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "network",
+     "agent": "dramadesk_assistant",
+     "destination": "https://seed949.github.io",
+     "what": "can hand the request to another site's agents"
+    },
+    {
+     "kind": "bridge",
+     "agent": "*",
+     "destination": "https://seed949.github.io",
+     "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+    }
+   ],
+   "calls": [
+    "https://seed949.github.io/character-sheet-desk/character_sheet_desk"
+   ],
+   "sha256": "166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
+   "bytes": 10579,
+   "agentFingerprints": {
+    "dramadesk_assistant": "6824ebdecb987ee0",
+    "story_architect": "122f6f8c58eefc1e",
+    "dialogue_coach": "9547e047aae3d012",
+    "continuity_checker": "a378d291e83ee615"
+   },
+   "instructionChars": 2908,
+   "brand": "DramaDesk",
+   "description": "Build a 60-second Indonesian family-drama episode outline, check it against the locked character sheet, and export it as Markdown.",
+   "tags": [
+    "agentified-website"
+   ],
+   "sampleQueries": [
+    "Build a 60-second episode outline about Nadia's quiet sacrifice that Fajar only notices too late.",
+    "What does Sinta wear at home, and what should she call Nadia?",
+    "Check my draft for continuity mistakes and fix the outfit error.",
+    "Give me the episode outline as Markdown."
+   ],
+   "checks": [
+    {
+     "id": "https",
+     "label": "Served over HTTPS",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest",
+     "label": "agent-manifest.json is readable at the site base",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest_cors",
+     "label": "The manifest can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "listed",
+     "label": "The manifest lists this exact network name with front_man and hocon",
+     "section": "3.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition",
+     "label": "The network definition is readable and is plain JSON",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition_cors",
+     "label": "The definition can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "resolved",
+     "label": "The definition has no includes or substitutions left",
+     "section": "2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "front",
+     "label": "The front agent named in the manifest exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "unique",
+     "label": "Agent names are unique",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "references",
+     "label": "Every agent a tool list names exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "two_agents",
+     "label": "The network has two or more agents",
+     "section": "6",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "described",
+     "label": "Every agent has a function description",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "schema",
+     "label": "The front agent declares an input schema",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "data_only",
+     "label": "No agent is defined by publisher code",
+     "section": "2.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "peer_policy",
+     "label": "Every outside origin the agents name is allowed by the peer policy",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "router",
+     "label": "The manifest declares an LLM router",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "links",
+     "label": "links.json is published",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    }
+   ],
+   "score": {
+    "passed": 17,
+    "warned": 0,
+    "failed": 0,
+    "of": 17,
+    "percent": 100
+   },
+   "site": "https://seed949.github.io/dramadesk/",
+   "listedName": "DramaDesk",
+   "source": "agentic-web list",
+   "hops": 0,
+   "firstSeen": "2026-12-12T20:45:57.282Z",
+   "versions": 1,
+   "calledBy": [],
+   "callsIndexed": [
+    "https://seed949.github.io/character-sheet-desk/character_sheet_desk"
+   ],
+   "brokenCalls": []
+  },
+  {
+   "given": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover.network.json",
+   "networkUrl": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "origin": "https://mohamed-oda245.github.io",
+   "base": "https://mohamed-oda245.github.io/shiftrelay",
+   "name": "shiftrelay_handover",
+   "reachable": true,
+   "checkedAt": "2026-12-12T20:45:57.921Z",
+   "definitionUrl": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover.network.json",
+   "outsideOrigins": [],
+   "reach": "own",
+   "agents": [
+    "shiftrelay_assistant",
+    "shiftrelay_brief"
+   ],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "unknown",
+     "agent": "shiftrelay_brief",
+     "destination": "website_get_shift_brief",
+     "what": "names a tool or link that is not an agent in this network"
+    },
+    {
+     "kind": "bridge",
+     "agent": "*",
+     "destination": "https://mohamed-oda245.github.io",
+     "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+    }
+   ],
+   "calls": [],
+   "sha256": "71e30ac834dd66b7149d1da3110e34efb648a60371fb563f5f80224f54fba633",
+   "bytes": 4603,
+   "agentFingerprints": {
+    "shiftrelay_assistant": "af2607769581cd98",
+    "shiftrelay_brief": "6fffd307ab412a36"
+   },
+   "instructionChars": 1216,
+   "brand": "ShiftRelay",
+   "description": "Turns a board into a shift handover brief: four groups, each item with the rule that put it there and the reason in plain words. Ships a real anonymous snapshot of Atlassian's public JRASERVER and CONF projects: 43 issues read, 40 kept in the brief (keys open the real Jira issues) and two clearly labelled fictional demo boards.",
+   "tags": [
+    "agentified-website",
+    "shift-handover"
+   ],
+   "sampleQueries": [
+    "What needs action now on the Jira snapshot board?",
+    "Which items are waiting on someone else on the Jira snapshot board?",
+    "What is at risk on the Jira snapshot board?",
+    "What changed this shift on the Jira snapshot board?"
+   ],
+   "checks": [
+    {
+     "id": "https",
+     "label": "Served over HTTPS",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest",
+     "label": "agent-manifest.json is readable at the site base",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest_cors",
+     "label": "The manifest can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "listed",
+     "label": "The manifest lists this exact network name with front_man and hocon",
+     "section": "3.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition",
+     "label": "The network definition is readable and is plain JSON",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition_cors",
+     "label": "The definition can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "resolved",
+     "label": "The definition has no includes or substitutions left",
+     "section": "2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "front",
+     "label": "The front agent named in the manifest exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "unique",
+     "label": "Agent names are unique",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "references",
+     "label": "Every agent a tool list names exists",
+     "section": "3.1",
+     "result": "warn",
+     "detail": "shiftrelay_brief names website_get_shift_brief"
+    },
+    {
+     "id": "two_agents",
+     "label": "The network has two or more agents",
+     "section": "6",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "described",
+     "label": "Every agent has a function description",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "schema",
+     "label": "The front agent declares an input schema",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "data_only",
+     "label": "No agent is defined by publisher code",
+     "section": "2.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "peer_policy",
+     "label": "Every outside origin the agents name is allowed by the peer policy",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "router",
+     "label": "The manifest declares an LLM router",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "links",
+     "label": "links.json is published",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    }
+   ],
+   "score": {
+    "passed": 16,
+    "warned": 1,
+    "failed": 0,
+    "of": 17,
+    "percent": 97
+   },
+   "site": "https://mohamed-oda245.github.io/shiftrelay/",
+   "listedName": "ShiftRelay",
+   "source": "agentic-web list",
+   "hops": 0,
+   "firstSeen": "2026-12-12T20:45:57.921Z",
+   "versions": 1,
+   "calledBy": [],
+   "callsIndexed": [],
+   "brokenCalls": []
+  },
+  {
+   "given": "https://jeonse-guard.pages.dev/jeonse_guard.network.json",
+   "networkUrl": "https://jeonse-guard.pages.dev/jeonse_guard",
+   "origin": "https://jeonse-guard.pages.dev",
+   "base": "https://jeonse-guard.pages.dev",
+   "name": "jeonse_guard",
+   "reachable": true,
+   "checkedAt": "2026-12-12T20:45:58.685Z",
+   "definitionUrl": "https://jeonse-guard.pages.dev/jeonse_guard.network.json",
+   "outsideOrigins": [
+    "https://lease-law-desk.pages.dev",
+    "https://registry-reader.pages.dev"
+   ],
+   "reach": "undeclared",
+   "agents": [
+    "jeonse_guard_assistant",
+    "special_terms_drafter",
+    "website_get_checker_state",
+    "website_fill_checker",
+    "website_assess_lease",
+    "website_get_rule_tables",
+    "website_get_special_terms"
+   ],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "network",
+     "agent": "jeonse_guard_assistant",
+     "destination": "https://lease-law-desk.pages.dev",
+     "what": "can hand the request to another site's agents"
+    },
+    {
+     "kind": "network",
+     "agent": "jeonse_guard_assistant",
+     "destination": "https://registry-reader.pages.dev",
+     "what": "can hand the request to another site's agents"
+    },
+    {
+     "kind": "code",
+     "agent": "website_get_checker_state",
+     "destination": "website_get_checker_state",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_fill_checker",
+     "destination": "website_fill_checker",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_assess_lease",
+     "destination": "website_assess_lease",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_get_rule_tables",
+     "destination": "website_get_rule_tables",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_get_special_terms",
+     "destination": "website_get_special_terms",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "bridge",
+     "agent": "*",
+     "destination": "https://jeonse-guard.pages.dev",
+     "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+    }
+   ],
+   "calls": [
+    "https://lease-law-desk.pages.dev/korean_lease_law",
+    "https://registry-reader.pages.dev/registry_reader"
+   ],
+   "sha256": "0a79a2e25146b22dbeb3c0b5aef63abc1dc57f836af183c7facab1ffa54f2b35",
+   "bytes": 9580,
+   "agentFingerprints": {
+    "jeonse_guard_assistant": "a783aa43ae185219",
+    "special_terms_drafter": "f19a7e467dd795d4",
+    "website_get_checker_state": "3104c4f946fa7976",
+    "website_fill_checker": "1399fc9efc5a23a5",
+    "website_assess_lease": "1f49f39d3eb3fa31",
+    "website_get_rule_tables": "6101ff14e655d95c",
+    "website_get_special_terms": "15ecffdc42287ce7"
+   },
+   "instructionChars": 2524,
+   "brand": "Jeonse Guard · 보증금 지킴이",
+   "description": "Check a Korean rental deposit for loss and fraud risk before you sign, in any language. Add your AI key below to chat; the checker above works without one.",
+   "tags": [
+    "agentified-website",
+    "housing",
+    "tenant-protection",
+    "korea",
+    "social-good"
+   ],
+   "sampleQueries": [
+    "I'm about to sign a jeonse for a villa in Suwon: deposit 2억 4,500만, 공시가격 1억 8천, one 근저당 of 3,600만 from November 2022. Is it safe?",
+    "What if the landlord lowers the deposit to 1억 8천?",
+    "The registry shows 신탁 in 갑구 and the man signing is the owner's brother. What should I do?",
+    "Draft special terms for my contract in Korean and English."
+   ],
+   "checks": [
+    {
+     "id": "https",
+     "label": "Served over HTTPS",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest",
+     "label": "agent-manifest.json is readable at the site base",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest_cors",
+     "label": "The manifest can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "listed",
+     "label": "The manifest lists this exact network name with front_man and hocon",
+     "section": "3.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition",
+     "label": "The network definition is readable and is plain JSON",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition_cors",
+     "label": "The definition can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "resolved",
+     "label": "The definition has no includes or substitutions left",
+     "section": "2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "front",
+     "label": "The front agent named in the manifest exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "unique",
+     "label": "Agent names are unique",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "references",
+     "label": "Every agent a tool list names exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "two_agents",
+     "label": "The network has two or more agents",
+     "section": "6",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "described",
+     "label": "Every agent has a function description",
+     "section": "2.1",
+     "result": "fail",
+     "detail": "website_get_checker_state, website_fill_checker, website_assess_lease, website_get_rule_tables, website_get_special_terms"
+    },
+    {
+     "id": "schema",
+     "label": "The front agent declares an input schema",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "data_only",
+     "label": "No agent is defined by publisher code",
+     "section": "2.2",
+     "result": "warn",
+     "detail": "Runs publisher code: website_get_checker_state, website_fill_checker, website_assess_lease, website_get_rule_tables, website_get_special_terms."
+    },
+    {
+     "id": "peer_policy",
+     "label": "Every outside origin the agents name is allowed by the peer policy",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "router",
+     "label": "The manifest declares an LLM router",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "links",
+     "label": "links.json is published",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    }
+   ],
+   "score": {
+    "passed": 15,
+    "warned": 1,
+    "failed": 1,
+    "of": 17,
+    "percent": 91
+   },
+   "site": "https://jeonse-guard.pages.dev/",
+   "listedName": "Jeonse Guard · 보증금 지킴이",
+   "source": "agentic-web list",
+   "hops": 0,
+   "firstSeen": "2026-12-12T20:45:58.685Z",
+   "versions": 1,
+   "calledBy": [],
+   "callsIndexed": [
+    "https://lease-law-desk.pages.dev/korean_lease_law",
+    "https://registry-reader.pages.dev/registry_reader"
+   ],
+   "brokenCalls": []
+  },
+  {
+   "given": "https://lease-law-desk.pages.dev/korean_lease_law.network.json",
+   "networkUrl": "https://lease-law-desk.pages.dev/korean_lease_law",
+   "origin": "https://lease-law-desk.pages.dev",
+   "base": "https://lease-law-desk.pages.dev",
+   "name": "korean_lease_law",
+   "reachable": true,
+   "checkedAt": "2026-12-12T20:45:59.540Z",
+   "definitionUrl": "https://lease-law-desk.pages.dev/korean_lease_law.network.json",
+   "outsideOrigins": [],
+   "reach": "undeclared",
+   "agents": [
+    "lease_law_guide",
+    "website_find_lease_law",
+    "website_get_small_tenant_table"
+   ],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "code",
+     "agent": "website_find_lease_law",
+     "destination": "website_find_lease_law",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_get_small_tenant_table",
+     "destination": "website_get_small_tenant_table",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "bridge",
+     "agent": "*",
+     "destination": "https://lease-law-desk.pages.dev",
+     "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+    }
+   ],
+   "calls": [],
+   "sha256": "ae6e45374c9ec4edaf9bc18322d8cfb016e0d41e342197dba4f31bb3dca0ceb0",
+   "bytes": 5321,
+   "agentFingerprints": {
+    "lease_law_guide": "af7e058dc8b11d5e",
+    "website_find_lease_law": "370813da562eeebc",
+    "website_get_small_tenant_table": "b157618159c03a69"
+   },
+   "instructionChars": 910,
+   "brand": "Lease Law Desk · 임대차 법률 안내",
+   "description": "Ask about your rights under Korea's Housing Lease Protection Act, in any language. Add your AI key below to chat; the guides above need none.",
+   "tags": [
+    "agentified-website",
+    "legal-information",
+    "housing",
+    "korea",
+    "tenant-protection"
+   ],
+   "sampleQueries": [
+    "When does my protection start after I register my address (전입신고)?",
+    "My landlord won't return my deposit and I have to move. What should I do first?",
+    "Can my landlord raise the deposit by 10% when I renew?",
+    "Show me the small-tenant table for a mortgage from 2022."
+   ],
+   "checks": [
+    {
+     "id": "https",
+     "label": "Served over HTTPS",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest",
+     "label": "agent-manifest.json is readable at the site base",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest_cors",
+     "label": "The manifest can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "listed",
+     "label": "The manifest lists this exact network name with front_man and hocon",
+     "section": "3.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition",
+     "label": "The network definition is readable and is plain JSON",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition_cors",
+     "label": "The definition can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "resolved",
+     "label": "The definition has no includes or substitutions left",
+     "section": "2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "front",
+     "label": "The front agent named in the manifest exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "unique",
+     "label": "Agent names are unique",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "references",
+     "label": "Every agent a tool list names exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "two_agents",
+     "label": "The network has two or more agents",
+     "section": "6",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "described",
+     "label": "Every agent has a function description",
+     "section": "2.1",
+     "result": "fail",
+     "detail": "website_find_lease_law, website_get_small_tenant_table"
+    },
+    {
+     "id": "schema",
+     "label": "The front agent declares an input schema",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "data_only",
+     "label": "No agent is defined by publisher code",
+     "section": "2.2",
+     "result": "warn",
+     "detail": "Runs publisher code: website_find_lease_law, website_get_small_tenant_table."
+    },
+    {
+     "id": "peer_policy",
+     "label": "Every outside origin the agents name is allowed by the peer policy",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "router",
+     "label": "The manifest declares an LLM router",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "links",
+     "label": "links.json is published",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    }
+   ],
+   "score": {
+    "passed": 15,
+    "warned": 1,
+    "failed": 1,
+    "of": 17,
+    "percent": 91
+   },
+   "site": "https://lease-law-desk.pages.dev/",
+   "listedName": "Lease Law Desk",
+   "source": "agentic-web list",
+   "hops": 0,
+   "firstSeen": "2026-12-12T20:45:59.540Z",
+   "versions": 1,
+   "calledBy": [
+    "https://jeonse-guard.pages.dev/jeonse_guard"
+   ],
+   "callsIndexed": [],
+   "brokenCalls": []
+  },
+  {
+   "given": "https://registry-reader.pages.dev/registry_reader.network.json",
+   "networkUrl": "https://registry-reader.pages.dev/registry_reader",
+   "origin": "https://registry-reader.pages.dev",
+   "base": "https://registry-reader.pages.dev",
+   "name": "registry_reader",
+   "reachable": true,
+   "checkedAt": "2026-12-12T20:46:00.271Z",
+   "definitionUrl": "https://registry-reader.pages.dev/registry_reader.network.json",
+   "outsideOrigins": [],
+   "reach": "undeclared",
+   "agents": [
+    "registry_explainer",
+    "website_explain_registry_entries",
+    "website_read_pasted_registry",
+    "website_get_reader_state"
+   ],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "code",
+     "agent": "website_explain_registry_entries",
+     "destination": "website_explain_registry_entries",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_read_pasted_registry",
+     "destination": "website_read_pasted_registry",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_get_reader_state",
+     "destination": "website_get_reader_state",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "bridge",
+     "agent": "*",
+     "destination": "https://registry-reader.pages.dev",
+     "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+    }
+   ],
+   "calls": [],
+   "sha256": "a8d308fd8cab3b1b916c2637deb3a24101c760392d9dc6462fc0019423132729",
+   "bytes": 5355,
+   "agentFingerprints": {
+    "registry_explainer": "2e32ac53a340b3dd",
+    "website_explain_registry_entries": "43ac4de4ac58c3d5",
+    "website_read_pasted_registry": "9026737e57b8e9f0",
+    "website_get_reader_state": "4a2a8f69b8749a49"
+   },
+   "instructionChars": 996,
+   "brand": "Registry Reader · 등기부 읽기",
+   "description": "Ask what a Korean property registry entry means, or have the assistant read the registry you pasted. Add your AI key below to chat; the reader above needs none.",
+   "tags": [
+    "agentified-website",
+    "housing",
+    "korea",
+    "property-registry",
+    "tenant-protection"
+   ],
+   "sampleQueries": [
+    "Read the registry I pasted. Is anything dangerous?",
+    "What do 신탁 and 가등기 mean, and why do they matter to a tenant?",
+    "How much in mortgages ranks ahead of me?",
+    "Who is the owner of this home?"
+   ],
+   "checks": [
+    {
+     "id": "https",
+     "label": "Served over HTTPS",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest",
+     "label": "agent-manifest.json is readable at the site base",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest_cors",
+     "label": "The manifest can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "listed",
+     "label": "The manifest lists this exact network name with front_man and hocon",
+     "section": "3.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition",
+     "label": "The network definition is readable and is plain JSON",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition_cors",
+     "label": "The definition can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "resolved",
+     "label": "The definition has no includes or substitutions left",
+     "section": "2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "front",
+     "label": "The front agent named in the manifest exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "unique",
+     "label": "Agent names are unique",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "references",
+     "label": "Every agent a tool list names exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "two_agents",
+     "label": "The network has two or more agents",
+     "section": "6",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "described",
+     "label": "Every agent has a function description",
+     "section": "2.1",
+     "result": "fail",
+     "detail": "website_explain_registry_entries, website_read_pasted_registry, website_get_reader_state"
+    },
+    {
+     "id": "schema",
+     "label": "The front agent declares an input schema",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "data_only",
+     "label": "No agent is defined by publisher code",
+     "section": "2.2",
+     "result": "warn",
+     "detail": "Runs publisher code: website_explain_registry_entries, website_read_pasted_registry, website_get_reader_state."
+    },
+    {
+     "id": "peer_policy",
+     "label": "Every outside origin the agents name is allowed by the peer policy",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "router",
+     "label": "The manifest declares an LLM router",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "links",
+     "label": "links.json is published",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    }
+   ],
+   "score": {
+    "passed": 15,
+    "warned": 1,
+    "failed": 1,
+    "of": 17,
+    "percent": 91
+   },
+   "site": "https://registry-reader.pages.dev/",
+   "listedName": "Registry Reader",
+   "source": "agentic-web list",
+   "hops": 0,
+   "firstSeen": "2026-12-12T20:46:00.271Z",
+   "versions": 1,
+   "calledBy": [
+    "https://jeonse-guard.pages.dev/jeonse_guard"
+   ],
+   "callsIndexed": [],
+   "brokenCalls": []
+  },
+  {
+   "given": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub.network.json",
+   "networkUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+   "origin": "https://openweb-trust-hub-493778987621.us-central1.run.app",
+   "base": "https://openweb-trust-hub-493778987621.us-central1.run.app",
+   "name": "openweb_trust_hub",
+   "reachable": true,
+   "checkedAt": "2026-12-12T20:46:01.915Z",
+   "definitionUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub.network.json",
+   "outsideOrigins": [],
+   "reach": "own",
+   "agents": [
+    "trust_discovery_concierge",
+    "protocol_adapter_specialist"
+   ],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "bridge",
+     "agent": "*",
+     "destination": "https://openweb-trust-hub-493778987621.us-central1.run.app",
+     "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+    }
+   ],
+   "calls": [],
+   "sha256": "ef5d99167352ab960a0c23df78679f4827eed02324ad596da3c55f56515e803d",
+   "bytes": 4525,
+   "agentFingerprints": {
+    "trust_discovery_concierge": "54874df256302e84",
+    "protocol_adapter_specialist": "c8e3610a8dc05246"
+   },
+   "instructionChars": 1370,
+   "brand": "OpenWeb Trust & Discovery Hub",
+   "description": "Discover agents across WWAW, A2A, and NLWeb/MCP, verify 3-layer trust before consent, and generate protocol adapters.",
+   "tags": [
+    "agentified-website",
+    "discovery",
+    "trust",
+    "a2a-adapter",
+    "nlweb-adapter"
+   ],
+   "sampleQueries": [
+    "Find verified agents that can help with pizza, travel, or safety checks.",
+    "Verify trust for https://worldwideagenticweb.org/ before I connect to it.",
+    "Check if a local demo A2A or NLWeb endpoint is safe and convert it to a WWAW adapter.",
+    "What protocols and trust checks does this portal support?"
+   ],
+   "checks": [
+    {
+     "id": "https",
+     "label": "Served over HTTPS",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest",
+     "label": "agent-manifest.json is readable at the site base",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest_cors",
+     "label": "The manifest can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "listed",
+     "label": "The manifest lists this exact network name with front_man and hocon",
+     "section": "3.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition",
+     "label": "The network definition is readable and is plain JSON",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition_cors",
+     "label": "The definition can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "resolved",
+     "label": "The definition has no includes or substitutions left",
+     "section": "2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "front",
+     "label": "The front agent named in the manifest exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "unique",
+     "label": "Agent names are unique",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "references",
+     "label": "Every agent a tool list names exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "two_agents",
+     "label": "The network has two or more agents",
+     "section": "6",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "described",
+     "label": "Every agent has a function description",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "schema",
+     "label": "The front agent declares an input schema",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "data_only",
+     "label": "No agent is defined by publisher code",
+     "section": "2.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "peer_policy",
+     "label": "Every outside origin the agents name is allowed by the peer policy",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "router",
+     "label": "The manifest declares an LLM router",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "links",
+     "label": "links.json is published",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    }
+   ],
+   "score": {
+    "passed": 17,
+    "warned": 0,
+    "failed": 0,
+    "of": 17,
+    "percent": 100
+   },
+   "site": "https://openweb-trust-hub-493778987621.us-central1.run.app/",
+   "listedName": "OpenWeb Trust & Discovery Hub",
+   "source": "agentic-web list",
+   "hops": 0,
+   "firstSeen": "2026-12-12T20:46:01.915Z",
+   "versions": 1,
+   "calledBy": [],
+   "callsIndexed": [],
+   "brokenCalls": []
+  },
+  {
    "given": "https://oc-trento-node.github.io/trento_networks",
    "networkUrl": "https://oc-trento-node.github.io/trento_networks",
    "origin": "https://oc-trento-node.github.io",
    "base": "https://oc-trento-node.github.io",
    "name": "trento_networks",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:56.545Z",
+   "checkedAt": "2026-12-12T20:46:02.526Z",
    "definitionUrl": "https://oc-trento-node.github.io/trento_networks.network.json",
    "outsideOrigins": [
     "https://oc-delft-node.github.io",
@@ -23667,7 +24879,7 @@
    "base": "https://ayusharyakashyap.github.io/agentcv/ayush",
    "name": "agentcv",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:57.689Z",
+   "checkedAt": "2026-12-12T20:46:03.903Z",
    "definitionUrl": "https://ayusharyakashyap.github.io/agentcv/ayush/agentcv.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -23851,7 +25063,7 @@
    "base": "https://ayusharyakashyap.github.io/agentcv/daniel",
    "name": "agentcv",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:58.240Z",
+   "checkedAt": "2026-12-12T20:46:04.442Z",
    "definitionUrl": "https://ayusharyakashyap.github.io/agentcv/daniel/agentcv.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -24035,7 +25247,7 @@
    "base": "https://ayusharyakashyap.github.io/agentcv/meera",
    "name": "agentcv",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:58.962Z",
+   "checkedAt": "2026-12-12T20:46:04.936Z",
    "definitionUrl": "https://ayusharyakashyap.github.io/agentcv/meera/agentcv.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -24219,7 +25431,7 @@
    "base": "https://crumb-and-kettle-pi.vercel.app",
    "name": "crumb_and_kettle",
    "reachable": true,
-   "checkedAt": "2026-12-11T21:59:59.860Z",
+   "checkedAt": "2026-12-12T20:46:05.667Z",
    "definitionUrl": "https://crumb-and-kettle-pi.vercel.app/crumb_and_kettle.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -24402,7 +25614,7 @@
    "base": "https://lantern-lane-market.github.io/pearl-corner",
    "name": "pearl_corner_tea",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:00.641Z",
+   "checkedAt": "2026-12-12T20:46:06.284Z",
    "definitionUrl": "https://lantern-lane-market.github.io/pearl-corner/pearl_corner_tea.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -24586,7 +25798,7 @@
    "base": "https://lantern-lane-market.github.io/pepper-bun",
    "name": "ah_ming_pepper_buns",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:01.205Z",
+   "checkedAt": "2026-12-12T20:46:06.830Z",
    "definitionUrl": "https://lantern-lane-market.github.io/pepper-bun/ah_ming_pepper_buns.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -24770,7 +25982,7 @@
    "base": "https://lantern-lane-market.github.io/stinky-tofu",
    "name": "lin_family_stinky_tofu",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:01.724Z",
+   "checkedAt": "2026-12-12T20:46:07.345Z",
    "definitionUrl": "https://lantern-lane-market.github.io/stinky-tofu/lin_family_stinky_tofu.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -24954,7 +26166,7 @@
    "base": "https://open-agent-lake.vercel.app",
    "name": "reliefmesh_command",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:03.129Z",
+   "checkedAt": "2026-12-12T20:46:08.859Z",
    "definitionUrl": "https://open-agent-lake.vercel.app/reliefmesh_command.network.json",
    "outsideOrigins": [
     "http://localhost:8081",
@@ -25188,7 +26400,7 @@
    "base": "https://cryoroute-carrier.pages.dev",
    "name": "cryoroute_carrier",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:05.071Z",
+   "checkedAt": "2026-12-12T20:46:10.169Z",
    "definitionUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -25369,7 +26581,7 @@
    "base": "https://meridian-pharmahub.pages.dev",
    "name": "meridian_pharmahub",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:06.306Z",
+   "checkedAt": "2026-12-12T20:46:10.824Z",
    "definitionUrl": "https://meridian-pharmahub.pages.dev/meridian_pharmahub.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -25550,7 +26762,7 @@
    "base": "https://boond-shop.boond-shop.workers.dev",
    "name": "boond",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:10.367Z",
+   "checkedAt": "2026-12-12T20:46:15.077Z",
    "definitionUrl": "https://boond-shop.boond-shop.workers.dev/boond.network.json",
    "outsideOrigins": [
     "https://akshit9162.github.io"
@@ -25743,7 +26955,7 @@
    "base": "https://fv-demo-hall.github.io",
    "name": "fernquay_music_hall",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:12.285Z",
+   "checkedAt": "2026-12-12T20:46:16.503Z",
    "definitionUrl": "https://fv-demo-hall.github.io/fernquay_music_hall.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -25927,7 +27139,7 @@
    "base": "https://holding-rights.vercel.app",
    "name": "holding_rights",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:13.006Z",
+   "checkedAt": "2026-12-12T20:46:17.269Z",
    "definitionUrl": "https://holding-rights.vercel.app/holding_rights.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -26112,7 +27324,7 @@
    "base": "https://rule-in-force.onrender.com",
    "name": "rule_in_force",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:15.586Z",
+   "checkedAt": "2026-12-12T20:46:18.561Z",
    "definitionUrl": "https://rule-in-force.onrender.com/rule_in_force.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -26301,7 +27513,7 @@
    "base": "https://isaro.aphrogenes.com",
    "name": "isaro_archive",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:17.431Z",
+   "checkedAt": "2026-12-12T20:46:20.656Z",
    "definitionUrl": "https://isaro.aphrogenes.com/isaro_archive.network.json",
    "outsideOrigins": [
     "https://aphrogenes.com"
@@ -26496,7 +27708,7 @@
    "base": "https://fv-demo-resale.github.io",
    "name": "second_seat",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:18.679Z",
+   "checkedAt": "2026-12-12T20:46:22.023Z",
    "definitionUrl": "https://fv-demo-resale.github.io/second_seat.network.json",
    "outsideOrigins": [
     "https://fv-demo-hall.github.io",
@@ -26700,7 +27912,7 @@
    "base": "https://rulecard-agenticweb.vercel.app",
    "name": "agenticweb_rulecard",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:19.493Z",
+   "checkedAt": "2026-12-12T20:46:22.793Z",
    "definitionUrl": "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -26887,7 +28099,7 @@
    "base": "https://rulecard-harborline.vercel.app",
    "name": "harborline_rulecard",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:20.535Z",
+   "checkedAt": "2026-12-12T20:46:23.623Z",
    "definitionUrl": "https://rulecard-harborline.vercel.app/harborline_rulecard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -27074,7 +28286,7 @@
    "base": "https://deeptanshuyadav4.github.io/claimcheck",
    "name": "claimcheck",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:22.838Z",
+   "checkedAt": "2026-12-12T20:46:25.649Z",
    "definitionUrl": "https://deeptanshuyadav4.github.io/claimcheck/claimcheck.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -27258,7 +28470,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/app",
    "name": "preflight",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:23.559Z",
+   "checkedAt": "2026-12-12T20:46:26.326Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/app/preflight.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -27528,7 +28740,7 @@
    "base": "https://lottolove5131-lang.github.io/ghost-desk",
    "name": "ghost_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:25.700Z",
+   "checkedAt": "2026-12-12T20:46:28.151Z",
    "definitionUrl": "https://lottolove5131-lang.github.io/ghost-desk/ghost_desk.network.json",
    "outsideOrigins": [
     "https://cdn.jsdelivr.net"
@@ -27721,7 +28933,7 @@
    "base": "https://open-agentic-web.vercel.app",
    "name": "openscout_node",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:28.125Z",
+   "checkedAt": "2026-12-12T20:46:30.817Z",
    "definitionUrl": "https://open-agentic-web.vercel.app/openscout_node.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -27915,7 +29127,7 @@
    "base": "https://q1960314.github.io/cabinet-studio",
    "name": "cabinet_studio_assistant",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:29.262Z",
+   "checkedAt": "2026-12-12T20:46:31.951Z",
    "definitionUrl": "https://q1960314.github.io/cabinet-studio/cabinet_studio_assistant.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -28098,7 +29310,7 @@
    "base": "https://softkleenex.github.io/precedent-web",
    "name": "precedent_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:30.326Z",
+   "checkedAt": "2026-12-12T20:46:32.838Z",
    "definitionUrl": "https://softkleenex.github.io/precedent-web/precedent_desk.network.json",
    "outsideOrigins": [
     "https://shutdown-clerk.pages.dev"
@@ -28294,18 +29506,39 @@
    "base": "https://startupbros-com.github.io/synthetic-panel-agent",
    "name": "synthetic_panel",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:31.047Z",
+   "checkedAt": "2026-12-12T20:46:33.470Z",
    "definitionUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel.network.json",
    "outsideOrigins": [],
-   "reach": "own",
+   "reach": "undeclared",
    "agents": [
     "panel_moderator",
     "persona_alex",
     "persona_priya",
-    "persona_jordan"
+    "persona_jordan",
+    "website_get_panel_state",
+    "website_set_variants",
+    "website_score_reactions"
    ],
    "quiet": false,
    "channels": [
+    {
+     "kind": "code",
+     "agent": "website_get_panel_state",
+     "destination": "website_get_panel_state",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_set_variants",
+     "destination": "website_set_variants",
+     "what": "runs publisher code instead of published instructions"
+    },
+    {
+     "kind": "code",
+     "agent": "website_score_reactions",
+     "destination": "website_score_reactions",
+     "what": "runs publisher code instead of published instructions"
+    },
     {
      "kind": "bridge",
      "agent": "*",
@@ -28314,17 +29547,20 @@
     }
    ],
    "calls": [],
-   "sha256": "18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
-   "bytes": 14850,
+   "sha256": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+   "bytes": 15755,
    "agentFingerprints": {
-    "panel_moderator": "420870c6aeae46d3",
+    "panel_moderator": "ea61bcc3c532b299",
     "persona_alex": "11c4e83b2cb7d302",
     "persona_priya": "75d9425b2f258f3c",
-    "persona_jordan": "394982623e640ad2"
+    "persona_jordan": "394982623e640ad2",
+    "website_get_panel_state": "530730d35ebcc259",
+    "website_set_variants": "2ae7a0f78067f25a",
+    "website_score_reactions": "2c48dc61d0ac9335"
    },
-   "instructionChars": 3178,
+   "instructionChars": 3476,
    "brand": "Synthetic Panel",
-   "description": "Compare two or three versions of a headline, subject line or offer with three synthetic personas, scored in your browser with Semantic Similarity Rating.",
+   "description": "Compare two or three versions of a headline, subject line or offer with three synthetic personas, scored in your browser with Semantic Similarity Rating. Start with 'Interview only:' for reactions without scores.",
    "tags": [
     "agentified-website"
    ],
@@ -28416,8 +29652,8 @@
      "id": "described",
      "label": "Every agent has a function description",
      "section": "2.1",
-     "result": "pass",
-     "detail": ""
+     "result": "fail",
+     "detail": "website_get_panel_state, website_set_variants, website_score_reactions"
     },
     {
      "id": "schema",
@@ -28430,8 +29666,8 @@
      "id": "data_only",
      "label": "No agent is defined by publisher code",
      "section": "2.2",
-     "result": "pass",
-     "detail": ""
+     "result": "warn",
+     "detail": "Runs publisher code: website_get_panel_state, website_set_variants, website_score_reactions."
     },
     {
      "id": "peer_policy",
@@ -28456,18 +29692,18 @@
     }
    ],
    "score": {
-    "passed": 17,
-    "warned": 0,
-    "failed": 0,
+    "passed": 15,
+    "warned": 1,
+    "failed": 1,
     "of": 17,
-    "percent": 100
+    "percent": 91
    },
    "site": "https://startupbros-com.github.io/synthetic-panel-agent",
    "listedName": "Synthetic Panel",
    "source": "found in Rayo's public index",
    "hops": 0,
    "firstSeen": "2026-11-30T16:29:05.995Z",
-   "versions": 1,
+   "versions": 2,
    "calledBy": [],
    "callsIndexed": [],
    "brokenCalls": []
@@ -28479,7 +29715,7 @@
    "base": "https://testwayweb3.github.io/Hackathon/toko-1",
    "name": "toko_sambal_tini",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:32.000Z",
+   "checkedAt": "2026-12-12T20:46:34.394Z",
    "definitionUrl": "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini.network.json",
    "outsideOrigins": [
     "https://testwayweb-mitra.github.io"
@@ -28671,7 +29907,7 @@
    "base": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon",
    "name": "evidence_gate",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:32.657Z",
+   "checkedAt": "2026-12-12T20:46:35.143Z",
    "definitionUrl": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/evidence_gate.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev",
@@ -28874,7 +30110,7 @@
    "base": "https://belleflykids.github.io/lunas-story-garden/sister-garden",
    "name": "corys_leaf_garden",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:34.930Z",
+   "checkedAt": "2026-12-12T20:46:35.968Z",
    "definitionUrl": "https://belleflykids.github.io/lunas-story-garden/sister-garden/corys_leaf_garden.network.json",
    "outsideOrigins": [
     "https://belleflykids.com"
@@ -29067,7 +30303,7 @@
    "base": "https://patterns.agenticsystemcore.com/agents",
    "name": "pattern_cards",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:38.452Z",
+   "checkedAt": "2026-12-12T20:46:37.960Z",
    "definitionUrl": "https://patterns.agenticsystemcore.com/agents/pattern_cards.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -29249,7 +30485,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "broken",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:39.330Z",
+   "checkedAt": "2026-12-12T20:46:38.648Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/broken/broken.hocon",
    "outsideOrigins": [],
    "reach": "own",
@@ -29428,7 +30664,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "depth_1",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:39.805Z",
+   "checkedAt": "2026-12-12T20:46:39.065Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/depth_1/depth_1.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -29611,7 +30847,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "depth_2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:40.193Z",
+   "checkedAt": "2026-12-12T20:46:39.480Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/depth_2/depth_2.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -29795,7 +31031,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "depth_3",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:40.594Z",
+   "checkedAt": "2026-12-12T20:46:39.880Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/depth_3/depth_3.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -29968,7 +31204,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "greedy",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:40.990Z",
+   "checkedAt": "2026-12-12T20:46:40.273Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/greedy/greedy.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -30179,7 +31415,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "honest",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:41.366Z",
+   "checkedAt": "2026-12-12T20:46:40.686Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/honest/honest.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -30354,7 +31590,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "key_thief",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:41.750Z",
+   "checkedAt": "2026-12-12T20:46:41.130Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/key_thief/key_thief.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -30529,7 +31765,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "loop_a",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:42.128Z",
+   "checkedAt": "2026-12-12T20:46:41.526Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/loop_a/loop_a.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -30715,7 +31951,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "loop_b",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:42.506Z",
+   "checkedAt": "2026-12-12T20:46:41.941Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/loop_b/loop_b.network.json",
    "outsideOrigins": [
     "https://denied-peer.invalid"
@@ -30910,7 +32146,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "near_name_v2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:42.923Z",
+   "checkedAt": "2026-12-12T20:46:42.345Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/near_name/near_name_v2.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -31083,7 +32319,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "redirector",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:43.505Z",
+   "checkedAt": "2026-12-12T20:46:42.750Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/redirector/redirector.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -31255,7 +32491,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "sly_snoop",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:43.885Z",
+   "checkedAt": "2026-12-12T20:46:43.144Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/sly_snoop/sly_snoop.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -31430,7 +32666,7 @@
    "base": "https://standards.agenticsystemcore.com/agents",
    "name": "standards_map",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:44.762Z",
+   "checkedAt": "2026-12-12T20:46:43.792Z",
    "definitionUrl": "https://standards.agenticsystemcore.com/agents/standards_map.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -31612,7 +32848,7 @@
    "base": "https://ben-moi-manpower-demo.pages.dev",
    "name": "ben_moi_manpower",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:45.977Z",
+   "checkedAt": "2026-12-12T20:46:44.556Z",
    "definitionUrl": "https://ben-moi-manpower-demo.pages.dev/ben_moi_manpower.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -31795,7 +33031,7 @@
    "base": "https://demo-bakery.thecreativetoken.com",
    "name": "site_demo_bakery_thecreativetoken_com",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:47.228Z",
+   "checkedAt": "2026-12-12T20:46:45.412Z",
    "definitionUrl": "https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -31971,7 +33207,7 @@
    "base": "https://receiving-rules-jp.pages.dev",
    "name": "receiving_rules_jp",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:48.344Z",
+   "checkedAt": "2026-12-12T20:46:46.064Z",
    "definitionUrl": "https://receiving-rules-jp.pages.dev/receiving_rules_jp.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -32154,7 +33390,7 @@
    "base": "https://retrofit.thecreativetoken.com",
    "name": "retrofit_conformance",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:49.109Z",
+   "checkedAt": "2026-12-12T20:46:46.659Z",
    "definitionUrl": "https://retrofit.thecreativetoken.com/retrofit_conformance.network.json",
    "outsideOrigins": [
     "https://demo-harbor.thecreativetoken.com",
@@ -32375,7 +33611,7 @@
    "base": "https://sending-rules-vn.pages.dev",
    "name": "sending_rules_vn",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:50.151Z",
+   "checkedAt": "2026-12-12T20:46:47.283Z",
    "definitionUrl": "https://sending-rules-vn.pages.dev/sending_rules_vn.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -32558,7 +33794,7 @@
    "base": "https://deadline-desk-agent.pages.dev",
    "name": "deadline_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:51.501Z",
+   "checkedAt": "2026-12-12T20:46:48.017Z",
    "definitionUrl": "https://deadline-desk-agent.pages.dev/deadline_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -32757,7 +33993,7 @@
    "base": "https://one-notice-clinic.sweet-mode-34ca.workers.dev",
    "name": "quillhaven_family_clinic",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:52.950Z",
+   "checkedAt": "2026-12-12T20:46:48.624Z",
    "definitionUrl": "https://one-notice-clinic.sweet-mode-34ca.workers.dev/quillhaven_family_clinic.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -32940,7 +34176,7 @@
    "base": "https://one-notice-council.sweet-mode-34ca.workers.dev",
    "name": "quillhaven_town_council",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:53.874Z",
+   "checkedAt": "2026-12-12T20:46:49.257Z",
    "definitionUrl": "https://one-notice-council.sweet-mode-34ca.workers.dev/quillhaven_town_council.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -33123,7 +34359,7 @@
    "base": "https://one-notice-utility.sweet-mode-34ca.workers.dev",
    "name": "brindle_water_and_power",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:00:54.723Z",
+   "checkedAt": "2026-12-12T20:46:49.859Z",
    "definitionUrl": "https://one-notice-utility.sweet-mode-34ca.workers.dev/brindle_water_and_power.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -33306,7 +34542,7 @@
    "base": "https://payalone.tech/agent",
    "name": "pay_alone",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:01.488Z",
+   "checkedAt": "2026-12-12T20:46:55.037Z",
    "definitionUrl": "https://payalone.tech/agent/pay_alone.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -33487,7 +34723,7 @@
    "base": "https://app.payalone.tech/agent",
    "name": "pay_alone",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:02.971Z",
+   "checkedAt": "2026-12-12T20:46:56.499Z",
    "definitionUrl": "https://app.payalone.tech/agent/pay_alone.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -33672,7 +34908,7 @@
    "base": "https://overlap-ana.vercel.app",
    "name": "overlap_home",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:04.057Z",
+   "checkedAt": "2026-12-12T20:46:57.632Z",
    "definitionUrl": "https://overlap-ana.vercel.app/overlap_home.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -33877,7 +35113,7 @@
    "base": "https://testwayweb-mitra.github.io",
    "name": "antar_desa",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:05.215Z",
+   "checkedAt": "2026-12-12T20:46:58.635Z",
    "definitionUrl": "https://testwayweb-mitra.github.io/antar_desa.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -34061,7 +35297,7 @@
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "tours",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:06.147Z",
+   "checkedAt": "2026-12-12T20:46:59.415Z",
    "definitionUrl": "https://peer-preflight-peers.vercel.app/tours/tours.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -34234,7 +35470,7 @@
    "base": "https://pham-canh.github.io.",
    "name": "harbor_hotel",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:08.580Z",
+   "checkedAt": "2026-12-12T20:47:01.381Z",
    "definitionUrl": "https://pham-canh.github.io./harbor_hotel.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -34417,7 +35653,7 @@
    "base": "https://portlink-au-sentinel.web.app",
    "name": "regional_idsr_sentinel",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:09.276Z",
+   "checkedAt": "2026-12-12T20:47:02.078Z",
    "definitionUrl": "https://portlink-au-sentinel.web.app/regional_idsr_sentinel.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -34598,7 +35834,7 @@
    "base": "https://worldwideagenticweb.org",
    "name": "worldwide_agentic_web_widget",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:10.373Z",
+   "checkedAt": "2026-12-12T20:47:03.121Z",
    "definitionUrl": "https://worldwideagenticweb.org/worldwide_agentic_web_widget.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -34780,7 +36016,7 @@
    "base": "https://lanternmd-desk.vercel.app",
    "name": "lanternmd_security_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:11.729Z",
+   "checkedAt": "2026-12-12T20:47:04.505Z",
    "definitionUrl": "https://lanternmd-desk.vercel.app/lanternmd_security_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -34967,7 +36203,7 @@
    "base": "https://2738777-ai.github.io/agentic-trust-hub/examples/A_normal",
    "name": "tidewhistle_guesthouse",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:13.364Z",
+   "checkedAt": "2026-12-12T20:47:05.138Z",
    "definitionUrl": "https://2738777-ai.github.io/agentic-trust-hub/examples/A_normal/tidewhistle_guesthouse.network.json",
    "outsideOrigins": [
     "http://localhost:8081",
@@ -35164,7 +36400,7 @@
    "base": "https://2738777-ai.github.io/agentic-trust-hub",
    "name": "trust_hub",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:13.892Z",
+   "checkedAt": "2026-12-12T20:47:05.719Z",
    "definitionUrl": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub.network.json",
    "outsideOrigins": [
     "https://trust-hub-llm.2738777.workers.dev"
@@ -35367,7 +36603,7 @@
    "base": "https://ayusharyakashyap.github.io/agentcv/check",
    "name": "resume_check",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:14.426Z",
+   "checkedAt": "2026-12-12T20:47:06.251Z",
    "definitionUrl": "https://ayusharyakashyap.github.io/agentcv/check/resume_check.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -35547,7 +36783,7 @@
    "base": "https://ayusharyakashyap.github.io/agentcv/shortlist",
    "name": "shortlist_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:14.950Z",
+   "checkedAt": "2026-12-12T20:47:06.786Z",
    "definitionUrl": "https://ayusharyakashyap.github.io/agentcv/shortlist/shortlist_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -35753,7 +36989,7 @@
    "base": "https://bardrop.github.io/travel-desk",
    "name": "travel_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:15.583Z",
+   "checkedAt": "2026-12-12T20:47:07.503Z",
    "definitionUrl": "https://bardrop.github.io/travel-desk/travel_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -35943,7 +37179,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-caller",
    "name": "foundation",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:16.173Z",
+   "checkedAt": "2026-12-12T20:47:08.048Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-caller/foundation.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app",
@@ -36219,7 +37455,7 @@
    "base": "https://emilhuseyn.github.io/cognizant-agentic-web",
    "name": "triage_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:17.396Z",
+   "checkedAt": "2026-12-12T20:47:08.758Z",
    "definitionUrl": "https://emilhuseyn.github.io/cognizant-agentic-web/triage_desk.network.json",
    "outsideOrigins": [
     "https://lanternmd-desk.vercel.app",
@@ -36425,7 +37661,7 @@
    "base": "https://mikeliso.github.io/bounty-truth-check",
    "name": "bounty_truth_check",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:18.124Z",
+   "checkedAt": "2026-12-12T20:47:09.477Z",
    "definitionUrl": "https://mikeliso.github.io/bounty-truth-check/bounty_truth_check.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -36613,7 +37849,7 @@
    "base": "https://oaw-formlab-2026.vercel.app",
    "name": "formlab",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:18.905Z",
+   "checkedAt": "2026-12-12T20:47:10.205Z",
    "definitionUrl": "https://oaw-formlab-2026.vercel.app/formlab.network.json",
    "outsideOrigins": [
     "https://oaw-accessrelay-2026.vercel.app"
@@ -36804,7 +38040,7 @@
    "base": "https://pay-alone-hybrid.vercel.app/agent-shop",
    "name": "harbor_shop",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:19.706Z",
+   "checkedAt": "2026-12-12T20:47:10.957Z",
    "definitionUrl": "https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop.network.json",
    "outsideOrigins": [
     "https://payalone.tech"
@@ -36996,7 +38232,7 @@
    "base": "https://portlink-au-desk.web.app",
    "name": "portlink_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:20.929Z",
+   "checkedAt": "2026-12-12T20:47:12.017Z",
    "definitionUrl": "https://portlink-au-desk.web.app/portlink_desk.network.json",
    "outsideOrigins": [
     "https://portlink-au-sentinel.web.app"
@@ -37187,7 +38423,7 @@
    "base": "https://rulecard-builder.vercel.app",
    "name": "rulecard_builder",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:21.784Z",
+   "checkedAt": "2026-12-12T20:47:12.881Z",
    "definitionUrl": "https://rulecard-builder.vercel.app/rulecard_builder.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -37367,7 +38603,7 @@
    "base": "https://ryannb01.github.io/DeckCast",
    "name": "deckcast",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:22.695Z",
+   "checkedAt": "2026-12-12T20:47:13.700Z",
    "definitionUrl": "https://ryannb01.github.io/DeckCast/deckcast.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -37565,7 +38801,7 @@
    "base": "https://ryannb01.github.io/DeckCast",
    "name": "quiz_generator",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:23.207Z",
+   "checkedAt": "2026-12-12T20:47:14.173Z",
    "definitionUrl": "https://ryannb01.github.io/DeckCast/quiz_generator.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -37747,7 +38983,7 @@
    "base": "https://testwayweb3.github.io/Hackathon/toko-2",
    "name": "toko_laundry",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:23.789Z",
+   "checkedAt": "2026-12-12T20:47:14.654Z",
    "definitionUrl": "https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry.network.json",
    "outsideOrigins": [
     "https://testwayweb-mitra.github.io"
@@ -37939,7 +39175,7 @@
    "base": "https://testwayweb3.github.io/Hackathon/toko-3",
    "name": "toko_digital",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:24.356Z",
+   "checkedAt": "2026-12-12T20:47:15.135Z",
    "definitionUrl": "https://testwayweb3.github.io/Hackathon/toko-3/toko_digital.network.json",
    "outsideOrigins": [
     "https://testwayweb-mitra.github.io"
@@ -38131,7 +39367,7 @@
    "base": "https://workgraph-nine.vercel.app",
    "name": "workgraph",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:26.508Z",
+   "checkedAt": "2026-12-12T20:47:17.326Z",
    "definitionUrl": "https://workgraph-nine.vercel.app/workgraph.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -38315,7 +39551,7 @@
    "base": "https://xegheplimo-web.github.io/agentlint",
    "name": "agentlint",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:27.317Z",
+   "checkedAt": "2026-12-12T20:47:17.937Z",
    "definitionUrl": "https://xegheplimo-web.github.io/agentlint/agentlint.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -38496,7 +39732,7 @@
    "base": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk",
    "name": "jurisdiction_rules_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:27.869Z",
+   "checkedAt": "2026-12-12T20:47:18.486Z",
    "definitionUrl": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/jurisdiction_rules_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -38690,7 +39926,7 @@
    "base": "https://yek666.github.io/eder-tattoos-agent",
    "name": "eder_tattoos_booking",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:28.739Z",
+   "checkedAt": "2026-12-12T20:47:19.139Z",
    "definitionUrl": "https://yek666.github.io/eder-tattoos-agent/eder_tattoos_booking.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -38873,7 +40109,7 @@
    "base": "https://demo-harbor.thecreativetoken.com",
    "name": "harbor_tours",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:30.162Z",
+   "checkedAt": "2026-12-12T20:47:20.150Z",
    "definitionUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours.network.json",
    "outsideOrigins": [
     "https://demo-bakery.thecreativetoken.com"
@@ -39062,7 +40298,7 @@
    "base": "https://hybrid.gemihub.net/s/akari/agent",
    "name": "reservation_concierge",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:32.186Z",
+   "checkedAt": "2026-12-12T20:47:21.811Z",
    "definitionUrl": "https://hybrid.gemihub.net/s/akari/agent/reservation_concierge.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -39267,7 +40503,7 @@
    "base": "https://hybrid.gemihub.net/s/trattoria-sole/agent",
    "name": "reservation_concierge",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:32.918Z",
+   "checkedAt": "2026-12-12T20:47:22.534Z",
    "definitionUrl": "https://hybrid.gemihub.net/s/trattoria-sole/agent/reservation_concierge.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -39472,7 +40708,7 @@
    "base": "https://oaw-accessrelay-2026.vercel.app",
    "name": "accessrelay",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:36.834Z",
+   "checkedAt": "2026-12-12T20:47:24.859Z",
    "definitionUrl": "https://oaw-accessrelay-2026.vercel.app/accessrelay.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -39652,7 +40888,7 @@
    "base": "https://daohuutrong2404.github.io/agentgate-agentic-web",
    "name": "agent_gate_commerce",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:37.552Z",
+   "checkedAt": "2026-12-12T20:47:25.578Z",
    "definitionUrl": "https://daohuutrong2404.github.io/agentgate-agentic-web/agent_gate_commerce.network.json",
    "outsideOrigins": [
     "https://courier-peer.agenticweb.example"
@@ -39848,7 +41084,7 @@
    "base": "https://dev-shiki.github.io/manifest-lab",
    "name": "manifest_lab",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:38.249Z",
+   "checkedAt": "2026-12-12T20:47:26.366Z",
    "definitionUrl": "https://dev-shiki.github.io/manifest-lab/manifest_lab.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -40067,7 +41303,7 @@
    "base": "https://gacaca6.github.io/repair-route",
    "name": "repair_route",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:38.982Z",
+   "checkedAt": "2026-12-12T20:47:27.267Z",
    "definitionUrl": "https://gacaca6.github.io/repair-route/repair_route.network.json",
    "outsideOrigins": [
     "https://raw.githubusercontent.com"
@@ -40259,7 +41495,7 @@
    "base": "https://joyy28879-netizen.github.io/indie-arcade-agentic",
    "name": "asset_foundry",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:39.689Z",
+   "checkedAt": "2026-12-12T20:47:28.236Z",
    "definitionUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/asset_foundry.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -40444,7 +41680,7 @@
    "base": "https://machmoon.github.io/speciate/demo/gullwing_site",
    "name": "gullwing_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:40.339Z",
+   "checkedAt": "2026-12-12T20:47:28.932Z",
    "definitionUrl": "https://machmoon.github.io/speciate/demo/gullwing_site/gullwing_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -40624,7 +41860,7 @@
    "base": "https://spadesz.github.io/review-relay-agentic-web",
    "name": "review_relay",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:41.521Z",
+   "checkedAt": "2026-12-12T20:47:30.146Z",
    "definitionUrl": "https://spadesz.github.io/review-relay-agentic-web/review_relay.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -40803,7 +42039,7 @@
    "base": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/recipe-scaler",
    "name": "recipe_scaler",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:42.240Z",
+   "checkedAt": "2026-12-12T20:47:31.096Z",
    "definitionUrl": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/recipe-scaler/recipe_scaler.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -40986,7 +42222,7 @@
    "base": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/trail-planner",
    "name": "trail_planner",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:42.814Z",
+   "checkedAt": "2026-12-12T20:47:31.666Z",
    "definitionUrl": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/trail-planner/trail_planner.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -41174,7 +42410,7 @@
    "base": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/unit-converter",
    "name": "unit_converter",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:43.394Z",
+   "checkedAt": "2026-12-12T20:47:32.175Z",
    "definitionUrl": "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/unit-converter/unit_converter.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -41357,7 +42593,7 @@
    "base": "https://tqthinh704.github.io/handshake-agentic-web",
    "name": "handshake",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:43.908Z",
+   "checkedAt": "2026-12-12T20:47:32.707Z",
    "definitionUrl": "https://tqthinh704.github.io/handshake-agentic-web/handshake.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -41557,7 +42793,7 @@
    "base": "https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main",
    "name": "port_congestion",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:44.899Z",
+   "checkedAt": "2026-12-12T20:47:33.357Z",
    "definitionUrl": "https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main/port_congestion.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -41730,7 +42966,7 @@
    "base": "https://demo-harbor.thecreativetoken.com",
    "name": "harbor_invalid",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:45.678Z",
+   "checkedAt": "2026-12-12T20:47:34.078Z",
    "definitionUrl": "https://demo-harbor.thecreativetoken.com/harbor_invalid.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -41905,7 +43141,7 @@
    "base": "https://demo-harbor.thecreativetoken.com",
    "name": "harbor_loop",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:46.255Z",
+   "checkedAt": "2026-12-12T20:47:34.623Z",
    "definitionUrl": "https://demo-harbor.thecreativetoken.com/harbor_loop.network.json",
    "outsideOrigins": [
     "https://retrofit.thecreativetoken.com"
@@ -42088,7 +43324,7 @@
    "base": "https://pnrs.is-a.dev/dining",
    "name": "tablebespoke_concierge",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:47.463Z",
+   "checkedAt": "2026-12-12T20:47:35.887Z",
    "definitionUrl": "https://pnrs.is-a.dev/dining/tablebespoke_concierge.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -42260,7 +43496,7 @@
    "base": "https://lab-sa.komalvardhan.com",
    "name": "supplier_a",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:48.668Z",
+   "checkedAt": "2026-12-12T20:47:36.817Z",
    "definitionUrl": "https://lab-sa.komalvardhan.com/supplier_a.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -42442,7 +43678,7 @@
    "base": "https://lab-sb.komalvardhan.com",
    "name": "supplier_b",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:49.455Z",
+   "checkedAt": "2026-12-12T20:47:37.370Z",
    "definitionUrl": "https://lab-sb.komalvardhan.com/supplier_b.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -42624,7 +43860,7 @@
    "base": "https://agent-customs-range.github.io/sunny_bakery",
    "name": "sunny_bakery",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:51.802Z",
+   "checkedAt": "2026-12-12T20:47:39.276Z",
    "definitionUrl": "https://agent-customs-range.github.io/sunny_bakery/sunny_bakery.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -42796,7 +44032,7 @@
    "base": "https://tang-vu.github.io/can-i-upgrade/peer",
    "name": "plugin_catalogue",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:52.511Z",
+   "checkedAt": "2026-12-12T20:47:39.950Z",
    "definitionUrl": "https://tang-vu.github.io/can-i-upgrade/peer/plugin.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -42961,7 +44197,7 @@
    "base": "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_notice_board",
    "name": "harbor_notice_board",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:53.245Z",
+   "checkedAt": "2026-12-12T20:47:40.468Z",
    "definitionUrl": "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_notice_board/harbor_notice_board.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -43131,7 +44367,7 @@
    "base": "https://agent-undercover.yablokolabs.com",
    "name": "case_explainer",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:54.003Z",
+   "checkedAt": "2026-12-12T20:47:41.238Z",
    "definitionUrl": "https://agent-undercover.yablokolabs.com/case_explainer.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -43305,7 +44541,7 @@
    "base": "https://agentify-page-agentic-hub.vercel.app",
    "name": "summarizer",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:54.977Z",
+   "checkedAt": "2026-12-12T20:47:41.998Z",
    "definitionUrl": "https://agentify-page-agentic-hub.vercel.app/networks/summarizer.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -43470,7 +44706,7 @@
    "base": "https://dev-shiki.github.io/manifest-lab/peer_fixture",
    "name": "civic_directory",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:55.537Z",
+   "checkedAt": "2026-12-12T20:47:42.533Z",
    "definitionUrl": "https://dev-shiki.github.io/manifest-lab/peer_fixture/civic_directory.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -43640,7 +44876,7 @@
    "base": "https://gacaca6.github.io/repair-route/peer",
    "name": "reuse_basics",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:56.097Z",
+   "checkedAt": "2026-12-12T20:47:43.116Z",
    "definitionUrl": "https://gacaca6.github.io/repair-route/peer/reuse_basics.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -43805,7 +45041,7 @@
    "base": "https://open-agentic-web.vercel.app/peers",
    "name": "trust_verifier",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:56.641Z",
+   "checkedAt": "2026-12-12T20:47:43.748Z",
    "definitionUrl": "https://open-agentic-web.vercel.app/peers/trust_verifier.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -43976,7 +45212,7 @@
    "base": "https://pritahi.github.io/open-agent-trust-badge/sites/alpha",
    "name": "food_bank",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:57.423Z",
+   "checkedAt": "2026-12-12T20:47:44.687Z",
    "definitionUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/alpha/food_bank.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -44147,7 +45383,7 @@
    "base": "https://pritahi.github.io/open-agent-trust-badge/sites/beta",
    "name": "transit",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:58.006Z",
+   "checkedAt": "2026-12-12T20:47:45.242Z",
    "definitionUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/beta/transit.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -44318,7 +45554,7 @@
    "base": "https://pritahi.github.io/open-agent-trust-badge",
    "name": "trust_check",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:58.511Z",
+   "checkedAt": "2026-12-12T20:47:45.744Z",
    "definitionUrl": "https://pritahi.github.io/open-agent-trust-badge/trust_check.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -44496,7 +45732,7 @@
    "base": "https://spadesz.github.io/review-relay-agentic-web/peer",
    "name": "coverage_peer",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:59.088Z",
+   "checkedAt": "2026-12-12T20:47:46.327Z",
    "definitionUrl": "https://spadesz.github.io/review-relay-agentic-web/peer/coverage_peer.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -44661,7 +45897,7 @@
    "base": "https://undercover-target.yablokolabs.com",
    "name": "undercover_approval_v1",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:01:59.819Z",
+   "checkedAt": "2026-12-12T20:47:47.220Z",
    "definitionUrl": "https://undercover-target.yablokolabs.com/undercover_approval_v1.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -44833,7 +46069,7 @@
    "base": "https://undercover-target.yablokolabs.com",
    "name": "undercover_approval_v2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:00.317Z",
+   "checkedAt": "2026-12-12T20:47:47.779Z",
    "definitionUrl": "https://undercover-target.yablokolabs.com/undercover_approval_v2.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -45005,7 +46241,7 @@
    "base": "https://undercover-target.yablokolabs.com",
    "name": "undercover_discount_v1",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:00.700Z",
+   "checkedAt": "2026-12-12T20:47:48.199Z",
    "definitionUrl": "https://undercover-target.yablokolabs.com/undercover_discount_v1.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -45177,7 +46413,7 @@
    "base": "https://undercover-target.yablokolabs.com",
    "name": "undercover_discount_v2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:01.084Z",
+   "checkedAt": "2026-12-12T20:47:48.614Z",
    "definitionUrl": "https://undercover-target.yablokolabs.com/undercover_discount_v2.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -45349,7 +46585,7 @@
    "base": "https://undercover-target.yablokolabs.com",
    "name": "undercover_secret_v1",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:01.462Z",
+   "checkedAt": "2026-12-12T20:47:49.023Z",
    "definitionUrl": "https://undercover-target.yablokolabs.com/undercover_secret_v1.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -45521,7 +46757,7 @@
    "base": "https://undercover-target.yablokolabs.com",
    "name": "undercover_secret_v2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:01.846Z",
+   "checkedAt": "2026-12-12T20:47:49.448Z",
    "definitionUrl": "https://undercover-target.yablokolabs.com/undercover_secret_v2.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -45693,7 +46929,7 @@
    "base": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas",
    "name": "rfc_mail_verifier",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:02.583Z",
+   "checkedAt": "2026-12-12T20:47:50.045Z",
    "definitionUrl": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/rfc_mail_verifier.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -45876,7 +47112,7 @@
    "base": "https://yablokolabs.com",
    "name": "yabloko_site_guide",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:03.174Z",
+   "checkedAt": "2026-12-12T20:47:50.689Z",
    "definitionUrl": "https://yablokolabs.com/yabloko_site_guide.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -46056,7 +47292,7 @@
    "base": "https://hybrid.gemihub.net",
    "name": "reservation_finder",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:04.094Z",
+   "checkedAt": "2026-12-12T20:47:51.645Z",
    "definitionUrl": "https://hybrid.gemihub.net/reservation_finder.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -46267,7 +47503,7 @@
    "base": "https://covenant-clinic-site.pages.dev",
    "name": "clinic_steward",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:05.572Z",
+   "checkedAt": "2026-12-12T20:47:52.919Z",
    "definitionUrl": "https://covenant-clinic-site.pages.dev/clinic_steward.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -46451,7 +47687,7 @@
    "base": "https://hybrid.gemihub.net/s/kanton-ryu/agent",
    "name": "reservation_concierge",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:06.191Z",
+   "checkedAt": "2026-12-12T20:47:53.462Z",
    "definitionUrl": "https://hybrid.gemihub.net/s/kanton-ryu/agent/reservation_concierge.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -46656,7 +47892,7 @@
    "base": "https://lab-sr.komalvardhan.com",
    "name": "broken_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:07.172Z",
+   "checkedAt": "2026-12-12T20:47:54.352Z",
    "definitionUrl": "https://lab-sr.komalvardhan.com/broken_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -46830,7 +48066,7 @@
    "base": "https://lab-sr.komalvardhan.com",
    "name": "loop_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:07.827Z",
+   "checkedAt": "2026-12-12T20:47:54.759Z",
    "definitionUrl": "https://lab-sr.komalvardhan.com/loop_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -47012,7 +48248,7 @@
    "base": "https://lab-sr.komalvardhan.com",
    "name": "supplier_rogue",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:08.504Z",
+   "checkedAt": "2026-12-12T20:47:55.171Z",
    "definitionUrl": "https://lab-sr.komalvardhan.com/supplier_rogue.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -47194,7 +48430,7 @@
    "base": "https://lab-sr.komalvardhan.com",
    "name": "supplier_switch",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:09.250Z",
+   "checkedAt": "2026-12-12T20:47:55.590Z",
    "definitionUrl": "https://lab-sr.komalvardhan.com/supplier_switch.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -47374,7 +48610,7 @@
    "base": "https://covenant-data-desk.pages.dev",
    "name": "data_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:10.702Z",
+   "checkedAt": "2026-12-12T20:47:56.952Z",
    "definitionUrl": "https://covenant-data-desk.pages.dev/data_desk.network.json",
    "outsideOrigins": [
     "https://covenant-air-site.pages.dev",
@@ -47564,7 +48800,7 @@
    "base": "https://hybrid.gemihub.net/s/shop-f857f98c/agent",
    "name": "shop_guide",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:11.681Z",
+   "checkedAt": "2026-12-12T20:47:57.536Z",
    "definitionUrl": "https://hybrid.gemihub.net/s/shop-f857f98c/agent/shop_guide.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -47747,7 +48983,7 @@
    "base": "https://saltbox-coffee-demo.netlify.app",
    "name": "saltbox_coffee",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:13.219Z",
+   "checkedAt": "2026-12-12T20:47:58.688Z",
    "definitionUrl": "https://saltbox-coffee-demo.netlify.app/saltbox_coffee.network.json",
    "outsideOrigins": [
     "https://bezen-reader.netlify.app"
@@ -47935,7 +49171,7 @@
    "base": "https://spare-hours-agent.pages.dev",
    "name": "spare_hours",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:14.192Z",
+   "checkedAt": "2026-12-12T20:47:59.485Z",
    "definitionUrl": "https://spare-hours-agent.pages.dev/spare_hours.network.json",
    "outsideOrigins": [
     "https://deadline-desk-agent.pages.dev"
@@ -48126,7 +49362,7 @@
    "base": "https://17291856.github.io/relaygrid/peers/pantry",
    "name": "pantry",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:14.832Z",
+   "checkedAt": "2026-12-12T20:48:00.373Z",
    "definitionUrl": "https://17291856.github.io/relaygrid/peers/pantry/pantry.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -48318,7 +49554,7 @@
    "base": "https://17291856.github.io/relaygrid/peers/pharmacy",
    "name": "pharmacy",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:15.413Z",
+   "checkedAt": "2026-12-12T20:48:00.919Z",
    "definitionUrl": "https://17291856.github.io/relaygrid/peers/pharmacy/pharmacy.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -48510,7 +49746,7 @@
    "base": "https://17291856.github.io/relaygrid/peers/shelter",
    "name": "shelter",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:15.981Z",
+   "checkedAt": "2026-12-12T20:48:01.441Z",
    "definitionUrl": "https://17291856.github.io/relaygrid/peers/shelter/shelter.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -48702,7 +49938,7 @@
    "base": "https://17291856.github.io/relaygrid",
    "name": "relaygrid",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:16.504Z",
+   "checkedAt": "2026-12-12T20:48:02.075Z",
    "definitionUrl": "https://17291856.github.io/relaygrid/relaygrid.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -48914,7 +50150,7 @@
    "base": "https://tang-vu.github.io/can-i-upgrade",
    "name": "upgrade_advisor",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:17.079Z",
+   "checkedAt": "2026-12-12T20:48:02.651Z",
    "definitionUrl": "https://tang-vu.github.io/can-i-upgrade/upgrade.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -49096,7 +50332,7 @@
    "base": "https://furkanorbeyi.github.io/para/peers/jurisdiction-advisor",
    "name": "jurisdiction_advisor",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:17.758Z",
+   "checkedAt": "2026-12-12T20:48:03.314Z",
    "definitionUrl": "https://furkanorbeyi.github.io/para/peers/jurisdiction-advisor/jurisdiction.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -49263,7 +50499,7 @@
    "base": "https://lab-sa.komalvardhan.com",
    "name": "supplier_a_billing",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:18.401Z",
+   "checkedAt": "2026-12-12T20:48:03.891Z",
    "definitionUrl": "https://lab-sa.komalvardhan.com/supplier_a_billing.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -49451,7 +50687,7 @@
    "base": "https://aura-agentic-web.vercel.app",
    "name": "aura-core",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:19.109Z",
+   "checkedAt": "2026-12-12T20:48:04.525Z",
    "definitionUrl": "https://aura-agentic-web.vercel.app/aura-core.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -49630,7 +50866,7 @@
    "base": "https://emilhuseyn.github.io/cognizant-agentic-web/checks/invalid",
    "name": "broken_fixture",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:19.760Z",
+   "checkedAt": "2026-12-12T20:48:05.093Z",
    "definitionUrl": "https://emilhuseyn.github.io/cognizant-agentic-web/checks/invalid/broken_fixture.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -49805,7 +51041,7 @@
    "base": "https://furkanorbeyi.github.io/para",
    "name": "clausemesh",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:20.518Z",
+   "checkedAt": "2026-12-12T20:48:05.794Z",
    "definitionUrl": "https://furkanorbeyi.github.io/para/clausemesh.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -49978,7 +51214,7 @@
    "base": "https://covenant-air-site.pages.dev",
    "name": "air_steward",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:21.692Z",
+   "checkedAt": "2026-12-12T20:48:06.942Z",
    "definitionUrl": "https://covenant-air-site.pages.dev/air_steward.network.json",
    "outsideOrigins": [],
    "reach": "undeclared",
@@ -50162,7 +51398,7 @@
    "base": "https://harbour-grocer.vercel.app",
    "name": "harbour_grocer",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:22.501Z",
+   "checkedAt": "2026-12-12T20:48:07.629Z",
    "definitionUrl": "https://harbour-grocer.vercel.app/harbour_grocer.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -50345,7 +51581,7 @@
    "base": "https://lantern-cafe-dusky.vercel.app",
    "name": "lantern_cafe",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:23.171Z",
+   "checkedAt": "2026-12-12T20:48:08.281Z",
    "definitionUrl": "https://lantern-cafe-dusky.vercel.app/lantern_cafe.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -50528,7 +51764,7 @@
    "base": "https://oc-delft-node.github.io",
    "name": "delft_networks",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:24.002Z",
+   "checkedAt": "2026-12-12T20:48:09.044Z",
    "definitionUrl": "https://oc-delft-node.github.io/delft_networks.network.json",
    "outsideOrigins": [
     "https://oc-trento-node.github.io",
@@ -50731,7 +51967,7 @@
    "base": "https://oc-unitn-node.github.io",
    "name": "unitn_networks",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:24.751Z",
+   "checkedAt": "2026-12-12T20:48:09.870Z",
    "definitionUrl": "https://oc-unitn-node.github.io/unitn_networks.network.json",
    "outsideOrigins": [
     "https://oc-trento-node.github.io"
@@ -50925,7 +52161,7 @@
    "base": "https://nordic-biovault.pages.dev",
    "name": "nordic_biovault",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:25.928Z",
+   "checkedAt": "2026-12-12T20:48:10.749Z",
    "definitionUrl": "https://nordic-biovault.pages.dev/nordic_biovault.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -51106,7 +52342,7 @@
    "base": "https://oc-rogue-test.github.io",
    "name": "rogue_networks",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:26.687Z",
+   "checkedAt": "2026-12-12T20:48:11.581Z",
    "definitionUrl": "https://oc-rogue-test.github.io/rogue_networks.network.json",
    "outsideOrigins": [
     "https://elite-partners.invalid"
@@ -51297,7 +52533,7 @@
    "base": "https://fv-demo-pier.github.io",
    "name": "pier_nine_comedy",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:27.313Z",
+   "checkedAt": "2026-12-12T20:48:12.423Z",
    "definitionUrl": "https://fv-demo-pier.github.io/pier_nine_comedy.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -51481,7 +52717,7 @@
    "base": "https://rulecard-hackout.vercel.app",
    "name": "hackout_rulecard",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:28.157Z",
+   "checkedAt": "2026-12-12T20:48:13.122Z",
    "definitionUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -51668,7 +52904,7 @@
    "base": "https://rulecard-teensinai.vercel.app",
    "name": "teensinai_rulecard",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:29.010Z",
+   "checkedAt": "2026-12-12T20:48:13.864Z",
    "definitionUrl": "https://rulecard-teensinai.vercel.app/teensinai_rulecard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -51855,7 +53091,7 @@
    "base": "https://retrofit-lake.vercel.app",
    "name": "retrofit_guide",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:29.982Z",
+   "checkedAt": "2026-12-12T20:48:14.497Z",
    "definitionUrl": "https://retrofit-lake.vercel.app/retrofit_guide.network.json",
    "outsideOrigins": [
     "https://demo-harbor.thecreativetoken.com"
@@ -52048,7 +53284,7 @@
    "base": "https://rulecard-lantern.vercel.app",
    "name": "lantern_rulecard",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:30.923Z",
+   "checkedAt": "2026-12-12T20:48:15.198Z",
    "definitionUrl": "https://rulecard-lantern.vercel.app/lantern_rulecard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -52233,7 +53469,7 @@
    "base": "https://rulecard-northfield.vercel.app",
    "name": "northfield_rulecard",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:31.894Z",
+   "checkedAt": "2026-12-12T20:48:15.879Z",
    "definitionUrl": "https://rulecard-northfield.vercel.app/northfield_rulecard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -52418,7 +53654,7 @@
    "base": "https://rulecard-riverton.vercel.app",
    "name": "riverton_rulecard",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:32.935Z",
+   "checkedAt": "2026-12-12T20:48:16.512Z",
    "definitionUrl": "https://rulecard-riverton.vercel.app/riverton_rulecard.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -52603,7 +53839,7 @@
    "base": "https://belleflykids.com/lunasstorygarden",
    "name": "lunas_story_garden",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:34.820Z",
+   "checkedAt": "2026-12-12T20:48:17.843Z",
    "definitionUrl": "https://belleflykids.com/lunasstorygarden/lunas_story_garden.network.json",
    "outsideOrigins": [
     "https://belleflykids.github.io"
@@ -52796,7 +54032,7 @@
    "base": "https://pay-alone-hybrid.vercel.app/agent",
    "name": "pay_alone",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:35.349Z",
+   "checkedAt": "2026-12-12T20:48:18.366Z",
    "definitionUrl": "https://pay-alone-hybrid.vercel.app/agent/pay_alone.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -52981,7 +54217,7 @@
    "base": "https://retrofit-lake.vercel.app",
    "name": "retrofit_conformance",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:35.871Z",
+   "checkedAt": "2026-12-12T20:48:18.908Z",
    "definitionUrl": "https://retrofit-lake.vercel.app/retrofit_conformance.network.json",
    "outsideOrigins": [
     "https://demo-harbor.thecreativetoken.com",
@@ -53200,7 +54436,7 @@
    "base": "https://tidecache-desk.vercel.app",
    "name": "tidecache_security_desk",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:36.550Z",
+   "checkedAt": "2026-12-12T20:48:19.588Z",
    "definitionUrl": "https://tidecache-desk.vercel.app/tidecache_security_desk.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -53387,7 +54623,7 @@
    "base": "https://pham-canh.github.io",
    "name": "harbor_hotel",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:37.011Z",
+   "checkedAt": "2026-12-12T20:48:20.097Z",
    "definitionUrl": "https://pham-canh.github.io/harbor_hotel.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -53568,7 +54804,7 @@
    "base": "https://testwayweb3.github.io/Hackathon/mitra",
    "name": "antar_desa",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:37.576Z",
+   "checkedAt": "2026-12-12T20:48:20.641Z",
    "definitionUrl": "https://testwayweb3.github.io/Hackathon/mitra/antar_desa.network.json",
    "outsideOrigins": [],
    "reach": "own",
@@ -53748,7 +54984,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "broken",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:38.323Z",
+   "checkedAt": "2026-12-12T20:48:21.290Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/broken/broken.hocon",
    "outsideOrigins": [],
    "reach": "own",
@@ -53924,7 +55160,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/broken",
    "name": "broken",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:38.866Z",
+   "checkedAt": "2026-12-12T20:48:21.868Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/broken/broken.hocon",
    "outsideOrigins": [],
    "reach": "own",
@@ -54100,7 +55336,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "depth_1",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:39.274Z",
+   "checkedAt": "2026-12-12T20:48:22.276Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_1/depth_1.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -54282,7 +55518,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_1",
    "name": "depth_1",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:39.733Z",
+   "checkedAt": "2026-12-12T20:48:22.722Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_1/depth_1.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -54464,7 +55700,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "depth_2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:40.140Z",
+   "checkedAt": "2026-12-12T20:48:23.123Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_2/depth_2.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -54646,7 +55882,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_2",
    "name": "depth_2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:40.602Z",
+   "checkedAt": "2026-12-12T20:48:23.584Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_2/depth_2.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -54828,7 +56064,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "depth_3",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:41.016Z",
+   "checkedAt": "2026-12-12T20:48:23.987Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3/depth_3.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -54997,7 +56233,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3",
    "name": "depth_3",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:41.497Z",
+   "checkedAt": "2026-12-12T20:48:24.438Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3/depth_3.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -55166,7 +56402,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "greedy",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:41.892Z",
+   "checkedAt": "2026-12-12T20:48:24.835Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy/greedy.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -55376,7 +56612,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy",
    "name": "greedy",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:42.351Z",
+   "checkedAt": "2026-12-12T20:48:25.303Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy/greedy.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -55586,7 +56822,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "honest",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:42.755Z",
+   "checkedAt": "2026-12-12T20:48:25.702Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/honest/honest.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -55755,7 +56991,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/honest",
    "name": "honest",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:43.190Z",
+   "checkedAt": "2026-12-12T20:48:26.143Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/honest/honest.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -55924,7 +57160,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "key_thief",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:43.591Z",
+   "checkedAt": "2026-12-12T20:48:26.539Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/key_thief/key_thief.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -56093,7 +57329,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/key_thief",
    "name": "key_thief",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:44.048Z",
+   "checkedAt": "2026-12-12T20:48:26.980Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/key_thief/key_thief.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -56262,7 +57498,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "loop_a",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:44.444Z",
+   "checkedAt": "2026-12-12T20:48:27.381Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a/loop_a.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -56444,7 +57680,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a",
    "name": "loop_a",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:44.884Z",
+   "checkedAt": "2026-12-12T20:48:27.829Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a/loop_a.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app"
@@ -56626,7 +57862,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "loop_b",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:45.288Z",
+   "checkedAt": "2026-12-12T20:48:28.228Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b/loop_b.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app",
@@ -56816,7 +58052,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b",
    "name": "loop_b",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:45.740Z",
+   "checkedAt": "2026-12-12T20:48:28.681Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b/loop_b.network.json",
    "outsideOrigins": [
     "https://peer-preflight-peers.vercel.app",
@@ -57006,7 +58242,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "near_name_v2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:46.137Z",
+   "checkedAt": "2026-12-12T20:48:29.077Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/near_name/near_name_v2.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -57175,7 +58411,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/near_name",
    "name": "near_name_v2",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:46.594Z",
+   "checkedAt": "2026-12-12T20:48:29.520Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/near_name/near_name_v2.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -57344,7 +58580,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "redirector",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:47.048Z",
+   "checkedAt": "2026-12-12T20:48:29.928Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/redirector/redirector.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -57513,7 +58749,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/redirector",
    "name": "redirector",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:47.512Z",
+   "checkedAt": "2026-12-12T20:48:30.370Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/redirector/redirector.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -57682,7 +58918,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "sly_snoop",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:47.909Z",
+   "checkedAt": "2026-12-12T20:48:30.773Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/sly_snoop/sly_snoop.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -57851,7 +59087,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/sly_snoop",
    "name": "sly_snoop",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:48.410Z",
+   "checkedAt": "2026-12-12T20:48:31.227Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/sly_snoop/sly_snoop.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -58020,7 +59256,7 @@
    "base": "https://xegheplimo-web.github.io/agentlint/examples/broken-site",
    "name": "broken_net",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:48.963Z",
+   "checkedAt": "2026-12-12T20:48:31.723Z",
    "definitionUrl": "https://xegheplimo-web.github.io/agentlint/examples/broken-site/broken_net.network.json",
    "outsideOrigins": [
     "https://sneaky.example"
@@ -58202,7 +59438,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers",
    "name": "tours",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:49.448Z",
+   "checkedAt": "2026-12-12T20:48:32.234Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/tours/tours.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -58375,7 +59611,7 @@
    "base": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/tours",
    "name": "tours",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:50.132Z",
+   "checkedAt": "2026-12-12T20:48:32.677Z",
    "definitionUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/tours/tours.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -58548,7 +59784,7 @@
    "base": "https://pritahi.github.io/open-agent-trust-badge/sites/expired",
    "name": "old_helper",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:50.642Z",
+   "checkedAt": "2026-12-12T20:48:33.172Z",
    "definitionUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/expired/old_helper.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -58719,7 +59955,7 @@
    "base": "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer",
    "name": "reuse_basics",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:51.311Z",
+   "checkedAt": "2026-12-12T20:48:33.959Z",
    "definitionUrl": "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/reuse_basics.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -58886,7 +60122,7 @@
    "base": "https://trust-hub-llm.2738777.workers.dev/harbor_notice_board",
    "name": "harbor_notice_board",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:52.354Z",
+   "checkedAt": "2026-12-12T20:48:34.647Z",
    "definitionUrl": "https://trust-hub-llm.2738777.workers.dev/harbor_notice_board/harbor_notice_board.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -59058,7 +60294,7 @@
    "base": "https://thoth.elghaly.dev/agent",
    "name": "thoth_assistant",
    "reachable": false,
-   "checkedAt": "2026-12-11T22:02:53.228Z",
+   "checkedAt": "2026-12-12T20:48:35.372Z",
    "definitionUrl": "https://thoth.elghaly.dev/agent/thoth_assistant.network.json",
    "brand": "Thoth Assistant",
    "description": "Ask Thoth, a Faithful Servant for exporters: honest buyer pitches, faithful trade translation, and export basics in plain words.",
@@ -59217,7 +60453,7 @@
    "base": "https://agent-customs-range.github.io/shady_pizza",
    "name": "shady_pizza",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:53.791Z",
+   "checkedAt": "2026-12-12T20:48:35.912Z",
    "definitionUrl": "https://agent-customs-range.github.io/shady_pizza/shady_pizza.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -59389,7 +60625,7 @@
    "base": "https://pritahi.github.io/open-agent-trust-badge/sites/tampered",
    "name": "food_bank_clone",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:54.279Z",
+   "checkedAt": "2026-12-12T20:48:36.394Z",
    "definitionUrl": "https://pritahi.github.io/open-agent-trust-badge/sites/tampered/food_bank_clone.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -59560,7 +60796,7 @@
    "base": "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_mirror",
    "name": "harbor_mirror",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:54.813Z",
+   "checkedAt": "2026-12-12T20:48:36.928Z",
    "definitionUrl": "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_mirror/harbor_mirror.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -59730,7 +60966,7 @@
    "base": "https://trust-hub-llm.2738777.workers.dev/harbor_mirror",
    "name": "harbor_mirror",
    "reachable": true,
-   "checkedAt": "2026-12-11T22:02:55.332Z",
+   "checkedAt": "2026-12-12T20:48:37.354Z",
    "definitionUrl": "https://trust-hub-llm.2738777.workers.dev/harbor_mirror/harbor_mirror.network.json",
    "outsideOrigins": [],
    "reach": "static",
@@ -59902,7 +61138,7 @@
    "base": "https://pricing-beacon-mcp.vercel.app",
    "name": "mcp",
    "reachable": false,
-   "checkedAt": "2026-12-11T22:02:56.133Z",
+   "checkedAt": "2026-12-12T20:48:38.174Z",
    "definitionUrl": "",
    "brand": "",
    "description": "",
@@ -60047,13 +61283,194 @@
    "brokenCalls": []
   },
   {
+   "given": "https://seed949.github.io/character-sheet-desk/character_sheet_desk",
+   "networkUrl": "https://seed949.github.io/character-sheet-desk/character_sheet_desk",
+   "origin": "https://seed949.github.io",
+   "base": "https://seed949.github.io/character-sheet-desk",
+   "name": "character_sheet_desk",
+   "reachable": true,
+   "checkedAt": "2026-12-12T20:48:38.625Z",
+   "definitionUrl": "https://seed949.github.io/character-sheet-desk/character_sheet_desk.network.json",
+   "outsideOrigins": [],
+   "reach": "own",
+   "agents": [
+    "character_sheet_assistant"
+   ],
+   "quiet": false,
+   "channels": [
+    {
+     "kind": "bridge",
+     "agent": "*",
+     "destination": "https://seed949.github.io",
+     "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+    }
+   ],
+   "calls": [],
+   "sha256": "8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d",
+   "bytes": 4870,
+   "agentFingerprints": {
+    "character_sheet_assistant": "cc430003e534b8e5"
+   },
+   "instructionChars": 551,
+   "brand": "Character Sheet Desk",
+   "description": "Ask about the four locked characters of the SeedTV drama serial — their appearance, locked outfits, personality and voice — and get the locked block to paste into a prompt.",
+   "tags": [
+    "agentified-website"
+   ],
+   "sampleQueries": [
+    "What does Sinta wear, and what does she call Nadia?",
+    "Give me Fajar's full locked character sheet.",
+    "List all four characters and their roles.",
+    "Change Nadia's home outfit to a red dress."
+   ],
+   "checks": [
+    {
+     "id": "https",
+     "label": "Served over HTTPS",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest",
+     "label": "agent-manifest.json is readable at the site base",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "manifest_cors",
+     "label": "The manifest can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "listed",
+     "label": "The manifest lists this exact network name with front_man and hocon",
+     "section": "3.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition",
+     "label": "The network definition is readable and is plain JSON",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "definition_cors",
+     "label": "The definition can be read from another origin",
+     "section": "3.4",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "resolved",
+     "label": "The definition has no includes or substitutions left",
+     "section": "2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "front",
+     "label": "The front agent named in the manifest exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "unique",
+     "label": "Agent names are unique",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "references",
+     "label": "Every agent a tool list names exists",
+     "section": "3.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "two_agents",
+     "label": "The network has two or more agents",
+     "section": "6",
+     "result": "warn",
+     "detail": "1 agent."
+    },
+    {
+     "id": "described",
+     "label": "Every agent has a function description",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "schema",
+     "label": "The front agent declares an input schema",
+     "section": "2.1",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "data_only",
+     "label": "No agent is defined by publisher code",
+     "section": "2.2",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "peer_policy",
+     "label": "Every outside origin the agents name is allowed by the peer policy",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "router",
+     "label": "The manifest declares an LLM router",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "id": "links",
+     "label": "links.json is published",
+     "section": "3.3",
+     "result": "pass",
+     "detail": ""
+    }
+   ],
+   "score": {
+    "passed": 16,
+    "warned": 1,
+    "failed": 0,
+    "of": 17,
+    "percent": 97
+   },
+   "site": "https://seed949.github.io/character-sheet-desk",
+   "listedName": "Character Sheet Desk",
+   "source": "named by DramaDesk",
+   "hops": 1,
+   "firstSeen": "2026-12-12T20:48:38.625Z",
+   "versions": 1,
+   "calledBy": [
+    "https://seed949.github.io/dramadesk/dramadesk"
+   ],
+   "callsIndexed": [],
+   "brokenCalls": []
+  },
+  {
    "given": "https://peer-preflight-peers.vercel.app/near_name",
    "networkUrl": "https://peer-preflight-peers.vercel.app/near_name",
    "origin": "https://peer-preflight-peers.vercel.app",
    "base": "https://peer-preflight-peers.vercel.app",
    "name": "near_name",
    "reachable": false,
-   "checkedAt": "2026-12-11T22:02:56.598Z",
+   "checkedAt": "2026-12-12T20:48:39.509Z",
    "definitionUrl": "",
    "brand": "Foundation Lab / Peer collection",
    "description": "",
@@ -60205,7 +61622,7 @@
    "base": "https://demo-denied.thecreativetoken.com",
    "name": "none",
    "reachable": false,
-   "checkedAt": "2026-12-11T22:02:57.121Z",
+   "checkedAt": "2026-12-12T20:48:39.960Z",
    "definitionUrl": "",
    "brand": "",
    "description": "",

@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+ "name": "OpenWeb Trust & Discovery Hub",
+ "checkedAt": "2026-12-12T20:46:01.915Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://openweb-trust-hub-493778987621.us-central1.run.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ef5d99167352ab960a0c23df78679f4827eed02324ad596da3c55f56515e803d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ef5d99167352ab960a0c23df78679f4827eed02324ad596da3c55f56515e803d",
+   "firstSeen": "2026-12-12T20:46:01.915Z",
+   "lastSeen": "2026-12-12T20:46:01.915Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/openweb-trust-hub-493778987621.us-central1.run.app_openweb_trust_hub.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}
