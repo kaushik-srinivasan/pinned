@@ -1,0 +1,41 @@
+{
+ "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
+ "name": "MoMo Proof",
+ "checkedAt": "2026-12-13T20:01:17.498Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "momo_advocate",
+   "destination": "https://demo-lender-oaw.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://momo-proof-oaw.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
+   "firstSeen": "2026-12-13T20:01:17.498Z",
+   "lastSeen": "2026-12-13T20:01:17.498Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/momo-proof-oaw.vercel.app_momo_proof.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lease-law-desk.pages.dev/korean_lease_law",
  "name": "Lease Law Desk",
- "checkedAt": "2026-12-12T20:45:59.540Z",
+ "checkedAt": "2026-12-13T20:01:12.699Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-ae6e45374c9ec4edaf9bc18322d8cfb016e0d41e342197dba4f31bb3dca0ceb0",
    "firstSeen": "2026-12-12T20:45:59.540Z",
-   "lastSeen": "2026-12-12T20:45:59.540Z"
+   "lastSeen": "2026-12-13T20:01:12.699Z"
   }
  ],
  "changedRecently": false,

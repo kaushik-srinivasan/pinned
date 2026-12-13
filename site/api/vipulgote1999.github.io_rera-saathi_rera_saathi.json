@@ -1,0 +1,150 @@
+{
+ "networkUrl": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+ "name": "RERA Saathi",
+ "checkedAt": "2026-12-13T20:01:18.673Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_registry_state, website_search_projects, website_check_project, website_compare_projects, website_parse_and_add_project, website_get_area_guidance_value, website_get_city_price_trend, website_get_locality_pulse, website_find_similar_projects, website_get_builder_profile, website_get_project_internals, website_quote_price_per_sqft, website_get_question_list, website_update_question_list, website_seal_receipt",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_registry_state, website_search_projects, website_check_project, website_compare_projects, website_parse_and_add_project, website_get_area_guidance_value, website_get_city_price_trend, website_get_locality_pulse, website_find_similar_projects, website_get_builder_profile, website_get_project_internals, website_quote_price_per_sqft, website_get_question_list, website_update_question_list, website_seal_receipt.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "rera_saathi_assistant",
+   "destination": "https://vipulgote1999.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "rera_saathi_assistant",
+   "destination": "http://127.0.0.1:8081",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_registry_state",
+   "destination": "website_get_registry_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_projects",
+   "destination": "website_search_projects",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_project",
+   "destination": "website_check_project",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_projects",
+   "destination": "website_compare_projects",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_parse_and_add_project",
+   "destination": "website_parse_and_add_project",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_area_guidance_value",
+   "destination": "website_get_area_guidance_value",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_city_price_trend",
+   "destination": "website_get_city_price_trend",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_locality_pulse",
+   "destination": "website_get_locality_pulse",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_similar_projects",
+   "destination": "website_find_similar_projects",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_builder_profile",
+   "destination": "website_get_builder_profile",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_project_internals",
+   "destination": "website_get_project_internals",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_quote_price_per_sqft",
+   "destination": "website_quote_price_per_sqft",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_question_list",
+   "destination": "website_get_question_list",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_update_question_list",
+   "destination": "website_update_question_list",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_receipt",
+   "destination": "website_seal_receipt",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://vipulgote1999.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
+   "firstSeen": "2026-12-13T20:01:18.673Z",
+   "lastSeen": "2026-12-13T20:01:18.673Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/vipulgote1999.github.io_rera-saathi_rera_saathi.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

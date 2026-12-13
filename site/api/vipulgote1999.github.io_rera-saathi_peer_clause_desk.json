@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://vipulgote1999.github.io/rera-saathi/peer/clause_desk",
+ "name": "Clause Desk Assistant",
+ "checkedAt": "2026-12-13T20:08:13.950Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_clause_library, website_explain_clause",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_clause_library, website_explain_clause.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_clause_library",
+   "destination": "website_get_clause_library",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_explain_clause",
+   "destination": "website_explain_clause",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://vipulgote1999.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f640854f8553f411e756837fb60f44ac91adca94a1a81b2f4a10e2dd620922dc",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f640854f8553f411e756837fb60f44ac91adca94a1a81b2f4a10e2dd620922dc",
+   "firstSeen": "2026-12-13T20:08:13.950Z",
+   "lastSeen": "2026-12-13T20:08:13.950Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/vipulgote1999.github.io_rera-saathi_peer_clause_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

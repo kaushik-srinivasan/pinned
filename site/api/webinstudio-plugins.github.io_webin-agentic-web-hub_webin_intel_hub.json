@@ -1,0 +1,96 @@
+{
+ "networkUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+ "name": "Webin Agentic Intel Hub",
+ "checkedAt": "2026-12-13T20:01:22.225Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_hub_state, website_save_audit_note, website_seal_audit_dossier, website_fetch_ai_mcp_intel, website_scan_mcp_config, website_fetch_kr_corporate_signals, website_fetch_saas_pricing",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_hub_state, website_save_audit_note, website_seal_audit_dossier, website_fetch_ai_mcp_intel, website_scan_mcp_config, website_fetch_kr_corporate_signals, website_fetch_saas_pricing.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "coordinator_agent",
+   "destination": "https://agent-atlas-phi.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_hub_state",
+   "destination": "website_get_hub_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_save_audit_note",
+   "destination": "website_save_audit_note",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_audit_dossier",
+   "destination": "website_seal_audit_dossier",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_fetch_ai_mcp_intel",
+   "destination": "website_fetch_ai_mcp_intel",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_scan_mcp_config",
+   "destination": "website_scan_mcp_config",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_fetch_kr_corporate_signals",
+   "destination": "website_fetch_kr_corporate_signals",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_fetch_saas_pricing",
+   "destination": "website_fetch_saas_pricing",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://webinstudio-plugins.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-bd8aa00d40c12341314a8f419e7d29bb619ca3b879cb6efb385693057053a59f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-bd8aa00d40c12341314a8f419e7d29bb619ca3b879cb6efb385693057053a59f",
+   "firstSeen": "2026-12-13T20:01:22.225Z",
+   "lastSeen": "2026-12-13T20:01:22.225Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/webinstudio-plugins.github.io_webin-agentic-web-hub_webin_intel_hub.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

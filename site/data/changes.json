@@ -1,6 +1,36 @@
 {
  "changes": [
   {
+   "networkUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+   "name": "OpenWeb Trust & Discovery Hub",
+   "at": "2026-12-13T20:01:16.283Z",
+   "from": "ef5d99167352ab960a0c23df78679f4827eed02324ad596da3c55f56515e803d",
+   "to": "5e8c3f7f248b0c95eabd60c1fd91f48c34bc47c94f40dae4fa951ab9d7cbbb38",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_portal_state, website_discover_agents, website_verify_agent_trust, website_translate_protocol_adapter",
+    "agents edited: trust_discovery_concierge, protocol_adapter_specialist",
+    "new ways out: code website_get_portal_state (used by website_get_portal_state); code website_discover_agents (used by website_discover_agents); code website_verify_agent_trust (used by website_verify_agent_trust); code website_translate_protocol_adapter (used by website_translate_protocol_adapter)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-13T19:57:53.843Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid (tool log_question, used by shifty_desk)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
    "name": "Synthetic Panel",
    "at": "2026-12-12T20:46:33.470Z",

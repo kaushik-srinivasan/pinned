@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-13",
+ "crawls": 1,
+ "counted": 11,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+   "name": "OpenWeb Trust & Discovery Hub",
+   "origin": "https://openweb-trust-hub-493778987621.us-central1.run.app",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_get_portal_state, website_discover_agents, website_verify_agent_trust, website_translate_protocol_adapter"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: trust_discovery_concierge, protocol_adapter_specialist"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_get_portal_state; code website_discover_agents; code website_verify_agent_trust; code website_translate_protocol_adapter"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Don't call"
+    }
+   ],
+   "fromSha": "ef5d99167352ab960a0c23df78679f4827eed02324ad596da3c55f56515e803d",
+   "toSha": "5e8c3f7f248b0c95eabd60c1fd91f48c34bc47c94f40dae4fa951ab9d7cbbb38"
+  },
+  {
+   "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "name": "HydroGrid Open Agentic Desk",
+   "origin": "https://hydrogrid-agentic-desk.vercel.app",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: hydrogrid_assistant (found through: proposed for the public list in pull request #214)"
+    }
+   ],
+   "toSha": "63d167390cce36c3e6166b059c976f7b92ec85df80e3189cecc8772b59fbbe28"
+  },
+  {
+   "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
+   "name": "MoMo Proof",
+   "origin": "https://momo-proof-oaw.vercel.app",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: momo_advocate, statement_reader, cashflow_summariser (found through: proposed for the public list in pull request #210)"
+    }
+   ],
+   "toSha": "6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa"
+  },
+  {
+   "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "name": "Demo Lender (Fictional)",
+   "origin": "https://demo-lender-oaw.vercel.app",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: lender_underwriter, offer_clerk (found through: proposed for the public list in pull request #210)"
+    }
+   ],
+   "toSha": "1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c"
+  },
+  {
+   "networkUrl": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+   "name": "RERA Saathi",
+   "origin": "https://vipulgote1999.github.io",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 17 agents: rera_saathi_assistant, rera_sahayak, website_get_registry_state, website_search_projects, website_check_project, website_compare_projects, website_parse_and_add_project, website_get_area_guidance_value, website_get_city_price_trend, website_get_locality_pulse, website_find_similar_projects, website_get_builder_profile, website_get_project_internals, website_quote_price_per_sqft, website_get_question_list, website_update_question_list, website_seal_receipt (found through: proposed for the public list in pull request #207)"
+    }
+   ],
+   "toSha": "d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f"
+  },
+  {
+   "networkUrl": "https://steward-home.pages.dev/steward",
+   "name": "Steward",
+   "origin": "https://steward-home.pages.dev",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 16 agents: steward, safety_check, travel_rights, look_into, words, website_get_household_summary, website_add_household_entry, website_update_household_entry, website_delete_everything, website_compose_request, website_get_steward_card, website_ask_steward, website_get_my_things, website_get_food_profile, website_get_my_trips, website_get_home_area (found through: proposed for the public list in pull request #206)"
+    }
+   ],
+   "toSha": "b2084153d610faf474368ff52f644036ad6e050c6dc7568a492eaf74d1d81b2e"
+  },
+  {
+   "networkUrl": "https://saffron-table-demo-87x.pages.dev/saffron_table",
+   "name": "Saffron Table (demo café)",
+   "origin": "https://saffron-table-demo-87x.pages.dev",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: saffron_table_assistant, website_get_menu, website_filter_dishes, website_add_to_cart, website_set_cart_quantities, website_place_demo_order (found through: proposed for the public list in pull request #206)"
+    }
+   ],
+   "toSha": "b44535ad468dd9e40f64f0226937f454aa6ade8e33e4e9284a24f583295f8400"
+  },
+  {
+   "networkUrl": "https://trido.vercel.app/trido_classroom",
+   "name": "Trido",
+   "origin": "https://trido.vercel.app",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: trido_assistant, lesson_designer, assessment_designer, inclusion_coach (found through: proposed for the public list in pull request #205)"
+    }
+   ],
+   "toSha": "5b2f608055a90d6f434d63c669baff1f309af1203d6fe944d9bccc717d3a67ba"
+  },
+  {
+   "networkUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+   "name": "Webin Agentic Intel Hub",
+   "origin": "https://webinstudio-plugins.github.io",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 10 agents: coordinator_agent, ai_security_finops_agent, market_intelligence_agent, website_get_hub_state, website_save_audit_note, website_seal_audit_dossier, website_fetch_ai_mcp_intel, website_scan_mcp_config, website_fetch_kr_corporate_signals, website_fetch_saas_pricing (found through: proposed for the public list in pull request #204)"
+    }
+   ],
+   "toSha": "bd8aa00d40c12341314a8f419e7d29bb619ca3b879cb6efb385693057053a59f"
+  },
+  {
+   "networkUrl": "https://raw.githubusercontent.com/Manu577228/HydroGrid/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/exercise_review",
+   "name": "HydroGrid Exercise Evidence Reviewer",
+   "origin": "https://raw.githubusercontent.com",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: exercise_evidence_reviewer (found through: named by HydroGrid Open Agentic Desk)"
+    }
+   ],
+   "toSha": "5627a744f7f4f5d8c2f7255dac409a8f7035a74796a5615c486509b045729f24"
+  },
+  {
+   "networkUrl": "https://vipulgote1999.github.io/rera-saathi/peer/clause_desk",
+   "name": "Clause Desk Assistant",
+   "origin": "https://vipulgote1999.github.io",
+   "at": "2026-12-13T20:08:15.335Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: clause_explainer, website_get_clause_library, website_explain_clause (found through: named by RERA Saathi)"
+    }
+   ],
+   "toSha": "f640854f8553f411e756837fb60f44ac91adca94a1a81b2f4a10e2dd620922dc"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-13T20:08:15.335Z",
+   "state": "unreadable",
+   "own": false
+  },
+  {
+   "networkUrl": "https://aura-agentic-web.vercel.app/aura-core",
+   "name": "aura-core",
+   "at": "2026-12-13T20:08:15.335Z",
+   "state": "unreadable",
+   "own": false
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

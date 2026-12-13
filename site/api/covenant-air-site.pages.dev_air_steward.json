@@ -1,14 +1,14 @@
 {
  "networkUrl": "https://covenant-air-site.pages.dev/air_steward",
  "name": "Taipei air stations (demo republication)",
- "checkedAt": "2026-12-12T20:48:06.942Z",
+ "checkedAt": "2026-12-13T20:07:07.300Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
  "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 15,
+  "passed": 16,
   "of": 17
  },
  "problems": [
@@ -17,12 +17,6 @@
    "result": "warn",
    "detail": "Runs publisher code: data_steward.",
    "specSection": "2.2"
-  },
-  {
-   "check": "links.json is published",
-   "result": "warn",
-   "detail": "No readable links.json.",
-   "specSection": "3.3"
   }
  ],
  "waysOut": [
@@ -44,7 +38,7 @@
   {
    "fingerprint": "sha256-4d25bc03e4ccb1823cf7ad9834511fd3943a90f663fc209724910e4532ff9d4c",
    "firstSeen": "2026-12-01T23:55:08.341Z",
-   "lastSeen": "2026-12-12T20:48:06.942Z"
+   "lastSeen": "2026-12-13T20:07:07.300Z"
   }
  ],
  "changedRecently": false,

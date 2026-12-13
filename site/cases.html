@@ -59,13 +59,24 @@
       </section>
       <section class="card" style="margin-top: 20px">
         <h2>What changed between versions</h2>
-        <p>Every edit to an existing network that the crawl has recorded so far (<!--pre:diff-count-->72 edits<!--/pre:diff-count-->), newest first. Each block shows what the crawl saw
+        <p>Every edit to an existing network that the crawl has recorded so far (<!--pre:diff-count-->73 edits<!--/pre:diff-count-->), newest first. Each block shows what the crawl saw
           differ between the two versions: <span class="dadd">+</span> added, <span class="ddel">-</span> removed,
-          <span class="dmod">~</span> edited. Only edits by other publishers are listed: <!--pre:diff-note-->35 changes on this project's own networks and test fixtures, and 88 first listings (a network appearing in the index, not an edit), are left out<!--/pre:diff-note-->.
+          <span class="dmod">~</span> edited. Only edits by other publishers are listed: <!--pre:diff-note-->36 changes on this project's own networks and test fixtures, and 98 first listings (a network appearing in the index, not an edit), are left out<!--/pre:diff-note-->.
           Again, a change is not a fault: most of these are a publisher improving its agent.
           The record names the agents, ways out and partners that changed, but not the wording of an edit, so an edited agent
           is shown as edited and nothing more. Source: <a href="data/drift.json">data/drift.json</a>, which comes from the committed crawls.</p>
-        <div id="diff-view"><!--pre:diff-view--><h3>2026-12-12: 2 edits</h3><ul class="pins"><li><strong>Synthetic Panel</strong> <span class="host">https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel</span><span class="small">seen in the crawl of 2026-12-12 20:48 UTC, fingerprint <span class="mono">18a177af</span> to <span class="mono">5d069c8a</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_panel_state</span>
+        <div id="diff-view"><!--pre:diff-view--><h3>2026-12-13: 1 edit</h3><ul class="pins"><li><strong>OpenWeb Trust &amp; Discovery Hub</strong> <span class="host">https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub</span><span class="small">seen in the crawl of 2026-12-13 20:08 UTC, fingerprint <span class="mono">ef5d9916</span> to <span class="mono">5e8c3f7f</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_portal_state</span>
+<span class="dadd">+ agents added: website_discover_agents</span>
+<span class="dadd">+ agents added: website_verify_agent_trust</span>
+<span class="dadd">+ agents added: website_translate_protocol_adapter</span>
+<span class="dmod">~ agents edited: trust_discovery_concierge</span>
+<span class="dmod">~ agents edited: protocol_adapter_specialist</span>
+<span class="dadd">+ new ways out: code website_get_portal_state</span>
+<span class="dadd">+ new ways out: code website_discover_agents</span>
+<span class="dadd">+ new ways out: code website_verify_agent_trust</span>
+<span class="dadd">+ new ways out: code website_translate_protocol_adapter</span>
+<span class="dmod">~ reach: own to undeclared</span>
+<span class="dmod">~ verdict: Passes checks to Don't call</span></pre></li></ul><h3>2026-12-12: 2 edits</h3><ul class="pins"><li><strong>Synthetic Panel</strong> <span class="host">https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel</span><span class="small">seen in the crawl of 2026-12-12 20:48 UTC, fingerprint <span class="mono">18a177af</span> to <span class="mono">5d069c8a</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_panel_state</span>
 <span class="dadd">+ agents added: website_set_variants</span>
 <span class="dadd">+ agents added: website_score_reactions</span>
 <span class="dmod">~ agents edited: panel_moderator</span>

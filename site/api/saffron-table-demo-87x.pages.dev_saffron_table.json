@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://saffron-table-demo-87x.pages.dev/saffron_table",
+ "name": "Saffron Table (demo café)",
+ "checkedAt": "2026-12-13T20:01:20.620Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_menu, website_filter_dishes, website_add_to_cart, website_set_cart_quantities, website_place_demo_order",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_menu, website_filter_dishes, website_add_to_cart, website_set_cart_quantities, website_place_demo_order.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_menu",
+   "destination": "website_get_menu",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_filter_dishes",
+   "destination": "website_filter_dishes",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_to_cart",
+   "destination": "website_add_to_cart",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_cart_quantities",
+   "destination": "website_set_cart_quantities",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_place_demo_order",
+   "destination": "website_place_demo_order",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://saffron-table-demo-87x.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-b44535ad468dd9e40f64f0226937f454aa6ade8e33e4e9284a24f583295f8400",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b44535ad468dd9e40f64f0226937f454aa6ade8e33e4e9284a24f583295f8400",
+   "firstSeen": "2026-12-13T20:01:20.620Z",
+   "lastSeen": "2026-12-13T20:01:20.620Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/saffron-table-demo-87x.pages.dev_saffron_table.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

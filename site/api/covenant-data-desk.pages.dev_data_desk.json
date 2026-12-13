@@ -1,14 +1,14 @@
 {
  "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
  "name": "Covenant",
- "checkedAt": "2026-12-12T20:47:56.952Z",
+ "checkedAt": "2026-12-13T20:06:51.009Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
  "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 15,
+  "passed": 16,
   "of": 17
  },
  "problems": [
@@ -17,12 +17,6 @@
    "result": "warn",
    "detail": "1 agent.",
    "specSection": "6"
-  },
-  {
-   "check": "links.json is published",
-   "result": "warn",
-   "detail": "No readable links.json.",
-   "specSection": "3.3"
   }
  ],
  "waysOut": [
@@ -44,7 +38,7 @@
   {
    "fingerprint": "sha256-89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
    "firstSeen": "2026-12-01T23:55:12.711Z",
-   "lastSeen": "2026-12-12T20:47:56.952Z"
+   "lastSeen": "2026-12-13T20:06:51.009Z"
   }
  ],
  "changedRecently": false,
