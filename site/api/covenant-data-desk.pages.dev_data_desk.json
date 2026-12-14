@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
  "name": "Covenant",
- "checkedAt": "2026-12-13T20:06:51.009Z",
+ "checkedAt": "2026-12-14T22:45:05.312Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,16 +33,33 @@
    "what": "can hand the request to another site's agents"
   }
  ],
- "fingerprint": "sha256-89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
+ "fingerprint": "sha256-c3783819b5015819e1386e5764bde353dc96825c63b192420d1b049815220da6",
  "fingerprints": [
   {
    "fingerprint": "sha256-89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
    "firstSeen": "2026-12-01T23:55:12.711Z",
    "lastSeen": "2026-12-13T20:06:51.009Z"
+  },
+  {
+   "fingerprint": "sha256-c3783819b5015819e1386e5764bde353dc96825c63b192420d1b049815220da6",
+   "firstSeen": "2026-12-14T22:45:05.312Z",
+   "lastSeen": "2026-12-14T22:45:05.312Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
+   "name": "Covenant",
+   "at": "2026-12-14T22:45:05.312Z",
+   "from": "89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
+   "to": "c3783819b5015819e1386e5764bde353dc96825c63b192420d1b049815220da6",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/covenant-data-desk.pages.dev_data_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

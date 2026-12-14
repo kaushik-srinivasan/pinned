@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://agentcontract-judge-79059d8.pages.dev/probe",
+ "name": "AgentContract",
+ "checkedAt": "2026-12-14T22:45:04.444Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "reader",
+   "destination": "https://agentcontract-orchid-79059d8.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "reader",
+   "destination": "https://agentcontract-orchid-79059d8.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "reader",
+   "destination": "https://agentcontract-orchid-79059d8.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "reader",
+   "destination": "https://agentcontract-orchid-79059d8.pages.dev",
+   "what": "can hand the request to another site's agents"
+  }
+ ],
+ "fingerprint": "sha256-2f06c6576dd7592cc4a81a50bf5824a9f9fa2a9159a27cbc6cc11276e05d5471",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-2f06c6576dd7592cc4a81a50bf5824a9f9fa2a9159a27cbc6cc11276e05d5471",
+   "firstSeen": "2026-12-14T22:45:04.444Z",
+   "lastSeen": "2026-12-14T22:45:04.444Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agentcontract-judge-79059d8.pages.dev_probe.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

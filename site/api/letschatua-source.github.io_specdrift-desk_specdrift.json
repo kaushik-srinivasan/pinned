@@ -1,0 +1,108 @@
+{
+ "networkUrl": "https://letschatua-source.github.io/specdrift-desk/specdrift",
+ "name": "SpecDrift Desk",
+ "checkedAt": "2026-12-14T22:42:04.885Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_active_diff, website_list_endpoints, website_highlight_breaking_change, website_load_sample_pair, website_apply_redaction_rules, website_export_sanitized_audit_bundle, website_clear_workspace, website_diff_api_contract",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_active_diff, website_list_endpoints, website_highlight_breaking_change, website_load_sample_pair, website_apply_redaction_rules, website_export_sanitized_audit_bundle, website_clear_workspace, website_diff_api_contract.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "drift_orchestrator",
+   "destination": "https://shutdown-clerk.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "drift_orchestrator",
+   "destination": "https://montbaga.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_active_diff",
+   "destination": "website_get_active_diff",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_endpoints",
+   "destination": "website_list_endpoints",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_highlight_breaking_change",
+   "destination": "website_highlight_breaking_change",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_sample_pair",
+   "destination": "website_load_sample_pair",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_apply_redaction_rules",
+   "destination": "website_apply_redaction_rules",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_export_sanitized_audit_bundle",
+   "destination": "website_export_sanitized_audit_bundle",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_clear_workspace",
+   "destination": "website_clear_workspace",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_diff_api_contract",
+   "destination": "website_diff_api_contract",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://letschatua-source.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-831fc2b1bcdf683bc194087dbef9bdce4db82062a7979d212c972c68ac7dbd31",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-831fc2b1bcdf683bc194087dbef9bdce4db82062a7979d212c972c68ac7dbd31",
+   "firstSeen": "2026-12-14T22:42:04.885Z",
+   "lastSeen": "2026-12-14T22:42:04.885Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/letschatua-source.github.io_specdrift-desk_specdrift.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

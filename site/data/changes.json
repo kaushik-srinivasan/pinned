@@ -1,6 +1,148 @@
 {
  "changes": [
   {
+   "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
+   "name": "Covenant",
+   "at": "2026-12-14T22:45:05.312Z",
+   "from": "89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
+   "to": "c3783819b5015819e1386e5764bde353dc96825c63b192420d1b049815220da6",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://nordic-biovault.pages.dev/nordic_biovault",
+   "name": "Nordic BioVault Assistant",
+   "at": "2026-12-14T22:45:01.499Z",
+   "from": "778cfad348b97e183f20eebd7b00fcac7178d06a9a86ede82db5dd24ebaf1b15",
+   "to": "cc18ab99b49cc2ef5e730bad9ecd679b008d2dcd7f6328d9777cb9ddd4f45316",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: nordic_biovault_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://payalone.tech/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "at": "2026-12-14T22:44:06.370Z",
+   "from": "0dfe1558cb8dda0e80e63459fb03a41cdde786ac5a2aae7363324132ce68e094",
+   "to": "810c48aaaf925e842c5bd6ffe4b1080db92c011058e259d2f608bb7785ad58c1",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://meridian-pharmahub.pages.dev/meridian_pharmahub",
+   "name": "Meridian PharmaHub Assistant",
+   "at": "2026-12-14T22:42:25.643Z",
+   "from": "42594dad083d3459a2a55fb8a1624dc948635cfb4f62acfe6c1150ef2ba387b4",
+   "to": "d8a64c5c042884d6239009e35a5e8b96a84c0df4d4861ccb356ea5d806a1dde2",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: meridian_pharmahub_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
+   "name": "CryoRoute Carrier Assistant",
+   "at": "2026-12-14T22:42:24.586Z",
+   "from": "f9236afc648d5baed264ab0b3b311c80e5ef70704ef112d94407dd8a6dff1acc",
+   "to": "7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: cryoroute_carrier_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "name": "HydroGrid Open Agentic Desk",
+   "at": "2026-12-14T22:41:55.325Z",
+   "from": "63d167390cce36c3e6166b059c976f7b92ec85df80e3189cecc8772b59fbbe28",
+   "to": "6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: hydrogrid_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "name": "ShiftRelay",
+   "at": "2026-12-14T22:41:43.593Z",
+   "from": "71e30ac834dd66b7149d1da3110e34efb648a60371fb563f5f80224f54fba633",
+   "to": "31c901014cf51e8dff51413f581d0ce67194721b4d7a68168b97c2bd9da80c23",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: shiftrelay_assistant, shiftrelay_brief"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "name": "ColdRelay Desk",
+   "at": "2026-12-14T22:41:37.700Z",
+   "from": "ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
+   "to": "fe6c45e60b98ef8c224e1e6520f2db761bc7f6392f2adc24d77fde409dfa9e6b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: coldrelay_desk_orchestrator"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-14T22:40:35.192Z",
+   "from": "f45afb8ad25dc5d7abdc2da91994a297ea06c9c2afec7328f538498faa7772f5",
+   "to": "121a8c7950d4110827d8fec303fc61d7cba095336d73988a4549640aba186d22",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: gatehouse_concierge, passport_inspector, directory_desk",
+    "new ways out: unknown gate_peer (used by gatehouse_concierge); bridge https://zuhairhalawa.github.io (used by *)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-14T22:40:11.548Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://akshit9162.github.io/rayo/rayo",
+   "name": "Rayo",
+   "at": "2026-12-14T22:39:59.673Z",
+   "from": "8e21b6e95ce7ee33b4e102fbf06e1f97bfbb3c68ff2437f2f55ae9197c319cef",
+   "to": "75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_search_agentic_web, website_get_network_report, website_get_index_info",
+    "agents edited: rayo_search",
+    "new ways out: code website_search_agentic_web (used by website_search_agentic_web); code website_get_network_report (used by website_get_network_report); code website_get_index_info (used by website_get_index_info)"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
    "name": "OpenWeb Trust & Discovery Hub",
    "at": "2026-12-13T20:01:16.283Z",

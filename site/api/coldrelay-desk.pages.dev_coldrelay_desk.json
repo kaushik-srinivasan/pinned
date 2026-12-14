@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk",
  "name": "ColdRelay Desk",
- "checkedAt": "2026-12-13T20:00:59.137Z",
+ "checkedAt": "2026-12-14T22:41:37.700Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -45,16 +45,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
+ "fingerprint": "sha256-fe6c45e60b98ef8c224e1e6520f2db761bc7f6392f2adc24d77fde409dfa9e6b",
  "fingerprints": [
   {
    "fingerprint": "sha256-ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
    "firstSeen": "2026-12-10T20:55:12.507Z",
    "lastSeen": "2026-12-13T20:00:59.137Z"
+  },
+  {
+   "fingerprint": "sha256-fe6c45e60b98ef8c224e1e6520f2db761bc7f6392f2adc24d77fde409dfa9e6b",
+   "firstSeen": "2026-12-14T22:41:37.700Z",
+   "lastSeen": "2026-12-14T22:41:37.700Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "name": "ColdRelay Desk",
+   "at": "2026-12-14T22:41:37.700Z",
+   "from": "ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
+   "to": "fe6c45e60b98ef8c224e1e6520f2db761bc7f6392f2adc24d77fde409dfa9e6b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: coldrelay_desk_orchestrator"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/coldrelay-desk.pages.dev_coldrelay_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

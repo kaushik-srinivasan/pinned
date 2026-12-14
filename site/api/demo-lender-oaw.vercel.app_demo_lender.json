@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
  "name": "Demo Lender (Fictional)",
- "checkedAt": "2026-12-13T20:01:18.058Z",
+ "checkedAt": "2026-12-14T22:41:54.490Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c",
    "firstSeen": "2026-12-13T20:01:18.058Z",
-   "lastSeen": "2026-12-13T20:01:18.058Z"
+   "lastSeen": "2026-12-14T22:41:54.490Z"
   }
  ],
  "changedRecently": false,

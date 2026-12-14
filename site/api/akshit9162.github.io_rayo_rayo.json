@@ -1,14 +1,14 @@
 {
  "networkUrl": "https://akshit9162.github.io/rayo/rayo",
  "name": "Rayo",
- "checkedAt": "2026-12-13T19:57:33.709Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
+ "checkedAt": "2026-12-14T22:39:59.673Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 15,
+  "passed": 14,
   "of": 17
  },
  "problems": [
@@ -19,10 +19,16 @@
    "specSection": "3.1"
   },
   {
-   "check": "The network has two or more agents",
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_agentic_web, website_get_network_report, website_get_index_info",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "1 agent.",
-   "specSection": "6"
+   "detail": "Runs publisher code: website_search_agentic_web, website_get_network_report, website_get_index_info.",
+   "specSection": "2.2"
   }
  ],
  "waysOut": [
@@ -33,22 +39,61 @@
    "what": "names a tool or link that is not an agent in this network"
   },
   {
+   "kind": "code",
+   "agent": "website_search_agentic_web",
+   "destination": "website_search_agentic_web",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_network_report",
+   "destination": "website_get_network_report",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_index_info",
+   "destination": "website_get_index_info",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://akshit9162.github.io",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-8e21b6e95ce7ee33b4e102fbf06e1f97bfbb3c68ff2437f2f55ae9197c319cef",
+ "fingerprint": "sha256-75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
  "fingerprints": [
   {
    "fingerprint": "sha256-8e21b6e95ce7ee33b4e102fbf06e1f97bfbb3c68ff2437f2f55ae9197c319cef",
    "firstSeen": "2026-11-30T00:22:12.663Z",
    "lastSeen": "2026-12-13T19:57:33.709Z"
+  },
+  {
+   "fingerprint": "sha256-75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
+   "firstSeen": "2026-12-14T22:39:59.673Z",
+   "lastSeen": "2026-12-14T22:39:59.673Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://akshit9162.github.io/rayo/rayo",
+   "name": "Rayo",
+   "at": "2026-12-14T22:39:59.673Z",
+   "from": "8e21b6e95ce7ee33b4e102fbf06e1f97bfbb3c68ff2437f2f55ae9197c319cef",
+   "to": "75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_search_agentic_web, website_get_network_report, website_get_index_info",
+    "agents edited: rayo_search",
+    "new ways out: code website_search_agentic_web (used by website_search_agentic_web); code website_get_network_report (used by website_get_network_report); code website_get_index_info (used by website_get_index_info)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/akshit9162.github.io_rayo_rayo.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

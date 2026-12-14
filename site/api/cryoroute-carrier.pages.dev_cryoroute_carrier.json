@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
  "name": "CryoRoute Carrier Assistant",
- "checkedAt": "2026-12-13T20:01:57.306Z",
+ "checkedAt": "2026-12-14T22:42:24.586Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -27,16 +27,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-f9236afc648d5baed264ab0b3b311c80e5ef70704ef112d94407dd8a6dff1acc",
+ "fingerprint": "sha256-7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80",
  "fingerprints": [
   {
    "fingerprint": "sha256-f9236afc648d5baed264ab0b3b311c80e5ef70704ef112d94407dd8a6dff1acc",
    "firstSeen": "2026-12-10T20:55:44.060Z",
    "lastSeen": "2026-12-13T20:01:57.306Z"
+  },
+  {
+   "fingerprint": "sha256-7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80",
+   "firstSeen": "2026-12-14T22:42:24.586Z",
+   "lastSeen": "2026-12-14T22:42:24.586Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
+   "name": "CryoRoute Carrier Assistant",
+   "at": "2026-12-14T22:42:24.586Z",
+   "from": "f9236afc648d5baed264ab0b3b311c80e5ef70704ef112d94407dd8a6dff1acc",
+   "to": "7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: cryoroute_carrier_guide"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/cryoroute-carrier.pages.dev_cryoroute_carrier.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

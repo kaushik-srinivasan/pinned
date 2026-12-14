@@ -1,0 +1,53 @@
+{
+ "networkUrl": "https://arena.timeprooflabs.com/agentic/forge_arena",
+ "name": "Forge Arena",
+ "checkedAt": "2026-12-14T22:42:01.167Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "arena_guide",
+   "destination": "https://agent-atlas-phi.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "mcp",
+   "agent": "salt_sea_captain",
+   "destination": "https://arena.timeprooflabs.com",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "mcp",
+   "agent": "neon_shores_local",
+   "destination": "https://arena.timeprooflabs.com",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://arena.timeprooflabs.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
+   "firstSeen": "2026-12-14T22:42:01.167Z",
+   "lastSeen": "2026-12-14T22:42:01.167Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/arena.timeprooflabs.com_agentic_forge_arena.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

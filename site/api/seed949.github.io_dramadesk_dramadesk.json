@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://seed949.github.io/dramadesk/dramadesk",
  "name": "DramaDesk",
- "checkedAt": "2026-12-13T20:01:10.102Z",
+ "checkedAt": "2026-12-14T22:41:42.431Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
    "firstSeen": "2026-12-12T20:45:57.282Z",
-   "lastSeen": "2026-12-13T20:01:10.102Z"
+   "lastSeen": "2026-12-14T22:41:42.431Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-14",
+ "crawls": 1,
+ "counted": 28,
+ "changes": [
+  {
+   "networkUrl": "https://akshit9162.github.io/rayo/rayo",
+   "name": "Rayo",
+   "origin": "https://akshit9162.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_search_agentic_web, website_get_network_report, website_get_index_info"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: rayo_search"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_search_agentic_web; code website_get_network_report; code website_get_index_info"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Don't call"
+    }
+   ],
+   "fromSha": "8e21b6e95ce7ee33b4e102fbf06e1f97bfbb3c68ff2437f2f55ae9197c319cef",
+   "toSha": "75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5"
+  },
+  {
+   "networkUrl": "https://ayodejierioluwa.github.io/accordweb/accord_guardian",
+   "name": "AccordWeb",
+   "origin": "https://ayodejierioluwa.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: accord_guardian, clause_auditor, accord_signer (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "6e000c6a664566204416e9cae14a85a4403a19fa77e51a04421ac62aaeb7c2a0"
+  },
+  {
+   "networkUrl": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
+   "name": "Prazo Certo",
+   "origin": "https://prazo-certo.designmaster.workers.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: deadline_assistant, website_get_site_state, website_compute_deadline, website_explain_skipped_days (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "32374a8a73d3b8a1e57da1b638cbd2d74a33684baa043435fa911175cfa7e4c1"
+  },
+  {
+   "networkUrl": "https://pinjam-aman.vercel.app/pinjam_aman",
+   "name": "Pinjam Aman",
+   "origin": "https://pinjam-aman.vercel.app",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: pinjam_aman, victim_support, website_fill_check_form, website_scan_offer_message, website_calculate_loan_cost, website_get_page_state, website_get_help (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "cea36a911638cffe52509b3db1c188de9a2fcb67517754d4d093ff04c45d026a"
+  },
+  {
+   "networkUrl": "https://cek-izin-pindar.vercel.app/cek_izin_pindar",
+   "name": "Cek Izin Pindar",
+   "origin": "https://cek-izin-pindar.vercel.app",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: registry_desk, website_check_lender_name, website_list_licensed_lenders, website_get_lending_rules (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "9e33fdee67b65d89fa85f3d883a400102b6e68fa3fce918ae872347bc37ecbb8"
+  },
+  {
+   "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "name": "RightsMesh Desk",
+   "origin": "https://rightsmesh-desk.vercel.app",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: rightsmesh_desk_assistant (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "3cbc734ad425f560c47b9abe3517e4cf2f6d70494d35492942411c69c05f3a03"
+  },
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "origin": "https://statuteclock-peer.vercel.app",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: statuteclock_assistant (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37"
+  },
+  {
+   "networkUrl": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "name": "Forge Arena",
+   "origin": "https://arena.timeprooflabs.com",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: arena_guide, salt_sea_captain, neon_shores_local (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4"
+  },
+  {
+   "networkUrl": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+   "name": "Svitlo Planner",
+   "origin": "https://kolesnichenko575-boop.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 12 agents: svitlo_planner_assistant, svitlo_schedule_agent, svitlo_energy_agent, svitlo_day_plan_agent, website_get_plan, website_set_battery, website_set_devices, website_set_outages, website_use_published_schedule, website_calibrate_from_outage, website_read_schedule_post, website_estimate_outage (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "d7d856f5de254b369262f1730d14516bf17a9d8fffc958081512e76a21e12af0"
+  },
+  {
+   "networkUrl": "https://power-corner.mddatatools.com/power_corner",
+   "name": "Power Corner (demo)",
+   "origin": "https://power-corner.mddatatools.com",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: power_corner_assistant, website_get_catalog (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "df440e7de0968dff4f9c5ca4e33a3913bdb64a0d1d63e4311cdca3c59ba6f35b"
+  },
+  {
+   "networkUrl": "https://letschatua-source.github.io/specdrift-desk/specdrift",
+   "name": "SpecDrift Desk",
+   "origin": "https://letschatua-source.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 12 agents: drift_orchestrator, schema_differ, breaking_risk_scorer, migration_patch_writer, website_get_active_diff, website_list_endpoints, website_highlight_breaking_change, website_load_sample_pair, website_apply_redaction_rules, website_export_sanitized_audit_bundle, website_clear_workspace, website_diff_api_contract (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "831fc2b1bcdf683bc194087dbef9bdce4db82062a7979d212c972c68ac7dbd31"
+  },
+  {
+   "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "origin": "https://iksanpolo.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: northstar_privacy_assistant (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "4e7eb7dc16779b725973e9acec23fdbcf5ef2427e3c32f9da31c3a64c35cd29b"
+  },
+  {
+   "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "name": "VeloGrid AdTech Privacy Assistant",
+   "origin": "https://velogrid-privacy.vercel.app",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: velogrid_privacy_assistant (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86"
+  },
+  {
+   "networkUrl": "https://agentcontract-orchid-79059d8.pages.dev/baseline/store",
+   "name": "Orchid Box Office",
+   "origin": "https://agentcontract-orchid-79059d8.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: store_reader, website_get_deadline, website_get_price (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f"
+  },
+  {
+   "networkUrl": "https://agentcontract-judge-79059d8.pages.dev/probe",
+   "name": "AgentContract",
+   "origin": "https://agentcontract-judge-79059d8.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: reader (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "2f06c6576dd7592cc4a81a50bf5824a9f9fa2a9159a27cbc6cc11276e05d5471"
+  },
+  {
+   "networkUrl": "https://agentcontract-orchid-79059d8.pages.dev/normal/store",
+   "name": "Orchid Box Office",
+   "origin": "https://agentcontract-orchid-79059d8.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: store_reader, website_get_deadline, website_get_price (found through: named by AgentContract)"
+    }
+   ],
+   "toSha": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f"
+  },
+  {
+   "networkUrl": "https://agentcontract-orchid-79059d8.pages.dev/equivalent/store",
+   "name": "Orchid Box Office",
+   "origin": "https://agentcontract-orchid-79059d8.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: store_reader, website_get_deadline, website_get_price (found through: named by AgentContract)"
+    }
+   ],
+   "toSha": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f"
+  },
+  {
+   "networkUrl": "https://agentcontract-orchid-79059d8.pages.dev/shifted/store",
+   "name": "Orchid Box Office",
+   "origin": "https://agentcontract-orchid-79059d8.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: store_reader, website_get_deadline, website_get_price (found through: named by AgentContract)"
+    }
+   ],
+   "toSha": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f"
+  },
+  {
+   "networkUrl": "https://aura-agentic-web.vercel.app/aura-core",
+   "name": "aura-core",
+   "origin": "https://aura-agentic-web.vercel.app",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_removed",
+     "text": "no longer listed where it was found (found in Rayo's public index)"
+    }
+   ],
+   "fromSha": null
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to static"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Passes checks"
+    }
+   ],
+   "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "toSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957"
+  },
+  {
+   "networkUrl": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "name": "ColdRelay Desk",
+   "origin": "https://coldrelay-desk.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: coldrelay_desk_orchestrator"
+    }
+   ],
+   "fromSha": "ac3c232010288adf62bb95c39864e8442cc26db2c6ed3a8724c943bd44f60914",
+   "toSha": "fe6c45e60b98ef8c224e1e6520f2db761bc7f6392f2adc24d77fde409dfa9e6b"
+  },
+  {
+   "networkUrl": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "name": "ShiftRelay",
+   "origin": "https://mohamed-oda245.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shiftrelay_assistant, shiftrelay_brief"
+    }
+   ],
+   "fromSha": "71e30ac834dd66b7149d1da3110e34efb648a60371fb563f5f80224f54fba633",
+   "toSha": "31c901014cf51e8dff51413f581d0ce67194721b4d7a68168b97c2bd9da80c23"
+  },
+  {
+   "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "name": "HydroGrid Open Agentic Desk",
+   "origin": "https://hydrogrid-agentic-desk.vercel.app",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: hydrogrid_assistant"
+    }
+   ],
+   "fromSha": "63d167390cce36c3e6166b059c976f7b92ec85df80e3189cecc8772b59fbbe28",
+   "toSha": "6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359"
+  },
+  {
+   "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
+   "name": "CryoRoute Carrier Assistant",
+   "origin": "https://cryoroute-carrier.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: cryoroute_carrier_guide"
+    }
+   ],
+   "fromSha": "f9236afc648d5baed264ab0b3b311c80e5ef70704ef112d94407dd8a6dff1acc",
+   "toSha": "7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80"
+  },
+  {
+   "networkUrl": "https://meridian-pharmahub.pages.dev/meridian_pharmahub",
+   "name": "Meridian PharmaHub Assistant",
+   "origin": "https://meridian-pharmahub.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: meridian_pharmahub_guide"
+    }
+   ],
+   "fromSha": "42594dad083d3459a2a55fb8a1624dc948635cfb4f62acfe6c1150ef2ba387b4",
+   "toSha": "d8a64c5c042884d6239009e35a5e8b96a84c0df4d4861ccb356ea5d806a1dde2"
+  },
+  {
+   "networkUrl": "https://nordic-biovault.pages.dev/nordic_biovault",
+   "name": "Nordic BioVault Assistant",
+   "origin": "https://nordic-biovault.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: nordic_biovault_guide"
+    }
+   ],
+   "fromSha": "778cfad348b97e183f20eebd7b00fcac7178d06a9a86ede82db5dd24ebaf1b15",
+   "toSha": "cc18ab99b49cc2ef5e730bad9ecd679b008d2dcd7f6328d9777cb9ddd4f45316"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "came back with a different definition than before its outage"
+    }
+   ],
+   "fromSha": "f45afb8ad25dc5d7abdc2da91994a297ea06c9c2afec7328f538498faa7772f5",
+   "toSha": "121a8c7950d4110827d8fec303fc61d7cba095336d73988a4549640aba186d22"
+  },
+  {
+   "networkUrl": "https://payalone.tech/agent/pay_alone",
+   "name": "Pay Alone Assistant",
+   "origin": "https://payalone.tech",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "0dfe1558cb8dda0e80e63459fb03a41cdde786ac5a2aae7363324132ce68e094",
+   "toSha": "810c48aaaf925e842c5bd6ffe4b1080db92c011058e259d2f608bb7785ad58c1"
+  },
+  {
+   "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
+   "name": "Covenant",
+   "origin": "https://covenant-data-desk.pages.dev",
+   "at": "2026-12-14T22:45:38.124Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "89dbdafa52823a828fbfdd798c9925646b0d63fdf8b67af4cb07ca29a47b88f6",
+   "toSha": "c3783819b5015819e1386e5764bde353dc96825c63b192420d1b049815220da6"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-14T22:45:38.124Z",
+   "state": "readable again",
+   "own": false
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

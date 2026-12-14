@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://vipulgote1999.github.io/rera-saathi/peer/clause_desk",
  "name": "Clause Desk Assistant",
- "checkedAt": "2026-12-13T20:08:13.950Z",
+ "checkedAt": "2026-12-14T22:43:28.160Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-f640854f8553f411e756837fb60f44ac91adca94a1a81b2f4a10e2dd620922dc",
    "firstSeen": "2026-12-13T20:08:13.950Z",
-   "lastSeen": "2026-12-13T20:08:13.950Z"
+   "lastSeen": "2026-12-14T22:43:28.160Z"
   }
  ],
  "changedRecently": false,

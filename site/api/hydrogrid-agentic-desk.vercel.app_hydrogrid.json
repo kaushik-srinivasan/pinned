@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
  "name": "HydroGrid Open Agentic Desk",
- "checkedAt": "2026-12-13T20:01:16.927Z",
+ "checkedAt": "2026-12-14T22:41:55.325Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -39,16 +39,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-63d167390cce36c3e6166b059c976f7b92ec85df80e3189cecc8772b59fbbe28",
+ "fingerprint": "sha256-6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
  "fingerprints": [
   {
    "fingerprint": "sha256-63d167390cce36c3e6166b059c976f7b92ec85df80e3189cecc8772b59fbbe28",
    "firstSeen": "2026-12-13T20:01:16.927Z",
    "lastSeen": "2026-12-13T20:01:16.927Z"
+  },
+  {
+   "fingerprint": "sha256-6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
+   "firstSeen": "2026-12-14T22:41:55.325Z",
+   "lastSeen": "2026-12-14T22:41:55.325Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "name": "HydroGrid Open Agentic Desk",
+   "at": "2026-12-14T22:41:55.325Z",
+   "from": "63d167390cce36c3e6166b059c976f7b92ec85df80e3189cecc8772b59fbbe28",
+   "to": "6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: hydrogrid_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/hydrogrid-agentic-desk.vercel.app_hydrogrid.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

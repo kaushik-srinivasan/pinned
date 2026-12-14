@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://pinjam-aman.vercel.app/pinjam_aman",
+ "name": "Pinjam Aman",
+ "checkedAt": "2026-12-14T22:41:58.079Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_fill_check_form, website_scan_offer_message, website_calculate_loan_cost, website_get_page_state, website_get_help",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_fill_check_form, website_scan_offer_message, website_calculate_loan_cost, website_get_page_state, website_get_help.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "pinjam_aman",
+   "destination": "https://cek-izin-pindar.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_fill_check_form",
+   "destination": "website_fill_check_form",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_scan_offer_message",
+   "destination": "website_scan_offer_message",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_loan_cost",
+   "destination": "website_calculate_loan_cost",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_page_state",
+   "destination": "website_get_page_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_help",
+   "destination": "website_get_help",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pinjam-aman.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-cea36a911638cffe52509b3db1c188de9a2fcb67517754d4d093ff04c45d026a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-cea36a911638cffe52509b3db1c188de9a2fcb67517754d4d093ff04c45d026a",
+   "firstSeen": "2026-12-14T22:41:58.079Z",
+   "lastSeen": "2026-12-14T22:41:58.079Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pinjam-aman.vercel.app_pinjam_aman.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

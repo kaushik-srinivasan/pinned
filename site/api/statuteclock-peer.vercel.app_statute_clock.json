@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+ "name": "StatuteClock",
+ "checkedAt": "2026-12-14T22:42:00.130Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://statuteclock-peer.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
+   "firstSeen": "2026-12-14T22:42:00.130Z",
+   "lastSeen": "2026-12-14T22:42:00.130Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/statuteclock-peer.vercel.app_statute_clock.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

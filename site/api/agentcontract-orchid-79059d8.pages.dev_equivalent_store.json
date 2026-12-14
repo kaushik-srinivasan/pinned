@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://agentcontract-orchid-79059d8.pages.dev/equivalent/store",
+ "name": "Orchid Box Office",
+ "checkedAt": "2026-12-14T22:45:37.309Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_deadline, website_get_price",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_deadline, website_get_price.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_deadline",
+   "destination": "website_get_deadline",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_price",
+   "destination": "website_get_price",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://agentcontract-orchid-79059d8.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f",
+   "firstSeen": "2026-12-14T22:45:37.309Z",
+   "lastSeen": "2026-12-14T22:45:37.309Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agentcontract-orchid-79059d8.pages.dev_equivalent_store.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

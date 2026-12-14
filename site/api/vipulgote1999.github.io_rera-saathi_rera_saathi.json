@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
  "name": "RERA Saathi",
- "checkedAt": "2026-12-13T20:01:18.673Z",
+ "checkedAt": "2026-12-14T22:41:52.779Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -140,7 +140,7 @@
   {
    "fingerprint": "sha256-d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
    "firstSeen": "2026-12-13T20:01:18.673Z",
-   "lastSeen": "2026-12-13T20:01:18.673Z"
+   "lastSeen": "2026-12-14T22:41:52.779Z"
   }
  ],
  "changedRecently": false,

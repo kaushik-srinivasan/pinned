@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://ayodejierioluwa.github.io/accordweb/accord_guardian",
+ "name": "AccordWeb",
+ "checkedAt": "2026-12-14T22:41:56.083Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "accord_guardian names vendor_policy_desk; accord_guardian names website_get_policy_state; accord_guardian names website_verify_receipt; clause_auditor names website_get_policy_state; clause_auditor names website_record_audit; accord_signer names website_get_policy_state; accord_signer names website_sign_accord; accord_signer names website_verify_receipt",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "accord_guardian",
+   "destination": "vendor_policy_desk",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "accord_guardian",
+   "destination": "website_get_policy_state",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "accord_guardian",
+   "destination": "website_verify_receipt",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "clause_auditor",
+   "destination": "website_get_policy_state",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "clause_auditor",
+   "destination": "website_record_audit",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "accord_signer",
+   "destination": "website_get_policy_state",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "accord_signer",
+   "destination": "website_sign_accord",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "accord_signer",
+   "destination": "website_verify_receipt",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ayodejierioluwa.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6e000c6a664566204416e9cae14a85a4403a19fa77e51a04421ac62aaeb7c2a0",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-6e000c6a664566204416e9cae14a85a4403a19fa77e51a04421ac62aaeb7c2a0",
+   "firstSeen": "2026-12-14T22:41:56.083Z",
+   "lastSeen": "2026-12-14T22:41:56.083Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ayodejierioluwa.github.io_accordweb_accord_guardian.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}
