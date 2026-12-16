@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://strategy-shelf.pages.dev/strategy_shelf",
  "name": "Strategy shelf (demo)",
- "checkedAt": "2026-12-16T01:13:45.312Z",
+ "checkedAt": "2026-12-16T16:00:34.115Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -45,16 +45,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-68d6b3d4f646b2591ee161b31dbfb2e35811d2183b10be55fc43614f00719c81",
+ "fingerprint": "sha256-e3c7c5f26a9aaabfe96ac3cc36ca1226f3aaae4f79f98a821af51d2b63e4b524",
  "fingerprints": [
   {
    "fingerprint": "sha256-68d6b3d4f646b2591ee161b31dbfb2e35811d2183b10be55fc43614f00719c81",
    "firstSeen": "2026-12-16T01:13:45.312Z",
    "lastSeen": "2026-12-16T01:13:45.312Z"
+  },
+  {
+   "fingerprint": "sha256-e3c7c5f26a9aaabfe96ac3cc36ca1226f3aaae4f79f98a821af51d2b63e4b524",
+   "firstSeen": "2026-12-16T16:00:34.115Z",
+   "lastSeen": "2026-12-16T16:00:34.115Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://strategy-shelf.pages.dev/strategy_shelf",
+   "name": "Strategy shelf (demo)",
+   "at": "2026-12-16T16:00:34.115Z",
+   "from": "68d6b3d4f646b2591ee161b31dbfb2e35811d2183b10be55fc43614f00719c81",
+   "to": "e3c7c5f26a9aaabfe96ac3cc36ca1226f3aaae4f79f98a821af51d2b63e4b524",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: shelf_keeper"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/strategy-shelf.pages.dev_strategy_shelf.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

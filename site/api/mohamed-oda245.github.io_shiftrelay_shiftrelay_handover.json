@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
  "name": "ShiftRelay",
- "checkedAt": "2026-12-16T01:13:14.324Z",
+ "checkedAt": "2026-12-16T16:00:08.683Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-31c901014cf51e8dff51413f581d0ce67194721b4d7a68168b97c2bd9da80c23",
    "firstSeen": "2026-12-14T22:41:43.593Z",
-   "lastSeen": "2026-12-16T01:13:14.324Z"
+   "lastSeen": "2026-12-16T16:00:08.683Z"
   }
  ],
  "changedRecently": true,

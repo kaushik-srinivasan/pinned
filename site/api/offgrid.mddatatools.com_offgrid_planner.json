@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
  "name": "Off-Grid Planner",
- "checkedAt": "2026-12-16T01:13:34.594Z",
+ "checkedAt": "2026-12-16T16:00:25.545Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -15,7 +15,7 @@
   {
    "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "Runs publisher code: website_get_plan, website_estimate_days, website_typical_loads, website_set_system, website_set_devices, website_use_preset.",
+   "detail": "Runs publisher code: website_get_plan, website_estimate_days, website_typical_loads, website_sun_forecast, website_use_sun_forecast, website_set_system, website_set_devices, website_use_preset.",
    "specSection": "2.2"
   }
  ],
@@ -52,6 +52,18 @@
   },
   {
    "kind": "code",
+   "agent": "website_sun_forecast",
+   "destination": "website_sun_forecast",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_use_sun_forecast",
+   "destination": "website_use_sun_forecast",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
    "agent": "website_set_system",
    "destination": "website_set_system",
    "what": "runs publisher code instead of published instructions"
@@ -75,16 +87,37 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
+ "fingerprint": "sha256-cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998",
  "fingerprints": [
   {
    "fingerprint": "sha256-f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
    "firstSeen": "2026-12-16T01:13:34.594Z",
    "lastSeen": "2026-12-16T01:13:34.594Z"
+  },
+  {
+   "fingerprint": "sha256-cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998",
+   "firstSeen": "2026-12-16T16:00:25.545Z",
+   "lastSeen": "2026-12-16T16:00:25.545Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
+   "name": "Off-Grid Planner",
+   "at": "2026-12-16T16:00:25.545Z",
+   "from": "f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
+   "to": "cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_sun_forecast, website_use_sun_forecast",
+    "agents edited: offgrid_planner_assistant, website_estimate_days, website_set_system, website_set_devices, website_use_preset",
+    "new ways out: code website_sun_forecast (used by website_sun_forecast); code website_use_sun_forecast (used by website_use_sun_forecast)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/offgrid.mddatatools.com_offgrid_planner.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

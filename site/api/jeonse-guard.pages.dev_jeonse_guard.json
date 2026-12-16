@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://jeonse-guard.pages.dev/jeonse_guard",
  "name": "Jeonse Guard · 보증금 지킴이",
- "checkedAt": "2026-12-16T01:13:15.268Z",
+ "checkedAt": "2026-12-16T16:00:09.509Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-0a79a2e25146b22dbeb3c0b5aef63abc1dc57f836af183c7facab1ffa54f2b35",
    "firstSeen": "2026-12-12T20:45:58.685Z",
-   "lastSeen": "2026-12-16T01:13:15.268Z"
+   "lastSeen": "2026-12-16T16:00:09.509Z"
   }
  ],
  "changedRecently": false,

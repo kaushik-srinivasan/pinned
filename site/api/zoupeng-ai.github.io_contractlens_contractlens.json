@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zoupeng-ai.github.io/contractlens/contractlens",
  "name": "ContractLens",
- "checkedAt": "2026-12-16T01:13:51.402Z",
+ "checkedAt": "2026-12-16T16:00:39.870Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-1e49f18eba02bfd43063f0879e5f686f6de5ce8f87edb19be17e72ea636e0a85",
    "firstSeen": "2026-12-16T01:13:51.402Z",
-   "lastSeen": "2026-12-16T01:13:51.402Z"
+   "lastSeen": "2026-12-16T16:00:39.870Z"
   }
  ],
  "changedRecently": false,

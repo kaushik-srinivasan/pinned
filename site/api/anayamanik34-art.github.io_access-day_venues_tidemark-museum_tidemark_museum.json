@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://anayamanik34-art.github.io/access-day/venues/tidemark-museum/tidemark_museum",
  "name": "Tidemark Museum Access Assistant",
- "checkedAt": "2026-12-16T01:14:33.998Z",
+ "checkedAt": "2026-12-16T16:01:46.274Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-a449342e5381f7de43d5229c388971fb376e004cd9263d54d4f62947da4423bd",
    "firstSeen": "2026-12-16T01:14:33.998Z",
-   "lastSeen": "2026-12-16T01:14:33.998Z"
+   "lastSeen": "2026-12-16T16:01:46.274Z"
   }
  ],
  "changedRecently": false,

@@ -1,17 +1,23 @@
 {
  "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
  "name": "HydroGrid Open Agentic Desk",
- "checkedAt": "2026-12-16T01:13:26.393Z",
+ "checkedAt": "2026-12-16T16:00:17.415Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
  "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 15,
-  "of": 17
+  "passed": 12,
+  "of": 15
  },
  "problems": [
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "The manifest has no complete entry named hydrogrid.",
+   "specSection": "3.2"
+  },
   {
    "check": "The network has two or more agents",
    "result": "warn",
@@ -39,7 +45,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
+ "fingerprint": "sha256-55e6f27844092d07a6dd090040912fd91e9d0894381cfcd37f79e8e1c254954f",
  "fingerprints": [
   {
    "fingerprint": "sha256-63d167390cce36c3e6166b059c976f7b92ec85df80e3189cecc8772b59fbbe28",
@@ -50,10 +56,28 @@
    "fingerprint": "sha256-6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
    "firstSeen": "2026-12-14T22:41:55.325Z",
    "lastSeen": "2026-12-16T01:13:26.393Z"
+  },
+  {
+   "fingerprint": "sha256-55e6f27844092d07a6dd090040912fd91e9d0894381cfcd37f79e8e1c254954f",
+   "firstSeen": "2026-12-16T16:00:17.415Z",
+   "lastSeen": "2026-12-16T16:00:17.415Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "name": "HydroGrid Open Agentic Desk",
+   "at": "2026-12-16T16:00:17.415Z",
+   "from": "6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
+   "to": "55e6f27844092d07a6dd090040912fd91e9d0894381cfcd37f79e8e1c254954f",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: hydrogrid_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
    "name": "HydroGrid Open Agentic Desk",

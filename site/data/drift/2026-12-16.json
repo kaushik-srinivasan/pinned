@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "crawls": 1,
- "counted": 95,
+ "crawls": 2,
+ "counted": 111,
  "changes": [
   {
    "networkUrl": "https://montbaga.github.io/agent-customs/agent_customs",
@@ -1540,9 +1540,367 @@
    ],
    "fromSha": "c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
    "toSha": "bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f"
+  },
+  {
+   "networkUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
+   "name": "Agent Crash Test",
+   "origin": "https://d3c7h3snp0n4hj.cloudfront.net",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_get_page_state, website_run_demo_crash_test, website_get_report"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: crash_test_guide, report_analyst"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_get_page_state; code website_run_demo_crash_test; code website_get_report"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Don't call"
+    }
+   ],
+   "fromSha": "a5d616321ff57be7b89d2574d6f6ab39ab618ace0d0f56549af69006b45c3554",
+   "toSha": "b0050ad3c09e76e34140e2fa9d081957e73b21e8a40684c7a313e3caa378c76f"
+  },
+  {
+   "networkUrl": "https://seed949.github.io/dramadesk/dramadesk",
+   "name": "DramaDesk",
+   "origin": "https://seed949.github.io",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: dramadesk_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://cdn.statically.io"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: network https://seed949.github.io"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk"
+    },
+    {
+     "kind": "partner_dropped",
+     "text": "no longer calls: https://seed949.github.io/character-sheet-desk/character_sheet_desk"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
+   "toSha": "cdf7a362f87780c0dbbc0112e1f6c8bfa696d877a7ca2978717a0ee1de0efef9"
+  },
+  {
+   "networkUrl": "https://power-corner.mddatatools.com/power_corner",
+   "name": "Power Corner (demo)",
+   "origin": "https://power-corner.mddatatools.com",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: power_corner_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://webinstudio-plugins.github.io"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://webinstudio-plugins.github.io/recalldesk/recall_desk"
+    }
+   ],
+   "fromSha": "df440e7de0968dff4f9c5ca4e33a3913bdb64a0d1d63e4311cdca3c59ba6f35b",
+   "toSha": "a1a6041bc4c040aa13bb282298502530425f351b04a9a9d89333bee7ad40f846"
+  },
+  {
+   "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
+   "name": "Off-Grid Planner",
+   "origin": "https://offgrid.mddatatools.com",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_sun_forecast, website_use_sun_forecast"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: offgrid_planner_assistant, website_estimate_days, website_set_system, website_set_devices, website_use_preset"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_sun_forecast; code website_use_sun_forecast"
+    }
+   ],
+   "fromSha": "f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
+   "toSha": "cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998"
+  },
+  {
+   "networkUrl": "https://floodveya-agentic-desk.vercel.app/floodveya",
+   "name": "FloodVeya Open Agentic Desk",
+   "origin": "https://floodveya-agentic-desk.vercel.app",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: floodveya_assistant (found through: proposed for the public list in pull request #244)"
+    }
+   ],
+   "toSha": "8fff791d665b51459380e8226f5429cb8623259214b7be237b50e006b53b61dd"
+  },
+  {
+   "networkUrl": "https://fleet.whyiyhw.com/opc_fleet_console",
+   "name": "OPC Fleet Studio",
+   "origin": "https://fleet.whyiyhw.com",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 13 agents: opc_fleet_assistant, release_builder, publisher_agent, website_get_fleet_state, website_get_fleet_metrics, website_queue_task, website_set_task_status, website_submit_for_review, website_submit_demo_job, website_get_hiring_state, website_verify_release_card, website_add_candidates, website_save_release_card (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "af1d278b5eb3bdef1be3fa69df665adb6fc08f4e86442aaa1aab7785ba6afa33"
+  },
+  {
+   "networkUrl": "https://review.whyiyhw.com/review_desk",
+   "name": "Review Desk",
+   "origin": "https://review.whyiyhw.com",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: release_reviewer, website_review_release_card (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "690cc5b0144aafabc3c523623d09f82a5da0e30be05cb638c2b4f15332ec3351"
+  },
+  {
+   "networkUrl": "https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk",
+   "name": "Character Sheet Desk",
+   "origin": "https://cdn.statically.io",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: character_sheet_assistant (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d"
+  },
+  {
+   "networkUrl": "https://raw.githubusercontent.com/Manu577228/FloodVeya/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/exercise_review",
+   "name": "HydroGrid Exercise Evidence Reviewer",
+   "origin": "https://raw.githubusercontent.com",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: exercise_evidence_reviewer (found through: named by HydroGrid Open Agentic Desk)"
+    }
+   ],
+   "toSha": "5627a744f7f4f5d8c2f7255dac409a8f7035a74796a5615c486509b045729f24"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to static"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Passes checks"
+    }
+   ],
+   "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "toSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957"
+  },
+  {
+   "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "name": "HydroGrid Open Agentic Desk",
+   "origin": "https://hydrogrid-agentic-desk.vercel.app",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: hydrogrid_assistant"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://raw.githubusercontent.com/Manu577228/FloodVeya/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/exercise_review"
+    },
+    {
+     "kind": "partner_dropped",
+     "text": "no longer calls: https://raw.githubusercontent.com/Manu577228/HydroGrid/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/exercise_review"
+    }
+   ],
+   "fromSha": "6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
+   "toSha": "55e6f27844092d07a6dd090040912fd91e9d0894381cfcd37f79e8e1c254954f"
+  },
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "origin": "https://statuteclock-peer.vercel.app",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: statuteclock_assistant"
+    }
+   ],
+   "fromSha": "dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
+   "toSha": "8a48cb619caa5bdfd5a4c0aaaf2a68b66e143448a92c7e7a760f56db9b0f338f"
+  },
+  {
+   "networkUrl": "https://outofhowmany.pages.dev/trial_desk",
+   "name": "Out of How Many?",
+   "origin": "https://outofhowmany.pages.dev",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: intake_clerk, examiner"
+    }
+   ],
+   "fromSha": "46c0a1c285105d9d3e52926273a400488bd851fd36c57aafc5666fe711bec007",
+   "toSha": "c6c51f18925a9731843199f0e3a8b62088070144b1ec4fd8d428b4576ddb7d29"
+  },
+  {
+   "networkUrl": "https://strategy-shelf.pages.dev/strategy_shelf",
+   "name": "Strategy shelf (demo)",
+   "origin": "https://strategy-shelf.pages.dev",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shelf_keeper"
+    }
+   ],
+   "fromSha": "68d6b3d4f646b2591ee161b31dbfb2e35811d2183b10be55fc43614f00719c81",
+   "toSha": "e3c7c5f26a9aaabfe96ac3cc36ca1226f3aaae4f79f98a821af51d2b63e4b524"
+  },
+  {
+   "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "origin": "https://iksanpolo.github.io",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: northstar_privacy_assistant"
+    }
+   ],
+   "fromSha": "c96a4a2126fbf82620c2852cb623015ab7d5ec8d626ba403b5b4e32290d17e10",
+   "toSha": "ef0f7fe28e3e9fdd3995993c0676e467cba74bbd93ee58e2458da4e11276677d"
+  },
+  {
+   "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "name": "VeloGrid AdTech Privacy Assistant",
+   "origin": "https://velogrid-privacy.vercel.app",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: velogrid_privacy_assistant"
+    }
+   ],
+   "fromSha": "70ad395516dc7517eed3b2362fbdde6830eeee85d4a111989be26947262f7808",
+   "toSha": "7395b9d1ef64e2ae26a640bd1d65122f1649c59eed574ac3dbe0d4ab6aca8d06"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-16T16:04:50.691Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "b35c9f3a7b985641d572dec4cdc74e3fe71219cf20a70b9d21bb3aab7be841d1",
+   "toSha": "f7eb2746499b3fd1ab1592c69c4f1fc1c9107ed7b53f7b31f0d22c73cb6272a1"
   }
  ],
- "outages": [],
+ "outages": [
+  {
+   "networkUrl": "https://loaitayem.github.io/slaforge-agentic-web/slaforge_auditor",
+   "name": "SLAForge — Cloud & Vendor SLA Breach Auditor",
+   "at": "2026-12-16T16:04:50.691Z",
+   "state": "unreadable",
+   "own": false
+  },
+  {
+   "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry",
+   "name": "Laundry Kilat",
+   "at": "2026-12-16T16:04:50.691Z",
+   "state": "unreadable",
+   "own": false
+  }
+ ],
  "coverage": {
   "added": 0,
   "removed": 0

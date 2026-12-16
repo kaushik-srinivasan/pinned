@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://open-agentic-web-entry.netlify.app/meeting_coordinator",
  "name": "Meeting Finder",
- "checkedAt": "2026-12-16T01:16:37.649Z",
+ "checkedAt": "2026-12-16T16:03:56.977Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-1d8930b26562b5b0d5f50a4f7c74e42cfb2142e32b77dfbad049e1b4e87abc91",
    "firstSeen": "2026-12-16T01:16:37.649Z",
-   "lastSeen": "2026-12-16T01:16:37.649Z"
+   "lastSeen": "2026-12-16T16:03:56.977Z"
   }
  ],
  "changedRecently": false,

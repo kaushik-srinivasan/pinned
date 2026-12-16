@@ -1,11 +1,11 @@
 {
  "networkUrl": "https://seed949.github.io/dramadesk/dramadesk",
  "name": "DramaDesk",
- "checkedAt": "2026-12-16T01:13:13.630Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
+ "checkedAt": "2026-12-16T16:00:08.099Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 17,
@@ -16,7 +16,7 @@
   {
    "kind": "network",
    "agent": "dramadesk_assistant",
-   "destination": "https://seed949.github.io",
+   "destination": "https://cdn.statically.io",
    "what": "can hand the request to another site's agents"
   },
   {
@@ -26,16 +26,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
+ "fingerprint": "sha256-cdf7a362f87780c0dbbc0112e1f6c8bfa696d877a7ca2978717a0ee1de0efef9",
  "fingerprints": [
   {
    "fingerprint": "sha256-166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
    "firstSeen": "2026-12-12T20:45:57.282Z",
    "lastSeen": "2026-12-16T01:13:13.630Z"
+  },
+  {
+   "fingerprint": "sha256-cdf7a362f87780c0dbbc0112e1f6c8bfa696d877a7ca2978717a0ee1de0efef9",
+   "firstSeen": "2026-12-16T16:00:08.099Z",
+   "lastSeen": "2026-12-16T16:00:08.099Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://seed949.github.io/dramadesk/dramadesk",
+   "name": "DramaDesk",
+   "at": "2026-12-16T16:00:08.099Z",
+   "from": "166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
+   "to": "cdf7a362f87780c0dbbc0112e1f6c8bfa696d877a7ca2978717a0ee1de0efef9",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: dramadesk_assistant",
+    "new ways out: network https://cdn.statically.io (used by dramadesk_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/seed949.github.io_dramadesk_dramadesk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

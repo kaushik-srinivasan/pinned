@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://magrathean-uk.github.io/boundpath/peer/catalogue_index",
  "name": "Hearthline catalogue index",
- "checkedAt": "2026-12-16T01:16:39.385Z",
+ "checkedAt": "2026-12-16T16:03:59.686Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-91727d536751f6e0b8501cbb010db947cb0cf6742378a68ab6d54e0c08cb8ff4",
    "firstSeen": "2026-12-16T01:16:39.385Z",
-   "lastSeen": "2026-12-16T01:16:39.385Z"
+   "lastSeen": "2026-12-16T16:03:59.686Z"
   }
  ],
  "changedRecently": false,

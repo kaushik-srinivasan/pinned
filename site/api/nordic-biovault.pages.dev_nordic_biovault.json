@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://nordic-biovault.pages.dev/nordic_biovault",
  "name": "Nordic BioVault Assistant",
- "checkedAt": "2026-12-16T01:17:00.013Z",
+ "checkedAt": "2026-12-16T16:04:17.590Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-cc18ab99b49cc2ef5e730bad9ecd679b008d2dcd7f6328d9777cb9ddd4f45316",
    "firstSeen": "2026-12-14T22:45:01.499Z",
-   "lastSeen": "2026-12-16T01:17:00.013Z"
+   "lastSeen": "2026-12-16T16:04:17.590Z"
   }
  ],
  "changedRecently": true,

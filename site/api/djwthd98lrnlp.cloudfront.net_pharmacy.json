@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
  "name": "Lotus Pharmacy",
- "checkedAt": "2026-12-16T01:13:39.312Z",
+ "checkedAt": "2026-12-16T16:00:30.250Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -92,7 +92,7 @@
   {
    "fingerprint": "sha256-69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
    "firstSeen": "2026-12-16T01:13:39.312Z",
-   "lastSeen": "2026-12-16T01:13:39.312Z"
+   "lastSeen": "2026-12-16T16:00:30.250Z"
   }
  ],
  "changedRecently": false,

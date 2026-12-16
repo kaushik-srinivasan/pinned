@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zoupeng-ai.github.io/flightrights/flightrights",
  "name": "FlightRights",
- "checkedAt": "2026-12-16T01:13:51.869Z",
+ "checkedAt": "2026-12-16T16:00:40.363Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-ce6206bf7eac3be443a6641f43af537f0d26694438648077d819d7092984bebe",
    "firstSeen": "2026-12-16T01:13:51.869Z",
-   "lastSeen": "2026-12-16T01:13:51.869Z"
+   "lastSeen": "2026-12-16T16:00:40.363Z"
   }
  ],
  "changedRecently": false,

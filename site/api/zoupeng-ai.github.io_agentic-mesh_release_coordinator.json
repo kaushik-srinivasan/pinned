@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
  "name": "AgenticMesh",
- "checkedAt": "2026-12-16T01:13:50.873Z",
+ "checkedAt": "2026-12-16T16:00:38.387Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-97c48a86a9ffb17d4dbc0d92c7b76f6ca8943a6cbcae7e40ce0605e8aeebc69e",
    "firstSeen": "2026-12-16T01:13:50.873Z",
-   "lastSeen": "2026-12-16T01:13:50.873Z"
+   "lastSeen": "2026-12-16T16:00:38.387Z"
   }
  ],
  "changedRecently": false,

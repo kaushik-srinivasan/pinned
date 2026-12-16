@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
  "name": "Fresh Catch",
- "checkedAt": "2026-12-16T01:13:38.153Z",
+ "checkedAt": "2026-12-16T16:00:29.100Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
    "firstSeen": "2026-12-16T01:13:38.153Z",
-   "lastSeen": "2026-12-16T01:13:38.153Z"
+   "lastSeen": "2026-12-16T16:00:29.100Z"
   }
  ],
  "changedRecently": false,

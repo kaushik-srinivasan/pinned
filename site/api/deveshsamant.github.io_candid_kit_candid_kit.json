@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://deveshsamant.github.io/candid/kit/candid_kit",
  "name": "Candid Kit",
- "checkedAt": "2026-12-16T01:16:20.907Z",
+ "checkedAt": "2026-12-16T16:03:34.683Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-b5b40921e0b0a95a7a4d19d27de947efd0a90f45f4ef0da7e8c69d94c3c1efac",
    "firstSeen": "2026-12-16T01:16:20.907Z",
-   "lastSeen": "2026-12-16T01:16:20.907Z"
+   "lastSeen": "2026-12-16T16:03:34.683Z"
   }
  ],
  "changedRecently": false,

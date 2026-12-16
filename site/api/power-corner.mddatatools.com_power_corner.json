@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://power-corner.mddatatools.com/power_corner",
  "name": "Power Corner (demo)",
- "checkedAt": "2026-12-16T01:13:33.764Z",
+ "checkedAt": "2026-12-16T16:00:24.866Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -27,6 +27,12 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "network",
+   "agent": "power_corner_assistant",
+   "destination": "https://webinstudio-plugins.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
    "kind": "code",
    "agent": "website_get_catalog",
    "destination": "website_get_catalog",
@@ -39,16 +45,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-df440e7de0968dff4f9c5ca4e33a3913bdb64a0d1d63e4311cdca3c59ba6f35b",
+ "fingerprint": "sha256-a1a6041bc4c040aa13bb282298502530425f351b04a9a9d89333bee7ad40f846",
  "fingerprints": [
   {
    "fingerprint": "sha256-df440e7de0968dff4f9c5ca4e33a3913bdb64a0d1d63e4311cdca3c59ba6f35b",
    "firstSeen": "2026-12-14T22:42:03.579Z",
    "lastSeen": "2026-12-16T01:13:33.764Z"
+  },
+  {
+   "fingerprint": "sha256-a1a6041bc4c040aa13bb282298502530425f351b04a9a9d89333bee7ad40f846",
+   "firstSeen": "2026-12-16T16:00:24.866Z",
+   "lastSeen": "2026-12-16T16:00:24.866Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://power-corner.mddatatools.com/power_corner",
+   "name": "Power Corner (demo)",
+   "at": "2026-12-16T16:00:24.866Z",
+   "from": "df440e7de0968dff4f9c5ca4e33a3913bdb64a0d1d63e4311cdca3c59ba6f35b",
+   "to": "a1a6041bc4c040aa13bb282298502530425f351b04a9a9d89333bee7ad40f846",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: power_corner_assistant",
+    "new ways out: network https://webinstudio-plugins.github.io (used by power_corner_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/power-corner.mddatatools.com_power_corner.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

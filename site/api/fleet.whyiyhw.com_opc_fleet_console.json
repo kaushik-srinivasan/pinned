@@ -1,0 +1,126 @@
+{
+ "networkUrl": "https://fleet.whyiyhw.com/opc_fleet_console",
+ "name": "OPC Fleet Studio",
+ "checkedAt": "2026-12-16T16:02:51.922Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "opc_fleet_assistant names reviewer; opc_fleet_assistant names recruiter",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_fleet_state, website_get_fleet_metrics, website_queue_task, website_set_task_status, website_submit_for_review, website_submit_demo_job, website_get_hiring_state, website_verify_release_card, website_add_candidates, website_save_release_card",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_fleet_state, website_get_fleet_metrics, website_queue_task, website_set_task_status, website_submit_for_review, website_submit_demo_job, website_get_hiring_state, website_verify_release_card, website_add_candidates, website_save_release_card.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "opc_fleet_assistant",
+   "destination": "reviewer",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "opc_fleet_assistant",
+   "destination": "recruiter",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_fleet_state",
+   "destination": "website_get_fleet_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_fleet_metrics",
+   "destination": "website_get_fleet_metrics",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_queue_task",
+   "destination": "website_queue_task",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_task_status",
+   "destination": "website_set_task_status",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_submit_for_review",
+   "destination": "website_submit_for_review",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_submit_demo_job",
+   "destination": "website_submit_demo_job",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_hiring_state",
+   "destination": "website_get_hiring_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_verify_release_card",
+   "destination": "website_verify_release_card",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_candidates",
+   "destination": "website_add_candidates",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_save_release_card",
+   "destination": "website_save_release_card",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://fleet.whyiyhw.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-af1d278b5eb3bdef1be3fa69df665adb6fc08f4e86442aaa1aab7785ba6afa33",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-af1d278b5eb3bdef1be3fa69df665adb6fc08f4e86442aaa1aab7785ba6afa33",
+   "firstSeen": "2026-12-16T16:02:51.922Z",
+   "lastSeen": "2026-12-16T16:02:51.922Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/fleet.whyiyhw.com_opc_fleet_console.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

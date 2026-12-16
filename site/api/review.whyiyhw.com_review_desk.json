@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://review.whyiyhw.com/review_desk",
+ "name": "Review Desk",
+ "checkedAt": "2026-12-16T16:03:47.414Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_review_release_card",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_review_release_card.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_review_release_card",
+   "destination": "website_review_release_card",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://review.whyiyhw.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-690cc5b0144aafabc3c523623d09f82a5da0e30be05cb638c2b4f15332ec3351",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-690cc5b0144aafabc3c523623d09f82a5da0e30be05cb638c2b4f15332ec3351",
+   "firstSeen": "2026-12-16T16:03:47.414Z",
+   "lastSeen": "2026-12-16T16:03:47.414Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/review.whyiyhw.com_review_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

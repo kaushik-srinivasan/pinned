@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
  "name": "StatuteClock",
- "checkedAt": "2026-12-16T01:13:31.522Z",
+ "checkedAt": "2026-12-16T16:00:22.841Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,7 +33,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
+ "fingerprint": "sha256-8a48cb619caa5bdfd5a4c0aaaf2a68b66e143448a92c7e7a760f56db9b0f338f",
  "fingerprints": [
   {
    "fingerprint": "sha256-666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
@@ -44,10 +44,28 @@
    "fingerprint": "sha256-dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
    "firstSeen": "2026-12-16T01:13:31.522Z",
    "lastSeen": "2026-12-16T01:13:31.522Z"
+  },
+  {
+   "fingerprint": "sha256-8a48cb619caa5bdfd5a4c0aaaf2a68b66e143448a92c7e7a760f56db9b0f338f",
+   "firstSeen": "2026-12-16T16:00:22.841Z",
+   "lastSeen": "2026-12-16T16:00:22.841Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "at": "2026-12-16T16:00:22.841Z",
+   "from": "dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
+   "to": "8a48cb619caa5bdfd5a4c0aaaf2a68b66e143448a92c7e7a760f56db9b0f338f",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: statuteclock_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
    "name": "StatuteClock",

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://david-porto-baraldes.github.io/pacioli-agentic-desk/pacioli_ledger_desk",
  "name": "Pacioli Agentic Ledger Desk Assistant",
- "checkedAt": "2026-12-16T01:15:12.436Z",
+ "checkedAt": "2026-12-16T16:02:21.392Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-9685bc373e7a1ff606ca31abdd23120816c481fe3853dc351aefe0f922dbd529",
    "firstSeen": "2026-12-16T01:15:12.436Z",
-   "lastSeen": "2026-12-16T01:15:12.436Z"
+   "lastSeen": "2026-12-16T16:02:21.392Z"
   }
  ],
  "changedRecently": false,

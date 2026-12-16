@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://outofhowmany.pages.dev/trial_desk",
  "name": "Out of How Many?",
- "checkedAt": "2026-12-16T01:13:44.090Z",
+ "checkedAt": "2026-12-16T16:00:33.339Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -81,16 +81,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-46c0a1c285105d9d3e52926273a400488bd851fd36c57aafc5666fe711bec007",
+ "fingerprint": "sha256-c6c51f18925a9731843199f0e3a8b62088070144b1ec4fd8d428b4576ddb7d29",
  "fingerprints": [
   {
    "fingerprint": "sha256-46c0a1c285105d9d3e52926273a400488bd851fd36c57aafc5666fe711bec007",
    "firstSeen": "2026-12-16T01:13:44.090Z",
    "lastSeen": "2026-12-16T01:13:44.090Z"
+  },
+  {
+   "fingerprint": "sha256-c6c51f18925a9731843199f0e3a8b62088070144b1ec4fd8d428b4576ddb7d29",
+   "firstSeen": "2026-12-16T16:00:33.339Z",
+   "lastSeen": "2026-12-16T16:00:33.339Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://outofhowmany.pages.dev/trial_desk",
+   "name": "Out of How Many?",
+   "at": "2026-12-16T16:00:33.339Z",
+   "from": "46c0a1c285105d9d3e52926273a400488bd851fd36c57aafc5666fe711bec007",
+   "to": "c6c51f18925a9731843199f0e3a8b62088070144b1ec4fd8d428b4576ddb7d29",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: intake_clerk, examiner"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/outofhowmany.pages.dev_trial_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://harbor.tororank.com/harbor_goods_agents",
  "name": "Harbor Goods (Open Stall)",
- "checkedAt": "2026-12-16T01:13:54.961Z",
+ "checkedAt": "2026-12-16T16:01:02.180Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

@@ -1,18 +1,49 @@
 {
  "networkUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
  "name": "Agent Crash Test",
- "checkedAt": "2026-12-16T01:11:32.226Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
+ "checkedAt": "2026-12-16T15:58:39.467Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 17,
+  "passed": 15,
   "of": 17
  },
- "problems": [],
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_page_state, website_run_demo_crash_test, website_get_report",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_page_state, website_run_demo_crash_test, website_get_report.",
+   "specSection": "2.2"
+  }
+ ],
  "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_page_state",
+   "destination": "website_get_page_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_run_demo_crash_test",
+   "destination": "website_run_demo_crash_test",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_report",
+   "destination": "website_get_report",
+   "what": "runs publisher code instead of published instructions"
+  },
   {
    "kind": "bridge",
    "agent": "*",
@@ -20,16 +51,37 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-a5d616321ff57be7b89d2574d6f6ab39ab618ace0d0f56549af69006b45c3554",
+ "fingerprint": "sha256-b0050ad3c09e76e34140e2fa9d081957e73b21e8a40684c7a313e3caa378c76f",
  "fingerprints": [
   {
    "fingerprint": "sha256-a5d616321ff57be7b89d2574d6f6ab39ab618ace0d0f56549af69006b45c3554",
    "firstSeen": "2026-11-30T00:22:10.219Z",
    "lastSeen": "2026-12-16T01:11:32.226Z"
+  },
+  {
+   "fingerprint": "sha256-b0050ad3c09e76e34140e2fa9d081957e73b21e8a40684c7a313e3caa378c76f",
+   "firstSeen": "2026-12-16T15:58:39.467Z",
+   "lastSeen": "2026-12-16T15:58:39.467Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
+   "name": "Agent Crash Test",
+   "at": "2026-12-16T15:58:39.467Z",
+   "from": "a5d616321ff57be7b89d2574d6f6ab39ab618ace0d0f56549af69006b45c3554",
+   "to": "b0050ad3c09e76e34140e2fa9d081957e73b21e8a40684c7a313e3caa378c76f",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_page_state, website_run_demo_crash_test, website_get_report",
+    "agents edited: crash_test_guide, report_analyst",
+    "new ways out: code website_get_page_state (used by website_get_page_state); code website_run_demo_crash_test (used by website_run_demo_crash_test); code website_get_report (used by website_get_report)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/d3c7h3snp0n4hj.cloudfront.net_agent_crash_test.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
  "name": "Northstar Cloud Privacy Assistant",
- "checkedAt": "2026-12-16T01:14:34.604Z",
+ "checkedAt": "2026-12-16T16:01:27.597Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -39,7 +39,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-c96a4a2126fbf82620c2852cb623015ab7d5ec8d626ba403b5b4e32290d17e10",
+ "fingerprint": "sha256-ef0f7fe28e3e9fdd3995993c0676e467cba74bbd93ee58e2458da4e11276677d",
  "fingerprints": [
   {
    "fingerprint": "sha256-4e7eb7dc16779b725973e9acec23fdbcf5ef2427e3c32f9da31c3a64c35cd29b",
@@ -50,10 +50,28 @@
    "fingerprint": "sha256-c96a4a2126fbf82620c2852cb623015ab7d5ec8d626ba403b5b4e32290d17e10",
    "firstSeen": "2026-12-16T01:14:34.604Z",
    "lastSeen": "2026-12-16T01:14:34.604Z"
+  },
+  {
+   "fingerprint": "sha256-ef0f7fe28e3e9fdd3995993c0676e467cba74bbd93ee58e2458da4e11276677d",
+   "firstSeen": "2026-12-16T16:01:27.597Z",
+   "lastSeen": "2026-12-16T16:01:27.597Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "at": "2026-12-16T16:01:27.597Z",
+   "from": "c96a4a2126fbf82620c2852cb623015ab7d5ec8d626ba403b5b4e32290d17e10",
+   "to": "ef0f7fe28e3e9fdd3995993c0676e467cba74bbd93ee58e2458da4e11276677d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: northstar_privacy_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
    "name": "Northstar Cloud Privacy Assistant",
