@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://anayamanik34-art.github.io/access-day/venues/kettlewick-cafe/kettlewick_cafe",
+ "name": "Kettlewick Café Access Assistant",
+ "checkedAt": "2026-12-16T01:16:57.599Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_venue_access, website_show_access_topic",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_venue_access, website_show_access_topic.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_venue_access",
+   "destination": "website_get_venue_access",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_access_topic",
+   "destination": "website_show_access_topic",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://anayamanik34-art.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-6e2bf7a5514edb330ab655ae2cdbd052e339d25bbcc3786bf58b49654968a44d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-6e2bf7a5514edb330ab655ae2cdbd052e339d25bbcc3786bf58b49654968a44d",
+   "firstSeen": "2026-12-16T01:16:57.599Z",
+   "lastSeen": "2026-12-16T01:16:57.599Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/anayamanik34-art.github.io_access-day_venues_kettlewick-cafe_kettlewick_cafe.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

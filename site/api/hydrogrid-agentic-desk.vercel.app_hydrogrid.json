@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
  "name": "HydroGrid Open Agentic Desk",
- "checkedAt": "2026-12-14T22:41:55.325Z",
+ "checkedAt": "2026-12-16T01:13:26.393Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -49,7 +49,7 @@
   {
    "fingerprint": "sha256-6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
    "firstSeen": "2026-12-14T22:41:55.325Z",
-   "lastSeen": "2026-12-14T22:41:55.325Z"
+   "lastSeen": "2026-12-16T01:13:26.393Z"
   }
  ],
  "changedRecently": true,

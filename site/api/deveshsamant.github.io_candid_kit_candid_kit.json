@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://deveshsamant.github.io/candid/kit/candid_kit",
+ "name": "Candid Kit",
+ "checkedAt": "2026-12-16T01:16:20.907Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_draft, website_put_resume_json, website_preview_fit",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_draft, website_put_resume_json, website_preview_fit.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_draft",
+   "destination": "website_get_draft",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_put_resume_json",
+   "destination": "website_put_resume_json",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_preview_fit",
+   "destination": "website_preview_fit",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://deveshsamant.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-b5b40921e0b0a95a7a4d19d27de947efd0a90f45f4ef0da7e8c69d94c3c1efac",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b5b40921e0b0a95a7a4d19d27de947efd0a90f45f4ef0da7e8c69d94c3c1efac",
+   "firstSeen": "2026-12-16T01:16:20.907Z",
+   "lastSeen": "2026-12-16T01:16:20.907Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/deveshsamant.github.io_candid_kit_candid_kit.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

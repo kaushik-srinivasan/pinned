@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://david-porto-baraldes.github.io/pacioli-agentic-desk/pacioli_ledger_desk",
+ "name": "Pacioli Agentic Ledger Desk Assistant",
+ "checkedAt": "2026-12-16T01:15:12.436Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "pacioli_assistant",
+   "destination": "https://pricing-beacon-hub.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "mcp",
+   "agent": "diamond_mcp_auditor",
+   "destination": "https://homouniversalis.ai",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://david-porto-baraldes.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9685bc373e7a1ff606ca31abdd23120816c481fe3853dc351aefe0f922dbd529",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9685bc373e7a1ff606ca31abdd23120816c481fe3853dc351aefe0f922dbd529",
+   "firstSeen": "2026-12-16T01:15:12.436Z",
+   "lastSeen": "2026-12-16T01:15:12.436Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/david-porto-baraldes.github.io_pacioli-agentic-desk_pacioli_ledger_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

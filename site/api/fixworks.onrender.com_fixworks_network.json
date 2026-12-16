@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://fixworks.onrender.com/fixworks_network",
+ "name": "FixWorks",
+ "checkedAt": "2026-12-16T01:13:57.930Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_site_state",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_site_state.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_site_state",
+   "destination": "website_get_site_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://fixworks.onrender.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-dacf743a74fd3ec04e1330fa64441c242b51d533957e3f16b6dcf92155f0c057",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-dacf743a74fd3ec04e1330fa64441c242b51d533957e3f16b6dcf92155f0c057",
+   "firstSeen": "2026-12-16T01:13:57.930Z",
+   "lastSeen": "2026-12-16T01:13:57.930Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/fixworks.onrender.com_fixworks_network.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

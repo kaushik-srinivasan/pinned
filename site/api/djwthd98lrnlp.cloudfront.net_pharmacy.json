@@ -1,0 +1,102 @@
+{
+ "networkUrl": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+ "name": "Lotus Pharmacy",
+ "checkedAt": "2026-12-16T01:13:39.312Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_pharmacy_info, website_search_medicines, website_reserve_medicines, website_find_reservation, website_cancel_reservation, website_verify_handoff",
+   "specSection": "2.1"
+  },
+  {
+   "check": "The front agent declares an input schema",
+   "result": "warn",
+   "detail": "The front agent has no function.parameters.",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_pharmacy_info, website_search_medicines, website_reserve_medicines, website_find_reservation, website_cancel_reservation, website_verify_handoff.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "pharmacy_desk",
+   "destination": "https://d3o16d19ewibyc.cloudfront.net",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "pharmacy_desk",
+   "destination": "https://conveyor-courier.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_pharmacy_info",
+   "destination": "website_get_pharmacy_info",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_medicines",
+   "destination": "website_search_medicines",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reserve_medicines",
+   "destination": "website_reserve_medicines",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_reservation",
+   "destination": "website_find_reservation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_cancel_reservation",
+   "destination": "website_cancel_reservation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_verify_handoff",
+   "destination": "website_verify_handoff",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://djwthd98lrnlp.cloudfront.net",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
+   "firstSeen": "2026-12-16T01:13:39.312Z",
+   "lastSeen": "2026-12-16T01:13:39.312Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/djwthd98lrnlp.cloudfront.net_pharmacy.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

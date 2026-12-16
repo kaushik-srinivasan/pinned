@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://jm-03.github.io/mandate-desk/mandate_desk",
+ "name": "Mandate Desk",
+ "checkedAt": "2026-12-16T01:13:49.577Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 16
+ },
+ "problems": [
+  {
+   "check": "The front agent named in the manifest exists",
+   "result": "fail",
+   "detail": "No agent named mandate_clerk.",
+   "specSection": "3.1"
+  },
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "0 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://jm-03.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e",
+   "firstSeen": "2026-12-16T01:13:49.577Z",
+   "lastSeen": "2026-12-16T01:13:49.577Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/jm-03.github.io_mandate-desk_mandate_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

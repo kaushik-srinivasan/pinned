@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ankommen-permit.pages.dev/permit_desk",
  "name": "Ankommen residence permit guide",
- "checkedAt": "2026-12-14T22:40:49.781Z",
+ "checkedAt": "2026-12-16T01:12:24.480Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -27,16 +27,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-3b7cd2e0eb600b1700ae3ba9c7c0425eb3b7cb817ad8ea57ea2e0fdfed2b24ea",
+ "fingerprint": "sha256-684c0486893391dddd99ea5c1adf3e61d16a734b3704fb0f1a423da8af3ab0fb",
  "fingerprints": [
   {
    "fingerprint": "sha256-3b7cd2e0eb600b1700ae3ba9c7c0425eb3b7cb817ad8ea57ea2e0fdfed2b24ea",
    "firstSeen": "2026-12-03T05:03:04.889Z",
    "lastSeen": "2026-12-14T22:40:49.781Z"
+  },
+  {
+   "fingerprint": "sha256-684c0486893391dddd99ea5c1adf3e61d16a734b3704fb0f1a423da8af3ab0fb",
+   "firstSeen": "2026-12-16T01:12:24.480Z",
+   "lastSeen": "2026-12-16T01:12:24.480Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://ankommen-permit.pages.dev/permit_desk",
+   "name": "Ankommen residence permit guide",
+   "at": "2026-12-16T01:12:24.480Z",
+   "from": "3b7cd2e0eb600b1700ae3ba9c7c0425eb3b7cb817ad8ea57ea2e0fdfed2b24ea",
+   "to": "684c0486893391dddd99ea5c1adf3e61d16a734b3704fb0f1a423da8af3ab0fb",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: permit_guide"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ankommen-permit.pages.dev_permit_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

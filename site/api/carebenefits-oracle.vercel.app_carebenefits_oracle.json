@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://carebenefits-oracle.vercel.app/carebenefits_oracle",
+ "name": "CareBenefits Oracle",
+ "checkedAt": "2026-12-16T01:13:41.091Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_program_rules, website_screen_case",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_program_rules, website_screen_case.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_program_rules",
+   "destination": "website_get_program_rules",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_screen_case",
+   "destination": "website_screen_case",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://carebenefits-oracle.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1cb8a98a322db2d630c3832e47ce2d2e3c7492486eef965f844af07bc0380911",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1cb8a98a322db2d630c3832e47ce2d2e3c7492486eef965f844af07bc0380911",
+   "firstSeen": "2026-12-16T01:13:41.091Z",
+   "lastSeen": "2026-12-16T01:13:41.091Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/carebenefits-oracle.vercel.app_carebenefits_oracle.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

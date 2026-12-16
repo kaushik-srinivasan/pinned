@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://rewaskc02-lang.github.io/repair-desk-agentic-web/repair_desk",
+ "name": "Repair Desk",
+ "checkedAt": "2026-12-16T01:16:34.200Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_find_sessions, website_preview_reservation, website_confirm_reservation",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_find_sessions, website_preview_reservation, website_confirm_reservation.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_find_sessions",
+   "destination": "website_find_sessions",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_preview_reservation",
+   "destination": "website_preview_reservation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_confirm_reservation",
+   "destination": "website_confirm_reservation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rewaskc02-lang.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9d5b2f961837af467058a4b131079ccea2e187d18779f402608e6e42ef16a01b",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9d5b2f961837af467058a4b131079ccea2e187d18779f402608e6e42ef16a01b",
+   "firstSeen": "2026-12-16T01:16:34.200Z",
+   "lastSeen": "2026-12-16T01:16:34.200Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rewaskc02-lang.github.io_repair-desk-agentic-web_repair_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

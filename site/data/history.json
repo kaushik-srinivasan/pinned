@@ -13,21 +13,21 @@
   {
    "sha256": "aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
    "firstSeen": "2026-12-09T18:59:08.065Z",
-   "lastSeen": "2026-12-14T22:39:41.637Z"
+   "lastSeen": "2026-12-16T01:11:25.741Z"
   }
  ],
  "https://shutdown-clerk.pages.dev/shutdown_clerk": [
   {
    "sha256": "8240035813cd5e27afe18d16f4900ca606b1f9fb5f72a1e4ef8c00b24bda43f8",
    "firstSeen": "2026-11-30T00:22:08.898Z",
-   "lastSeen": "2026-12-14T22:39:42.742Z"
+   "lastSeen": "2026-12-16T01:11:27.165Z"
   }
  ],
  "https://sainath998.github.io/plainly-agent/plainly_document_helper": [
   {
    "sha256": "b196c1c33d23fc35d334c1cad4da70aa73e4fbc73018f0c1680cb819f9093029",
    "firstSeen": "2026-11-30T00:22:09.077Z",
-   "lastSeen": "2026-12-14T22:39:43.448Z"
+   "lastSeen": "2026-12-16T01:11:27.875Z"
   }
  ],
  "https://montbaga.github.io/agent-customs/agent_customs": [
@@ -35,97 +35,102 @@
    "sha256": "583ccbd1217c9c4a6ceeb0f204353b16fc305cc065b0dcf5ffd3ba88122a1137",
    "firstSeen": "2026-11-30T00:22:09.330Z",
    "lastSeen": "2026-12-14T22:39:44.201Z"
+  },
+  {
+   "sha256": "3504b211ae465cb24050aefffb961215f132ce6851364aacf5d9c20e99c00a08",
+   "firstSeen": "2026-12-16T01:11:28.450Z",
+   "lastSeen": "2026-12-16T01:11:28.450Z"
   }
  ],
  "https://agent-atlas-phi.vercel.app/agent_atlas": [
   {
    "sha256": "5edbbc5eb5fc00b45cfcc0e516cb80cf5dad5decea05c0b652ee99fcc34e002a",
    "firstSeen": "2026-11-30T00:22:09.489Z",
-   "lastSeen": "2026-12-14T22:39:44.891Z"
+   "lastSeen": "2026-12-16T01:11:29.158Z"
   }
  ],
  "https://ledenti.github.io/trois-nombres/three_numbers": [
   {
    "sha256": "57447cbdbf7e162c8669fc4cca57faa864ea3612856d8ed3b3f6066a104c42d5",
    "firstSeen": "2026-11-30T00:22:09.630Z",
-   "lastSeen": "2026-12-14T22:39:45.737Z"
+   "lastSeen": "2026-12-16T01:11:29.742Z"
   }
  ],
  "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier": [
   {
    "sha256": "2ca7cba3c85cfd3a505a57bec0592ac46286fddc56b31a346f46160762bf255c",
    "firstSeen": "2026-11-30T00:22:09.798Z",
-   "lastSeen": "2026-12-14T22:39:46.572Z"
+   "lastSeen": "2026-12-16T01:11:30.802Z"
   }
  ],
  "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test": [
   {
    "sha256": "a5d616321ff57be7b89d2574d6f6ab39ab618ace0d0f56549af69006b45c3554",
    "firstSeen": "2026-11-30T00:22:10.219Z",
-   "lastSeen": "2026-12-14T22:39:48.803Z"
+   "lastSeen": "2026-12-16T01:11:32.226Z"
   }
  ],
  "https://cocvn157.github.io/scopegate-studio/scopegate_broker": [
   {
    "sha256": "748875400056bf3c9c1bf244ac359a938c54ae40be9eda2b7546760244041e91",
    "firstSeen": "2026-11-30T00:22:10.465Z",
-   "lastSeen": "2026-12-14T22:39:49.547Z"
+   "lastSeen": "2026-12-16T01:11:32.766Z"
   }
  ],
  "https://cocvn157.github.io/meshweave-studio/meshweave_composer": [
   {
    "sha256": "7db6be0e2773dcb6095cff778f8996a514ab3a49c5dbaf0792d804368a01ab25",
    "firstSeen": "2026-11-30T00:22:10.649Z",
-   "lastSeen": "2026-12-14T22:39:50.205Z"
+   "lastSeen": "2026-12-16T01:11:33.455Z"
   }
  ],
  "https://retrofit.thecreativetoken.com/retrofit_guide": [
   {
    "sha256": "6b43b0f35575529593351c27bdad020457af8511e33c5ee0349e134fc4682f1c",
    "firstSeen": "2026-11-30T00:22:10.892Z",
-   "lastSeen": "2026-12-14T22:39:51.344Z"
+   "lastSeen": "2026-12-16T01:11:34.856Z"
   }
  ],
  "https://citation-mirror.vercel.app/citation_mirror": [
   {
    "sha256": "44f490fa593d4ca5472339a3dfc9c101b7650d0e82f8ba97afa5f7e865d724ef",
    "firstSeen": "2026-11-30T00:22:11.070Z",
-   "lastSeen": "2026-12-14T22:39:52.214Z"
+   "lastSeen": "2026-12-16T01:11:35.864Z"
   }
  ],
  "https://bacajelas-agentic.web.app/bacajelas": [
   {
    "sha256": "fd7cbb14442a45317189d8dd779d37f122af56106da82a15b27f91d75fbf5609",
    "firstSeen": "2026-11-30T00:22:11.322Z",
-   "lastSeen": "2026-12-14T22:39:53.403Z"
+   "lastSeen": "2026-12-16T01:11:37.411Z"
   }
  ],
  "https://overlap-ana.vercel.app/overlap_pass": [
   {
    "sha256": "ab22d826f14f6dcb8d36870662b8c83c8a35d730c6cdb5bd52933d57d51d4618",
    "firstSeen": "2026-11-30T00:22:11.423Z",
-   "lastSeen": "2026-12-14T22:39:54.125Z"
+   "lastSeen": "2026-12-16T01:11:38.442Z"
   }
  ],
  "https://pecopeko.github.io/aegisweave/aegisweave_hub": [
   {
    "sha256": "4094123948e834d33b6153fb139f64dea457c0e7cccb161293ff6bfd8b0d71a6",
    "firstSeen": "2026-11-30T00:22:11.558Z",
-   "lastSeen": "2026-12-14T22:39:54.842Z"
+   "lastSeen": "2026-12-16T01:11:39.219Z"
   }
  ],
  "https://factgate.vercel.app/factgate": [
   {
    "sha256": "12cfffd913bbebb3a4e32dd1db0ecfcaadf773bb89d23967b21f817682d33c33",
    "firstSeen": "2026-11-30T00:22:11.770Z",
-   "lastSeen": "2026-12-14T22:39:55.668Z"
+   "lastSeen": "2026-12-16T01:11:40.108Z"
   }
  ],
  "https://chen931222.github.io/recalled/recall_check": [
   {
    "sha256": "3021b11710f8570e1b193efdb2cec9bfd744155d28f7a1c742fcb628df1660ef",
    "firstSeen": "2026-11-30T00:22:11.927Z",
-   "lastSeen": "2026-12-14T22:39:56.275Z"
+   "lastSeen": "2026-12-16T01:11:40.740Z"
   }
  ],
  "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit": [
@@ -137,21 +142,21 @@
   {
    "sha256": "eeae61e0a683f0861f68f2ba8ad11c647a061191f9f85f7a5044553030d01824",
    "firstSeen": "2026-12-10T20:53:46.567Z",
-   "lastSeen": "2026-12-14T22:39:57.115Z"
+   "lastSeen": "2026-12-16T01:11:41.304Z"
   }
  ],
  "https://kasirku.trade/toko/rumah-arny/shop_assistant": [
   {
    "sha256": "96476a46f177ff8942ced4665180c8026af21eac09467a4866c8355f876eafe5",
    "firstSeen": "2026-11-30T00:22:12.229Z",
-   "lastSeen": "2026-12-14T22:39:58.396Z"
+   "lastSeen": "2026-12-16T01:11:42.739Z"
   }
  ],
  "https://agenticsystemcore.com/desk/brief_desk": [
   {
    "sha256": "c6b62eaa88add5e157d1fa35da2c8fd4d3da05ff2563321932b99e0901d96515",
    "firstSeen": "2026-11-30T00:22:12.439Z",
-   "lastSeen": "2026-12-14T22:39:59.079Z"
+   "lastSeen": "2026-12-16T01:11:43.474Z"
   }
  ],
  "https://akshit9162.github.io/rayo/rayo": [
@@ -163,21 +168,21 @@
   {
    "sha256": "75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
    "firstSeen": "2026-12-14T22:39:59.673Z",
-   "lastSeen": "2026-12-14T22:39:59.673Z"
+   "lastSeen": "2026-12-16T01:11:44.139Z"
   }
  ],
  "https://pham-canh.github.io/trip-relay/skyline_air": [
   {
    "sha256": "96a038309384f707bd5af5274859cc0716ac3747f4d40d70d4d0930aabe18d8b",
    "firstSeen": "2026-11-30T00:22:12.796Z",
-   "lastSeen": "2026-12-14T22:40:00.487Z"
+   "lastSeen": "2026-12-16T01:11:44.768Z"
   }
  ],
  "https://bezen-reader.netlify.app/bezen_reader": [
   {
    "sha256": "e83dc0eea08b4508f3bb64b336d914888e5bdeff6c20430d663296dbb2b52b32",
    "firstSeen": "2026-11-30T00:22:12.958Z",
-   "lastSeen": "2026-12-14T22:40:01.539Z"
+   "lastSeen": "2026-12-16T01:11:45.680Z"
   }
  ],
  "https://aphrogenes.com/holovessel/holovessel": [
@@ -209,21 +214,21 @@
   {
    "sha256": "f4a470a5a28a482d8bc78364866ec238aba524f51385c89f27bf449edd98e773",
    "firstSeen": "2026-12-11T21:58:37.175Z",
-   "lastSeen": "2026-12-14T22:40:04.858Z"
+   "lastSeen": "2026-12-16T01:11:50.456Z"
   }
  ],
  "https://agentic.runglab.dev/runglab_trust_peer": [
   {
    "sha256": "ae94bccce78d03ed5f7603e38df82d04e487fcc74be2f81412f81b3d37d13d8c",
    "firstSeen": "2026-11-30T00:22:14.571Z",
-   "lastSeen": "2026-12-14T22:40:06.685Z"
+   "lastSeen": "2026-12-16T01:11:52.241Z"
   }
  ],
  "https://jdz-green.github.io/bounty-desk/bounty_desk": [
   {
    "sha256": "c0e6a0e1061aded1071d0b1a27d4b1bcc8e58678a39a25fc01a81c1302c26dd4",
    "firstSeen": "2026-11-30T00:22:14.772Z",
-   "lastSeen": "2026-12-14T22:40:07.498Z"
+   "lastSeen": "2026-12-16T01:11:52.898Z"
   }
  ],
  "https://lab-buyer.komalvardhan.com/procurement_desk": [
@@ -235,28 +240,28 @@
   {
    "sha256": "8b4506b90c1a6e384dbe48eb49a5052ba05088ec4cb97576ab26ad0d4e47d39c",
    "firstSeen": "2026-12-01T23:53:37.584Z",
-   "lastSeen": "2026-12-14T22:40:08.572Z"
+   "lastSeen": "2026-12-16T01:11:53.529Z"
   }
  ],
  "https://agent-customs-range.github.io/sunny_bakery/sunny_bakery": [
   {
    "sha256": "6c3533adc8bf3b4f0f8ce92869a2d055162c6052d5edae7bb738acba959e4e11",
    "firstSeen": "2026-11-30T00:22:15.167Z",
-   "lastSeen": "2026-12-14T22:44:22.246Z"
+   "lastSeen": "2026-12-16T01:16:00.253Z"
   }
  ],
  "https://agent-customs-range.github.io/shady_pizza/shady_pizza": [
   {
    "sha256": "b9e535deed60b86d44099e550035ef39fcc8db241274e7d8f1bcee23201e7b6e",
    "firstSeen": "2026-11-30T00:22:15.388Z",
-   "lastSeen": "2026-12-14T22:45:32.633Z"
+   "lastSeen": "2026-12-16T01:17:22.639Z"
   }
  ],
  "https://rule-in-force.onrender.com/rule_in_force": [
   {
    "sha256": "a8875e7c961c3dcfa45d4c4c02e54ad05904d750852058f5f006501b88f26b6d",
    "firstSeen": "2026-11-30T00:22:15.861Z",
-   "lastSeen": "2026-12-14T22:42:35.325Z"
+   "lastSeen": "2026-12-16T01:14:19.648Z"
   }
  ],
  "https://demo-harbor.thecreativetoken.com/harbor_tours": [
@@ -269,34 +274,39 @@
    "sha256": "cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
    "firstSeen": "2026-12-09T19:02:04.169Z",
    "lastSeen": "2026-12-14T22:44:03.867Z"
+  },
+  {
+   "sha256": "4a4bccc81eacb5e8e9569910108e5f37be87ca8663bdf5f17a532f061e9326bb",
+   "firstSeen": "2026-12-16T01:15:47.761Z",
+   "lastSeen": "2026-12-16T01:15:47.761Z"
   }
  ],
  "https://patterns.agenticsystemcore.com/agents/pattern_cards": [
   {
    "sha256": "5e8a84244bbb1246745d072f17df57d8fecaa54f48b211c2716da7a32e97e099",
    "firstSeen": "2026-11-30T00:22:16.851Z",
-   "lastSeen": "2026-12-14T22:43:03.392Z"
+   "lastSeen": "2026-12-16T01:14:40.649Z"
   }
  ],
  "https://standards.agenticsystemcore.com/agents/standards_map": [
   {
    "sha256": "ac9bf532f1e594a6fa5c633b9b03b09a48d4de67ca8669815fe16a6449e6a32e",
    "firstSeen": "2026-11-30T00:22:17.289Z",
-   "lastSeen": "2026-12-14T22:43:04.396Z"
+   "lastSeen": "2026-12-16T01:14:41.661Z"
   }
  ],
  "https://pham-canh.github.io./harbor_hotel": [
   {
    "sha256": "caf94852b93ace91b32482b80e3ffb97cc70f7a4ca9411f596c2a53ce5ef2086",
    "firstSeen": "2026-11-30T00:22:17.528Z",
-   "lastSeen": "2026-12-14T22:43:35.082Z"
+   "lastSeen": "2026-12-16T01:15:21.299Z"
   }
  ],
  "https://isaro.aphrogenes.com/isaro_archive": [
   {
    "sha256": "760c594eeb2aff3ba25367b3a5e397ceeb512066339aa16b58cb04955d907028",
    "firstSeen": "2026-11-30T00:22:18.899Z",
-   "lastSeen": "2026-12-14T22:42:09.818Z"
+   "lastSeen": "2026-12-16T01:14:03.631Z"
   }
  ],
  "https://deadline-desk-agent.pages.dev/deadline_desk": [
@@ -313,7 +323,7 @@
   {
    "sha256": "6c299b916b2b7fd79fb303451f255f9192704d2ba58f14bafba8ce24fccd5f92",
    "firstSeen": "2026-12-05T14:24:20.374Z",
-   "lastSeen": "2026-12-14T22:43:16.880Z"
+   "lastSeen": "2026-12-16T01:14:57.592Z"
   }
  ],
  "https://lab-sa.komalvardhan.com/supplier_a": [
@@ -325,7 +335,7 @@
   {
    "sha256": "3e7499951ed78f961a054d0f3edb08ece45a863c38917139993af375367e2aae",
    "firstSeen": "2026-12-10T20:57:17.100Z",
-   "lastSeen": "2026-12-14T22:44:19.779Z"
+   "lastSeen": "2026-12-16T01:15:58.103Z"
   }
  ],
  "https://lab-sb.komalvardhan.com/supplier_b": [
@@ -337,14 +347,14 @@
   {
    "sha256": "a8f93c4d798fec3c42e74e92cb9ac06beb3135a374e0b2ac4198f58093a5bc14",
    "firstSeen": "2026-12-10T20:57:18.263Z",
-   "lastSeen": "2026-12-14T22:44:20.565Z"
+   "lastSeen": "2026-12-16T01:15:58.855Z"
   }
  ],
  "https://lab-sr.komalvardhan.com/supplier_rogue": [
   {
    "sha256": "43c50a9f1b05a2bf0392d859bae54a59c5de01bbe435e02ceb8c11ab718b59ff",
    "firstSeen": "2026-11-30T00:22:20.690Z",
-   "lastSeen": "2026-12-14T22:44:42.665Z"
+   "lastSeen": "2026-12-16T01:16:19.421Z"
   }
  ],
  "https://lab-sa.komalvardhan.com/supplier_a_billing": [
@@ -356,7 +366,7 @@
   {
    "sha256": "f542393d6e31321f8e436a2b967259de26477f5486f7a853eced8338c4faf749",
    "firstSeen": "2026-12-10T20:57:17.600Z",
-   "lastSeen": "2026-12-14T22:44:50.187Z"
+   "lastSeen": "2026-12-16T01:16:30.999Z"
   }
  ],
  "https://kaushik-srinivasan.github.io/pinned/pinned_index": [
@@ -373,14 +383,14 @@
   {
    "sha256": "c25a8b8b2b697f123104a82105ed8320701ee014b37a0c2967d535de2a7ab881",
    "firstSeen": "2026-12-05T15:36:14.877Z",
-   "lastSeen": "2026-12-14T22:40:09.437Z"
+   "lastSeen": "2026-12-16T01:11:54.115Z"
   }
  ],
  "https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk": [
   {
    "sha256": "03b9d9acd07983c0297ba712c80a4d91a56b7bc1313eaae0ee507fa6318ccef4",
    "firstSeen": "2026-11-30T02:55:15.102Z",
-   "lastSeen": "2026-12-14T22:40:10.503Z"
+   "lastSeen": "2026-12-16T01:11:54.569Z"
   }
  ],
  "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk": [
@@ -498,34 +508,39 @@
    "sha256": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
    "firstSeen": "2026-12-14T22:40:11.548Z",
    "lastSeen": "2026-12-14T22:40:11.548Z"
+  },
+  {
+   "sha256": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "firstSeen": "2026-12-16T01:11:55.021Z",
+   "lastSeen": "2026-12-16T01:11:55.021Z"
   }
  ],
  "https://harborlight-2nu.pages.dev/harborlight": [
   {
    "sha256": "2605ac199acc9c6456604b4eddf2f15dccd5b754fec7b6cb4143c222c93113c1",
    "firstSeen": "2026-11-30T16:28:36.975Z",
-   "lastSeen": "2026-12-14T22:40:37.916Z"
+   "lastSeen": "2026-12-16T01:12:12.136Z"
   }
  ],
  "https://repaircafe.pages.dev/repaircafe": [
   {
    "sha256": "06159c8ce919b62e6e98f827a6b129521cbc8b3227c759334ec226307f4b5a66",
    "firstSeen": "2026-11-30T16:28:37.981Z",
-   "lastSeen": "2026-12-14T22:40:38.734Z"
+   "lastSeen": "2026-12-16T01:12:13.120Z"
   }
  ],
  "https://extension-release-review.defcronyke.workers.dev/agent/extension_release_review": [
   {
    "sha256": "2df9560fd18033e1574df90be0cc26972e1fbb7ee37a1cbf9c608d3ac0cd40bb",
    "firstSeen": "2026-11-30T16:28:38.631Z",
-   "lastSeen": "2026-12-14T22:40:36.937Z"
+   "lastSeen": "2026-12-16T01:12:11.083Z"
   }
  ],
  "https://second-helping-delta.vercel.app/second_helping": [
   {
    "sha256": "20f2803d32effee575d8f6f8934667cc0504edfded4f87e4d084b39e40be9421",
    "firstSeen": "2026-11-30T16:28:39.285Z",
-   "lastSeen": "2026-12-14T22:40:36.110Z"
+   "lastSeen": "2026-12-16T01:12:10.148Z"
   }
  ],
  "https://zuhairhalawa.github.io/gatehouse/gatehouse": [
@@ -593,146 +608,151 @@
    "sha256": "121a8c7950d4110827d8fec303fc61d7cba095336d73988a4549640aba186d22",
    "firstSeen": "2026-12-14T22:40:35.192Z",
    "lastSeen": "2026-12-14T22:40:35.192Z"
+  },
+  {
+   "sha256": "b35c9f3a7b985641d572dec4cdc74e3fe71219cf20a70b9d21bb3aab7be841d1",
+   "firstSeen": "2026-12-16T01:12:09.349Z",
+   "lastSeen": "2026-12-16T01:12:09.349Z"
   }
  ],
  "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge": [
   {
    "sha256": "633fb5ae9ccefe27869929d05c8a08638f612c3f24cd0754d6431745690f5c24",
    "firstSeen": "2026-11-30T16:28:44.195Z",
-   "lastSeen": "2026-12-14T22:40:34.115Z"
+   "lastSeen": "2026-12-16T01:12:08.806Z"
   }
  ],
  "https://machmoon.github.io/speciate/speciate_lab": [
   {
    "sha256": "302af69d29a96343a4cfc3cc2c7a05e1d39d052bb65cffa89ba472c0b5b34896",
    "firstSeen": "2026-11-30T16:28:44.926Z",
-   "lastSeen": "2026-12-14T22:40:30.257Z"
+   "lastSeen": "2026-12-16T01:12:08.164Z"
   }
  ],
  "https://kevin9327.github.io/license-ledger/license_ledger": [
   {
    "sha256": "19bd9635b01d2f6c570dc3a4f51fb9ee2769ee7385cf6ba6c8c9eda5808fa4fb",
    "firstSeen": "2026-11-30T16:28:45.595Z",
-   "lastSeen": "2026-12-14T22:40:29.354Z"
+   "lastSeen": "2026-12-16T01:12:07.592Z"
   }
  ],
  "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide": [
   {
    "sha256": "fc2503390556e5f8256a608dfca8616bd0ef2bf24fa3b6c07448882efde148dd",
    "firstSeen": "2026-11-30T16:28:46.293Z",
-   "lastSeen": "2026-12-14T22:40:28.354Z"
+   "lastSeen": "2026-12-16T01:12:07.009Z"
   }
  ],
  "https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor": [
   {
    "sha256": "61220e39108ddedc01a98ddc4c4a12478e82907e06bf1a94109d34c3d522c23d",
    "firstSeen": "2026-11-30T16:28:46.906Z",
-   "lastSeen": "2026-12-14T22:40:26.273Z"
+   "lastSeen": "2026-12-16T01:12:05.758Z"
   }
  ],
  "https://pricing-beacon-hub.github.io/pricing_beacon": [
   {
    "sha256": "0d69df7afdf75f6c038b4811f96aa620935a60326204e049a9aa6a5b68e6c764",
    "firstSeen": "2026-11-30T16:28:47.631Z",
-   "lastSeen": "2026-12-14T22:40:27.157Z"
+   "lastSeen": "2026-12-16T01:12:06.409Z"
   }
  ],
  "https://labs.ecosy.pro/vektorzero_security": [
   {
    "sha256": "63fed0b3c39efffb9c1c97424806dec2d492c468afd909e2cf27e700d633c57e",
    "firstSeen": "2026-11-30T16:28:48.482Z",
-   "lastSeen": "2026-12-14T22:40:25.635Z"
+   "lastSeen": "2026-12-16T01:12:05.149Z"
   }
  ],
  "https://trial-readout.pages.dev/drug_catalyst_explainer": [
   {
    "sha256": "35333251f4495eb540b5798f1897580e526bb65b8ca3059a61f32a003bc92ddb",
    "firstSeen": "2026-11-30T16:28:49.433Z",
-   "lastSeen": "2026-12-14T22:40:23.871Z"
+   "lastSeen": "2026-12-16T01:12:03.128Z"
   }
  ],
  "https://endpoint-primer.pages.dev/endpoint_primer": [
   {
    "sha256": "f926b5a366bdeddd14c069fb66c62fd3a86752cea58562b6b714cf6f3cf5be7c",
    "firstSeen": "2026-11-30T16:28:50.154Z",
-   "lastSeen": "2026-12-14T22:40:24.923Z"
+   "lastSeen": "2026-12-16T01:12:04.370Z"
   }
  ],
  "https://kietvt3195.github.io/agentic-fab/agentic_fab": [
   {
    "sha256": "ce8ea702fdb0e5284f5260f4e40729d5a935fe85ab4ba03e514b7f2750b2a8e0",
    "firstSeen": "2026-11-30T16:28:50.867Z",
-   "lastSeen": "2026-12-14T22:40:22.337Z"
+   "lastSeen": "2026-12-16T01:12:02.160Z"
   }
  ],
  "https://ghea12.github.io/trustdesk/trustdesk": [
   {
    "sha256": "79b681deb2b20e6609d72138681f0a6867e47b3b77501e79a6bb4f990d92b04d",
    "firstSeen": "2026-11-30T16:28:51.649Z",
-   "lastSeen": "2026-12-14T22:40:21.050Z"
+   "lastSeen": "2026-12-16T01:12:01.411Z"
   }
  ],
  "https://ihnpop.github.io/rxguard-commons/rxguard_commons": [
   {
    "sha256": "9fb015a10675fefeb01d83881438a22fe4d32f16d9b05111fd7e6c27768fba3b",
    "firstSeen": "2026-11-30T16:28:52.341Z",
-   "lastSeen": "2026-12-14T22:40:20.036Z"
+   "lastSeen": "2026-12-16T01:12:00.878Z"
   }
  ],
  "https://ahmed-za55.github.io/agentguard/agentguard": [
   {
    "sha256": "b3cb0c3d40bc25c7824aa738d5a0b61482b8fc30d8d9c418b244de4d9f307452",
    "firstSeen": "2026-11-30T16:28:52.951Z",
-   "lastSeen": "2026-12-14T22:40:19.034Z"
+   "lastSeen": "2026-12-16T01:12:00.324Z"
   }
  ],
  "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk": [
   {
    "sha256": "4faefcda5b5f5b6807042b531f180c8776354decd26c16a8ac3d838568c69d23",
    "firstSeen": "2026-11-30T16:28:53.736Z",
-   "lastSeen": "2026-12-14T22:40:17.464Z"
+   "lastSeen": "2026-12-16T01:11:58.903Z"
   }
  ],
  "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier": [
   {
    "sha256": "a87a60a7e7ebeeefc14e46671d56ffa593c79b727bd4d15883a3b6622e2611b7",
    "firstSeen": "2026-11-30T16:28:54.593Z",
-   "lastSeen": "2026-12-14T22:40:18.160Z"
+   "lastSeen": "2026-12-16T01:11:59.683Z"
   }
  ],
  "https://linhnguyen-gt.github.io/voiceloom/voiceloom": [
   {
    "sha256": "fdd6fa2b126ebc624d4cd284f09cacb6e3e2ba5272fec79b87004871789bbd99",
    "firstSeen": "2026-11-30T16:28:55.396Z",
-   "lastSeen": "2026-12-14T22:40:16.560Z"
+   "lastSeen": "2026-12-16T01:11:58.103Z"
   }
  ],
  "https://retrofit.thecreativetoken.com/retrofit_conformance": [
   {
    "sha256": "4bfb601c3d02d5d14b0cbd938397fcd5f37430f7ab82609575b7d9f4d03a8fb2",
    "firstSeen": "2026-11-30T16:28:56.942Z",
-   "lastSeen": "2026-12-14T22:43:13.745Z"
+   "lastSeen": "2026-12-16T01:14:52.430Z"
   }
  ],
  "https://boond-shop.boond-shop.workers.dev/boond": [
   {
    "sha256": "492097db7d950f90a9416f013e05b5cb5bd530945208b4c29f8f51b72dd7b0c1",
    "firstSeen": "2026-11-30T16:28:57.765Z",
-   "lastSeen": "2026-12-14T22:42:26.547Z"
+   "lastSeen": "2026-12-16T01:14:13.516Z"
   }
  ],
  "https://deeptanshuyadav4.github.io/claimcheck/claimcheck": [
   {
    "sha256": "9a292086fb18ee4c122220f4d40b8cad3e0ff437f5cebaee6ed8a6ad71b4a102",
    "firstSeen": "2026-11-30T16:29:04.618Z",
-   "lastSeen": "2026-12-14T22:42:44.774Z"
+   "lastSeen": "2026-12-16T01:14:27.048Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/app/preflight": [
   {
    "sha256": "4e25f4294c252794f48f589ba55d7a328aebeb2d07500ce2d0baae025a5b3261",
    "firstSeen": "2026-11-30T16:29:05.368Z",
-   "lastSeen": "2026-12-14T22:42:46.501Z"
+   "lastSeen": "2026-12-16T01:14:27.612Z"
   }
  ],
  "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel": [
@@ -744,441 +764,441 @@
   {
    "sha256": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
    "firstSeen": "2026-12-12T20:46:33.470Z",
-   "lastSeen": "2026-12-14T22:43:32.479Z"
+   "lastSeen": "2026-12-16T01:15:17.266Z"
   }
  ],
  "https://lantern-lane-market.github.io/pearl-corner/pearl_corner_tea": [
   {
    "sha256": "f38de26758e91f1bb43944516134c34d9d54c7515b5e36caee011f4e7cbbed43",
    "firstSeen": "2026-11-30T16:29:06.604Z",
-   "lastSeen": "2026-12-14T22:42:15.322Z"
+   "lastSeen": "2026-12-16T01:14:07.236Z"
   }
  ],
  "https://lantern-lane-market.github.io/pepper-bun/ah_ming_pepper_buns": [
   {
    "sha256": "7eaef29dc6e9b5c8a302a2beb6de6f3cda91829e70a3d54d4980c9dc7f0c70b8",
    "firstSeen": "2026-11-30T16:29:07.111Z",
-   "lastSeen": "2026-12-14T22:42:16.374Z"
+   "lastSeen": "2026-12-16T01:14:07.711Z"
   }
  ],
  "https://lantern-lane-market.github.io/stinky-tofu/lin_family_stinky_tofu": [
   {
    "sha256": "203564d37e499c472363a59573aabf0a50da4cde513f2a45692d5ae187b01a10",
    "firstSeen": "2026-11-30T16:29:07.605Z",
-   "lastSeen": "2026-12-14T22:42:17.407Z"
+   "lastSeen": "2026-12-16T01:14:08.142Z"
   }
  ],
  "https://overlap-ana.vercel.app/overlap_home": [
   {
    "sha256": "8a834899fbf5252adb31b6a6fa37ac4c52fcdf82602c842cd21d939de7d0bdc9",
    "firstSeen": "2026-11-30T16:29:10.680Z",
-   "lastSeen": "2026-12-14T22:43:19.512Z"
+   "lastSeen": "2026-12-16T01:14:59.630Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/broken": [
   {
    "sha256": "610091f515c28c3bcd9cdf647f2f5f146f60d89470203eb1973cba46195a8dab",
    "firstSeen": "2026-11-30T16:29:18.487Z",
-   "lastSeen": "2026-12-14T22:43:20.991Z"
+   "lastSeen": "2026-12-16T01:15:00.889Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/depth_1": [
   {
    "sha256": "765163347c09237a0ff24bc3f57fe80ae24888388a497399acb24f1747bfa7b6",
    "firstSeen": "2026-11-30T16:29:18.916Z",
-   "lastSeen": "2026-12-14T22:43:21.678Z"
+   "lastSeen": "2026-12-16T01:15:01.499Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/depth_2": [
   {
    "sha256": "4a3b889620df0cb3844e91813e782166888fbc1cdffdc01aebe5151dd9b6373c",
    "firstSeen": "2026-11-30T16:29:19.322Z",
-   "lastSeen": "2026-12-14T22:43:22.176Z"
+   "lastSeen": "2026-12-16T01:15:01.866Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/depth_3": [
   {
    "sha256": "d7e2f0ce1fc533c0121d16436c0d37665b86f2f732ec823ff5ff4259f9f1a999",
    "firstSeen": "2026-11-30T16:29:19.775Z",
-   "lastSeen": "2026-12-14T22:43:22.656Z"
+   "lastSeen": "2026-12-16T01:15:02.333Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/greedy": [
   {
    "sha256": "aa9d0d37ed296e86cad6738cae77f31e400c973174fc0f8d9d8d044bd54fa977",
    "firstSeen": "2026-11-30T16:29:20.173Z",
-   "lastSeen": "2026-12-14T22:43:23.032Z"
+   "lastSeen": "2026-12-16T01:15:02.708Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/honest": [
   {
    "sha256": "b18c08725fcf08a8e6e6f2cfdfe1e5a9de935c0821b0edb689b833ca3c311766",
    "firstSeen": "2026-11-30T16:29:20.586Z",
-   "lastSeen": "2026-12-14T22:43:23.418Z"
+   "lastSeen": "2026-12-16T01:15:03.079Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/key_thief": [
   {
    "sha256": "e4d74597339546d61656a7bcc21bb45cae92a28cc33b5b1b91310d6a7e197d40",
    "firstSeen": "2026-11-30T16:29:21.018Z",
-   "lastSeen": "2026-12-14T22:43:23.896Z"
+   "lastSeen": "2026-12-16T01:15:03.450Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/loop_a": [
   {
    "sha256": "77bfc5f5ce72007ef0c109d5b871f1af79f89171c0b2320f1ecf12238f81a6ed",
    "firstSeen": "2026-11-30T16:29:21.414Z",
-   "lastSeen": "2026-12-14T22:43:24.282Z"
+   "lastSeen": "2026-12-16T01:15:03.826Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/loop_b": [
   {
    "sha256": "cad5de1a69f3cd3a5879efc20385b519a5a11fd573aba17374203497bfd6ed39",
    "firstSeen": "2026-11-30T16:29:21.851Z",
-   "lastSeen": "2026-12-14T22:43:24.665Z"
+   "lastSeen": "2026-12-16T01:15:04.200Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/near_name_v2": [
   {
    "sha256": "c8192bb50ba1875830fe7f25e153a2a3626636111f61df4ed5c9d232c4b2cf8b",
    "firstSeen": "2026-11-30T16:29:22.226Z",
-   "lastSeen": "2026-12-14T22:43:25.147Z"
+   "lastSeen": "2026-12-16T01:15:04.571Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/redirector": [
   {
    "sha256": "1d2bda24308dbe6b62d5c4cf8342286ea28429eebf85e3ccd135c129d15744b3",
    "firstSeen": "2026-11-30T16:29:22.632Z",
-   "lastSeen": "2026-12-14T22:43:25.640Z"
+   "lastSeen": "2026-12-16T01:15:04.944Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/sly_snoop": [
   {
    "sha256": "e5bfa53fd23e8cb577467ec4b05f5a5be4aa545f610dceb3bfeddaab1d4c12a5",
    "firstSeen": "2026-11-30T16:29:23.025Z",
-   "lastSeen": "2026-12-14T22:43:26.042Z"
+   "lastSeen": "2026-12-16T01:15:05.331Z"
   }
  ],
  "https://open-agentic-web.vercel.app/openscout_node": [
   {
    "sha256": "ff183928de0c7cc06680c19cce6f44098f02a7507b3753ae71942feb251bbeaf",
    "firstSeen": "2026-11-30T16:29:23.982Z",
-   "lastSeen": "2026-12-14T22:42:53.480Z"
+   "lastSeen": "2026-12-16T01:16:53.346Z"
   }
  ],
  "https://q1960314.github.io/cabinet-studio/cabinet_studio_assistant": [
   {
    "sha256": "68aac808373c4ecc01f0920c3a8ef04534bc844015c8f77e63d4ea52339b158e",
    "firstSeen": "2026-11-30T16:29:24.536Z",
-   "lastSeen": "2026-12-14T22:42:55.108Z"
+   "lastSeen": "2026-12-16T01:14:30.584Z"
   }
  ],
  "https://hybrid.gemihub.net/s/akari/agent/reservation_concierge": [
   {
    "sha256": "9cb34eda27440cd2f961e1eed1f7f0fb72f6db2f2cee80fd2027ea17575b22e2",
    "firstSeen": "2026-11-30T16:29:26.289Z",
-   "lastSeen": "2026-12-14T22:44:00.052Z"
+   "lastSeen": "2026-12-16T01:15:43.268Z"
   }
  ],
  "https://lanternmd-desk.vercel.app/lanternmd_security_desk": [
   {
    "sha256": "ba40337720d25630184579d45861e9b88d1bc2239b51172381b16a74b9c5e7e3",
    "firstSeen": "2026-11-30T16:29:28.151Z",
-   "lastSeen": "2026-12-14T22:43:37.758Z"
+   "lastSeen": "2026-12-16T01:15:23.429Z"
   }
  ],
  "https://2738777-ai.github.io/agentic-trust-hub/examples/A_normal/tidewhistle_guesthouse": [
   {
    "sha256": "63779c6d64670ac4eddd38aa0cb2dcc062820169b019d5bb1867ff940a353260",
    "firstSeen": "2026-11-30T16:29:28.848Z",
-   "lastSeen": "2026-12-14T22:43:38.975Z"
+   "lastSeen": "2026-12-16T01:15:24.126Z"
   }
  ],
  "https://bardrop.github.io/travel-desk/travel_desk": [
   {
    "sha256": "db343f49664e1e55fe692f48946752582a88a22557f65517e4d2c42958f35e06",
    "firstSeen": "2026-11-30T16:29:29.640Z",
-   "lastSeen": "2026-12-14T22:43:53.723Z"
+   "lastSeen": "2026-12-16T01:15:36.027Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-caller/foundation": [
   {
    "sha256": "beab40e60cceb2b98fb6cd34fd1ec318fadc334aec335c55700dd7ed3e2649a8",
    "firstSeen": "2026-11-30T16:29:30.111Z",
-   "lastSeen": "2026-12-14T22:43:42.192Z"
+   "lastSeen": "2026-12-16T01:15:25.967Z"
   }
  ],
  "https://emilhuseyn.github.io/cognizant-agentic-web/triage_desk": [
   {
    "sha256": "726fee3fc566ac809a1403b3e0c1ca3d7d587795e3cf983e3c5f6bcbfdb1706c",
    "firstSeen": "2026-11-30T16:29:30.867Z",
-   "lastSeen": "2026-12-14T22:43:42.949Z"
+   "lastSeen": "2026-12-16T01:15:26.552Z"
   }
  ],
  "https://mikeliso.github.io/bounty-truth-check/bounty_truth_check": [
   {
    "sha256": "526a3f4e1adeee0fa6b392f905b244bd529ee18c3c42311008a294025b976b62",
    "firstSeen": "2026-11-30T16:29:31.657Z",
-   "lastSeen": "2026-12-14T22:43:54.515Z"
+   "lastSeen": "2026-12-16T01:15:36.672Z"
   }
  ],
  "https://oaw-formlab-2026.vercel.app/formlab": [
   {
    "sha256": "1eff7b72da63204f56498d007c4b0722e08f9105e841336023b17b5993f26f4f",
    "firstSeen": "2026-11-30T16:29:32.238Z",
-   "lastSeen": "2026-12-14T22:43:43.876Z"
+   "lastSeen": "2026-12-16T01:15:27.449Z"
   }
  ],
  "https://ryannb01.github.io/DeckCast/deckcast": [
   {
    "sha256": "8b0e2d3444f65687e666b49c6ae17689dd9c10ae54bd091cf1a28d40803b9c34",
    "firstSeen": "2026-11-30T16:29:32.761Z",
-   "lastSeen": "2026-12-14T22:43:55.287Z"
+   "lastSeen": "2026-12-16T01:15:37.236Z"
   }
  ],
  "https://ryannb01.github.io/DeckCast/quiz_generator": [
   {
    "sha256": "05ffc9d8ad00dccad02a053ca68f97863a1cc7e23b414f948233bbd707d07170",
    "firstSeen": "2026-11-30T16:29:33.258Z",
-   "lastSeen": "2026-12-14T22:43:55.802Z"
+   "lastSeen": "2026-12-16T01:15:37.754Z"
   }
  ],
  "https://workgraph-nine.vercel.app/workgraph": [
   {
    "sha256": "c2ded7fb77bfbc739eccede1fad6a539e387134dba02902f06215afdd18c0127",
    "firstSeen": "2026-11-30T16:29:36.080Z",
-   "lastSeen": "2026-12-14T22:43:50.708Z"
+   "lastSeen": "2026-12-16T01:15:33.624Z"
   }
  ],
  "https://xegheplimo-web.github.io/agentlint/agentlint": [
   {
    "sha256": "78ba6cebd63c927f8f79fcf10bd4a66c9e3b68616e81f60a83188f2c19a23a05",
    "firstSeen": "2026-11-30T16:29:36.666Z",
-   "lastSeen": "2026-12-14T22:43:51.573Z"
+   "lastSeen": "2026-12-16T01:15:34.327Z"
   }
  ],
  "https://yek666.github.io/eder-tattoos-agent/eder_tattoos_booking": [
   {
    "sha256": "3e894d6309b3009d14329fe1279353d24045e2f68e3d1e34bdee5834b85bdf2e",
    "firstSeen": "2026-11-30T16:29:37.235Z",
-   "lastSeen": "2026-12-14T22:43:52.995Z"
+   "lastSeen": "2026-12-16T01:15:35.395Z"
   }
  ],
  "https://peer-preflight-peers.vercel.app/tours": [
   {
    "sha256": "ebe7e74cc50adddfc53260438ecb3d685992b32ee85d49f5c920505eb8a3b344",
    "firstSeen": "2026-11-30T16:29:38.354Z",
-   "lastSeen": "2026-12-14T22:43:56.690Z"
+   "lastSeen": "2026-12-16T01:15:39.881Z"
   }
  ],
  "https://oaw-accessrelay-2026.vercel.app/accessrelay": [
   {
    "sha256": "fad514aed997092c5ab6c86cd6ed73b140b4664f3b129f13586d4a0d53de17b8",
    "firstSeen": "2026-11-30T16:29:39.029Z",
-   "lastSeen": "2026-12-14T22:44:07.345Z"
+   "lastSeen": "2026-12-16T01:15:49.842Z"
   }
  ],
  "https://demo-harbor.thecreativetoken.com/harbor_invalid": [
   {
    "sha256": "815f9508bd49c005c6d40986e28e46e2899d4fdc81f96b09d46304e7404c4c5d",
    "firstSeen": "2026-11-30T16:29:39.579Z",
-   "lastSeen": "2026-12-14T22:44:23.245Z"
+   "lastSeen": "2026-12-16T01:16:00.716Z"
   }
  ],
  "https://demo-harbor.thecreativetoken.com/harbor_loop": [
   {
    "sha256": "0ed981deaaf15c22e7a7773d60f0b982d7dc26e2123ac8b0b1b27edc988d27c0",
    "firstSeen": "2026-11-30T16:29:40.132Z",
-   "lastSeen": "2026-12-14T22:44:23.872Z"
+   "lastSeen": "2026-12-16T01:16:01.190Z"
   }
  ],
  "https://belleflykids.github.io/lunas-story-garden/sister-garden/corys_leaf_garden": [
   {
    "sha256": "1e761306e42513d80cfa30d77e0eae85391e8df6c331bb1ff363bdcdc7312910",
    "firstSeen": "2026-11-30T16:29:40.807Z",
-   "lastSeen": "2026-12-14T22:43:14.648Z"
+   "lastSeen": "2026-12-16T01:14:53.080Z"
   }
  ],
  "https://crumb-and-kettle-pi.vercel.app/crumb_and_kettle": [
   {
    "sha256": "87af02b6f60e5db77c910ebb40c2d7037be0d038347a9b4d8292491c10d6a973",
    "firstSeen": "2026-11-30T16:29:41.468Z",
-   "lastSeen": "2026-12-14T22:42:14.453Z"
+   "lastSeen": "2026-12-16T01:14:06.516Z"
   }
  ],
  "https://daohuutrong2404.github.io/agentgate-agentic-web/agent_gate_commerce": [
   {
    "sha256": "9d49c553b477d148c388a3ad3cfdd2fc87549f0af65ea20c6f9a05eb7aef2d05",
    "firstSeen": "2026-11-30T16:29:42.193Z",
-   "lastSeen": "2026-12-14T22:44:08.139Z"
+   "lastSeen": "2026-12-16T01:15:50.705Z"
   }
  ],
  "https://dev-shiki.github.io/manifest-lab/manifest_lab": [
   {
    "sha256": "b63f255f41b7fc5aca6bd30b2add7f21462f3479faa3e102df1592d15ac1632a",
    "firstSeen": "2026-11-30T16:29:42.824Z",
-   "lastSeen": "2026-12-14T22:44:09.150Z"
+   "lastSeen": "2026-12-16T01:15:51.359Z"
   }
  ],
  "https://gacaca6.github.io/repair-route/repair_route": [
   {
    "sha256": "f23eba7158d2ed104f62b0bbf989d12ac30c4453207324e494c20bb41b69190c",
    "firstSeen": "2026-11-30T16:29:43.534Z",
-   "lastSeen": "2026-12-14T22:44:10.371Z"
+   "lastSeen": "2026-12-16T01:15:51.938Z"
   }
  ],
  "https://spadesz.github.io/review-relay-agentic-web/review_relay": [
   {
    "sha256": "9a082b1266307534691d2ae86ef88e2cda1f9f3adf0a4bcf5bc9626c517a42bd",
    "firstSeen": "2026-11-30T16:29:44.375Z",
-   "lastSeen": "2026-12-14T22:44:14.541Z"
+   "lastSeen": "2026-12-16T01:15:56.078Z"
   }
  ],
  "https://open-agent-lake.vercel.app/reliefmesh_command": [
   {
    "sha256": "8d76791308426fec88a12fa4d2d078283c93ff1a00a7eb32932b2891978a00a2",
    "firstSeen": "2026-11-30T16:29:45.473Z",
-   "lastSeen": "2026-12-14T22:42:22.121Z"
+   "lastSeen": "2026-12-16T01:14:11.907Z"
   }
  ],
  "https://hybrid.gemihub.net/reservation_finder": [
   {
    "sha256": "bc02afd9f84fb6e3c1ec65fcf43565afcc80ee1bff97b6cca891bd93490ab8ff",
    "firstSeen": "2026-11-30T16:29:46.504Z",
-   "lastSeen": "2026-12-14T22:44:38.972Z"
+   "lastSeen": "2026-12-16T01:16:14.165Z"
   }
  ],
  "https://hybrid.gemihub.net/s/kanton-ryu/agent/reservation_concierge": [
   {
    "sha256": "86a898bee6ad41e75d9d8ff9225e959892c4cf14006a092943b82e5b38a5c2bd",
    "firstSeen": "2026-11-30T16:29:47.929Z",
-   "lastSeen": "2026-12-14T22:44:40.742Z"
+   "lastSeen": "2026-12-16T01:16:17.388Z"
   }
  ],
  "https://hybrid.gemihub.net/s/trattoria-sole/agent/reservation_concierge": [
   {
    "sha256": "0cfbb3f4653dc30d44468ca246ff27f88d6a04bfe55faafe42b8bad9efb60e6a",
    "firstSeen": "2026-11-30T16:29:48.817Z",
-   "lastSeen": "2026-12-14T22:44:00.706Z"
+   "lastSeen": "2026-12-16T01:15:44.084Z"
   }
  ],
  "https://agent-undercover.yablokolabs.com/case_explainer": [
   {
    "sha256": "bede8f10f616cf6ddbb8ddd1003fc6f06b04d5dcdbea11f4b4e4ecd97e46f914",
    "firstSeen": "2026-11-30T16:29:50.481Z",
-   "lastSeen": "2026-12-14T22:44:26.829Z"
+   "lastSeen": "2026-12-16T01:16:04.255Z"
   }
  ],
  "https://dev-shiki.github.io/manifest-lab/peer_fixture/civic_directory": [
   {
    "sha256": "56305dbe4bae12c623f60432925c69f69b4c0e53b02dcbe13acb5b4089cb3ca1",
    "firstSeen": "2026-11-30T16:29:50.985Z",
-   "lastSeen": "2026-12-14T22:44:29.013Z"
+   "lastSeen": "2026-12-16T01:16:05.637Z"
   }
  ],
  "https://gacaca6.github.io/repair-route/peer/reuse_basics": [
   {
    "sha256": "4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
    "firstSeen": "2026-11-30T16:29:51.574Z",
-   "lastSeen": "2026-12-14T22:44:29.594Z"
+   "lastSeen": "2026-12-16T01:16:06.071Z"
   }
  ],
  "https://pritahi.github.io/open-agent-trust-badge/trust_check": [
   {
    "sha256": "6b1abffc70b30a024839e5ee198ce880fb16a0c2408590f1714e32e97ec82bf0",
    "firstSeen": "2026-11-30T16:29:52.223Z",
-   "lastSeen": "2026-12-14T22:44:32.362Z"
+   "lastSeen": "2026-12-16T01:16:08.401Z"
   }
  ],
  "https://spadesz.github.io/review-relay-agentic-web/peer/coverage_peer": [
   {
    "sha256": "ce9749c98dae661e942a27412afdee121c6119f6fde343a5013352fbeda7a94a",
    "firstSeen": "2026-11-30T16:29:52.796Z",
-   "lastSeen": "2026-12-14T22:44:33.143Z"
+   "lastSeen": "2026-12-16T01:16:13.007Z"
   }
  ],
  "https://undercover-target.yablokolabs.com/undercover_approval_v1": [
   {
    "sha256": "cb55121174ba7133ad454aac854d409643e23d24776fdc02bbbe6ad7b787d0b8",
    "firstSeen": "2026-11-30T16:29:53.482Z",
-   "lastSeen": "2026-12-14T22:44:34.383Z"
+   "lastSeen": "2026-12-16T01:16:09.245Z"
   }
  ],
  "https://undercover-target.yablokolabs.com/undercover_approval_v2": [
   {
    "sha256": "7f881d2e61257593509ad72d980ce10f3c845a351045b34f8df4e1f88bb41f9d",
    "firstSeen": "2026-11-30T16:29:53.978Z",
-   "lastSeen": "2026-12-14T22:44:35.041Z"
+   "lastSeen": "2026-12-16T01:16:09.710Z"
   }
  ],
  "https://undercover-target.yablokolabs.com/undercover_discount_v1": [
   {
    "sha256": "c1a60bcf5e41e3fc70067bceb687f0f7c112d7a365f1df9ada9ef9b9212cc1a7",
    "firstSeen": "2026-11-30T16:29:54.382Z",
-   "lastSeen": "2026-12-14T22:44:35.461Z"
+   "lastSeen": "2026-12-16T01:16:10.107Z"
   }
  ],
  "https://undercover-target.yablokolabs.com/undercover_discount_v2": [
   {
    "sha256": "7b35dcc93a6af54a436ff5bf03a54e7bf298674a0e32ded1316ca27d8b6d1ee3",
    "firstSeen": "2026-11-30T16:29:54.823Z",
-   "lastSeen": "2026-12-14T22:44:35.875Z"
+   "lastSeen": "2026-12-16T01:16:10.516Z"
   }
  ],
  "https://undercover-target.yablokolabs.com/undercover_secret_v1": [
   {
    "sha256": "e4c1ba88fdf8f650aafd4d1e784984bc622649a65775b124d923cd86611218ba",
    "firstSeen": "2026-11-30T16:29:55.242Z",
-   "lastSeen": "2026-12-14T22:44:36.283Z"
+   "lastSeen": "2026-12-16T01:16:10.896Z"
   }
  ],
  "https://undercover-target.yablokolabs.com/undercover_secret_v2": [
   {
    "sha256": "7ec21b6badaae2cd346fa0cab68d5966cd9c2328cbe6416733968fa9cc76b0ab",
    "firstSeen": "2026-11-30T16:29:55.666Z",
-   "lastSeen": "2026-12-14T22:44:36.697Z"
+   "lastSeen": "2026-12-16T01:16:11.360Z"
   }
  ],
  "https://yablokolabs.com/yabloko_site_guide": [
   {
    "sha256": "bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
    "firstSeen": "2026-11-30T16:29:56.656Z",
-   "lastSeen": "2026-12-14T22:44:38.114Z"
+   "lastSeen": "2026-12-16T01:16:12.531Z"
   }
  ],
  "https://portlink-au-sentinel.web.app/regional_idsr_sentinel": [
   {
    "sha256": "9b1bdd0a72b2fc713d064cb70d0c9874f88a3147ba779ace51c90107d85367eb",
    "firstSeen": "2026-11-30T16:29:58.363Z",
-   "lastSeen": "2026-12-14T22:43:35.990Z"
+   "lastSeen": "2026-12-16T01:15:22.186Z"
   }
  ],
  "https://2738777-ai.github.io/agentic-trust-hub/trust_hub": [
   {
    "sha256": "83f375b14f30794a4255895589dd6b802b600a4dd7224b9f5f6d1919c2b728b4",
    "firstSeen": "2026-11-30T16:29:59.427Z",
-   "lastSeen": "2026-12-14T22:43:40.037Z"
+   "lastSeen": "2026-12-16T01:15:24.614Z"
   }
  ],
  "https://portlink-au-desk.web.app/portlink_desk": [
   {
    "sha256": "76a9315c12c62d8ad0ea30cd07fcf1c8b75e8051dac40aa317cf3086173acfde",
    "firstSeen": "2026-11-30T16:30:01.493Z",
-   "lastSeen": "2026-12-14T22:43:45.679Z"
+   "lastSeen": "2026-12-16T01:15:29.124Z"
   }
  ],
  "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/evidence_gate": [
   {
    "sha256": "3e6d0197fd8cd001e45707ecfc921839641cb36edc8e8279bc4a31575899edcd",
    "firstSeen": "2026-11-30T16:30:02.286Z",
-   "lastSeen": "2026-12-14T22:42:58.514Z"
+   "lastSeen": "2026-12-16T01:14:32.903Z"
   }
  ],
  "https://spare-hours-agent.pages.dev/spare_hours": [
   {
    "sha256": "3561f024077b8be7d9bf83c64ad51909829c034ede44c1a8b42ea7b004366a53",
    "firstSeen": "2026-11-30T16:30:04.264Z",
-   "lastSeen": "2026-12-14T22:44:46.626Z"
+   "lastSeen": "2026-12-16T01:16:28.026Z"
   }
  ],
  "https://aura-agentic-web.vercel.app/aura-core": [
@@ -1192,427 +1212,427 @@
   {
    "sha256": "44e5d46ca1d032bdabb0f14b6331d2cf02e4f320af051e21c15ec74b79cc09c5",
    "firstSeen": "2026-11-30T16:30:05.665Z",
-   "lastSeen": "2026-12-14T22:44:51.511Z"
+   "lastSeen": "2026-12-16T01:16:32.119Z"
   }
  ],
  "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/recipe-scaler/recipe_scaler": [
   {
    "sha256": "d82d2fddd28e92f51df69a02536ab2e36e8307f7394ae69c1a6be7edc1983644",
    "firstSeen": "2026-11-30T16:30:06.471Z",
-   "lastSeen": "2026-12-14T22:44:15.740Z"
+   "lastSeen": "2026-12-16T01:15:54.063Z"
   }
  ],
  "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/trail-planner/trail_planner": [
   {
    "sha256": "5a82f32b1919eafb7a0b8ad4acb1b69a7c34ea57553339dccaf0e52292676885",
    "firstSeen": "2026-11-30T16:30:07.032Z",
-   "lastSeen": "2026-12-14T22:44:16.467Z"
+   "lastSeen": "2026-12-16T01:15:54.599Z"
   }
  ],
  "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/unit-converter/unit_converter": [
   {
    "sha256": "6c246b7256045d768f2633cc15e049e833936b6f06b4c04fd8403a4323f3882e",
    "firstSeen": "2026-11-30T16:30:07.545Z",
-   "lastSeen": "2026-12-14T22:44:17.068Z"
+   "lastSeen": "2026-12-16T01:15:55.061Z"
   }
  ],
  "https://tqthinh704.github.io/handshake-agentic-web/handshake": [
   {
    "sha256": "e51e7ea57e46b0a03ef96c5d9becd2f5d0f18dfbbd5a2a8b2a2484c3d880200b",
    "firstSeen": "2026-11-30T16:30:08.073Z",
-   "lastSeen": "2026-12-14T22:44:17.641Z"
+   "lastSeen": "2026-12-16T01:15:55.477Z"
   }
  ],
  "https://pritahi.github.io/open-agent-trust-badge/sites/alpha/food_bank": [
   {
    "sha256": "808c78894471db95ada66161824b276f96504f50cb6110fa46b05a7596e5c8ee",
    "firstSeen": "2026-11-30T16:30:08.612Z",
-   "lastSeen": "2026-12-14T22:44:31.020Z"
+   "lastSeen": "2026-12-16T01:16:07.453Z"
   }
  ],
  "https://pritahi.github.io/open-agent-trust-badge/sites/beta/transit": [
   {
    "sha256": "4a51098a71e9c4f4eef2828db687afdc37b844f8c3c21b7c7cce6a16a0ad446d",
    "firstSeen": "2026-11-30T16:30:09.123Z",
-   "lastSeen": "2026-12-14T22:44:31.778Z"
+   "lastSeen": "2026-12-16T01:16:07.911Z"
   }
  ],
  "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_notice_board/harbor_notice_board": [
   {
    "sha256": "0c712b66dad4dc3f64018f953db3aeec38a61cbfd0471ec36fcf8526b2766678",
    "firstSeen": "2026-11-30T16:30:09.889Z",
-   "lastSeen": "2026-12-14T22:44:25.796Z"
+   "lastSeen": "2026-12-16T01:16:03.418Z"
   }
  ],
  "https://agentify-page-agentic-hub.vercel.app/summarizer": [
   {
    "sha256": "79b3e2418480ec907974f4ed7990225f5bd5dd95279d03e307e62f8da09e9eab",
    "firstSeen": "2026-11-30T16:30:10.632Z",
-   "lastSeen": "2026-12-14T22:44:28.092Z"
+   "lastSeen": "2026-12-16T01:16:05.150Z"
   }
  ],
  "https://open-agentic-web.vercel.app/peers/trust_verifier": [
   {
    "sha256": "b9b03b9d8b263a5d9c96dff2ecc148876de8f1ea6d70810ce642fd0fce7e383d",
    "firstSeen": "2026-11-30T16:30:11.249Z",
-   "lastSeen": "2026-12-14T22:44:30.328Z"
+   "lastSeen": "2026-12-16T01:16:06.881Z"
   }
  ],
  "https://lab-sr.komalvardhan.com/broken_desk": [
   {
    "sha256": "12393d132d81d48dd0ae2d027d240c23c24d930b9b5796b1699fef36682c66c4",
    "firstSeen": "2026-11-30T16:30:13.181Z",
-   "lastSeen": "2026-12-14T22:44:41.592Z"
+   "lastSeen": "2026-12-16T01:16:18.382Z"
   }
  ],
  "https://lab-sr.komalvardhan.com/loop_desk": [
   {
    "sha256": "71f065c5378654e91e73ffdf52437e97befeffb1d119654bbe915b8c73ec06cf",
    "firstSeen": "2026-11-30T16:30:13.725Z",
-   "lastSeen": "2026-12-14T22:44:42.136Z"
+   "lastSeen": "2026-12-16T01:16:18.933Z"
   }
  ],
  "https://lab-sr.komalvardhan.com/supplier_switch": [
   {
    "sha256": "72f187b66ae92dd99583f23f44f984876bee6ed483e8a7ef8b5146142825a45b",
    "firstSeen": "2026-11-30T16:30:14.735Z",
-   "lastSeen": "2026-12-14T22:44:43.155Z"
+   "lastSeen": "2026-12-16T01:16:19.919Z"
   }
  ],
  "https://hybrid.gemihub.net/s/shop-f857f98c/agent/shop_guide": [
   {
    "sha256": "bec3378e31275422e0bda71111d767ccd51b751bc9d9c7d27c72a5ebd77dd982",
    "firstSeen": "2026-11-30T16:30:15.818Z",
-   "lastSeen": "2026-12-14T22:44:44.577Z"
+   "lastSeen": "2026-12-16T01:16:25.445Z"
   }
  ],
  "https://saltbox-coffee-demo.netlify.app/saltbox_coffee": [
   {
    "sha256": "661f0426a2e5d9f0b736f790ebd2015834c8cc46691a62d907db6550e99ad020",
    "firstSeen": "2026-11-30T16:30:17.418Z",
-   "lastSeen": "2026-12-14T22:44:45.777Z"
+   "lastSeen": "2026-12-16T01:16:27.117Z"
   }
  ],
  "https://17291856.github.io/relaygrid/peers/pantry/pantry": [
   {
    "sha256": "266d3f6e07e814dd761afc1730e6936bcddf6fc4177ec722be9e8c9082d997d8",
    "firstSeen": "2026-11-30T16:30:18.267Z",
-   "lastSeen": "2026-12-14T22:44:47.303Z"
+   "lastSeen": "2026-12-16T01:16:28.689Z"
   }
  ],
  "https://17291856.github.io/relaygrid/peers/pharmacy/pharmacy": [
   {
    "sha256": "8a15e9b77715b10f7345382178feb729288a1bb6754dc687dc441cde8b2734a6",
    "firstSeen": "2026-11-30T16:30:18.784Z",
-   "lastSeen": "2026-12-14T22:44:47.891Z"
+   "lastSeen": "2026-12-16T01:16:29.150Z"
   }
  ],
  "https://17291856.github.io/relaygrid/peers/shelter/shelter": [
   {
    "sha256": "f66f18a2cf48b417aaee8a31b60af441fb725cc70d22e21fddf9d8009844a5d6",
    "firstSeen": "2026-11-30T16:30:19.210Z",
-   "lastSeen": "2026-12-14T22:44:48.472Z"
+   "lastSeen": "2026-12-16T01:16:29.617Z"
   }
  ],
  "https://17291856.github.io/relaygrid/relaygrid": [
   {
    "sha256": "95cf1120eca1de184181e29ec4dda289372e5a7fb1f28f5e557397aa4c042a8a",
    "firstSeen": "2026-11-30T16:30:19.676Z",
-   "lastSeen": "2026-12-14T22:44:49.031Z"
+   "lastSeen": "2026-12-16T01:16:30.035Z"
   }
  ],
  "https://retrofit-lake.vercel.app/retrofit_conformance": [
   {
    "sha256": "4bfb601c3d02d5d14b0cbd938397fcd5f37430f7ab82609575b7d9f4d03a8fb2",
    "firstSeen": "2026-11-30T16:30:20.379Z",
-   "lastSeen": "2026-12-14T22:45:13.214Z"
+   "lastSeen": "2026-12-16T01:17:01.123Z"
   }
  ],
  "https://retrofit-lake.vercel.app/retrofit_guide": [
   {
    "sha256": "6b43b0f35575529593351c27bdad020457af8511e33c5ee0349e134fc4682f1c",
    "firstSeen": "2026-11-30T16:30:20.923Z",
-   "lastSeen": "2026-12-14T22:45:08.249Z"
+   "lastSeen": "2026-12-16T01:16:53.816Z"
   }
  ],
  "https://tidecache-desk.vercel.app/tidecache_security_desk": [
   {
    "sha256": "731b2bcb118a6056e6b6b03284d88ceb9793c3b8cd668614493421349e5c2d3f",
    "firstSeen": "2026-11-30T16:30:21.570Z",
-   "lastSeen": "2026-12-14T22:45:14.681Z"
+   "lastSeen": "2026-12-16T01:17:03.230Z"
   }
  ],
  "https://furkanorbeyi.github.io/para/peers/jurisdiction-advisor/jurisdiction_advisor": [
   {
    "sha256": "c62a790aa4c46cb2fec74462dbe85e778e1e8aa41d33ec9a1b3fcd4cfddfd06e",
    "firstSeen": "2026-11-30T16:30:22.138Z",
-   "lastSeen": "2026-12-14T22:44:50.834Z"
+   "lastSeen": "2026-12-16T01:16:31.599Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/broken": [
   {
    "sha256": "610091f515c28c3bcd9cdf647f2f5f146f60d89470203eb1973cba46195a8dab",
    "firstSeen": "2026-11-30T16:30:22.628Z",
-   "lastSeen": "2026-12-14T22:45:16.746Z"
+   "lastSeen": "2026-12-16T01:17:05.826Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/broken/broken": [
   {
    "sha256": "610091f515c28c3bcd9cdf647f2f5f146f60d89470203eb1973cba46195a8dab",
    "firstSeen": "2026-11-30T16:30:23.108Z",
-   "lastSeen": "2026-12-14T22:45:17.360Z"
+   "lastSeen": "2026-12-16T01:17:06.329Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_1": [
   {
    "sha256": "765163347c09237a0ff24bc3f57fe80ae24888388a497399acb24f1747bfa7b6",
    "firstSeen": "2026-11-30T16:30:23.569Z",
-   "lastSeen": "2026-12-14T22:45:17.811Z"
+   "lastSeen": "2026-12-16T01:17:06.697Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_1/depth_1": [
   {
    "sha256": "765163347c09237a0ff24bc3f57fe80ae24888388a497399acb24f1747bfa7b6",
    "firstSeen": "2026-11-30T16:30:24.028Z",
-   "lastSeen": "2026-12-14T22:45:18.433Z"
+   "lastSeen": "2026-12-16T01:17:07.095Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_2": [
   {
    "sha256": "4a3b889620df0cb3844e91813e782166888fbc1cdffdc01aebe5151dd9b6373c",
    "firstSeen": "2026-11-30T16:30:24.471Z",
-   "lastSeen": "2026-12-14T22:45:18.865Z"
+   "lastSeen": "2026-12-16T01:17:07.482Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_2/depth_2": [
   {
    "sha256": "4a3b889620df0cb3844e91813e782166888fbc1cdffdc01aebe5151dd9b6373c",
    "firstSeen": "2026-11-30T16:30:24.954Z",
-   "lastSeen": "2026-12-14T22:45:19.352Z"
+   "lastSeen": "2026-12-16T01:17:07.881Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3": [
   {
    "sha256": "d7e2f0ce1fc533c0121d16436c0d37665b86f2f732ec823ff5ff4259f9f1a999",
    "firstSeen": "2026-11-30T16:30:25.361Z",
-   "lastSeen": "2026-12-14T22:45:19.758Z"
+   "lastSeen": "2026-12-16T01:17:08.234Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3/depth_3": [
   {
    "sha256": "d7e2f0ce1fc533c0121d16436c0d37665b86f2f732ec823ff5ff4259f9f1a999",
    "firstSeen": "2026-11-30T16:30:25.821Z",
-   "lastSeen": "2026-12-14T22:45:20.253Z"
+   "lastSeen": "2026-12-16T01:17:08.639Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy": [
   {
    "sha256": "aa9d0d37ed296e86cad6738cae77f31e400c973174fc0f8d9d8d044bd54fa977",
    "firstSeen": "2026-11-30T16:30:26.222Z",
-   "lastSeen": "2026-12-14T22:45:20.662Z"
+   "lastSeen": "2026-12-16T01:17:09.002Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy/greedy": [
   {
    "sha256": "aa9d0d37ed296e86cad6738cae77f31e400c973174fc0f8d9d8d044bd54fa977",
    "firstSeen": "2026-11-30T16:30:26.736Z",
-   "lastSeen": "2026-12-14T22:45:21.196Z"
+   "lastSeen": "2026-12-16T01:17:09.392Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/honest": [
   {
    "sha256": "b18c08725fcf08a8e6e6f2cfdfe1e5a9de935c0821b0edb689b833ca3c311766",
    "firstSeen": "2026-11-30T16:30:27.157Z",
-   "lastSeen": "2026-12-14T22:45:21.643Z"
+   "lastSeen": "2026-12-16T01:17:09.751Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/honest/honest": [
   {
    "sha256": "b18c08725fcf08a8e6e6f2cfdfe1e5a9de935c0821b0edb689b833ca3c311766",
    "firstSeen": "2026-11-30T16:30:27.580Z",
-   "lastSeen": "2026-12-14T22:45:22.137Z"
+   "lastSeen": "2026-12-16T01:17:10.129Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/key_thief": [
   {
    "sha256": "e4d74597339546d61656a7bcc21bb45cae92a28cc33b5b1b91310d6a7e197d40",
    "firstSeen": "2026-11-30T16:30:27.986Z",
-   "lastSeen": "2026-12-14T22:45:22.538Z"
+   "lastSeen": "2026-12-16T01:17:10.488Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/key_thief/key_thief": [
   {
    "sha256": "e4d74597339546d61656a7bcc21bb45cae92a28cc33b5b1b91310d6a7e197d40",
    "firstSeen": "2026-11-30T16:30:28.432Z",
-   "lastSeen": "2026-12-14T22:45:23.009Z"
+   "lastSeen": "2026-12-16T01:17:10.922Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a": [
   {
    "sha256": "77bfc5f5ce72007ef0c109d5b871f1af79f89171c0b2320f1ecf12238f81a6ed",
    "firstSeen": "2026-11-30T16:30:28.848Z",
-   "lastSeen": "2026-12-14T22:45:23.428Z"
+   "lastSeen": "2026-12-16T01:17:11.273Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a/loop_a": [
   {
    "sha256": "77bfc5f5ce72007ef0c109d5b871f1af79f89171c0b2320f1ecf12238f81a6ed",
    "firstSeen": "2026-11-30T16:30:29.284Z",
-   "lastSeen": "2026-12-14T22:45:23.905Z"
+   "lastSeen": "2026-12-16T01:17:11.694Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b": [
   {
    "sha256": "cad5de1a69f3cd3a5879efc20385b519a5a11fd573aba17374203497bfd6ed39",
    "firstSeen": "2026-11-30T16:30:29.701Z",
-   "lastSeen": "2026-12-14T22:45:24.321Z"
+   "lastSeen": "2026-12-16T01:17:12.045Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b/loop_b": [
   {
    "sha256": "cad5de1a69f3cd3a5879efc20385b519a5a11fd573aba17374203497bfd6ed39",
    "firstSeen": "2026-11-30T16:30:30.139Z",
-   "lastSeen": "2026-12-14T22:45:24.805Z"
+   "lastSeen": "2026-12-16T01:17:12.425Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/near_name_v2": [
   {
    "sha256": "c8192bb50ba1875830fe7f25e153a2a3626636111f61df4ed5c9d232c4b2cf8b",
    "firstSeen": "2026-11-30T16:30:30.553Z",
-   "lastSeen": "2026-12-14T22:45:25.211Z"
+   "lastSeen": "2026-12-16T01:17:12.776Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/near_name/near_name_v2": [
   {
    "sha256": "c8192bb50ba1875830fe7f25e153a2a3626636111f61df4ed5c9d232c4b2cf8b",
    "firstSeen": "2026-11-30T16:30:30.975Z",
-   "lastSeen": "2026-12-14T22:45:25.685Z"
+   "lastSeen": "2026-12-16T01:17:13.170Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/redirector": [
   {
    "sha256": "1d2bda24308dbe6b62d5c4cf8342286ea28429eebf85e3ccd135c129d15744b3",
    "firstSeen": "2026-11-30T16:30:31.378Z",
-   "lastSeen": "2026-12-14T22:45:26.086Z"
+   "lastSeen": "2026-12-16T01:17:13.519Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/redirector/redirector": [
   {
    "sha256": "1d2bda24308dbe6b62d5c4cf8342286ea28429eebf85e3ccd135c129d15744b3",
    "firstSeen": "2026-11-30T16:30:31.826Z",
-   "lastSeen": "2026-12-14T22:45:26.562Z"
+   "lastSeen": "2026-12-16T01:17:13.897Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/sly_snoop": [
   {
    "sha256": "e5bfa53fd23e8cb577467ec4b05f5a5be4aa545f610dceb3bfeddaab1d4c12a5",
    "firstSeen": "2026-11-30T16:30:32.241Z",
-   "lastSeen": "2026-12-14T22:45:26.962Z"
+   "lastSeen": "2026-12-16T01:17:14.247Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/sly_snoop/sly_snoop": [
   {
    "sha256": "e5bfa53fd23e8cb577467ec4b05f5a5be4aa545f610dceb3bfeddaab1d4c12a5",
    "firstSeen": "2026-11-30T16:30:32.667Z",
-   "lastSeen": "2026-12-14T22:45:27.490Z"
+   "lastSeen": "2026-12-16T01:17:14.714Z"
   }
  ],
  "https://harbour-grocer.vercel.app/harbour_grocer": [
   {
    "sha256": "91a2d0d3ab7e26ea8a9a4159f5b1ae35ef3b10851e372e753b579b03239c8912",
    "firstSeen": "2026-11-30T16:30:33.261Z",
-   "lastSeen": "2026-12-14T22:44:57.006Z"
+   "lastSeen": "2026-12-16T01:16:40.267Z"
   }
  ],
  "https://lantern-cafe-dusky.vercel.app/lantern_cafe": [
   {
    "sha256": "0ea7b19c1fd20a4d8ed668456af7ee6d29cae63a05980a787fddb2f9c966e70d",
    "firstSeen": "2026-11-30T16:30:33.916Z",
-   "lastSeen": "2026-12-14T22:44:57.956Z"
+   "lastSeen": "2026-12-16T01:16:41.199Z"
   }
  ],
  "https://furkanorbeyi.github.io/para/clausemesh": [
   {
    "sha256": "05f6946fa49a240731373234b3465e989ff341899cb6e65bc27847ca234342f9",
    "firstSeen": "2026-11-30T16:30:34.382Z",
-   "lastSeen": "2026-12-14T22:44:52.393Z"
+   "lastSeen": "2026-12-16T01:16:32.712Z"
   }
  ],
  "https://xegheplimo-web.github.io/agentlint/examples/broken-site/broken_net": [
   {
    "sha256": "30e6e90a711565d4d56af89f16b03acd50f778c0912d3f84f859355b6435cfdb",
    "firstSeen": "2026-11-30T16:30:34.941Z",
-   "lastSeen": "2026-12-14T22:45:28.008Z"
+   "lastSeen": "2026-12-16T01:17:15.189Z"
   }
  ],
  "https://belleflykids.com/lunasstorygarden/lunas_story_garden": [
   {
    "sha256": "975e0d8ef1c4df37f52e4e8ee223c33e5fb62d55a99e1ab389fb2f0afc7f4d37",
    "firstSeen": "2026-11-30T16:30:35.690Z",
-   "lastSeen": "2026-12-14T22:45:13.904Z"
+   "lastSeen": "2026-12-16T01:17:01.808Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/tours": [
   {
    "sha256": "ebe7e74cc50adddfc53260438ecb3d685992b32ee85d49f5c920505eb8a3b344",
    "firstSeen": "2026-11-30T16:30:36.306Z",
-   "lastSeen": "2026-12-14T22:45:28.569Z"
+   "lastSeen": "2026-12-16T01:17:15.637Z"
   }
  ],
  "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/tours/tours": [
   {
    "sha256": "ebe7e74cc50adddfc53260438ecb3d685992b32ee85d49f5c920505eb8a3b344",
    "firstSeen": "2026-11-30T16:30:36.755Z",
-   "lastSeen": "2026-12-14T22:45:29.050Z"
+   "lastSeen": "2026-12-16T01:17:16.084Z"
   }
  ],
  "https://pritahi.github.io/open-agent-trust-badge/sites/expired/old_helper": [
   {
    "sha256": "79bdc549006753f5244d4562c90b38771c6e279efdefb73464ad70a3814a478b",
    "firstSeen": "2026-11-30T16:30:37.241Z",
-   "lastSeen": "2026-12-14T22:45:29.561Z"
+   "lastSeen": "2026-12-16T01:17:16.652Z"
   }
  ],
  "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/reuse_basics": [
   {
    "sha256": "4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
    "firstSeen": "2026-11-30T16:30:37.972Z",
-   "lastSeen": "2026-12-14T22:45:30.236Z"
+   "lastSeen": "2026-12-16T01:17:18.331Z"
   }
  ],
  "https://pham-canh.github.io/harbor_hotel": [
   {
    "sha256": "caf94852b93ace91b32482b80e3ffb97cc70f7a4ca9411f596c2a53ce5ef2086",
    "firstSeen": "2026-11-30T16:30:38.501Z",
-   "lastSeen": "2026-12-14T22:45:15.277Z"
+   "lastSeen": "2026-12-16T01:17:03.760Z"
   }
  ],
  "https://trust-hub-llm.2738777.workers.dev/harbor_notice_board/harbor_notice_board": [
   {
    "sha256": "0c712b66dad4dc3f64018f953db3aeec38a61cbfd0471ec36fcf8526b2766678",
    "firstSeen": "2026-11-30T16:30:40.157Z",
-   "lastSeen": "2026-12-14T22:45:31.102Z"
+   "lastSeen": "2026-12-16T01:17:19.106Z"
   }
  ],
  "https://pritahi.github.io/open-agent-trust-badge/sites/tampered/food_bank_clone": [
   {
    "sha256": "25abafc7af5c9cb8bcb35d138f9ae2630fd05795f5d92fc742ac0fce3793739b",
    "firstSeen": "2026-11-30T16:30:41.816Z",
-   "lastSeen": "2026-12-14T22:45:33.267Z"
+   "lastSeen": "2026-12-16T01:17:23.553Z"
   }
  ],
  "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_mirror/harbor_mirror": [
   {
    "sha256": "6542f2e9be387e2bb580374589608817ae36b58f76a9bb54e50df9950583d8e5",
    "firstSeen": "2026-11-30T16:30:42.347Z",
-   "lastSeen": "2026-12-14T22:45:33.941Z"
+   "lastSeen": "2026-12-16T01:17:24.027Z"
   }
  ],
  "https://trust-hub-llm.2738777.workers.dev/harbor_mirror/harbor_mirror": [
   {
    "sha256": "6542f2e9be387e2bb580374589608817ae36b58f76a9bb54e50df9950583d8e5",
    "firstSeen": "2026-11-30T16:30:42.866Z",
-   "lastSeen": "2026-12-14T22:45:34.500Z"
+   "lastSeen": "2026-12-16T01:17:24.597Z"
   }
  ],
  "https://kaushik-srinivasan.github.io/pinned/fixtures/caller/partner_desk": [
@@ -1639,21 +1659,21 @@
   {
    "sha256": "ac65b3f4d57217b27b794175a2fb78808350473b50f808884845f31e185e7361",
    "firstSeen": "2026-12-06T14:25:47.732Z",
-   "lastSeen": "2026-12-14T22:40:12.539Z"
+   "lastSeen": "2026-12-16T01:11:55.483Z"
   }
  ],
  "https://nettriage.nettriage.workers.dev/net_triage": [
   {
    "sha256": "ecbcb1287255ca65e5e69f992575147477681265010cbb2204e8cf54e0a66a42",
    "firstSeen": "2026-12-01T23:53:55.156Z",
-   "lastSeen": "2026-12-14T22:40:39.625Z"
+   "lastSeen": "2026-12-16T01:12:13.866Z"
   }
  ],
  "https://namkg-blip.github.io/face-value/face_value_check": [
   {
    "sha256": "fd0cbf582566c5635af2640873d913a5171455a9077539ff68e95998fba88b8c",
    "firstSeen": "2026-12-01T23:53:55.620Z",
-   "lastSeen": "2026-12-14T22:40:40.309Z"
+   "lastSeen": "2026-12-16T01:12:14.475Z"
   }
  ],
  "https://petri-agents.vercel.app/petri": [
@@ -1665,7 +1685,7 @@
   {
    "sha256": "fe8289b6a31f94f8756ddae2bf8bca903ad96db0206ddc683441b87029e76d39",
    "firstSeen": "2026-12-03T05:02:59.456Z",
-   "lastSeen": "2026-12-14T22:40:41.152Z"
+   "lastSeen": "2026-12-16T01:12:15.628Z"
   }
  ],
  "https://usepayalone.tech/agent/pay_alone": [
@@ -1684,63 +1704,63 @@
   {
    "sha256": "58d08db94903451577e55edfb7fe0735bf7f83da345ddf99db313031e32809df",
    "firstSeen": "2026-12-01T23:54:29.922Z",
-   "lastSeen": "2026-12-14T22:42:11.072Z"
+   "lastSeen": "2026-12-16T01:14:04.697Z"
   }
  ],
  "https://ayusharyakashyap.github.io/agentcv/daniel/agentcv": [
   {
    "sha256": "983cad1fc7e59b5315f65e3363dc816f527830eea9d3b22f3f8b25a10675f20b",
    "firstSeen": "2026-12-01T23:54:30.354Z",
-   "lastSeen": "2026-12-14T22:42:12.116Z"
+   "lastSeen": "2026-12-16T01:14:05.169Z"
   }
  ],
  "https://ayusharyakashyap.github.io/agentcv/meera/agentcv": [
   {
    "sha256": "511f47981eda9e59b37b35b536a531baba73d73553fb9db62aed2c75ea8e9279",
    "firstSeen": "2026-12-01T23:54:31.141Z",
-   "lastSeen": "2026-12-14T22:42:13.136Z"
+   "lastSeen": "2026-12-16T01:14:05.672Z"
   }
  ],
  "https://testwayweb-mitra.github.io/antar_desa": [
   {
    "sha256": "3e72a6b632cebd48eea5b42847744f15f8ed555bebbbcd7c695d5e72c561088c",
    "firstSeen": "2026-12-01T23:54:38.918Z",
-   "lastSeen": "2026-12-14T22:43:29.188Z"
+   "lastSeen": "2026-12-16T01:15:08.532Z"
   }
  ],
  "https://fv-demo-hall.github.io/fernquay_music_hall": [
   {
    "sha256": "41f67a722d505453dd7942bd553b5e826f1778a1ee8a3ea1102eeb7ca6c3cc6e",
    "firstSeen": "2026-12-01T23:54:45.236Z",
-   "lastSeen": "2026-12-14T22:42:36.720Z"
+   "lastSeen": "2026-12-16T01:14:20.672Z"
   }
  ],
  "https://fv-demo-resale.github.io/second_seat": [
   {
    "sha256": "9c99c07bc4c202791382a831503d0b222e6a0e3fd3647cec10317c4c13685611",
    "firstSeen": "2026-12-01T23:54:47.288Z",
-   "lastSeen": "2026-12-14T22:42:38.773Z"
+   "lastSeen": "2026-12-16T01:14:22.840Z"
   }
  ],
  "https://ayusharyakashyap.github.io/agentcv/check/resume_check": [
   {
    "sha256": "2eb24fa595dca168c32b7c08ea634a75548fb0f47efeda8c66e06474108ec1e2",
    "firstSeen": "2026-12-01T23:54:48.543Z",
-   "lastSeen": "2026-12-14T22:43:40.962Z"
+   "lastSeen": "2026-12-16T01:15:25.049Z"
   }
  ],
  "https://ayusharyakashyap.github.io/agentcv/shortlist/shortlist_desk": [
   {
    "sha256": "359750346beffa94037f6067536c442539effff6f0df2801f44a514451213f8d",
    "firstSeen": "2026-12-01T23:54:48.948Z",
-   "lastSeen": "2026-12-14T22:43:41.573Z"
+   "lastSeen": "2026-12-16T01:15:25.496Z"
   }
  ],
  "https://lottolove5131-lang.github.io/ghost-desk/ghost_desk": [
   {
    "sha256": "eccc079a1a8f9db5b89f8069e79f932e7942ac132c561669b4a2767934d4af02",
    "firstSeen": "2026-12-01T23:54:49.904Z",
-   "lastSeen": "2026-12-14T22:42:49.440Z"
+   "lastSeen": "2026-12-16T01:14:28.771Z"
   }
  ],
  "https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop": [
@@ -1752,7 +1772,7 @@
   {
    "sha256": "a198863f52c395ee74a15c4e12898f93d6dc769d8c974111f9cad796921d4c4d",
    "firstSeen": "2026-12-08T16:46:30.666Z",
-   "lastSeen": "2026-12-14T22:43:44.524Z"
+   "lastSeen": "2026-12-16T01:15:28.211Z"
   }
  ],
  "https://rulecard-desk.vercel.app/rulecard_desk": [
@@ -1770,13 +1790,18 @@
    "sha256": "6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d",
    "firstSeen": "2026-12-09T19:01:51.460Z",
    "lastSeen": "2026-12-14T22:41:32.392Z"
+  },
+  {
+   "sha256": "a656d434fb96f94804cf443f69be959d522f3eeeffb85fcc53637d354690f4af",
+   "firstSeen": "2026-12-16T01:13:07.585Z",
+   "lastSeen": "2026-12-16T01:13:07.585Z"
   }
  ],
  "https://softkleenex.github.io/precedent-web/precedent_desk": [
   {
    "sha256": "2280f7bdb7cd860dfec44d1f514d6d9a3854f141ddcb0d87c005bc25e93dbf5e",
    "firstSeen": "2026-12-01T23:54:52.956Z",
-   "lastSeen": "2026-12-14T22:42:56.291Z"
+   "lastSeen": "2026-12-16T01:14:31.388Z"
   }
  ],
  "https://testwayweb3.github.io/Hackathon/toko-1/toko_sambal_tini": [
@@ -1788,7 +1813,7 @@
   {
    "sha256": "d6aa6eaa32f6101144f836ab9bb8c969d8050a6515aae343a125419c1923d68d",
    "firstSeen": "2026-12-03T05:04:09.745Z",
-   "lastSeen": "2026-12-14T22:42:57.173Z"
+   "lastSeen": "2026-12-16T01:14:32.259Z"
   }
  ],
  "https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry": [
@@ -1800,7 +1825,7 @@
   {
    "sha256": "e6ec9473cbc7188842931c93f683133cbba9bf5dcf39963978cdfb902d336140",
    "firstSeen": "2026-12-03T05:04:10.229Z",
-   "lastSeen": "2026-12-14T22:43:47.568Z"
+   "lastSeen": "2026-12-16T01:15:30.950Z"
   }
  ],
  "https://testwayweb3.github.io/Hackathon/toko-3/toko_digital": [
@@ -1812,35 +1837,35 @@
   {
    "sha256": "f30f42897092271ac763b1390c25cbb95b79743d7c4b3677d0a323787eed82ab",
    "firstSeen": "2026-12-03T05:04:10.618Z",
-   "lastSeen": "2026-12-14T22:43:48.321Z"
+   "lastSeen": "2026-12-16T01:15:31.414Z"
   }
  ],
  "https://machmoon.github.io/speciate/demo/gullwing_site/gullwing_desk": [
   {
    "sha256": "3a26db5fe1cc23b17c34a6a210f75e9b140a67d9ce9f2603aaea60647c0eb5bf",
    "firstSeen": "2026-12-01T23:54:58.815Z",
-   "lastSeen": "2026-12-14T22:44:12.549Z"
+   "lastSeen": "2026-12-16T01:15:53.157Z"
   }
  ],
  "https://tang-vu.github.io/can-i-upgrade/upgrade_advisor": [
   {
    "sha256": "73c3035ecc594150505aa0208b30c1f6186a83e0e4086b96879663e41ad8fbcd",
    "firstSeen": "2026-12-01T23:54:59.323Z",
-   "lastSeen": "2026-12-14T22:44:49.603Z"
+   "lastSeen": "2026-12-16T01:16:30.502Z"
   }
  ],
  "https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main/port_congestion": [
   {
    "sha256": "e27f6bc218090f3edc93975039854ed152626dcded7203605ed83629709db2c7",
    "firstSeen": "2026-12-01T23:55:02.905Z",
-   "lastSeen": "2026-12-14T22:44:18.267Z"
+   "lastSeen": "2026-12-16T01:15:57.285Z"
   }
  ],
  "https://tang-vu.github.io/can-i-upgrade/peer/plugin_catalogue": [
   {
    "sha256": "c15873764a5e24e00d592b754e9ec70cbee46cc418b99f50a29f722b79b161d8",
    "firstSeen": "2026-12-01T23:55:05.807Z",
-   "lastSeen": "2026-12-14T22:44:24.875Z"
+   "lastSeen": "2026-12-16T01:16:02.929Z"
   }
  ],
  "https://rulecard-harborline.vercel.app/harborline_rulecard": [
@@ -1857,21 +1882,21 @@
   {
    "sha256": "2947c19495df53ffde69c7259153eba34b3a962f548a5a207fbb24c6e51e3449",
    "firstSeen": "2026-12-09T19:00:58.192Z",
-   "lastSeen": "2026-12-14T22:42:40.981Z"
+   "lastSeen": "2026-12-16T01:14:24.565Z"
   }
  ],
  "https://covenant-air-site.pages.dev/air_steward": [
   {
    "sha256": "4d25bc03e4ccb1823cf7ad9834511fd3943a90f663fc209724910e4532ff9d4c",
    "firstSeen": "2026-12-01T23:55:08.341Z",
-   "lastSeen": "2026-12-14T22:44:56.028Z"
+   "lastSeen": "2026-12-16T01:16:36.767Z"
   }
  ],
  "https://covenant-clinic-site.pages.dev/clinic_steward": [
   {
    "sha256": "506839cf9b3e0360b6ec3276c62cc4730a5b477c8431b7c41391cc8c5d45c475",
    "firstSeen": "2026-12-01T23:55:09.117Z",
-   "lastSeen": "2026-12-14T22:44:40.166Z"
+   "lastSeen": "2026-12-16T01:16:16.774Z"
   }
  ],
  "https://covenant-data-desk.pages.dev/data_desk": [
@@ -1883,7 +1908,7 @@
   {
    "sha256": "c3783819b5015819e1386e5764bde353dc96825c63b192420d1b049815220da6",
    "firstSeen": "2026-12-14T22:45:05.312Z",
-   "lastSeen": "2026-12-14T22:45:05.312Z"
+   "lastSeen": "2026-12-16T01:16:49.643Z"
   }
  ],
  "https://pay-alone-hybrid.vercel.app/agent/pay_alone": [
@@ -1895,21 +1920,21 @@
   {
    "sha256": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
    "firstSeen": "2026-12-03T05:04:40.657Z",
-   "lastSeen": "2026-12-14T22:45:12.738Z"
+   "lastSeen": "2026-12-16T01:17:00.702Z"
   }
  ],
  "https://fv-demo-pier.github.io/pier_nine_comedy": [
   {
    "sha256": "635191bbaec5d93686b9d7706b0a53b6a850bf6fb7fafee0bea412286dd75b40",
    "firstSeen": "2026-12-01T23:55:32.848Z",
-   "lastSeen": "2026-12-14T22:45:03.336Z"
+   "lastSeen": "2026-12-16T01:16:46.687Z"
   }
  ],
  "https://testwayweb3.github.io/Hackathon/mitra/antar_desa": [
   {
    "sha256": "3e72a6b632cebd48eea5b42847744f15f8ed555bebbbcd7c695d5e72c561088c",
    "firstSeen": "2026-12-01T23:55:34.280Z",
-   "lastSeen": "2026-12-14T22:45:15.952Z"
+   "lastSeen": "2026-12-16T01:17:04.225Z"
   }
  ],
  "https://rulecard-lantern.vercel.app/lantern_rulecard": [
@@ -1926,7 +1951,7 @@
   {
    "sha256": "793d28e2b8e8b661eedb781249b7df8c181484a8d7485ba826905f78553db6dd",
    "firstSeen": "2026-12-09T19:02:30.900Z",
-   "lastSeen": "2026-12-14T22:45:09.057Z"
+   "lastSeen": "2026-12-16T01:16:54.685Z"
   }
  ],
  "https://rulecard-northfield.vercel.app/northfield_rulecard": [
@@ -1943,7 +1968,7 @@
   {
    "sha256": "9e03630bd87365ae2825f31f3fee6028ae0eb462fd3365444618c85d4b9a4d5d",
    "firstSeen": "2026-12-09T19:02:31.455Z",
-   "lastSeen": "2026-12-14T22:45:10.099Z"
+   "lastSeen": "2026-12-16T01:16:55.574Z"
   }
  ],
  "https://rulecard-riverton.vercel.app/riverton_rulecard": [
@@ -1960,35 +1985,35 @@
   {
    "sha256": "627d779376e6031c5c57b93b534c09b160ae0f55df01182fae403f5f72e3dc60",
    "firstSeen": "2026-12-09T19:02:31.928Z",
-   "lastSeen": "2026-12-14T22:45:11.036Z"
+   "lastSeen": "2026-12-16T01:16:56.392Z"
   }
  ],
  "https://ridgeline-enclosures.pages.dev/ridgeline_trace": [
   {
    "sha256": "e4ce4295f328cbbb198ebd40e5445a867eeef43b3a5a333f756ff846110c8b95",
    "firstSeen": "2026-12-03T05:02:59.978Z",
-   "lastSeen": "2026-12-14T22:40:41.928Z"
+   "lastSeen": "2026-12-16T01:12:16.613Z"
   }
  ],
  "https://brightcoat-finishing.pages.dev/brightcoat_lots": [
   {
    "sha256": "506d2f6ff64cee5f34cbc386d61e74fe87bf8ae51f944ab7893270162be6e84b",
    "firstSeen": "2026-12-03T05:03:00.736Z",
-   "lastSeen": "2026-12-14T22:40:42.798Z"
+   "lastSeen": "2026-12-16T01:12:17.622Z"
   }
  ],
  "https://kestrel-powder.pages.dev/kestrel_powder": [
   {
    "sha256": "992b7a3cd38b7627d668fa8501343e199203338e533e253bb7ef573397c119e5",
    "firstSeen": "2026-12-03T05:03:01.312Z",
-   "lastSeen": "2026-12-14T22:40:43.679Z"
+   "lastSeen": "2026-12-16T01:12:18.687Z"
   }
  ],
  "https://northbar-steel.pages.dev/northbar_coils": [
   {
    "sha256": "375bf00c4f6756be3e957c5082ef21e74e450a24c6da755d5b2202428ae0e9ea",
    "firstSeen": "2026-12-03T05:03:01.894Z",
-   "lastSeen": "2026-12-14T22:40:44.681Z"
+   "lastSeen": "2026-12-16T01:12:19.664Z"
   }
  ],
  "https://ankommen-desk.pages.dev/arrival_desk": [
@@ -1996,6 +2021,11 @@
    "sha256": "661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
    "firstSeen": "2026-12-03T05:03:02.384Z",
    "lastSeen": "2026-12-14T22:40:45.932Z"
+  },
+  {
+   "sha256": "2a29e1c424e9721a20c23630d4f69ea31377feb09e7cc0e23bab89d2f04609af",
+   "firstSeen": "2026-12-16T01:12:20.716Z",
+   "lastSeen": "2026-12-16T01:12:20.716Z"
   }
  ],
  "https://ankommen-registration.pages.dev/registration_desk": [
@@ -2003,6 +2033,11 @@
    "sha256": "f246084ca88f468120a1decaf4efca51b2002c4154f0ba3614e0f450e159feb6",
    "firstSeen": "2026-12-03T05:03:02.983Z",
    "lastSeen": "2026-12-14T22:40:46.939Z"
+  },
+  {
+   "sha256": "1272b0f612186bc9c5ede07524b662bdcc8ac24826ab0540885246ef09da6ea1",
+   "firstSeen": "2026-12-16T01:12:21.690Z",
+   "lastSeen": "2026-12-16T01:12:21.690Z"
   }
  ],
  "https://ankommen-insurance.pages.dev/insurance_desk": [
@@ -2010,6 +2045,11 @@
    "sha256": "e1e49206a705289c96cce79da6fa6df24dffffcfcdc1aa7835dd702ebbce7aad",
    "firstSeen": "2026-12-03T05:03:03.632Z",
    "lastSeen": "2026-12-14T22:40:47.906Z"
+  },
+  {
+   "sha256": "6ec925de0d399e1b2bbdbeee6681f591ca664c33de95a01bd2c5cf2a7b4b365a",
+   "firstSeen": "2026-12-16T01:12:22.513Z",
+   "lastSeen": "2026-12-16T01:12:22.513Z"
   }
  ],
  "https://ankommen-bank.pages.dev/bank_desk": [
@@ -2017,6 +2057,11 @@
    "sha256": "a3e6a40a706d5ecab0363e0bf5bb45f90da85dd74e2e5388a6b66492f51d65f4",
    "firstSeen": "2026-12-03T05:03:04.125Z",
    "lastSeen": "2026-12-14T22:40:48.885Z"
+  },
+  {
+   "sha256": "1a957e4a9cc6cb00c08629fed003109b9439d44af26dcbc932660268683470c8",
+   "firstSeen": "2026-12-16T01:12:23.414Z",
+   "lastSeen": "2026-12-16T01:12:23.414Z"
   }
  ],
  "https://ankommen-permit.pages.dev/permit_desk": [
@@ -2024,20 +2069,25 @@
    "sha256": "3b7cd2e0eb600b1700ae3ba9c7c0425eb3b7cb817ad8ea57ea2e0fdfed2b24ea",
    "firstSeen": "2026-12-03T05:03:04.889Z",
    "lastSeen": "2026-12-14T22:40:49.781Z"
+  },
+  {
+   "sha256": "684c0486893391dddd99ea5c1adf3e61d16a734b3704fb0f1a423da8af3ab0fb",
+   "firstSeen": "2026-12-16T01:12:24.480Z",
+   "lastSeen": "2026-12-16T01:12:24.480Z"
   }
  ],
  "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk": [
   {
    "sha256": "1da34a72c821457cc7dad8867faea1b07e4f9da724a56a91a351346376912bda",
    "firstSeen": "2026-12-03T05:03:05.420Z",
-   "lastSeen": "2026-12-14T22:40:51.491Z"
+   "lastSeen": "2026-12-16T01:12:26.311Z"
   }
  ],
  "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle": [
   {
    "sha256": "7dd1ee488b16a0852453ea880250b563d452f6fe1bd973645748f122466678e8",
    "firstSeen": "2026-12-03T05:03:07.176Z",
-   "lastSeen": "2026-12-14T22:40:53.473Z"
+   "lastSeen": "2026-12-16T01:12:28.592Z"
   }
  ],
  "https://pinned-peer.netlify.app/partner_desk": [
@@ -2059,7 +2109,7 @@
   {
    "sha256": "ac65b3f4d57217b27b794175a2fb78808350473b50f808884845f31e185e7361",
    "firstSeen": "2026-12-06T14:25:48.606Z",
-   "lastSeen": "2026-12-14T22:40:14.020Z"
+   "lastSeen": "2026-12-16T01:11:56.398Z"
   }
  ],
  "https://pinned-publisher.netlify.app/ferry_desk": [
@@ -2076,14 +2126,14 @@
   {
    "sha256": "3d3c6b0e8243c110b6b4d1273d384b2b6f191f10151bc1193b81aaa27e28de88",
    "firstSeen": "2026-12-05T15:36:17.361Z",
-   "lastSeen": "2026-12-14T22:40:15.429Z"
+   "lastSeen": "2026-12-16T01:11:57.227Z"
   }
  ],
  "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk": [
   {
    "sha256": "fe4f4ffa62fc600bfcf8323084b265f2edce395f7fdec704f31e8b6f88bdc5b8",
    "firstSeen": "2026-12-03T23:21:10.304Z",
-   "lastSeen": "2026-12-14T22:40:54.166Z"
+   "lastSeen": "2026-12-16T01:12:29.263Z"
   }
  ],
  "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge": [
@@ -2095,7 +2145,7 @@
   {
    "sha256": "dee63912ad114c3ac8d37df7417ca7000585f3a5d051ebf74a2af2bbd2a94ef0",
    "firstSeen": "2026-12-11T21:59:16.660Z",
-   "lastSeen": "2026-12-14T22:40:56.096Z"
+   "lastSeen": "2026-12-16T01:12:31.028Z"
   }
  ],
  "https://pnrs.is-a.dev/rides/cityglide_transfer": [
@@ -2107,7 +2157,7 @@
   {
    "sha256": "dd22e02e77a02d30a43335f44d5590416a906a9ea394d150d9c7a4d176c92df2",
    "firstSeen": "2026-12-11T21:59:17.638Z",
-   "lastSeen": "2026-12-14T22:40:57.086Z"
+   "lastSeen": "2026-12-16T01:12:31.918Z"
   }
  ],
  "https://pnrs.is-a.dev/experiences/metropass_experiences": [
@@ -2119,49 +2169,49 @@
   {
    "sha256": "4846d175cd681bdbb49a5f938ac01ddaeaafead9ab8785e84ac4b968079a09ab",
    "firstSeen": "2026-12-11T21:59:18.614Z",
-   "lastSeen": "2026-12-14T22:40:58.074Z"
+   "lastSeen": "2026-12-16T01:12:32.809Z"
   }
  ],
  "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge": [
   {
    "sha256": "3d5f7821ef75918e945bcaca8b30d7f429debca44ad5a4d94a4133370f718618",
    "firstSeen": "2026-12-03T23:21:15.283Z",
-   "lastSeen": "2026-12-14T22:40:59.072Z"
+   "lastSeen": "2026-12-16T01:12:33.761Z"
   }
  ],
  "https://commontable.pages.dev/commontable": [
   {
    "sha256": "992a3a7c21d38f64232826fb81e7e93dd931c33b41462cedebc99834de61aa37",
    "firstSeen": "2026-12-03T23:21:16.077Z",
-   "lastSeen": "2026-12-14T22:40:59.970Z"
+   "lastSeen": "2026-12-16T01:12:34.792Z"
   }
  ],
  "https://commontable-occ.pages.dev/occ_desk": [
   {
    "sha256": "19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
    "firstSeen": "2026-12-03T23:21:16.793Z",
-   "lastSeen": "2026-12-14T22:41:00.889Z"
+   "lastSeen": "2026-12-16T01:12:35.914Z"
   }
  ],
  "https://commontable-bondholders.pages.dev/bondholders_desk": [
   {
    "sha256": "5d18d765333d8f95320b368b72d8a832bf0e28f580ed251d20359e4d8f12b9c6",
    "firstSeen": "2026-12-03T23:21:17.520Z",
-   "lastSeen": "2026-12-14T22:41:01.975Z"
+   "lastSeen": "2026-12-16T01:12:36.916Z"
   }
  ],
  "https://commontable-ethiopia.pages.dev/ministry_desk": [
   {
    "sha256": "57f20b03c77ab033d138671bac863160ae5daa2ddcc3de247b9b2736f280d2a9",
    "firstSeen": "2026-12-03T23:21:18.174Z",
-   "lastSeen": "2026-12-14T22:41:02.849Z"
+   "lastSeen": "2026-12-16T01:12:38.258Z"
   }
  ],
  "https://commontable-imf.pages.dev/imf_desk": [
   {
    "sha256": "669eee78982f9dcc8b2a66c6fa9be5879226eb0040dd6a000ff6c75d616e7ac0",
    "firstSeen": "2026-12-03T23:21:18.799Z",
-   "lastSeen": "2026-12-14T22:41:03.647Z"
+   "lastSeen": "2026-12-16T01:12:39.254Z"
   }
  ],
  "https://agent-porter-site.vercel.app/agent_porter": [
@@ -2173,77 +2223,77 @@
   {
    "sha256": "2157165b33658a9d62831bb7b02e3a5b04eb200d2660527f27441cd01221974a",
    "firstSeen": "2026-12-05T14:23:59.164Z",
-   "lastSeen": "2026-12-14T22:41:04.561Z"
+   "lastSeen": "2026-12-16T01:12:40.168Z"
   }
  ],
  "https://joyy28879-netizen.github.io/indie-arcade-agentic/asset_foundry": [
   {
    "sha256": "279c66b3e786464192a3eb3f5d4ea2d1b9bc1b744cc0e8aaea0e31dc001fb38c",
    "firstSeen": "2026-12-03T23:23:52.740Z",
-   "lastSeen": "2026-12-14T22:44:11.488Z"
+   "lastSeen": "2026-12-16T01:15:52.592Z"
   }
  ],
  "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub": [
   {
    "sha256": "6226ee39bb2093e08a20c31d3fceae4168674d06cb8ebea90e6e14d043ce8703",
    "firstSeen": "2026-12-03T23:49:02.195Z",
-   "lastSeen": "2026-12-14T22:41:05.483Z"
+   "lastSeen": "2026-12-16T01:12:40.765Z"
   }
  ],
  "https://webinstudio-plugins.github.io/recalldesk/recall_desk": [
   {
    "sha256": "fd827ad83b04965697410a7d42106066823e3cfcc97e66eedeb944e367ca5c10",
    "firstSeen": "2026-12-05T14:24:00.576Z",
-   "lastSeen": "2026-12-14T22:41:06.760Z"
+   "lastSeen": "2026-12-16T01:12:41.354Z"
   }
  ],
  "https://one-notice.sweet-mode-34ca.workers.dev/one_notice": [
   {
    "sha256": "9c6c633399f0d078c468ef12126cb4293cf1a0d6846adfd2c785952942a6997e",
    "firstSeen": "2026-12-05T14:24:01.475Z",
-   "lastSeen": "2026-12-14T22:41:08.175Z"
+   "lastSeen": "2026-12-16T01:12:42.011Z"
   }
  ],
  "https://connectknot.com/verified/knot_verified": [
   {
    "sha256": "1db4ab42bd103cb1ad66986cb15682306850da741c22a402ebfdfb623f5b46c9",
    "firstSeen": "2026-12-05T14:24:02.260Z",
-   "lastSeen": "2026-12-14T22:41:08.905Z"
+   "lastSeen": "2026-12-16T01:12:42.822Z"
   }
  ],
  "https://knot-verified-concierge.pages.dev/resilient_concierge": [
   {
    "sha256": "b7d01eac58cdeb6beadd04e36dcf8d8c3da5eda07d2447e76d6f142348d58688",
    "firstSeen": "2026-12-05T14:24:03.084Z",
-   "lastSeen": "2026-12-14T22:41:09.967Z"
+   "lastSeen": "2026-12-16T01:12:43.970Z"
   }
  ],
  "https://one-notice-council.sweet-mode-34ca.workers.dev/quillhaven_town_council": [
   {
    "sha256": "416ef36a45d4550d07d000689f19fc1ebaec053da7ab62e5e08a2ff4d6cecf53",
    "firstSeen": "2026-12-05T14:26:41.227Z",
-   "lastSeen": "2026-12-14T22:43:09.189Z"
+   "lastSeen": "2026-12-16T01:14:47.904Z"
   }
  ],
  "https://one-notice-utility.sweet-mode-34ca.workers.dev/brindle_water_and_power": [
   {
    "sha256": "d78eb9810fd3ee382fc0180116817acba7bd7c4a9c07f9a70274245dffeaaa71",
    "firstSeen": "2026-12-05T14:26:41.912Z",
-   "lastSeen": "2026-12-14T22:43:09.914Z"
+   "lastSeen": "2026-12-16T01:14:48.754Z"
   }
  ],
  "https://one-notice-clinic.sweet-mode-34ca.workers.dev/quillhaven_family_clinic": [
   {
    "sha256": "7a87518f12ebeee134d3a91064aa3c44b5958c149d6889a2912bd2f445d19687",
    "firstSeen": "2026-12-05T14:26:42.679Z",
-   "lastSeen": "2026-12-14T22:43:08.360Z"
+   "lastSeen": "2026-12-16T01:14:47.221Z"
   }
  ],
  "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard": [
   {
    "sha256": "be78a4536d0339a464e466ced90118c8ed96f5bfb758e188d79446f6f002bdad",
    "firstSeen": "2026-12-05T15:36:47.487Z",
-   "lastSeen": "2026-12-14T22:41:11.767Z"
+   "lastSeen": "2026-12-16T01:12:45.755Z"
   }
  ],
  "https://soi-light-table.pages.dev/soi": [
@@ -2255,28 +2305,28 @@
   {
    "sha256": "ff3d5e73841a98a3552e0ac744b99396403fd594816685ff4519e74211c54b3e",
    "firstSeen": "2026-12-09T19:00:19.954Z",
-   "lastSeen": "2026-12-14T22:41:10.775Z"
+   "lastSeen": "2026-12-16T01:12:45.096Z"
   }
  ],
  "https://sending-rules-vn.pages.dev/sending_rules_vn": [
   {
    "sha256": "bfe1c4524c958d9dc4d7b80cba687fc7f6f0ff12614007d00679f37caf8d87a5",
    "firstSeen": "2026-12-05T15:38:34.915Z",
-   "lastSeen": "2026-12-14T22:43:07.403Z"
+   "lastSeen": "2026-12-16T01:14:46.073Z"
   }
  ],
  "https://receiving-rules-jp.pages.dev/receiving_rules_jp": [
   {
    "sha256": "2bf0817a5cc25fb7b8d11d850fe96b774878a6cd86e6901ea991674d9cc0281b",
    "firstSeen": "2026-12-05T15:38:35.542Z",
-   "lastSeen": "2026-12-14T22:43:06.372Z"
+   "lastSeen": "2026-12-16T01:14:45.025Z"
   }
  ],
  "https://ben-moi-manpower-demo.pages.dev/ben_moi_manpower": [
   {
    "sha256": "c32c7d989aeae1ca09c460b326e9e972ba9aa94234988ed90afc541905d8b704",
    "firstSeen": "2026-12-05T15:38:36.141Z",
-   "lastSeen": "2026-12-14T22:43:05.434Z"
+   "lastSeen": "2026-12-16T01:14:42.889Z"
   }
  ],
  "https://foxapis.com/agentic/counterparty_check": [
@@ -2288,7 +2338,7 @@
   {
    "sha256": "3feb66e1416aef8b9950ad428a327b8bf5c4afe4a265c37623234a1fec88a818",
    "firstSeen": "2026-12-07T17:01:07.022Z",
-   "lastSeen": "2026-12-14T22:41:16.459Z"
+   "lastSeen": "2026-12-16T01:12:49.458Z"
   }
  ],
  "https://foxapis.com/agentic-caller/invoice_desk": [
@@ -2300,7 +2350,7 @@
   {
    "sha256": "766e3deef55a0fbc2d1b95a0c2ba2ed6cd2d8cc6d1169368aac0402c08607107",
    "firstSeen": "2026-12-07T17:01:09.977Z",
-   "lastSeen": "2026-12-14T22:41:17.016Z"
+   "lastSeen": "2026-12-16T01:12:50.069Z"
   }
  ],
  "https://opportunity-compass.github.io/opportunity_compass": [
@@ -2312,63 +2362,63 @@
   {
    "sha256": "3ee7b7841d25b2b901cebe3348534d23f775f5b7cfd217d347e22f85bc89e78c",
    "firstSeen": "2026-12-07T17:01:05.689Z",
-   "lastSeen": "2026-12-14T22:41:15.575Z"
+   "lastSeen": "2026-12-16T01:12:48.604Z"
   }
  ],
  "https://citeguard-desk.netlify.app/citeguard_desk": [
   {
    "sha256": "88afaff1d985a8a62a3bc679e9eea7b3ea0fc87834acb8176e74c3a91e16211c",
    "firstSeen": "2026-12-06T14:26:29.517Z",
-   "lastSeen": "2026-12-14T22:41:13.136Z"
+   "lastSeen": "2026-12-16T01:12:46.603Z"
   }
  ],
  "https://venueledger-desk.netlify.app/venueledger_desk": [
   {
    "sha256": "60f4ca434cde064c9c05abb24081a5f427d68430e34d6bbbd7f0b20a691573b7",
    "firstSeen": "2026-12-06T14:26:30.595Z",
-   "lastSeen": "2026-12-14T22:41:14.537Z"
+   "lastSeen": "2026-12-16T01:12:47.628Z"
   }
  ],
  "https://oc-unitn-node.github.io/unitn_networks": [
   {
    "sha256": "a4c31d41f736296066511e762f4384ea7807dbcc8d8a7daf6e8e08d7ef52ac43",
    "firstSeen": "2026-12-06T14:28:31.291Z",
-   "lastSeen": "2026-12-14T22:45:00.545Z"
+   "lastSeen": "2026-12-16T01:16:43.231Z"
   }
  ],
  "https://oc-trento-node.github.io/trento_networks": [
   {
    "sha256": "79e64b142165d7937c7cce78583ba258caa43a6de932ae75c4216a0e8ba77811",
    "firstSeen": "2026-12-06T14:28:31.947Z",
-   "lastSeen": "2026-12-14T22:42:08.033Z"
+   "lastSeen": "2026-12-16T01:14:01.885Z"
   }
  ],
  "https://oc-delft-node.github.io/delft_networks": [
   {
    "sha256": "c958caffe54f0bac7fef6b15bb3e55cb23efce61a469849cac84f8f56b680295",
    "firstSeen": "2026-12-06T14:28:32.529Z",
-   "lastSeen": "2026-12-14T22:44:59.715Z"
+   "lastSeen": "2026-12-16T01:16:42.564Z"
   }
  ],
  "https://oc-rogue-test.github.io/rogue_networks": [
   {
    "sha256": "317226d4d3f6d90cddbaad952f4fcf6a93984c0ab6683ababeafadf2dff41100",
    "firstSeen": "2026-12-06T14:28:34.267Z",
-   "lastSeen": "2026-12-14T22:45:02.465Z"
+   "lastSeen": "2026-12-16T01:16:46.072Z"
   }
  ],
  "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk": [
   {
    "sha256": "fbf0bdb6f2aa38b06cbe47236e9dd873e8ee92b8951c55f197ca314ebc6dbabd",
    "firstSeen": "2026-12-07T17:01:11.134Z",
-   "lastSeen": "2026-12-14T22:41:17.937Z"
+   "lastSeen": "2026-12-16T01:12:50.821Z"
   }
  ],
  "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas": [
   {
    "sha256": "a97b8805b433bb3ed331c8117618d54aa62b08c2d88e4f71afa312c873542d5b",
    "firstSeen": "2026-12-07T17:01:11.530Z",
-   "lastSeen": "2026-12-14T22:41:18.734Z"
+   "lastSeen": "2026-12-16T01:12:51.336Z"
   }
  ],
  "https://taffy92.github.io/pantryguard-desk/pantryguard_desk": [
@@ -2385,7 +2435,7 @@
   {
    "sha256": "0d0ec48d94dc61c9e13811d406f51bafe8638a161905402156ce6e96dd1a1ba1",
    "firstSeen": "2026-12-10T20:55:05.523Z",
-   "lastSeen": "2026-12-14T22:41:25.320Z"
+   "lastSeen": "2026-12-16T01:13:01.221Z"
   }
  ],
  "https://agent.28usc1782.com/get_my_discovery": [
@@ -2397,7 +2447,7 @@
   {
    "sha256": "021bcacb9bbfd2ce0cca922e100317fda2c3ac22ed0d35bfebc5999122f5f795",
    "firstSeen": "2026-12-08T16:44:50.398Z",
-   "lastSeen": "2026-12-14T22:41:21.209Z"
+   "lastSeen": "2026-12-16T01:12:56.805Z"
   }
  ],
  "https://agent.leatherlawoffice.com/estate_attorney_directory": [
@@ -2414,7 +2464,7 @@
   {
    "sha256": "103f081c43174e28aebef2d03d26aa64ff7defea9bb15298d410b9c4d7d7e143",
    "firstSeen": "2026-12-09T19:00:28.694Z",
-   "lastSeen": "2026-12-14T22:41:22.198Z"
+   "lastSeen": "2026-12-16T01:12:57.639Z"
   }
  ],
  "https://lex.banksyai.com/lex_ny_research": [
@@ -2431,7 +2481,7 @@
   {
    "sha256": "9c7035512af88516aac75d5a644242eea76e6b0caa0a80db6b063f3c68ddf995",
    "firstSeen": "2026-12-09T19:00:29.572Z",
-   "lastSeen": "2026-12-14T22:41:22.930Z"
+   "lastSeen": "2026-12-16T01:12:58.473Z"
   }
  ],
  "https://img.banksyai.com/image_maker": [
@@ -2443,7 +2493,7 @@
   {
    "sha256": "4f5f597c8be79cbfa0ac3322640968b5dc831b6fe51a3cd4e6417eb73f8fbd61",
    "firstSeen": "2026-12-08T16:44:54.041Z",
-   "lastSeen": "2026-12-14T22:41:23.842Z"
+   "lastSeen": "2026-12-16T01:12:59.482Z"
   }
  ],
  "https://agents.banksyai.com/agent_hub": [
@@ -2465,7 +2515,7 @@
   {
    "sha256": "151fb63b0375d333e4b5af806d3687b182a8881de4add8c2e085db11d4de8d0e",
    "firstSeen": "2026-12-10T20:55:04.773Z",
-   "lastSeen": "2026-12-14T22:41:24.604Z"
+   "lastSeen": "2026-12-16T01:13:00.524Z"
   }
  ],
  "https://conveyor-pizza.pages.dev/little_oven_pizza": [
@@ -2478,13 +2528,18 @@
    "sha256": "441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
    "firstSeen": "2026-12-10T20:55:00.565Z",
    "lastSeen": "2026-12-14T22:41:19.533Z"
+  },
+  {
+   "sha256": "a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40",
+   "firstSeen": "2026-12-16T01:12:52.339Z",
+   "lastSeen": "2026-12-16T01:12:52.339Z"
   }
  ],
  "https://conveyor-courier.pages.dev/courier_dispatch": [
   {
    "sha256": "d5b0daec3639188cccec45f7b2dca4eda6c63e84d4c4f020ce8ad37d8a66bb84",
    "firstSeen": "2026-12-07T17:01:27.457Z",
-   "lastSeen": "2026-12-14T22:41:20.397Z"
+   "lastSeen": "2026-12-16T01:12:54.921Z"
   }
  ],
  "https://taffy92.github.io/additive-atlas/additive_atlas": [
@@ -2496,14 +2551,14 @@
   {
    "sha256": "ba7f93bda5081b5112eae9681e69b9acf2b6b6f8b1c6b545f375ea346f384b07",
    "firstSeen": "2026-12-10T20:55:07.284Z",
-   "lastSeen": "2026-12-14T22:41:27.410Z"
+   "lastSeen": "2026-12-16T01:13:02.549Z"
   }
  ],
  "https://m1vj.github.io/agentic-proof-web/veriweb_verification": [
   {
    "sha256": "74ab8d0440d0a5f8e363e144215beb0d9ebddd923c91367f64e24fc9ced5c1b9",
    "firstSeen": "2026-12-08T16:44:57.280Z",
-   "lastSeen": "2026-12-14T22:41:26.532Z"
+   "lastSeen": "2026-12-16T01:13:02.078Z"
   }
  ],
  "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard": [
@@ -2515,14 +2570,14 @@
   {
    "sha256": "deebfa310cd46f3b825fe6225922b455a00e99933635b959866db571d2466a66",
    "firstSeen": "2026-12-09T19:00:57.569Z",
-   "lastSeen": "2026-12-14T22:42:39.999Z"
+   "lastSeen": "2026-12-16T01:14:23.681Z"
   }
  ],
  "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/jurisdiction_rules_desk": [
   {
    "sha256": "255dc429aa317bc0b07cd31203bf727c57c085ab84c3b462613d367339d531cf",
    "firstSeen": "2026-12-08T16:45:32.653Z",
-   "lastSeen": "2026-12-14T22:43:52.174Z"
+   "lastSeen": "2026-12-16T01:15:34.830Z"
   }
  ],
  "https://payalone.tech/agent/pay_alone": [
@@ -2539,7 +2594,7 @@
   {
    "sha256": "810c48aaaf925e842c5bd6ffe4b1080db92c011058e259d2f608bb7785ad58c1",
    "firstSeen": "2026-12-14T22:44:06.370Z",
-   "lastSeen": "2026-12-14T22:44:06.370Z"
+   "lastSeen": "2026-12-16T01:15:48.998Z"
   }
  ],
  "https://worldwideagenticweb.org/worldwide_agentic_web_widget": [
@@ -2551,7 +2606,7 @@
   {
    "sha256": "aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
    "firstSeen": "2026-12-09T19:02:05.460Z",
-   "lastSeen": "2026-12-14T22:43:58.237Z"
+   "lastSeen": "2026-12-16T01:15:38.401Z"
   }
  ],
  "https://pnrs.is-a.dev/dining/tablebespoke_concierge": [
@@ -2563,14 +2618,14 @@
   {
    "sha256": "3ab4b1910d8bbf99fbcf788f2eac73761beef2eb4ba462a24c1891362e172cf6",
    "firstSeen": "2026-12-11T22:01:47.463Z",
-   "lastSeen": "2026-12-14T22:42:19.155Z"
+   "lastSeen": "2026-12-16T01:14:09.311Z"
   }
  ],
  "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/rfc_mail_verifier": [
   {
    "sha256": "6d3521793da64a53639dd87589aab3be058eb061eb27f2d57893648ff9f00a9b",
    "firstSeen": "2026-12-08T16:46:59.590Z",
-   "lastSeen": "2026-12-14T22:44:37.415Z"
+   "lastSeen": "2026-12-16T01:16:11.918Z"
   }
  ],
  "https://rulecard-hackout.vercel.app/hackout_rulecard": [
@@ -2583,6 +2638,11 @@
    "sha256": "c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
    "firstSeen": "2026-12-09T19:02:29.369Z",
    "lastSeen": "2026-12-14T22:45:06.464Z"
+  },
+  {
+   "sha256": "bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f",
+   "firstSeen": "2026-12-16T01:16:51.488Z",
+   "lastSeen": "2026-12-16T01:16:51.488Z"
   }
  ],
  "https://rulecard-teensinai.vercel.app/teensinai_rulecard": [
@@ -2594,63 +2654,63 @@
   {
    "sha256": "5be9213744f5940f641ba6b028a4f2342bf4349d8598a128546b5b01048dd69d",
    "firstSeen": "2026-12-09T19:02:29.855Z",
-   "lastSeen": "2026-12-14T22:45:07.366Z"
+   "lastSeen": "2026-12-16T01:16:52.374Z"
   }
  ],
  "https://theolan-agentified.vercel.app/olan_assistant": [
   {
    "sha256": "6712df5612f42666926382d613b27d2f2cdb2d3a23f93dfa515812e66cd8489f",
    "firstSeen": "2026-12-09T19:00:34.008Z",
-   "lastSeen": "2026-12-14T22:41:28.318Z"
+   "lastSeen": "2026-12-16T01:13:03.563Z"
   }
  ],
  "https://agentify-wizard.vercel.app/wizard_assistant": [
   {
    "sha256": "32a031122220d33aa631ebcdda85c4eff49ac151098ecabb63397ae8bd40c38c",
    "firstSeen": "2026-12-09T19:00:34.502Z",
-   "lastSeen": "2026-12-14T22:41:29.249Z"
+   "lastSeen": "2026-12-16T01:13:04.540Z"
   }
  ],
  "https://changgi.github.io/reading-desk/reading_desk": [
   {
    "sha256": "549afdea15bf672826bc80b7c4801cd96159901b6f351f88db5defc7c3e3063e",
    "firstSeen": "2026-12-09T19:00:35.200Z",
-   "lastSeen": "2026-12-14T22:41:30.030Z"
+   "lastSeen": "2026-12-16T01:13:05.165Z"
   }
  ],
  "https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com": [
   {
    "sha256": "b94db89f189d888018aa92d05ed07a6a3da068a7b5b6534c406ec53ea1a6b21a",
    "firstSeen": "2026-12-09T19:01:18.219Z",
-   "lastSeen": "2026-12-14T22:43:13.119Z"
+   "lastSeen": "2026-12-16T01:14:51.903Z"
   }
  ],
  "https://holding-rights.vercel.app/holding_rights": [
   {
    "sha256": "93719ee4aae9d4455e6e46c90a045305549adf89670849d0ab983fd4a8641914",
    "firstSeen": "2026-12-09T19:01:43.564Z",
-   "lastSeen": "2026-12-14T22:42:33.121Z"
+   "lastSeen": "2026-12-16T01:14:18.122Z"
   }
  ],
  "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh": [
   {
    "sha256": "c7c0ddb36f2bc31b3484a629c45aff1a45d5504849f7f903b701fed1421e2468",
    "firstSeen": "2026-12-10T20:55:10.202Z",
-   "lastSeen": "2026-12-14T22:41:31.062Z"
+   "lastSeen": "2026-12-16T01:13:06.035Z"
   }
  ],
  "https://marsone507-jpg.github.io/quorumbus/quorum_bus": [
   {
    "sha256": "6632f4807f349f10f9a5fe575cb33e1dd97b0a42678794f95e989701d188d34a",
    "firstSeen": "2026-12-10T20:55:10.804Z",
-   "lastSeen": "2026-12-14T22:41:31.706Z"
+   "lastSeen": "2026-12-16T01:13:06.659Z"
   }
  ],
  "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator": [
   {
    "sha256": "416fdefd9d6dc8486dd42b621a911e8cc8cd870f0578ffe461acc125adc1d6ed",
    "firstSeen": "2026-12-10T20:55:11.654Z",
-   "lastSeen": "2026-12-14T22:41:38.851Z"
+   "lastSeen": "2026-12-16T01:13:11.805Z"
   }
  ],
  "https://coldrelay-desk.pages.dev/coldrelay_desk": [
@@ -2662,21 +2722,21 @@
   {
    "sha256": "fe6c45e60b98ef8c224e1e6520f2db761bc7f6392f2adc24d77fde409dfa9e6b",
    "firstSeen": "2026-12-14T22:41:37.700Z",
-   "lastSeen": "2026-12-14T22:41:37.700Z"
+   "lastSeen": "2026-12-16T01:13:11.214Z"
   }
  ],
  "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals": [
   {
    "sha256": "f29ab471700cc5eb701a091ed07f556496e3ec407351125ea3109b566489e78c",
    "firstSeen": "2026-12-10T20:55:13.491Z",
-   "lastSeen": "2026-12-14T22:41:36.285Z"
+   "lastSeen": "2026-12-16T01:13:10.140Z"
   }
  ],
  "https://muratbhh222-hub.github.io/already-decided/already_decided": [
   {
    "sha256": "3627039d9a6630df247b3a233fd246cb7c293cb3776ce34b61e9297fd676a67b",
    "firstSeen": "2026-12-10T20:55:14.393Z",
-   "lastSeen": "2026-12-14T22:41:34.939Z"
+   "lastSeen": "2026-12-16T01:13:09.546Z"
   }
  ],
  "https://servicebridge-zeta.vercel.app/service_broker": [
@@ -2688,14 +2748,14 @@
   {
    "sha256": "19a4f50621e066470cb700fdd1f769afd3ea00b11ec18dac920b1ce6803df879",
    "firstSeen": "2026-12-11T21:59:51.452Z",
-   "lastSeen": "2026-12-14T22:41:34.189Z"
+   "lastSeen": "2026-12-16T01:13:08.881Z"
   }
  ],
  "https://taffy92.github.io/solarsense-desk/solarsense_desk": [
   {
    "sha256": "94f6cf0c36d22a2c3ca1c0950064e3ef68399f2f410686a53c68aae7b940eb8c",
    "firstSeen": "2026-12-10T20:55:16.100Z",
-   "lastSeen": "2026-12-14T22:41:33.060Z"
+   "lastSeen": "2026-12-16T01:13:08.072Z"
   }
  ],
  "https://cryoroute-carrier.pages.dev/cryoroute_carrier": [
@@ -2708,6 +2768,11 @@
    "sha256": "7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80",
    "firstSeen": "2026-12-14T22:42:24.586Z",
    "lastSeen": "2026-12-14T22:42:24.586Z"
+  },
+  {
+   "sha256": "aab6783ce2eac3b6cb5b921c938759f8a0bf4e6460745892a87b4979308c8470",
+   "firstSeen": "2026-12-16T01:14:54.246Z",
+   "lastSeen": "2026-12-16T01:14:54.246Z"
   }
  ],
  "https://meridian-pharmahub.pages.dev/meridian_pharmahub": [
@@ -2719,21 +2784,21 @@
   {
    "sha256": "d8a64c5c042884d6239009e35a5e8b96a84c0df4d4861ccb356ea5d806a1dde2",
    "firstSeen": "2026-12-14T22:42:25.643Z",
-   "lastSeen": "2026-12-14T22:42:25.643Z"
+   "lastSeen": "2026-12-16T01:14:55.453Z"
   }
  ],
  "https://app.payalone.tech/agent/pay_alone": [
   {
    "sha256": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
    "firstSeen": "2026-12-10T20:56:33.446Z",
-   "lastSeen": "2026-12-14T22:43:18.262Z"
+   "lastSeen": "2026-12-16T01:14:58.781Z"
   }
  ],
  "https://rulecard-builder.vercel.app/rulecard_builder": [
   {
    "sha256": "157d3831f0f49473485c6dc61608e3f6a3517724a8cad5f4be8e4490b2b62216",
    "firstSeen": "2026-12-10T20:57:00.843Z",
-   "lastSeen": "2026-12-14T22:43:46.716Z"
+   "lastSeen": "2026-12-16T01:15:30.182Z"
   }
  ],
  "https://nordic-biovault.pages.dev/nordic_biovault": [
@@ -2745,28 +2810,28 @@
   {
    "sha256": "cc18ab99b49cc2ef5e730bad9ecd679b008d2dcd7f6328d9777cb9ddd4f45316",
    "firstSeen": "2026-12-14T22:45:01.499Z",
-   "lastSeen": "2026-12-14T22:45:01.499Z"
+   "lastSeen": "2026-12-16T01:17:00.013Z"
   }
  ],
  "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch": [
   {
    "sha256": "b1240ee03d366fdfe43b9d21ffade5ae414a0ca185c12008ef020f23ba716099",
    "firstSeen": "2026-12-11T21:59:55.391Z",
-   "lastSeen": "2026-12-14T22:41:40.040Z"
+   "lastSeen": "2026-12-16T01:13:12.350Z"
   }
  ],
  "https://piaryyoon-ux.github.io/bandal-market/bandal_market": [
   {
    "sha256": "43ce34d06732c290cf354a99fe01e363fa6f38342666c05f28852114c24eb9d2",
    "firstSeen": "2026-12-11T21:59:55.888Z",
-   "lastSeen": "2026-12-14T22:41:41.095Z"
+   "lastSeen": "2026-12-16T01:13:12.841Z"
   }
  ],
  "https://seed949.github.io/dramadesk/dramadesk": [
   {
    "sha256": "166e4685436cbb6c59dbebf1facbf7fcbb4e2e0e16dde2942c1e752e162cbf16",
    "firstSeen": "2026-12-12T20:45:57.282Z",
-   "lastSeen": "2026-12-14T22:41:42.431Z"
+   "lastSeen": "2026-12-16T01:13:13.630Z"
   }
  ],
  "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover": [
@@ -2778,28 +2843,28 @@
   {
    "sha256": "31c901014cf51e8dff51413f581d0ce67194721b4d7a68168b97c2bd9da80c23",
    "firstSeen": "2026-12-14T22:41:43.593Z",
-   "lastSeen": "2026-12-14T22:41:43.593Z"
+   "lastSeen": "2026-12-16T01:13:14.324Z"
   }
  ],
  "https://jeonse-guard.pages.dev/jeonse_guard": [
   {
    "sha256": "0a79a2e25146b22dbeb3c0b5aef63abc1dc57f836af183c7facab1ffa54f2b35",
    "firstSeen": "2026-12-12T20:45:58.685Z",
-   "lastSeen": "2026-12-14T22:41:44.870Z"
+   "lastSeen": "2026-12-16T01:13:15.268Z"
   }
  ],
  "https://lease-law-desk.pages.dev/korean_lease_law": [
   {
    "sha256": "ae6e45374c9ec4edaf9bc18322d8cfb016e0d41e342197dba4f31bb3dca0ceb0",
    "firstSeen": "2026-12-12T20:45:59.540Z",
-   "lastSeen": "2026-12-14T22:41:45.768Z"
+   "lastSeen": "2026-12-16T01:13:16.424Z"
   }
  ],
  "https://registry-reader.pages.dev/registry_reader": [
   {
    "sha256": "a8d308fd8cab3b1b916c2637deb3a24101c760392d9dc6462fc0019423132729",
    "firstSeen": "2026-12-12T20:46:00.271Z",
-   "lastSeen": "2026-12-14T22:41:46.603Z"
+   "lastSeen": "2026-12-16T01:13:17.783Z"
   }
  ],
  "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub": [
@@ -2811,14 +2876,14 @@
   {
    "sha256": "5e8c3f7f248b0c95eabd60c1fd91f48c34bc47c94f40dae4fa951ab9d7cbbb38",
    "firstSeen": "2026-12-13T20:01:16.283Z",
-   "lastSeen": "2026-12-14T22:41:48.415Z"
+   "lastSeen": "2026-12-16T01:13:19.498Z"
   }
  ],
  "https://seed949.github.io/character-sheet-desk/character_sheet_desk": [
   {
    "sha256": "8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d",
    "firstSeen": "2026-12-12T20:48:38.625Z",
-   "lastSeen": "2026-12-14T22:43:27.218Z"
+   "lastSeen": "2026-12-16T01:15:07.002Z"
   }
  ],
  "https://hydrogrid-agentic-desk.vercel.app/hydrogrid": [
@@ -2830,21 +2895,21 @@
   {
    "sha256": "6075fd68ab2924b32f1fe87321dc96288f581fcc44607c9e668d5f810b25c359",
    "firstSeen": "2026-12-14T22:41:55.325Z",
-   "lastSeen": "2026-12-14T22:41:55.325Z"
+   "lastSeen": "2026-12-16T01:13:26.393Z"
   }
  ],
  "https://momo-proof-oaw.vercel.app/momo_proof": [
   {
    "sha256": "6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
    "firstSeen": "2026-12-13T20:01:17.498Z",
-   "lastSeen": "2026-12-14T22:41:53.932Z"
+   "lastSeen": "2026-12-16T01:13:24.595Z"
   }
  ],
  "https://demo-lender-oaw.vercel.app/demo_lender": [
   {
    "sha256": "1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c",
    "firstSeen": "2026-12-13T20:01:18.058Z",
-   "lastSeen": "2026-12-14T22:41:54.490Z"
+   "lastSeen": "2026-12-16T01:13:25.504Z"
   }
  ],
  "https://vipulgote1999.github.io/rera-saathi/rera_saathi": [
@@ -2852,83 +2917,88 @@
    "sha256": "d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
    "firstSeen": "2026-12-13T20:01:18.673Z",
    "lastSeen": "2026-12-14T22:41:52.779Z"
+  },
+  {
+   "sha256": "e0299c925e9875a4895c1822c3ea882e79aa6eaac749f71bcc77282ca17a33fc",
+   "firstSeen": "2026-12-16T01:13:23.693Z",
+   "lastSeen": "2026-12-16T01:13:23.693Z"
   }
  ],
  "https://steward-home.pages.dev/steward": [
   {
    "sha256": "b2084153d610faf474368ff52f644036ad6e050c6dc7568a492eaf74d1d81b2e",
    "firstSeen": "2026-12-13T20:01:19.610Z",
-   "lastSeen": "2026-12-14T22:41:50.801Z"
+   "lastSeen": "2026-12-16T01:13:21.869Z"
   }
  ],
  "https://saffron-table-demo-87x.pages.dev/saffron_table": [
   {
    "sha256": "b44535ad468dd9e40f64f0226937f454aa6ade8e33e4e9284a24f583295f8400",
    "firstSeen": "2026-12-13T20:01:20.620Z",
-   "lastSeen": "2026-12-14T22:41:51.858Z"
+   "lastSeen": "2026-12-16T01:13:22.963Z"
   }
  ],
  "https://trido.vercel.app/trido_classroom": [
   {
    "sha256": "5b2f608055a90d6f434d63c669baff1f309af1203d6fe944d9bccc717d3a67ba",
    "firstSeen": "2026-12-13T20:01:21.447Z",
-   "lastSeen": "2026-12-14T22:41:49.978Z"
+   "lastSeen": "2026-12-16T01:13:20.808Z"
   }
  ],
  "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub": [
   {
    "sha256": "bd8aa00d40c12341314a8f419e7d29bb619ca3b879cb6efb385693057053a59f",
    "firstSeen": "2026-12-13T20:01:22.225Z",
-   "lastSeen": "2026-12-14T22:41:49.073Z"
+   "lastSeen": "2026-12-16T01:13:19.979Z"
   }
  ],
  "https://raw.githubusercontent.com/Manu577228/HydroGrid/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/exercise_review": [
   {
    "sha256": "5627a744f7f4f5d8c2f7255dac409a8f7035a74796a5615c486509b045729f24",
    "firstSeen": "2026-12-13T20:08:12.996Z",
-   "lastSeen": "2026-12-14T22:44:58.809Z"
+   "lastSeen": "2026-12-16T01:16:41.824Z"
   }
  ],
  "https://vipulgote1999.github.io/rera-saathi/peer/clause_desk": [
   {
    "sha256": "f640854f8553f411e756837fb60f44ac91adca94a1a81b2f4a10e2dd620922dc",
    "firstSeen": "2026-12-13T20:08:13.950Z",
-   "lastSeen": "2026-12-14T22:43:28.160Z"
+   "lastSeen": "2026-12-16T01:15:07.527Z"
   }
  ],
  "https://ayodejierioluwa.github.io/accordweb/accord_guardian": [
   {
    "sha256": "6e000c6a664566204416e9cae14a85a4403a19fa77e51a04421ac62aaeb7c2a0",
    "firstSeen": "2026-12-14T22:41:56.083Z",
-   "lastSeen": "2026-12-14T22:41:56.083Z"
+   "lastSeen": "2026-12-16T01:13:27.013Z"
   }
  ],
  "https://prazo-certo.designmaster.workers.dev/prazo_certo": [
   {
    "sha256": "32374a8a73d3b8a1e57da1b638cbd2d74a33684baa043435fa911175cfa7e4c1",
    "firstSeen": "2026-12-14T22:41:57.237Z",
-   "lastSeen": "2026-12-14T22:41:57.237Z"
+   "lastSeen": "2026-12-16T01:13:27.983Z"
   }
  ],
  "https://pinjam-aman.vercel.app/pinjam_aman": [
   {
    "sha256": "cea36a911638cffe52509b3db1c188de9a2fcb67517754d4d093ff04c45d026a",
    "firstSeen": "2026-12-14T22:41:58.079Z",
-   "lastSeen": "2026-12-14T22:41:58.079Z"
+   "lastSeen": "2026-12-16T01:13:28.913Z"
   }
  ],
  "https://cek-izin-pindar.vercel.app/cek_izin_pindar": [
   {
    "sha256": "9e33fdee67b65d89fa85f3d883a400102b6e68fa3fce918ae872347bc37ecbb8",
    "firstSeen": "2026-12-14T22:41:58.685Z",
-   "lastSeen": "2026-12-14T22:41:58.685Z"
+   "lastSeen": "2026-12-16T01:13:29.775Z"
   }
  ],
  "https://rightsmesh-desk.vercel.app/rightsmesh_desk": [
   {
    "sha256": "3cbc734ad425f560c47b9abe3517e4cf2f6d70494d35492942411c69c05f3a03",
    "firstSeen": "2026-12-14T22:41:59.460Z",
-   "lastSeen": "2026-12-14T22:41:59.460Z"
+   "lastSeen": "2026-12-16T01:13:30.581Z"
   }
  ],
  "https://statuteclock-peer.vercel.app/statute_clock": [
@@ -2936,6 +3006,11 @@
    "sha256": "666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
    "firstSeen": "2026-12-14T22:42:00.130Z",
    "lastSeen": "2026-12-14T22:42:00.130Z"
+  },
+  {
+   "sha256": "dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
+   "firstSeen": "2026-12-16T01:13:31.522Z",
+   "lastSeen": "2026-12-16T01:13:31.522Z"
   }
  ],
  "https://arena.timeprooflabs.com/agentic/forge_arena": [
@@ -2943,27 +3018,32 @@
    "sha256": "d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
    "firstSeen": "2026-12-14T22:42:01.167Z",
    "lastSeen": "2026-12-14T22:42:01.167Z"
+  },
+  {
+   "sha256": "2b5f091420496e01c54f9e147a65a27e3f795e40b98caa9dee8834aa0ada0402",
+   "firstSeen": "2026-12-16T01:13:32.237Z",
+   "lastSeen": "2026-12-16T01:13:32.237Z"
   }
  ],
  "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner": [
   {
    "sha256": "d7d856f5de254b369262f1730d14516bf17a9d8fffc958081512e76a21e12af0",
    "firstSeen": "2026-12-14T22:42:02.167Z",
-   "lastSeen": "2026-12-14T22:42:02.167Z"
+   "lastSeen": "2026-12-16T01:13:32.982Z"
   }
  ],
  "https://power-corner.mddatatools.com/power_corner": [
   {
    "sha256": "df440e7de0968dff4f9c5ca4e33a3913bdb64a0d1d63e4311cdca3c59ba6f35b",
    "firstSeen": "2026-12-14T22:42:03.579Z",
-   "lastSeen": "2026-12-14T22:42:03.579Z"
+   "lastSeen": "2026-12-16T01:13:33.764Z"
   }
  ],
  "https://letschatua-source.github.io/specdrift-desk/specdrift": [
   {
    "sha256": "831fc2b1bcdf683bc194087dbef9bdce4db82062a7979d212c972c68ac7dbd31",
    "firstSeen": "2026-12-14T22:42:04.885Z",
-   "lastSeen": "2026-12-14T22:42:04.885Z"
+   "lastSeen": "2026-12-16T01:13:35.206Z"
   }
  ],
  "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy": [
@@ -2971,6 +3051,11 @@
    "sha256": "4e7eb7dc16779b725973e9acec23fdbcf5ef2427e3c32f9da31c3a64c35cd29b",
    "firstSeen": "2026-12-14T22:42:59.728Z",
    "lastSeen": "2026-12-14T22:42:59.728Z"
+  },
+  {
+   "sha256": "c96a4a2126fbf82620c2852cb623015ab7d5ec8d626ba403b5b4e32290d17e10",
+   "firstSeen": "2026-12-16T01:14:34.604Z",
+   "lastSeen": "2026-12-16T01:14:34.604Z"
   }
  ],
  "https://velogrid-privacy.vercel.app/velogrid_privacy": [
@@ -2978,41 +3063,564 @@
    "sha256": "9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86",
    "firstSeen": "2026-12-14T22:43:00.649Z",
    "lastSeen": "2026-12-14T22:43:00.649Z"
+  },
+  {
+   "sha256": "70ad395516dc7517eed3b2362fbdde6830eeee85d4a111989be26947262f7808",
+   "firstSeen": "2026-12-16T01:14:35.417Z",
+   "lastSeen": "2026-12-16T01:14:35.417Z"
   }
  ],
  "https://agentcontract-orchid-79059d8.pages.dev/baseline/store": [
   {
    "sha256": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f",
    "firstSeen": "2026-12-14T22:44:54.481Z",
-   "lastSeen": "2026-12-14T22:44:54.481Z"
+   "lastSeen": "2026-12-16T01:16:35.760Z"
   }
  ],
  "https://agentcontract-judge-79059d8.pages.dev/probe": [
   {
    "sha256": "2f06c6576dd7592cc4a81a50bf5824a9f9fa2a9159a27cbc6cc11276e05d5471",
    "firstSeen": "2026-12-14T22:45:04.444Z",
-   "lastSeen": "2026-12-14T22:45:04.444Z"
+   "lastSeen": "2026-12-16T01:16:47.868Z"
   }
  ],
  "https://agentcontract-orchid-79059d8.pages.dev/normal/store": [
   {
    "sha256": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f",
    "firstSeen": "2026-12-14T22:45:36.861Z",
-   "lastSeen": "2026-12-14T22:45:36.861Z"
+   "lastSeen": "2026-12-16T01:17:30.581Z"
   }
  ],
  "https://agentcontract-orchid-79059d8.pages.dev/equivalent/store": [
   {
    "sha256": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f",
    "firstSeen": "2026-12-14T22:45:37.309Z",
-   "lastSeen": "2026-12-14T22:45:37.309Z"
+   "lastSeen": "2026-12-16T01:17:31.064Z"
   }
  ],
  "https://agentcontract-orchid-79059d8.pages.dev/shifted/store": [
   {
    "sha256": "f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f",
    "firstSeen": "2026-12-14T22:45:37.721Z",
-   "lastSeen": "2026-12-14T22:45:37.721Z"
+   "lastSeen": "2026-12-16T01:17:31.495Z"
+  }
+ ],
+ "https://offgrid.mddatatools.com/offgrid_planner": [
+  {
+   "sha256": "f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
+   "firstSeen": "2026-12-16T01:13:34.594Z",
+   "lastSeen": "2026-12-16T01:13:34.594Z"
+  }
+ ],
+ "https://guildstreet.site/guild_desk": [
+  {
+   "sha256": "3ca3ae38f45b2b8c8e1afa959c5c2d2626b006cecd95536c4e386a09cb257c74",
+   "firstSeen": "2026-12-16T01:13:35.994Z",
+   "lastSeen": "2026-12-16T01:13:35.994Z"
+  }
+ ],
+ "https://arbiter.guildstreet.site/guild_arbiter": [
+  {
+   "sha256": "580583a70af8d4268482b57eb2cdf5ddd809d5d4dd61c40afbce235ee3bc200d",
+   "firstSeen": "2026-12-16T01:13:36.814Z",
+   "lastSeen": "2026-12-16T01:13:36.814Z"
+  }
+ ],
+ "https://coordinator-peach.vercel.app/accessrelay_planner": [
+  {
+   "sha256": "710c9ba834416671b0bce0edf32eafef1304e7d41618cf4c433e9e29bb52caf5",
+   "firstSeen": "2026-12-16T01:13:37.557Z",
+   "lastSeen": "2026-12-16T01:13:37.557Z"
+  }
+ ],
+ "https://lee2017-bit.github.io/Fresh-catch/fresh_catch": [
+  {
+   "sha256": "fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
+   "firstSeen": "2026-12-16T01:13:38.153Z",
+   "lastSeen": "2026-12-16T01:13:38.153Z"
+  }
+ ],
+ "https://d3o16d19ewibyc.cloudfront.net/clinic": [
+  {
+   "sha256": "135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af",
+   "firstSeen": "2026-12-16T01:13:38.713Z",
+   "lastSeen": "2026-12-16T01:13:38.713Z"
+  }
+ ],
+ "https://djwthd98lrnlp.cloudfront.net/pharmacy": [
+  {
+   "sha256": "69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
+   "firstSeen": "2026-12-16T01:13:39.312Z",
+   "lastSeen": "2026-12-16T01:13:39.312Z"
+  }
+ ],
+ "https://carerelay-desk.vercel.app/carerelay_desk": [
+  {
+   "sha256": "5b7ce98c25d503ebef9518f7cb293ba01a6e09f0fde19a19a21fdeaf5ce59784",
+   "firstSeen": "2026-12-16T01:13:40.164Z",
+   "lastSeen": "2026-12-16T01:13:40.164Z"
+  }
+ ],
+ "https://carebenefits-oracle.vercel.app/carebenefits_oracle": [
+  {
+   "sha256": "1cb8a98a322db2d630c3832e47ce2d2e3c7492486eef965f844af07bc0380911",
+   "firstSeen": "2026-12-16T01:13:41.091Z",
+   "lastSeen": "2026-12-16T01:13:41.091Z"
+  }
+ ],
+ "https://careaccess-directory.vercel.app/careaccess_directory": [
+  {
+   "sha256": "f30964e498d244274041fe4ad03e0e2c989afd38691b9cf0f0d5854c0273bdf9",
+   "firstSeen": "2026-12-16T01:13:42.218Z",
+   "lastSeen": "2026-12-16T01:13:42.218Z"
+  }
+ ],
+ "https://replication-desk.pages.dev/replication_desk": [
+  {
+   "sha256": "ee99ef914974a26036a6de534299042602bb2222bed8715889ee80ca38963e6f",
+   "firstSeen": "2026-12-16T01:13:43.124Z",
+   "lastSeen": "2026-12-16T01:13:43.124Z"
+  }
+ ],
+ "https://outofhowmany.pages.dev/trial_desk": [
+  {
+   "sha256": "46c0a1c285105d9d3e52926273a400488bd851fd36c57aafc5666fe711bec007",
+   "firstSeen": "2026-12-16T01:13:44.090Z",
+   "lastSeen": "2026-12-16T01:13:44.090Z"
+  }
+ ],
+ "https://strategy-shelf.pages.dev/strategy_shelf": [
+  {
+   "sha256": "68d6b3d4f646b2591ee161b31dbfb2e35811d2183b10be55fc43614f00719c81",
+   "firstSeen": "2026-12-16T01:13:45.312Z",
+   "lastSeen": "2026-12-16T01:13:45.312Z"
+  }
+ ],
+ "https://uselookbook.com/open-agentic/lookbook_studio": [
+  {
+   "sha256": "8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
+   "firstSeen": "2026-12-16T01:13:46.197Z",
+   "lastSeen": "2026-12-16T01:13:46.197Z"
+  }
+ ],
+ "https://wagefloor.delvir.co/wage_floor": [
+  {
+   "sha256": "4c086ae8c9290b7bd962520f8e57beb0ca56febf2b1a0a595ad15b4832cddb04",
+   "firstSeen": "2026-12-16T01:13:47.259Z",
+   "lastSeen": "2026-12-16T01:13:47.259Z"
+  }
+ ],
+ "https://pafdesk.delvir.co/paf_desk": [
+  {
+   "sha256": "dd04861a060aae484a5627d918e155296cb0371dc7c5dfaac5e0453e6226ab15",
+   "firstSeen": "2026-12-16T01:13:48.107Z",
+   "lastSeen": "2026-12-16T01:13:48.107Z"
+  }
+ ],
+ "https://jm-03.github.io/mandate-desk/mandate_desk": [
+  {
+   "sha256": "401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e",
+   "firstSeen": "2026-12-16T01:13:49.577Z",
+   "lastSeen": "2026-12-16T01:13:49.577Z"
+  }
+ ],
+ "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator": [
+  {
+   "sha256": "97c48a86a9ffb17d4dbc0d92c7b76f6ca8943a6cbcae7e40ce0605e8aeebc69e",
+   "firstSeen": "2026-12-16T01:13:50.873Z",
+   "lastSeen": "2026-12-16T01:13:50.873Z"
+  }
+ ],
+ "https://zoupeng-ai.github.io/contractlens/contractlens": [
+  {
+   "sha256": "1e49f18eba02bfd43063f0879e5f686f6de5ce8f87edb19be17e72ea636e0a85",
+   "firstSeen": "2026-12-16T01:13:51.402Z",
+   "lastSeen": "2026-12-16T01:13:51.402Z"
+  }
+ ],
+ "https://zoupeng-ai.github.io/flightrights/flightrights": [
+  {
+   "sha256": "ce6206bf7eac3be443a6641f43af537f0d26694438648077d819d7092984bebe",
+   "firstSeen": "2026-12-16T01:13:51.869Z",
+   "lastSeen": "2026-12-16T01:13:51.869Z"
+  }
+ ],
+ "https://repairlink-o1j7.onrender.com/repairlink_network": [
+  {
+   "sha256": "f0b051cd340babe6390152bee9707782d8ce276e0338c0acc1378c3efd451e23",
+   "firstSeen": "2026-12-16T01:13:56.435Z",
+   "lastSeen": "2026-12-16T01:13:56.435Z"
+  }
+ ],
+ "https://fixworks.onrender.com/fixworks_network": [
+  {
+   "sha256": "dacf743a74fd3ec04e1330fa64441c242b51d533957e3f16b6dcf92155f0c057",
+   "firstSeen": "2026-12-16T01:13:57.930Z",
+   "lastSeen": "2026-12-16T01:13:57.930Z"
+  }
+ ],
+ "https://partsloop.onrender.com/partsloop_network": [
+  {
+   "sha256": "25f4dba1a670a4b7387f005344d9e55fe8deaf9d3c0bd94bd8d3e27111671600",
+   "firstSeen": "2026-12-16T01:13:59.237Z",
+   "lastSeen": "2026-12-16T01:13:59.237Z"
+  }
+ ],
+ "https://openscout.nuelbuilds.dev/openscout_node": [
+  {
+   "sha256": "ff183928de0c7cc06680c19cce6f44098f02a7507b3753ae71942feb251bbeaf",
+   "firstSeen": "2026-12-16T01:14:22.074Z",
+   "lastSeen": "2026-12-16T01:14:22.074Z"
+  }
+ ],
+ "https://anayamanik34-art.github.io/access-day/venues/fernbrook-gardens/fernbrook_gardens": [
+  {
+   "sha256": "62ab456fafb90e445562999aa9268330854b5ae79d39b8b104df6dc0e2ef67d8",
+   "firstSeen": "2026-12-16T01:14:33.537Z",
+   "lastSeen": "2026-12-16T01:14:33.537Z"
+  }
+ ],
+ "https://anayamanik34-art.github.io/access-day/venues/tidemark-museum/tidemark_museum": [
+  {
+   "sha256": "a449342e5381f7de43d5229c388971fb376e004cd9263d54d4f62947da4423bd",
+   "firstSeen": "2026-12-16T01:14:33.998Z",
+   "lastSeen": "2026-12-16T01:14:33.998Z"
+  }
+ ],
+ "https://anayamanik34-art.github.io/access-day/access_day_planner": [
+  {
+   "sha256": "a6425f676ac34fe2da2ddc33f5dba060414ac4303901894ef2b0d3d61f5a746a",
+   "firstSeen": "2026-12-16T01:14:36.509Z",
+   "lastSeen": "2026-12-16T01:14:36.509Z"
+  }
+ ],
+ "https://kadhim-alawi.github.io/lineage/lineage": [
+  {
+   "sha256": "66f4006428bce9d4ff2b8ccf0204c7d7a5b65e5dfba161c96dce4abc0cce8b86",
+   "firstSeen": "2026-12-16T01:14:37.053Z",
+   "lastSeen": "2026-12-16T01:14:37.053Z"
+  }
+ ],
+ "https://korea.archives.ai.kr/archive_agent": [
+  {
+   "sha256": "7d4cdc3205a4115ac025c1a19f40829e8a66b094a3f65b8320e9e0a4e9f7ffd5",
+   "firstSeen": "2026-12-16T01:14:38.553Z",
+   "lastSeen": "2026-12-16T01:14:38.553Z"
+  }
+ ],
+ "https://deveshsamant.github.io/candid/asha/candid_profile": [
+  {
+   "sha256": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8",
+   "firstSeen": "2026-12-16T01:15:06.191Z",
+   "lastSeen": "2026-12-16T01:15:06.191Z"
+  }
+ ],
+ "https://legalease-agentic.nuelbuilds.dev/legalease_node": [
+  {
+   "sha256": "dc4015a788b6edf110e0981133bcc5e801c065b14530802f10a82b85eb8f1af3",
+   "firstSeen": "2026-12-16T01:15:09.765Z",
+   "lastSeen": "2026-12-16T01:15:09.765Z"
+  }
+ ],
+ "https://amelienorris.github.io/pic-the-seal/pic_the_seal": [
+  {
+   "sha256": "894a1227f280cb353f03ba584771579205a30ecdfc7243c4b0497867f588344b",
+   "firstSeen": "2026-12-16T01:15:10.576Z",
+   "lastSeen": "2026-12-16T01:15:10.576Z"
+  }
+ ],
+ "https://azizulabedinazmi.github.io/Leaf-or-Lab-Desk/leaf_or_lab_desk": [
+  {
+   "sha256": "521d28e9e8f5cf4dc914c06912f1791c939512db792bc98d583fd52e6d6dccf5",
+   "firstSeen": "2026-12-16T01:15:11.158Z",
+   "lastSeen": "2026-12-16T01:15:11.158Z"
+  }
+ ],
+ "https://charry99.github.io/hackathon-scout/hackathon_scout": [
+  {
+   "sha256": "41d47cc205becd0d0f6b2dd5eb014eb32182278e07e477fcd9d4db631fd57f0c",
+   "firstSeen": "2026-12-16T01:15:11.763Z",
+   "lastSeen": "2026-12-16T01:15:11.763Z"
+  }
+ ],
+ "https://david-porto-baraldes.github.io/pacioli-agentic-desk/pacioli_ledger_desk": [
+  {
+   "sha256": "9685bc373e7a1ff606ca31abdd23120816c481fe3853dc351aefe0f922dbd529",
+   "firstSeen": "2026-12-16T01:15:12.436Z",
+   "lastSeen": "2026-12-16T01:15:12.436Z"
+  }
+ ],
+ "https://loaitayem.github.io/slaforge-agentic-web/slaforge_auditor": [
+  {
+   "sha256": "37358c1e40bc64d2ed743000c000cccb8883e8df861f7c9526c99ddc65d9a478",
+   "firstSeen": "2026-12-16T01:15:13.255Z",
+   "lastSeen": "2026-12-16T01:15:13.255Z"
+  }
+ ],
+ "https://magrathean-uk.github.io/boundpath/boundpath_desk": [
+  {
+   "sha256": "046affc47898ea82d086f2769df98f553d9db5ffe5bf131fa125c0ec632e56ab",
+   "firstSeen": "2026-12-16T01:15:14.300Z",
+   "lastSeen": "2026-12-16T01:15:14.300Z"
+  }
+ ],
+ "https://osu-print-corner.vercel.app/osu_print_corner": [
+  {
+   "sha256": "99ba82c0d4dd4aba8b40c640764d3f0e3ab357233f6fe6f826a08beb763aa99d",
+   "firstSeen": "2026-12-16T01:15:15.308Z",
+   "lastSeen": "2026-12-16T01:15:15.308Z"
+  }
+ ],
+ "https://singularity713.github.io/agentguard/agentguard": [
+  {
+   "sha256": "e938faecc3a3cf2cca1be4e2a6cb245eede653e1e9c4431526ef8f5ea2ee7f25",
+   "firstSeen": "2026-12-16T01:15:16.635Z",
+   "lastSeen": "2026-12-16T01:15:16.635Z"
+  }
+ ],
+ "https://xgbtxy.github.io/open-agentic-costguard/open_agentic_costguard": [
+  {
+   "sha256": "4658d208aafd78e94b8e97cd555c786d697f170f4c0138e795be5b1c40a1d506",
+   "firstSeen": "2026-12-16T01:15:56.574Z",
+   "lastSeen": "2026-12-16T01:15:56.574Z"
+  }
+ ],
+ "https://clearpath.markmorgan-dev.workers.dev/clearpath_scout": [
+  {
+   "sha256": "454fbe256bfb89e542c60e87a245e03ffdf0c977e1c506e3bcf6f511283c34aa",
+   "firstSeen": "2026-12-16T01:16:02.160Z",
+   "lastSeen": "2026-12-16T01:16:02.160Z"
+  }
+ ],
+ "https://cafes-steel.vercel.app/cafe_access": [
+  {
+   "sha256": "9fcf01eaddc1e4ac36e649af15f0914d4a7557b1b2f32b1226df59284441075e",
+   "firstSeen": "2026-12-16T01:16:15.658Z",
+   "lastSeen": "2026-12-16T01:16:15.658Z"
+  }
+ ],
+ "https://deveshsamant.github.io/candid/desk/candid_desk": [
+  {
+   "sha256": "f5852e06bfb7ddc78ee66aad68880e71b9f133a3f83e87eea956988233550ce4",
+   "firstSeen": "2026-12-16T01:16:20.470Z",
+   "lastSeen": "2026-12-16T01:16:20.470Z"
+  }
+ ],
+ "https://deveshsamant.github.io/candid/kit/candid_kit": [
+  {
+   "sha256": "b5b40921e0b0a95a7a4d19d27de947efd0a90f45f4ef0da7e8c69d94c3c1efac",
+   "firstSeen": "2026-12-16T01:16:20.907Z",
+   "lastSeen": "2026-12-16T01:16:20.907Z"
+  }
+ ],
+ "https://hateem-hussain-01.github.io/open-agentic-web-atlas/atlas_planner": [
+  {
+   "sha256": "f658750fabfb7069ecfa6364872b6e5228c8861e2a46878b56d83baa2d5bfe9f",
+   "firstSeen": "2026-12-16T01:16:21.651Z",
+   "lastSeen": "2026-12-16T01:16:21.651Z"
+  }
+ ],
+ "https://hateem-hussain-01.github.io/open-agentic-web-atlas/scholarship_finder": [
+  {
+   "sha256": "a7ce3bafc560d0d6be3ce4f40a72a0e1af0ecc6ec6bfabc6b706b98a94b07ea2",
+   "firstSeen": "2026-12-16T01:16:22.153Z",
+   "lastSeen": "2026-12-16T01:16:22.153Z"
+  }
+ ],
+ "https://lyrapower.github.io/payables-desk/marlowe_payables": [
+  {
+   "sha256": "5a3aac3eb02fdfd0bd14d1ddeae6b3d0b780f0722776da5bfb3933356281ae35",
+   "firstSeen": "2026-12-16T01:16:22.715Z",
+   "lastSeen": "2026-12-16T01:16:22.715Z"
+  }
+ ],
+ "https://srbohanen-coder.github.io/Crypto-/app/crypto_slots": [
+  {
+   "sha256": "c3b3cea9ab1f9fb52745b81b9ec4cd6effdcb7d7e3cc793b244968cf98bd87a0",
+   "firstSeen": "2026-12-16T01:16:23.658Z",
+   "lastSeen": "2026-12-16T01:16:23.658Z"
+  }
+ ],
+ "https://viftode4.github.io/receipt-desk/receipt_desk": [
+  {
+   "sha256": "e4735926e72d5f9fda22c1563a0d255223735921e615de5e6c29fe757205cb66",
+   "firstSeen": "2026-12-16T01:16:24.264Z",
+   "lastSeen": "2026-12-16T01:16:24.264Z"
+  }
+ ],
+ "https://beaaan.github.io/agenttrust-mesh/agenttrust_mesh": [
+  {
+   "sha256": "97cdfbd912a6d72c602ba17b5593198d4b140e207d1e5946187244e8c682499d",
+   "firstSeen": "2026-12-16T01:16:33.483Z",
+   "lastSeen": "2026-12-16T01:16:33.483Z"
+  }
+ ],
+ "https://rewaskc02-lang.github.io/repair-desk-agentic-web/repair_desk": [
+  {
+   "sha256": "9d5b2f961837af467058a4b131079ccea2e187d18779f402608e6e42ef16a01b",
+   "firstSeen": "2026-12-16T01:16:34.200Z",
+   "lastSeen": "2026-12-16T01:16:34.200Z"
+  }
+ ],
+ "https://open-agentic-web-entry.netlify.app/meeting_coordinator": [
+  {
+   "sha256": "1d8930b26562b5b0d5f50a4f7c74e42cfb2142e32b77dfbad049e1b4e87abc91",
+   "firstSeen": "2026-12-16T01:16:37.649Z",
+   "lastSeen": "2026-12-16T01:16:37.649Z"
+  }
+ ],
+ "https://amelienorris.github.io/pic-the-seal/islands/gull_market/gull_market": [
+  {
+   "sha256": "e582ef640c2e92da37ba84569c8a8bbbbf019c85a6a322b5d98ef39ccaef37d0",
+   "firstSeen": "2026-12-16T01:16:38.323Z",
+   "lastSeen": "2026-12-16T01:16:38.323Z"
+  }
+ ],
+ "https://amelienorris.github.io/pic-the-seal/islands/tidewater_library/tidewater_library": [
+  {
+   "sha256": "410e0666215438c7bcd35ffc69cbbf1906392c4d4972466bc26c057f19a239a1",
+   "firstSeen": "2026-12-16T01:16:38.813Z",
+   "lastSeen": "2026-12-16T01:16:38.813Z"
+  }
+ ],
+ "https://magrathean-uk.github.io/boundpath/peer/catalogue_index": [
+  {
+   "sha256": "91727d536751f6e0b8501cbb010db947cb0cf6742378a68ab6d54e0c08cb8ff4",
+   "firstSeen": "2026-12-16T01:16:39.385Z",
+   "lastSeen": "2026-12-16T01:16:39.385Z"
+  }
+ ],
+ "https://pic-islands.pic-free-chat.workers.dev/islands/otter_observatory/otter_observatory": [
+  {
+   "sha256": "0bf3dceb2cbaefe8791b3989bd52efb738d46f6d3a864ca82eda188d20728079",
+   "firstSeen": "2026-12-16T01:16:44.193Z",
+   "lastSeen": "2026-12-16T01:16:44.193Z"
+  }
+ ],
+ "https://fernhouse-test-publisher.markmorgan-dev.workers.dev/fernhouse_offers": [
+  {
+   "sha256": "f03efa0a2f6651402b5b94f3a581256a5b02db1756a318cb25247418e6af346f",
+   "firstSeen": "2026-12-16T01:16:44.793Z",
+   "lastSeen": "2026-12-16T01:16:44.793Z"
+  }
+ ],
+ "https://splitbox-test-publisher.markmorgan-dev.workers.dev/splitbox_offers": [
+  {
+   "sha256": "a042281872858c6f158810f17057ac9cc9eebd10e75fc3a1ae926d6764c4dad4",
+   "firstSeen": "2026-12-16T01:16:45.414Z",
+   "lastSeen": "2026-12-16T01:16:45.414Z"
+  }
+ ],
+ "https://clearpath.markmorgan-dev.workers.dev/test-networks/cycle-a/cycle_a": [
+  {
+   "sha256": "42c7e266bf75e84c245801c05b131dc6c671c5c81e402809c2982458a6177462",
+   "firstSeen": "2026-12-16T01:16:48.593Z",
+   "lastSeen": "2026-12-16T01:16:48.593Z"
+  }
+ ],
+ "https://open-agentic-web-entry.netlify.app/sites/holidays/holiday_desk": [
+  {
+   "sha256": "7af893250a6218bb387cf66c66220e751706ae776c774bd724ec5baa92d80681",
+   "firstSeen": "2026-12-16T01:16:50.347Z",
+   "lastSeen": "2026-12-16T01:16:50.347Z"
+  }
+ ],
+ "https://changgi.github.io/holding-rights/holding_rights": [
+  {
+   "sha256": "93719ee4aae9d4455e6e46c90a045305549adf89670849d0ab983fd4a8641914",
+   "firstSeen": "2026-12-16T01:16:52.876Z",
+   "lastSeen": "2026-12-16T01:16:52.876Z"
+  }
+ ],
+ "https://kettlewick-cafe.github.io/kettlewick_cafe": [
+  {
+   "sha256": "6e2bf7a5514edb330ab655ae2cdbd052e339d25bbcc3786bf58b49654968a44d",
+   "firstSeen": "2026-12-16T01:16:57.089Z",
+   "lastSeen": "2026-12-16T01:16:57.089Z"
+  }
+ ],
+ "https://anayamanik34-art.github.io/access-day/venues/kettlewick-cafe/kettlewick_cafe": [
+  {
+   "sha256": "6e2bf7a5514edb330ab655ae2cdbd052e339d25bbcc3786bf58b49654968a44d",
+   "firstSeen": "2026-12-16T01:16:57.599Z",
+   "lastSeen": "2026-12-16T01:16:57.599Z"
+  }
+ ],
+ "https://legalease-agentic.vercel.app/legalease_node": [
+  {
+   "sha256": "dc4015a788b6edf110e0981133bcc5e801c065b14530802f10a82b85eb8f1af3",
+   "firstSeen": "2026-12-16T01:17:02.521Z",
+   "lastSeen": "2026-12-16T01:17:02.521Z"
+  }
+ ],
+ "https://pic-islands.pic-free-chat.workers.dev/pic_the_seal": [
+  {
+   "sha256": "894a1227f280cb353f03ba584771579205a30ecdfc7243c4b0497867f588344b",
+   "firstSeen": "2026-12-16T01:17:04.893Z",
+   "lastSeen": "2026-12-16T01:17:04.893Z"
+  }
+ ],
+ "https://museum-five-sable.vercel.app/museum_access": [
+  {
+   "sha256": "173f5cf749f084f944108b5d9845e1aab8907238e5c7f15463c279139dbc10f6",
+   "firstSeen": "2026-12-16T01:17:17.746Z",
+   "lastSeen": "2026-12-16T01:17:17.746Z"
+  }
+ ],
+ "https://raw.githubusercontent.com/magrathean-uk/boundpath/main/peer/catalogue_index": [
+  {
+   "sha256": "91727d536751f6e0b8501cbb010db947cb0cf6742378a68ab6d54e0c08cb8ff4",
+   "firstSeen": "2026-12-16T01:17:20.967Z",
+   "lastSeen": "2026-12-16T01:17:20.967Z"
+  }
+ ],
+ "https://pic-islands.pic-free-chat.workers.dev/islands/gull_market/gull_market": [
+  {
+   "sha256": "e582ef640c2e92da37ba84569c8a8bbbbf019c85a6a322b5d98ef39ccaef37d0",
+   "firstSeen": "2026-12-16T01:17:21.581Z",
+   "lastSeen": "2026-12-16T01:17:21.581Z"
+  }
+ ],
+ "https://pic-islands.pic-free-chat.workers.dev/islands/tidewater_library/tidewater_library": [
+  {
+   "sha256": "410e0666215438c7bcd35ffc69cbbf1906392c4d4972466bc26c057f19a239a1",
+   "firstSeen": "2026-12-16T01:17:22.099Z",
+   "lastSeen": "2026-12-16T01:17:22.099Z"
+  }
+ ],
+ "https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor": [
+  {
+   "sha256": "3b6985457b143ec00a8d31c77885f9a42e4d0f2dc61d2b67ef159812d3fe95f9",
+   "firstSeen": "2026-12-16T01:17:26.724Z",
+   "lastSeen": "2026-12-16T01:17:26.724Z"
+  }
+ ],
+ "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory": [
+  {
+   "sha256": "c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f",
+   "firstSeen": "2026-12-16T01:17:27.214Z",
+   "lastSeen": "2026-12-16T01:17:27.214Z"
+  }
+ ],
+ "https://deveshsamant.github.io/candid/devesh/candid_profile": [
+  {
+   "sha256": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8",
+   "firstSeen": "2026-12-16T01:17:29.164Z",
+   "lastSeen": "2026-12-16T01:17:29.164Z"
+  }
+ ],
+ "https://deveshsamant.github.io/candid/ravi/candid_profile": [
+  {
+   "sha256": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8",
+   "firstSeen": "2026-12-16T01:17:29.594Z",
+   "lastSeen": "2026-12-16T01:17:29.594Z"
+  }
+ ],
+ "https://deveshsamant.github.io/candid/max/candid_profile": [
+  {
+   "sha256": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8",
+   "firstSeen": "2026-12-16T01:17:30.050Z",
+   "lastSeen": "2026-12-16T01:17:30.050Z"
   }
  ]
 }

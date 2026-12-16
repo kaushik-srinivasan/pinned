@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
  "name": "RERA Saathi",
- "checkedAt": "2026-12-14T22:41:52.779Z",
+ "checkedAt": "2026-12-16T01:13:23.693Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -37,6 +37,12 @@
    "agent": "rera_saathi_assistant",
    "destination": "http://127.0.0.1:8081",
    "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "mcp",
+   "agent": "rera_saathi_assistant",
+   "destination": "https://open-agentic-web-rera.vercel.app",
+   "what": "can send tool arguments to this MCP service"
   },
   {
    "kind": "code",
@@ -135,16 +141,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
+ "fingerprint": "sha256-e0299c925e9875a4895c1822c3ea882e79aa6eaac749f71bcc77282ca17a33fc",
  "fingerprints": [
   {
    "fingerprint": "sha256-d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
    "firstSeen": "2026-12-13T20:01:18.673Z",
    "lastSeen": "2026-12-14T22:41:52.779Z"
+  },
+  {
+   "fingerprint": "sha256-e0299c925e9875a4895c1822c3ea882e79aa6eaac749f71bcc77282ca17a33fc",
+   "firstSeen": "2026-12-16T01:13:23.693Z",
+   "lastSeen": "2026-12-16T01:13:23.693Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+   "name": "RERA Saathi",
+   "at": "2026-12-16T01:13:23.693Z",
+   "from": "d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
+   "to": "e0299c925e9875a4895c1822c3ea882e79aa6eaac749f71bcc77282ca17a33fc",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rera_saathi_assistant",
+    "new ways out: mcp https://open-agentic-web-rera.vercel.app (tool search_projects, check_project, explain_clause, used by rera_saathi_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/vipulgote1999.github.io_rera-saathi_rera_saathi.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

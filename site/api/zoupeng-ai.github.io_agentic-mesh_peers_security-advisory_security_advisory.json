@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
+ "name": "AgenticMesh Security Advisory Peer",
+ "checkedAt": "2026-12-16T01:17:27.214Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "mcp",
+   "agent": "cve_triage_analyst",
+   "destination": "https://osv.agentic-mesh.example",
+   "what": "can send tool arguments to this MCP service"
+  }
+ ],
+ "fingerprint": "sha256-c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f",
+   "firstSeen": "2026-12-16T01:17:27.214Z",
+   "lastSeen": "2026-12-16T01:17:27.214Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zoupeng-ai.github.io_agentic-mesh_peers_security-advisory_security_advisory.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

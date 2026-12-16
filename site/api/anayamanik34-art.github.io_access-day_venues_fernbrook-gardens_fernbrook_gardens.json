@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://anayamanik34-art.github.io/access-day/venues/fernbrook-gardens/fernbrook_gardens",
+ "name": "Fernbrook Gardens Access Assistant",
+ "checkedAt": "2026-12-16T01:14:33.537Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_venue_access, website_show_access_topic",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_venue_access, website_show_access_topic.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_venue_access",
+   "destination": "website_get_venue_access",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_access_topic",
+   "destination": "website_show_access_topic",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://anayamanik34-art.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-62ab456fafb90e445562999aa9268330854b5ae79d39b8b104df6dc0e2ef67d8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-62ab456fafb90e445562999aa9268330854b5ae79d39b8b104df6dc0e2ef67d8",
+   "firstSeen": "2026-12-16T01:14:33.537Z",
+   "lastSeen": "2026-12-16T01:14:33.537Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/anayamanik34-art.github.io_access-day_venues_fernbrook-gardens_fernbrook_gardens.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

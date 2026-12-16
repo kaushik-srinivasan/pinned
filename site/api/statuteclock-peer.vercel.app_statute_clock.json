@@ -1,11 +1,11 @@
 {
  "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
  "name": "StatuteClock",
- "checkedAt": "2026-12-14T22:42:00.130Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
+ "checkedAt": "2026-12-16T01:13:31.522Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
   "passed": 16,
@@ -21,22 +21,48 @@
  ],
  "waysOut": [
   {
+   "kind": "network",
+   "agent": "statuteclock_assistant",
+   "destination": "https://rightsmesh-desk.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://statuteclock-peer.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
+ "fingerprint": "sha256-dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
  "fingerprints": [
   {
    "fingerprint": "sha256-666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
    "firstSeen": "2026-12-14T22:42:00.130Z",
    "lastSeen": "2026-12-14T22:42:00.130Z"
+  },
+  {
+   "fingerprint": "sha256-dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
+   "firstSeen": "2026-12-16T01:13:31.522Z",
+   "lastSeen": "2026-12-16T01:13:31.522Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "at": "2026-12-16T01:13:31.522Z",
+   "from": "666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
+   "to": "dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: statuteclock_assistant",
+    "new ways out: network https://rightsmesh-desk.vercel.app (used by statuteclock_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/statuteclock-peer.vercel.app_statute_clock.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

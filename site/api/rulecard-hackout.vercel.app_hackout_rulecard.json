@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
  "name": "HackOut! 2027 · Unofficial Rulecard",
- "checkedAt": "2026-12-14T22:45:06.464Z",
+ "checkedAt": "2026-12-16T01:16:51.488Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -20,7 +20,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
+ "fingerprint": "sha256-bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f",
  "fingerprints": [
   {
    "fingerprint": "sha256-29e0d4a3db753af7fb201c4b085ec9da7c7cb96c331b194e54c3da0aca69f08a",
@@ -31,10 +31,26 @@
    "fingerprint": "sha256-c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
    "firstSeen": "2026-12-09T19:02:29.369Z",
    "lastSeen": "2026-12-14T22:45:06.464Z"
+  },
+  {
+   "fingerprint": "sha256-bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f",
+   "firstSeen": "2026-12-16T01:16:51.488Z",
+   "lastSeen": "2026-12-16T01:16:51.488Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
+   "name": "HackOut! 2027 · Unofficial Rulecard",
+   "at": "2026-12-16T01:16:51.488Z",
+   "from": "c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
+   "to": "bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
   {
    "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
    "name": "HackOut! 2027 · Unofficial Rulecard",

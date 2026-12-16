@@ -1,0 +1,120 @@
+{
+ "networkUrl": "https://azizulabedinazmi.github.io/Leaf-or-Lab-Desk/leaf_or_lab_desk",
+ "name": "Leaf or Lab Research Desk",
+ "checkedAt": "2026-12-16T01:15:11.158Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_desk_overview, website_get_accuracy, website_rank_methods, website_compare_methods, website_get_claim_tests, website_get_within_crop_gains, website_get_rank_agreement, website_get_per_class_recall, website_get_copy_audit, website_get_page_view, website_show_on_page",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_desk_overview, website_get_accuracy, website_rank_methods, website_compare_methods, website_get_claim_tests, website_get_within_crop_gains, website_get_rank_agreement, website_get_per_class_recall, website_get_copy_audit, website_get_page_view, website_show_on_page.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "research_desk",
+   "destination": "https://endpoint-primer.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_desk_overview",
+   "destination": "website_get_desk_overview",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_accuracy",
+   "destination": "website_get_accuracy",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_rank_methods",
+   "destination": "website_rank_methods",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_methods",
+   "destination": "website_compare_methods",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_claim_tests",
+   "destination": "website_get_claim_tests",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_within_crop_gains",
+   "destination": "website_get_within_crop_gains",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_rank_agreement",
+   "destination": "website_get_rank_agreement",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_per_class_recall",
+   "destination": "website_get_per_class_recall",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_copy_audit",
+   "destination": "website_get_copy_audit",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_page_view",
+   "destination": "website_get_page_view",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_on_page",
+   "destination": "website_show_on_page",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://azizulabedinazmi.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-521d28e9e8f5cf4dc914c06912f1791c939512db792bc98d583fd52e6d6dccf5",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-521d28e9e8f5cf4dc914c06912f1791c939512db792bc98d583fd52e6d6dccf5",
+   "firstSeen": "2026-12-16T01:15:11.158Z",
+   "lastSeen": "2026-12-16T01:15:11.158Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/azizulabedinazmi.github.io_leaf-or-lab-desk_leaf_or_lab_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

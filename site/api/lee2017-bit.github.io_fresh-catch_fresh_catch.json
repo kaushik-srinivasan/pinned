@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+ "name": "Fresh Catch",
+ "checkedAt": "2026-12-16T01:13:38.153Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_new_repos, website_search_agent_tools, website_list_neighbors, website_find_mcp_servers, website_get_repo_requirements, website_check_fit",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_search_new_repos, website_search_agent_tools, website_list_neighbors, website_find_mcp_servers, website_get_repo_requirements, website_check_fit.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_search_new_repos",
+   "destination": "website_search_new_repos",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_agent_tools",
+   "destination": "website_search_agent_tools",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_neighbors",
+   "destination": "website_list_neighbors",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_mcp_servers",
+   "destination": "website_find_mcp_servers",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_repo_requirements",
+   "destination": "website_get_repo_requirements",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_fit",
+   "destination": "website_check_fit",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lee2017-bit.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
+   "firstSeen": "2026-12-16T01:13:38.153Z",
+   "lastSeen": "2026-12-16T01:13:38.153Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lee2017-bit.github.io_fresh-catch_fresh_catch.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

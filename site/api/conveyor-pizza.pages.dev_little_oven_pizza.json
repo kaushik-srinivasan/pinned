@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
  "name": "Little Oven Pizza (Conveyor)",
- "checkedAt": "2026-12-14T22:41:19.533Z",
+ "checkedAt": "2026-12-16T01:12:52.339Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -33,7 +33,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
+ "fingerprint": "sha256-a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40",
  "fingerprints": [
   {
    "fingerprint": "sha256-b805ebe470c8fd90d52cb7ad945dd9368541d6e1b68a3ec8a548d563a6c91205",
@@ -44,10 +44,28 @@
    "fingerprint": "sha256-441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
    "firstSeen": "2026-12-10T20:55:00.565Z",
    "lastSeen": "2026-12-14T22:41:19.533Z"
+  },
+  {
+   "fingerprint": "sha256-a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40",
+   "firstSeen": "2026-12-16T01:12:52.339Z",
+   "lastSeen": "2026-12-16T01:12:52.339Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "at": "2026-12-16T01:12:52.339Z",
+   "from": "441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
+   "to": "a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: little_oven_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
    "name": "Little Oven Pizza (Conveyor)",

@@ -1,0 +1,120 @@
+{
+ "networkUrl": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+ "name": "Lotus Family Clinic",
+ "checkedAt": "2026-12-16T01:13:38.713Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_clinic_info, website_list_doctors, website_check_availability, website_find_free_doctors, website_book_appointment, website_find_booking, website_reschedule_booking, website_cancel_booking, website_visit_summary",
+   "specSection": "2.1"
+  },
+  {
+   "check": "The front agent declares an input schema",
+   "result": "warn",
+   "detail": "The front agent has no function.parameters.",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_clinic_info, website_list_doctors, website_check_availability, website_find_free_doctors, website_book_appointment, website_find_booking, website_reschedule_booking, website_cancel_booking, website_visit_summary.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "clinic_desk",
+   "destination": "https://djwthd98lrnlp.cloudfront.net",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "clinic_desk",
+   "destination": "https://conveyor-courier.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_clinic_info",
+   "destination": "website_get_clinic_info",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_doctors",
+   "destination": "website_list_doctors",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_availability",
+   "destination": "website_check_availability",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_free_doctors",
+   "destination": "website_find_free_doctors",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_book_appointment",
+   "destination": "website_book_appointment",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_booking",
+   "destination": "website_find_booking",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reschedule_booking",
+   "destination": "website_reschedule_booking",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_cancel_booking",
+   "destination": "website_cancel_booking",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_visit_summary",
+   "destination": "website_visit_summary",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://d3o16d19ewibyc.cloudfront.net",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af",
+   "firstSeen": "2026-12-16T01:13:38.713Z",
+   "lastSeen": "2026-12-16T01:13:38.713Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/d3o16d19ewibyc.cloudfront.net_clinic.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://hateem-hussain-01.github.io/open-agentic-web-atlas/atlas_planner",
+ "name": "Atlas — Open Agentic Study Abroad Planner",
+ "checkedAt": "2026-12-16T01:16:21.651Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "atlas_planner names scholarship_finder",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "atlas_planner",
+   "destination": "scholarship_finder",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://hateem-hussain-01.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f658750fabfb7069ecfa6364872b6e5228c8861e2a46878b56d83baa2d5bfe9f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f658750fabfb7069ecfa6364872b6e5228c8861e2a46878b56d83baa2d5bfe9f",
+   "firstSeen": "2026-12-16T01:16:21.651Z",
+   "lastSeen": "2026-12-16T01:16:21.651Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/hateem-hussain-01.github.io_open-agentic-web-atlas_atlas_planner.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

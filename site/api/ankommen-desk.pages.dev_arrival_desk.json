@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ankommen-desk.pages.dev/arrival_desk",
  "name": "Ankommen arrival desk",
- "checkedAt": "2026-12-14T22:40:45.932Z",
+ "checkedAt": "2026-12-16T01:12:20.716Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -44,16 +44,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
+ "fingerprint": "sha256-2a29e1c424e9721a20c23630d4f69ea31377feb09e7cc0e23bab89d2f04609af",
  "fingerprints": [
   {
    "fingerprint": "sha256-661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
    "firstSeen": "2026-12-03T05:03:02.384Z",
    "lastSeen": "2026-12-14T22:40:45.932Z"
+  },
+  {
+   "fingerprint": "sha256-2a29e1c424e9721a20c23630d4f69ea31377feb09e7cc0e23bab89d2f04609af",
+   "firstSeen": "2026-12-16T01:12:20.716Z",
+   "lastSeen": "2026-12-16T01:12:20.716Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://ankommen-desk.pages.dev/arrival_desk",
+   "name": "Ankommen arrival desk",
+   "at": "2026-12-16T01:12:20.716Z",
+   "from": "661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
+   "to": "2a29e1c424e9721a20c23630d4f69ea31377feb09e7cc0e23bab89d2f04609af",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: arrival_desk_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ankommen-desk.pages.dev_arrival_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

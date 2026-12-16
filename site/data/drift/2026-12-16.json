@@ -1,0 +1,1551 @@
+{
+ "date": "2026-12-16",
+ "crawls": 1,
+ "counted": 95,
+ "changes": [
+  {
+   "networkUrl": "https://montbaga.github.io/agent-customs/agent_customs",
+   "name": "Agent Customs",
+   "origin": "https://montbaga.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_get_desk_state, website_inspect_agent_network, website_get_inspection_details, website_compare_networks, website_pin_network, website_unpin_network"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: customs_officer, instruction_analyst"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_get_desk_state; code website_inspect_agent_network; code website_get_inspection_details; code website_compare_networks; code website_pin_network; code website_unpin_network"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Don't call"
+    }
+   ],
+   "fromSha": "583ccbd1217c9c4a6ceeb0f204353b16fc305cc065b0dcf5ffd3ba88122a1137",
+   "toSha": "3504b211ae465cb24050aefffb961215f132ce6851364aacf5d9c20e99c00a08"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+   "name": "RERA Saathi",
+   "origin": "https://vipulgote1999.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: rera_saathi_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://open-agentic-web-rera.vercel.app"
+    }
+   ],
+   "fromSha": "d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
+   "toSha": "e0299c925e9875a4895c1822c3ea882e79aa6eaac749f71bcc77282ca17a33fc"
+  },
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "origin": "https://statuteclock-peer.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: statuteclock_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://rightsmesh-desk.vercel.app"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://rightsmesh-desk.vercel.app/rightsmesh_desk"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
+   "toSha": "dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a"
+  },
+  {
+   "networkUrl": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "name": "Forge Arena",
+   "origin": "https://arena.timeprooflabs.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_get_arena_links, website_scout_worlds"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: arena_guide"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_get_arena_links; code website_scout_worlds"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Don't call"
+    }
+   ],
+   "fromSha": "d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
+   "toSha": "2b5f091420496e01c54f9e147a65a27e3f795e40b98caa9dee8834aa0ada0402"
+  },
+  {
+   "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "origin": "https://iksanpolo.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: northstar_privacy_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://rightsmesh-desk.vercel.app"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://rightsmesh-desk.vercel.app/rightsmesh_desk"
+    }
+   ],
+   "fromSha": "4e7eb7dc16779b725973e9acec23fdbcf5ef2427e3c32f9da31c3a64c35cd29b",
+   "toSha": "c96a4a2126fbf82620c2852cb623015ab7d5ec8d626ba403b5b4e32290d17e10"
+  },
+  {
+   "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "name": "VeloGrid AdTech Privacy Assistant",
+   "origin": "https://velogrid-privacy.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: velogrid_privacy_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://rightsmesh-desk.vercel.app"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://rightsmesh-desk.vercel.app/rightsmesh_desk"
+    }
+   ],
+   "fromSha": "9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86",
+   "toSha": "70ad395516dc7517eed3b2362fbdde6830eeee85d4a111989be26947262f7808"
+  },
+  {
+   "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
+   "name": "Off-Grid Planner",
+   "origin": "https://offgrid.mddatatools.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: offgrid_planner_assistant, website_get_plan, website_estimate_days, website_typical_loads, website_set_system, website_set_devices, website_use_preset (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77"
+  },
+  {
+   "networkUrl": "https://guildstreet.site/guild_desk",
+   "name": "Guild Street",
+   "origin": "https://guildstreet.site",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: desk, scoper (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "3ca3ae38f45b2b8c8e1afa959c5c2d2626b006cecd95536c4e386a09cb257c74"
+  },
+  {
+   "networkUrl": "https://arbiter.guildstreet.site/guild_arbiter",
+   "name": "Tally House (Guild Street arbiter)",
+   "origin": "https://arbiter.guildstreet.site",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: arbiter_desk (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "580583a70af8d4268482b57eb2cdf5ddd809d5d4dd61c40afbce235ee3bc200d"
+  },
+  {
+   "networkUrl": "https://coordinator-peach.vercel.app/accessrelay_planner",
+   "name": "AccessRelay",
+   "origin": "https://coordinator-peach.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: outing_coordinator, venue_researcher (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "710c9ba834416671b0bce0edf32eafef1304e7d41618cf4c433e9e29bb52caf5"
+  },
+  {
+   "networkUrl": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "name": "Fresh Catch",
+   "origin": "https://lee2017-bit.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: fishmonger, fit_checker, website_search_new_repos, website_search_agent_tools, website_list_neighbors, website_find_mcp_servers, website_get_repo_requirements, website_check_fit (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003"
+  },
+  {
+   "networkUrl": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+   "name": "Lotus Family Clinic",
+   "origin": "https://d3o16d19ewibyc.cloudfront.net",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 14 agents: clinic_desk, info_helper, doctor_finder, availability_checker, booking_helper, website_get_clinic_info, website_list_doctors, website_check_availability, website_find_free_doctors, website_book_appointment, website_find_booking, website_reschedule_booking, website_cancel_booking, website_visit_summary (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af"
+  },
+  {
+   "networkUrl": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+   "name": "Lotus Pharmacy",
+   "origin": "https://djwthd98lrnlp.cloudfront.net",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 10 agents: pharmacy_desk, info_helper, medicine_finder, reservation_helper, website_get_pharmacy_info, website_search_medicines, website_reserve_medicines, website_find_reservation, website_cancel_reservation, website_verify_handoff (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99"
+  },
+  {
+   "networkUrl": "https://carerelay-desk.vercel.app/carerelay_desk",
+   "name": "CareRelay Desk",
+   "origin": "https://carerelay-desk.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: desk_front, resource_relay, website_get_public_guide, website_screen_local (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "5b7ce98c25d503ebef9518f7cb293ba01a6e09f0fde19a19a21fdeaf5ce59784"
+  },
+  {
+   "networkUrl": "https://carebenefits-oracle.vercel.app/carebenefits_oracle",
+   "name": "CareBenefits Oracle",
+   "origin": "https://carebenefits-oracle.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: benefits_front, case_reviewer, website_get_program_rules, website_screen_case (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "1cb8a98a322db2d630c3832e47ce2d2e3c7492486eef965f844af07bc0380911"
+  },
+  {
+   "networkUrl": "https://careaccess-directory.vercel.app/careaccess_directory",
+   "name": "CareAccess Directory",
+   "origin": "https://careaccess-directory.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: access_front, visit_review, website_find_services, website_confirm_visit, website_request_visit (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "f30964e498d244274041fe4ad03e0e2c989afd38691b9cf0f0d5854c0273bdf9"
+  },
+  {
+   "networkUrl": "https://replication-desk.pages.dev/replication_desk",
+   "name": "Replication Desk",
+   "origin": "https://replication-desk.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: replication_desk_assistant, website_get_desk_state, website_check_results_text, website_check_grim, website_check_auc_direction, website_check_seed_gain, website_check_clustered_p (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "ee99ef914974a26036a6de534299042602bb2222bed8715889ee80ca38963e6f"
+  },
+  {
+   "networkUrl": "https://outofhowmany.pages.dev/trial_desk",
+   "name": "Out of How Many?",
+   "origin": "https://outofhowmany.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 10 agents: intake_clerk, examiner, website_list_loaded_trials, website_check_trials, website_check_summary, website_best_of_n, website_best_score, website_explain_gate, website_run_noise_demo, website_commit_trial (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "46c0a1c285105d9d3e52926273a400488bd851fd36c57aafc5666fe711bec007"
+  },
+  {
+   "networkUrl": "https://strategy-shelf.pages.dev/strategy_shelf",
+   "name": "Strategy shelf (demo)",
+   "origin": "https://strategy-shelf.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: shelf_keeper, summary_clerk, website_read_desk_link (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "68d6b3d4f646b2591ee161b31dbfb2e35811d2183b10be55fc43614f00719c81"
+  },
+  {
+   "networkUrl": "https://uselookbook.com/open-agentic/lookbook_studio",
+   "name": "Lookbook Open Agentic Portrait Studio",
+   "origin": "https://uselookbook.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: lookbook_concierge, brief_director, website_get_studio_state, website_recommend_portrait_style, website_configure_portrait_brief, website_lock_portrait_brief (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4"
+  },
+  {
+   "networkUrl": "https://wagefloor.delvir.co/wage_floor",
+   "name": "Wage Floor",
+   "origin": "https://wagefloor.delvir.co",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: wage_floor_assistant, website_get_wage_facts, website_find_occupation, website_find_worksite, website_get_prevailing_wage, website_check_offer, website_show_lookup (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "4c086ae8c9290b7bd962520f8e57beb0ca56febf2b1a0a595ad15b4832cddb04"
+  },
+  {
+   "networkUrl": "https://pafdesk.delvir.co/paf_desk",
+   "name": "PAF Desk",
+   "origin": "https://pafdesk.delvir.co",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: paf_desk_assistant, website_get_paf_state, website_work_out_dates, website_set_case_details, website_mark_document (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "dd04861a060aae484a5627d918e155296cb0371dc7c5dfaac5e0453e6226ab15"
+  },
+  {
+   "networkUrl": "https://jm-03.github.io/mandate-desk/mandate_desk",
+   "name": "Mandate Desk",
+   "origin": "https://jm-03.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e"
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
+   "name": "AgenticMesh",
+   "origin": "https://zoupeng-ai.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: release_coordinator_front, release_planner, website_get_release_bundle, website_analyze_dependencies, website_record_release_decision (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "97c48a86a9ffb17d4dbc0d92c7b76f6ca8943a6cbcae7e40ce0605e8aeebc69e"
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/contractlens/contractlens",
+   "name": "ContractLens",
+   "origin": "https://zoupeng-ai.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: contractlens_front, redline_specialist, website_audit_clause_text, website_list_risk_rules, website_generate_redline_template (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "1e49f18eba02bfd43063f0879e5f686f6de5ce8f87edb19be17e72ea636e0a85"
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/flightrights/flightrights",
+   "name": "FlightRights",
+   "origin": "https://zoupeng-ai.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: flightrights_front, claim_letter_specialist, website_evaluate_disruption, website_generate_claim_letter, website_list_jurisdictions (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "ce6206bf7eac3be443a6641f43af537f0d26694438648077d819d7092984bebe"
+  },
+  {
+   "networkUrl": "https://shoparound.tororank.com/shop_around",
+   "name": "Shop Around",
+   "origin": "https://shoparound.tororank.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed (found through: agentic-web list)"
+    }
+   ],
+   "toSha": null
+  },
+  {
+   "networkUrl": "https://harbor.tororank.com/harbor_goods_agents",
+   "name": "Harbor Goods (Open Stall)",
+   "origin": "https://harbor.tororank.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed (found through: agentic-web list)"
+    }
+   ],
+   "toSha": null
+  },
+  {
+   "networkUrl": "https://repairlink-o1j7.onrender.com/repairlink_network",
+   "name": "RepairLink",
+   "origin": "https://repairlink-o1j7.onrender.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: repairlink_assistant, repair_comparison, website_get_site_state (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "f0b051cd340babe6390152bee9707782d8ce276e0338c0acc1378c3efd451e23"
+  },
+  {
+   "networkUrl": "https://fixworks.onrender.com/fixworks_network",
+   "name": "FixWorks",
+   "origin": "https://fixworks.onrender.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: fixworks_assistant, website_get_site_state (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "dacf743a74fd3ec04e1330fa64441c242b51d533957e3f16b6dcf92155f0c057"
+  },
+  {
+   "networkUrl": "https://partsloop.onrender.com/partsloop_network",
+   "name": "PartsLoop",
+   "origin": "https://partsloop.onrender.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: partsloop_assistant, website_get_site_state (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "25f4dba1a670a4b7387f005344d9e55fe8deaf9d3c0bd94bd8d3e27111671600"
+  },
+  {
+   "networkUrl": "https://openscout.nuelbuilds.dev/openscout_node",
+   "name": "OpenScout Agentic Web Node",
+   "origin": "https://openscout.nuelbuilds.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: scout_front, repo_auditor, spec_conformance_auditor, risk_synthesizer (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "ff183928de0c7cc06680c19cce6f44098f02a7507b3753ae71942feb251bbeaf"
+  },
+  {
+   "networkUrl": "https://anayamanik34-art.github.io/access-day/venues/fernbrook-gardens/fernbrook_gardens",
+   "name": "Fernbrook Gardens Access Assistant",
+   "origin": "https://anayamanik34-art.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: fernbrook_gardens_assistant, website_get_venue_access, website_show_access_topic (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "62ab456fafb90e445562999aa9268330854b5ae79d39b8b104df6dc0e2ef67d8"
+  },
+  {
+   "networkUrl": "https://anayamanik34-art.github.io/access-day/venues/tidemark-museum/tidemark_museum",
+   "name": "Tidemark Museum Access Assistant",
+   "origin": "https://anayamanik34-art.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: tidemark_museum_assistant, website_get_venue_access, website_show_access_topic (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "a449342e5381f7de43d5229c388971fb376e004cd9263d54d4f62947da4423bd"
+  },
+  {
+   "networkUrl": "https://anayamanik34-art.github.io/access-day/access_day_planner",
+   "name": "Access Day Planner",
+   "origin": "https://anayamanik34-art.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 12 agents: access_day_planner, barrier_checker, website_get_plan, website_set_visit, website_replan_day, website_assess_venues, website_add_stop, website_remove_stop, website_clear_plan, website_get_directory, website_set_display, website_check_day (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "a6425f676ac34fe2da2ddc33f5dba060414ac4303901894ef2b0d3d61f5a746a"
+  },
+  {
+   "networkUrl": "https://kadhim-alawi.github.io/lineage/lineage",
+   "name": "Lineage",
+   "origin": "https://kadhim-alawi.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: lineage_guide, examiner, critic, mutator, pruner (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "66f4006428bce9d4ff2b8ccf0204c7d7a5b65e5dfba161c96dce4abc0cce8b86"
+  },
+  {
+   "networkUrl": "https://korea.archives.ai.kr/archive_agent",
+   "name": "KOREA ARCHIVE 기록 도우미",
+   "origin": "https://korea.archives.ai.kr",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: librarian, registrar (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "7d4cdc3205a4115ac025c1a19f40829e8a66b094a3f65b8320e9e0a4e9f7ffd5"
+  },
+  {
+   "networkUrl": "https://deveshsamant.github.io/candid/asha/candid_profile",
+   "name": "Candid résumé agent",
+   "origin": "https://deveshsamant.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: candid_agent, website_get_profile, website_find_evidence, website_check_fit, website_show_fit_on_page, website_draft_email_to_candidate (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8"
+  },
+  {
+   "networkUrl": "https://legalease-agentic.nuelbuilds.dev/legalease_node",
+   "name": "LegalEase Agentic Web Node",
+   "origin": "https://legalease-agentic.nuelbuilds.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: legal_concierge, pii_vault_guardian, clause_risk_analyst, redline_negotiator, spec_conformance_auditor (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "dc4015a788b6edf110e0981133bcc5e801c065b14530802f10a82b85eb8f1af3"
+  },
+  {
+   "networkUrl": "https://amelienorris.github.io/pic-the-seal/pic_the_seal",
+   "name": "Pic the seal",
+   "origin": "https://amelienorris.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: pic, architect, navigator, diarist (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "894a1227f280cb353f03ba584771579205a30ecdfc7243c4b0497867f588344b"
+  },
+  {
+   "networkUrl": "https://azizulabedinazmi.github.io/Leaf-or-Lab-Desk/leaf_or_lab_desk",
+   "name": "Leaf or Lab Research Desk",
+   "origin": "https://azizulabedinazmi.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 12 agents: research_desk, website_get_desk_overview, website_get_accuracy, website_rank_methods, website_compare_methods, website_get_claim_tests, website_get_within_crop_gains, website_get_rank_agreement, website_get_per_class_recall, website_get_copy_audit, website_get_page_view, website_show_on_page (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "521d28e9e8f5cf4dc914c06912f1791c939512db792bc98d583fd52e6d6dccf5"
+  },
+  {
+   "networkUrl": "https://charry99.github.io/hackathon-scout/hackathon_scout",
+   "name": "Hackathon Scout Assistant",
+   "origin": "https://charry99.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: scout_assistant, deadline_planner (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "41d47cc205becd0d0f6b2dd5eb014eb32182278e07e477fcd9d4db631fd57f0c"
+  },
+  {
+   "networkUrl": "https://david-porto-baraldes.github.io/pacioli-agentic-desk/pacioli_ledger_desk",
+   "name": "Pacioli Agentic Ledger Desk Assistant",
+   "origin": "https://david-porto-baraldes.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: pacioli_assistant, diamond_mcp_auditor (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "9685bc373e7a1ff606ca31abdd23120816c481fe3853dc351aefe0f922dbd529"
+  },
+  {
+   "networkUrl": "https://loaitayem.github.io/slaforge-agentic-web/slaforge_auditor",
+   "name": "SLAForge — Cloud & Vendor SLA Breach Auditor",
+   "origin": "https://loaitayem.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 11 agents: sla_concierge, uptime_calculator, policy_verifier, peer_federator, website_get_audit_state, website_list_sla_templates, website_calculate_sla_breach, website_add_incident, website_seal_claim_dossier, website_get_sla_summary, website_calculate_credit_tier (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "37358c1e40bc64d2ed743000c000cccb8883e8df861f7c9526c99ddc65d9a478"
+  },
+  {
+   "networkUrl": "https://magrathean-uk.github.io/boundpath/boundpath_desk",
+   "name": "Boundpath",
+   "origin": "https://magrathean-uk.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: desk_clerk, policy_reader (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "046affc47898ea82d086f2769df98f553d9db5ffe5bf131fa125c0ec632e56ab"
+  },
+  {
+   "networkUrl": "https://osu-print-corner.vercel.app/osu_print_corner",
+   "name": "Osu Print Corner Assistant",
+   "origin": "https://osu-print-corner.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: print_corner_assistant (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "99ba82c0d4dd4aba8b40c640764d3f0e3ab357233f6fe6f826a08beb763aa99d"
+  },
+  {
+   "networkUrl": "https://singularity713.github.io/agentguard/agentguard",
+   "name": "AgentGuard Safety Gate",
+   "origin": "https://singularity713.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: agentguard_assistant (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "e938faecc3a3cf2cca1be4e2a6cb245eede653e1e9c4431526ef8f5ea2ee7f25"
+  },
+  {
+   "networkUrl": "https://xgbtxy.github.io/open-agentic-costguard/open_agentic_costguard",
+   "name": "Open Agentic CostGuard",
+   "origin": "https://xgbtxy.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: costguard_architect, hybrid_route_optimizer, policy_budget_auditor (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "4658d208aafd78e94b8e97cd555c786d697f170f4c0138e795be5b1c40a1d506"
+  },
+  {
+   "networkUrl": "https://clearpath.markmorgan-dev.workers.dev/clearpath_scout",
+   "name": "ClearPath",
+   "origin": "https://clearpath.markmorgan-dev.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: delivery_scout, offer_clerk (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "454fbe256bfb89e542c60e87a245e03ffdf0c977e1c506e3bcf6f511283c34aa"
+  },
+  {
+   "networkUrl": "https://cafes-steel.vercel.app/cafe_access",
+   "name": "AccessRelay Cafés Assistant",
+   "origin": "https://cafes-steel.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: cafe_access_assistant, cafe_fact_reader (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "9fcf01eaddc1e4ac36e649af15f0914d4a7557b1b2f32b1226df59284441075e"
+  },
+  {
+   "networkUrl": "https://deveshsamant.github.io/candid/desk/candid_desk",
+   "name": "Candid Desk",
+   "origin": "https://deveshsamant.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: candid_desk_agent, website_get_job, website_set_job, website_list_candidates, website_screen_candidates, website_add_candidate, website_draft_email_to_candidate (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "f5852e06bfb7ddc78ee66aad68880e71b9f133a3f83e87eea956988233550ce4"
+  },
+  {
+   "networkUrl": "https://deveshsamant.github.io/candid/kit/candid_kit",
+   "name": "Candid Kit",
+   "origin": "https://deveshsamant.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: candid_kit_agent, website_get_draft, website_put_resume_json, website_preview_fit (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "b5b40921e0b0a95a7a4d19d27de947efd0a90f45f4ef0da7e8c69d94c3c1efac"
+  },
+  {
+   "networkUrl": "https://hateem-hussain-01.github.io/open-agentic-web-atlas/atlas_planner",
+   "name": "Atlas — Open Agentic Study Abroad Planner",
+   "origin": "https://hateem-hussain-01.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: atlas_planner, country_researcher, budget_planner, visa_guide (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "f658750fabfb7069ecfa6364872b6e5228c8861e2a46878b56d83baa2d5bfe9f"
+  },
+  {
+   "networkUrl": "https://hateem-hussain-01.github.io/open-agentic-web-atlas/scholarship_finder",
+   "name": "Atlas — Open Agentic Study Abroad Planner",
+   "origin": "https://hateem-hussain-01.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: scholarship_scout (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "a7ce3bafc560d0d6be3ce4f40a72a0e1af0ecc6ec6bfabc6b706b98a94b07ea2"
+  },
+  {
+   "networkUrl": "https://lyrapower.github.io/payables-desk/marlowe_payables",
+   "name": "Marlowe & Finch Payables Desk Assistant",
+   "origin": "https://lyrapower.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: payables_clerk, controller (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "5a3aac3eb02fdfd0bd14d1ddeae6b3d0b780f0722776da5bfb3933356281ae35"
+  },
+  {
+   "networkUrl": "https://srbohanen-coder.github.io/Crypto-/app/crypto_slots",
+   "name": "Virtual Crypto Slots Assistant",
+   "origin": "https://srbohanen-coder.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: mara, fairness_auditor (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "c3b3cea9ab1f9fb52745b81b9ec4cd6effdcb7d7e3cc793b244968cf98bd87a0"
+  },
+  {
+   "networkUrl": "https://viftode4.github.io/receipt-desk/receipt_desk",
+   "name": "Receipt Desk Assistant",
+   "origin": "https://viftode4.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: receipt_desk_assistant (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "e4735926e72d5f9fda22c1563a0d255223735921e615de5e6c29fe757205cb66"
+  },
+  {
+   "networkUrl": "https://beaaan.github.io/agenttrust-mesh/agenttrust_mesh",
+   "name": "AgentTrust Mesh",
+   "origin": "https://beaaan.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: trust_orchestrator, discovery_auditor, crypto_verifier (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "97cdfbd912a6d72c602ba17b5593198d4b140e207d1e5946187244e8c682499d"
+  },
+  {
+   "networkUrl": "https://rewaskc02-lang.github.io/repair-desk-agentic-web/repair_desk",
+   "name": "Repair Desk",
+   "origin": "https://rewaskc02-lang.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: repair_guide, booking_desk, website_find_sessions, website_preview_reservation, website_confirm_reservation (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "9d5b2f961837af467058a4b131079ccea2e187d18779f402608e6e42ef16a01b"
+  },
+  {
+   "networkUrl": "https://open-agentic-web-entry.netlify.app/meeting_coordinator",
+   "name": "Meeting Finder",
+   "origin": "https://open-agentic-web-entry.netlify.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: meeting_coordinator, request_parser, slot_ranker (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "1d8930b26562b5b0d5f50a4f7c74e42cfb2142e32b77dfbad049e1b4e87abc91"
+  },
+  {
+   "networkUrl": "https://amelienorris.github.io/pic-the-seal/islands/gull_market/gull_market",
+   "name": "Gull Market",
+   "origin": "https://amelienorris.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: gus (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "e582ef640c2e92da37ba84569c8a8bbbbf019c85a6a322b5d98ef39ccaef37d0"
+  },
+  {
+   "networkUrl": "https://amelienorris.github.io/pic-the-seal/islands/tidewater_library/tidewater_library",
+   "name": "Tidewater Library",
+   "origin": "https://amelienorris.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: oona (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "410e0666215438c7bcd35ffc69cbbf1906392c4d4972466bc26c057f19a239a1"
+  },
+  {
+   "networkUrl": "https://magrathean-uk.github.io/boundpath/peer/catalogue_index",
+   "name": "Hearthline catalogue index",
+   "origin": "https://magrathean-uk.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: index_clerk (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "91727d536751f6e0b8501cbb010db947cb0cf6742378a68ab6d54e0c08cb8ff4"
+  },
+  {
+   "networkUrl": "https://pic-islands.pic-free-chat.workers.dev/islands/otter_observatory/otter_observatory",
+   "name": "Otter Observatory",
+   "origin": "https://pic-islands.pic-free-chat.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: orla (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "0bf3dceb2cbaefe8791b3989bd52efb738d46f6d3a864ca82eda188d20728079"
+  },
+  {
+   "networkUrl": "https://fernhouse-test-publisher.markmorgan-dev.workers.dev/fernhouse_offers",
+   "name": "Fernhouse (test publisher)",
+   "origin": "https://fernhouse-test-publisher.markmorgan-dev.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: dispatch_desk, proposal_check (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "f03efa0a2f6651402b5b94f3a581256a5b02db1756a318cb25247418e6af346f"
+  },
+  {
+   "networkUrl": "https://splitbox-test-publisher.markmorgan-dev.workers.dev/splitbox_offers",
+   "name": "SplitBox (test publisher)",
+   "origin": "https://splitbox-test-publisher.markmorgan-dev.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: packing_planner, offer_checker (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "a042281872858c6f158810f17057ac9cc9eebd10e75fc3a1ae926d6764c4dad4"
+  },
+  {
+   "networkUrl": "https://clearpath.markmorgan-dev.workers.dev/test-networks/cycle-a/cycle_a",
+   "name": "ClearPath conformance: cycle-a",
+   "origin": "https://clearpath.markmorgan-dev.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: front (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "42c7e266bf75e84c245801c05b131dc6c671c5c81e402809c2982458a6177462"
+  },
+  {
+   "networkUrl": "https://open-agentic-web-entry.netlify.app/sites/holidays/holiday_desk",
+   "name": "Holiday Desk",
+   "origin": "https://open-agentic-web-entry.netlify.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: holiday_desk, holiday_calendar (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "7af893250a6218bb387cf66c66220e751706ae776c774bd724ec5baa92d80681"
+  },
+  {
+   "networkUrl": "https://changgi.github.io/holding-rights/holding_rights",
+   "name": "소장처 권리 안내소 · Holding Rights Desk",
+   "origin": "https://changgi.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: rights_desk (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "93719ee4aae9d4455e6e46c90a045305549adf89670849d0ab983fd4a8641914"
+  },
+  {
+   "networkUrl": "https://kettlewick-cafe.github.io/kettlewick_cafe",
+   "name": "Kettlewick Café Access Assistant",
+   "origin": "https://kettlewick-cafe.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: kettlewick_cafe_assistant, website_get_venue_access, website_show_access_topic (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "6e2bf7a5514edb330ab655ae2cdbd052e339d25bbcc3786bf58b49654968a44d"
+  },
+  {
+   "networkUrl": "https://anayamanik34-art.github.io/access-day/venues/kettlewick-cafe/kettlewick_cafe",
+   "name": "Kettlewick Café Access Assistant",
+   "origin": "https://anayamanik34-art.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: kettlewick_cafe_assistant, website_get_venue_access, website_show_access_topic (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "6e2bf7a5514edb330ab655ae2cdbd052e339d25bbcc3786bf58b49654968a44d"
+  },
+  {
+   "networkUrl": "https://legalease-agentic.vercel.app/legalease_node",
+   "name": "LegalEase Agentic Web Node",
+   "origin": "https://legalease-agentic.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: legal_concierge, pii_vault_guardian, clause_risk_analyst, redline_negotiator, spec_conformance_auditor (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "dc4015a788b6edf110e0981133bcc5e801c065b14530802f10a82b85eb8f1af3"
+  },
+  {
+   "networkUrl": "https://pic-islands.pic-free-chat.workers.dev/pic_the_seal",
+   "name": "Pic the seal",
+   "origin": "https://pic-islands.pic-free-chat.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: pic, architect, navigator, diarist (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "894a1227f280cb353f03ba584771579205a30ecdfc7243c4b0497867f588344b"
+  },
+  {
+   "networkUrl": "https://museum-five-sable.vercel.app/museum_access",
+   "name": "AccessRelay Museum Assistant",
+   "origin": "https://museum-five-sable.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: museum_access_assistant, museum_fact_reader (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "173f5cf749f084f944108b5d9845e1aab8907238e5c7f15463c279139dbc10f6"
+  },
+  {
+   "networkUrl": "https://beaaan.github.io/agenttrust-mesh/templates/%3Cnetwork_name%3E",
+   "name": "<Site name> Assistant",
+   "origin": "https://beaaan.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": null
+  },
+  {
+   "networkUrl": "https://raw.githubusercontent.com/magrathean-uk/boundpath/main/peer/catalogue_index",
+   "name": "Hearthline catalogue index",
+   "origin": "https://raw.githubusercontent.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: index_clerk (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "91727d536751f6e0b8501cbb010db947cb0cf6742378a68ab6d54e0c08cb8ff4"
+  },
+  {
+   "networkUrl": "https://pic-islands.pic-free-chat.workers.dev/islands/gull_market/gull_market",
+   "name": "Gull Market",
+   "origin": "https://pic-islands.pic-free-chat.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: gus (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "e582ef640c2e92da37ba84569c8a8bbbbf019c85a6a322b5d98ef39ccaef37d0"
+  },
+  {
+   "networkUrl": "https://pic-islands.pic-free-chat.workers.dev/islands/tidewater_library/tidewater_library",
+   "name": "Tidewater Library",
+   "origin": "https://pic-islands.pic-free-chat.workers.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: oona (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "410e0666215438c7bcd35ffc69cbbf1906392c4d4972466bc26c057f19a239a1"
+  },
+  {
+   "networkUrl": "https://vipulgote1999.github.io/rera-saathi/templates/%3Cnetwork_name%3E",
+   "name": "<Site name> Assistant",
+   "origin": "https://vipulgote1999.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": null
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor",
+   "name": "AgenticMesh License Auditor Peer",
+   "origin": "https://zoupeng-ai.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: license_auditor_front, spdx_policy_checker (found through: named by AgenticMesh)"
+    }
+   ],
+   "toSha": "3b6985457b143ec00a8d31c77885f9a42e4d0f2dc61d2b67ef159812d3fe95f9"
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
+   "name": "AgenticMesh Security Advisory Peer",
+   "origin": "https://zoupeng-ai.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: security_advisory_front, cve_triage_analyst (found through: named by AgenticMesh)"
+    }
+   ],
+   "toSha": "c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f"
+  },
+  {
+   "networkUrl": "https://deveshsamant.github.io/candid/devesh/candid_profile",
+   "name": "Candid résumé agent",
+   "origin": "https://deveshsamant.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: candid_agent, website_get_profile, website_find_evidence, website_check_fit, website_show_fit_on_page, website_draft_email_to_candidate (found through: named by Candid Desk)"
+    }
+   ],
+   "toSha": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8"
+  },
+  {
+   "networkUrl": "https://deveshsamant.github.io/candid/ravi/candid_profile",
+   "name": "Candid résumé agent",
+   "origin": "https://deveshsamant.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: candid_agent, website_get_profile, website_find_evidence, website_check_fit, website_show_fit_on_page, website_draft_email_to_candidate (found through: named by Candid Desk)"
+    }
+   ],
+   "toSha": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8"
+  },
+  {
+   "networkUrl": "https://deveshsamant.github.io/candid/max/candid_profile",
+   "name": "Candid résumé agent",
+   "origin": "https://deveshsamant.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: candid_agent, website_get_profile, website_find_evidence, website_check_fit, website_show_fit_on_page, website_draft_email_to_candidate (found through: named by Candid Desk)"
+    }
+   ],
+   "toSha": "d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8"
+  },
+  {
+   "networkUrl": "https://ankommen-desk.pages.dev/arrival_desk",
+   "name": "Ankommen arrival desk",
+   "origin": "https://ankommen-desk.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: arrival_desk_assistant"
+    }
+   ],
+   "fromSha": "661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
+   "toSha": "2a29e1c424e9721a20c23630d4f69ea31377feb09e7cc0e23bab89d2f04609af"
+  },
+  {
+   "networkUrl": "https://ankommen-registration.pages.dev/registration_desk",
+   "name": "Ankommen registration guide",
+   "origin": "https://ankommen-registration.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: registration_guide"
+    }
+   ],
+   "fromSha": "f246084ca88f468120a1decaf4efca51b2002c4154f0ba3614e0f450e159feb6",
+   "toSha": "1272b0f612186bc9c5ede07524b662bdcc8ac24826ab0540885246ef09da6ea1"
+  },
+  {
+   "networkUrl": "https://ankommen-insurance.pages.dev/insurance_desk",
+   "name": "Ankommen health insurance guide",
+   "origin": "https://ankommen-insurance.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: insurance_guide"
+    }
+   ],
+   "fromSha": "e1e49206a705289c96cce79da6fa6df24dffffcfcdc1aa7835dd702ebbce7aad",
+   "toSha": "6ec925de0d399e1b2bbdbeee6681f591ca664c33de95a01bd2c5cf2a7b4b365a"
+  },
+  {
+   "networkUrl": "https://ankommen-bank.pages.dev/bank_desk",
+   "name": "Ankommen bank account guide",
+   "origin": "https://ankommen-bank.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: bank_guide"
+    }
+   ],
+   "fromSha": "a3e6a40a706d5ecab0363e0bf5bb45f90da85dd74e2e5388a6b66492f51d65f4",
+   "toSha": "1a957e4a9cc6cb00c08629fed003109b9439d44af26dcbc932660268683470c8"
+  },
+  {
+   "networkUrl": "https://ankommen-permit.pages.dev/permit_desk",
+   "name": "Ankommen residence permit guide",
+   "origin": "https://ankommen-permit.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: permit_guide"
+    }
+   ],
+   "fromSha": "3b7cd2e0eb600b1700ae3ba9c7c0425eb3b7cb817ad8ea57ea2e0fdfed2b24ea",
+   "toSha": "684c0486893391dddd99ea5c1adf3e61d16a734b3704fb0f1a423da8af3ab0fb"
+  },
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "origin": "https://conveyor-pizza.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: little_oven_assistant"
+    }
+   ],
+   "fromSha": "441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
+   "toSha": "a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40"
+  },
+  {
+   "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "name": "Rulecard",
+   "origin": "https://rulecard-desk.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: desk_assistant"
+    }
+   ],
+   "fromSha": "6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d",
+   "toSha": "a656d434fb96f94804cf443f69be959d522f3eeeffb85fcc53637d354690f4af"
+  },
+  {
+   "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
+   "name": "CryoRoute Carrier Assistant",
+   "origin": "https://cryoroute-carrier.pages.dev",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: cryoroute_carrier_guide"
+    }
+   ],
+   "fromSha": "7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80",
+   "toSha": "aab6783ce2eac3b6cb5b921c938759f8a0bf4e6460745892a87b4979308c8470"
+  },
+  {
+   "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
+   "name": "Harbor tours demo",
+   "origin": "https://demo-harbor.thecreativetoken.com",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: harbor_guide"
+    }
+   ],
+   "fromSha": "cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
+   "toSha": "4a4bccc81eacb5e8e9569910108e5f37be87ca8663bdf5f17a532f061e9326bb"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "121a8c7950d4110827d8fec303fc61d7cba095336d73988a4549640aba186d22",
+   "toSha": "b35c9f3a7b985641d572dec4cdc74e3fe71219cf20a70b9d21bb3aab7be841d1"
+  },
+  {
+   "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
+   "name": "HackOut! 2027 · Unofficial Rulecard",
+   "origin": "https://rulecard-hackout.vercel.app",
+   "at": "2026-12-16T01:17:31.847Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
+   "toSha": "bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f"
+  }
+ ],
+ "outages": [],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

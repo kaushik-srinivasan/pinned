@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
  "name": "MoMo Proof",
- "checkedAt": "2026-12-14T22:41:53.932Z",
+ "checkedAt": "2026-12-16T01:13:24.595Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
    "firstSeen": "2026-12-13T20:01:17.498Z",
-   "lastSeen": "2026-12-14T22:41:53.932Z"
+   "lastSeen": "2026-12-16T01:13:24.595Z"
   }
  ],
  "changedRecently": false,

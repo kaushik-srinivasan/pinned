@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://zoupeng-ai.github.io/contractlens/contractlens",
+ "name": "ContractLens",
+ "checkedAt": "2026-12-16T01:13:51.402Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_audit_clause_text, website_list_risk_rules, website_generate_redline_template",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_audit_clause_text, website_list_risk_rules, website_generate_redline_template.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "contractlens_front",
+   "destination": "https://zoupeng-ai.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_audit_clause_text",
+   "destination": "website_audit_clause_text",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_risk_rules",
+   "destination": "website_list_risk_rules",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_generate_redline_template",
+   "destination": "website_generate_redline_template",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://zoupeng-ai.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1e49f18eba02bfd43063f0879e5f686f6de5ce8f87edb19be17e72ea636e0a85",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1e49f18eba02bfd43063f0879e5f686f6de5ce8f87edb19be17e72ea636e0a85",
+   "firstSeen": "2026-12-16T01:13:51.402Z",
+   "lastSeen": "2026-12-16T01:13:51.402Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zoupeng-ai.github.io_contractlens_contractlens.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

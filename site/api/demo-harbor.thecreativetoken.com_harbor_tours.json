@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
  "name": "Harbor tours demo",
- "checkedAt": "2026-12-14T22:44:03.867Z",
+ "checkedAt": "2026-12-16T01:15:47.761Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -27,7 +27,7 @@
    "what": "can hand the request to another site's agents"
   }
  ],
- "fingerprint": "sha256-cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
+ "fingerprint": "sha256-4a4bccc81eacb5e8e9569910108e5f37be87ca8663bdf5f17a532f061e9326bb",
  "fingerprints": [
   {
    "fingerprint": "sha256-581a73bc9140e545665b384cc72780cdbfcc000f12d6850e9994d3c75fa7a367",
@@ -38,10 +38,28 @@
    "fingerprint": "sha256-cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
    "firstSeen": "2026-12-09T19:02:04.169Z",
    "lastSeen": "2026-12-14T22:44:03.867Z"
+  },
+  {
+   "fingerprint": "sha256-4a4bccc81eacb5e8e9569910108e5f37be87ca8663bdf5f17a532f061e9326bb",
+   "firstSeen": "2026-12-16T01:15:47.761Z",
+   "lastSeen": "2026-12-16T01:15:47.761Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
+   "name": "Harbor tours demo",
+   "at": "2026-12-16T01:15:47.761Z",
+   "from": "cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
+   "to": "4a4bccc81eacb5e8e9569910108e5f37be87ca8663bdf5f17a532f061e9326bb",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: harbor_guide"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
    "name": "Harbor tours demo",

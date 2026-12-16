@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://clearpath.markmorgan-dev.workers.dev/clearpath_scout",
+ "name": "ClearPath",
+ "checkedAt": "2026-12-16T01:16:02.160Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "delivery_scout names delivery_offers",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "delivery_scout",
+   "destination": "delivery_offers",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://clearpath.markmorgan-dev.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-454fbe256bfb89e542c60e87a245e03ffdf0c977e1c506e3bcf6f511283c34aa",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-454fbe256bfb89e542c60e87a245e03ffdf0c977e1c506e3bcf6f511283c34aa",
+   "firstSeen": "2026-12-16T01:16:02.160Z",
+   "lastSeen": "2026-12-16T01:16:02.160Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/clearpath.markmorgan-dev.workers.dev_clearpath_scout.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
  "name": "OpenWeb Trust & Discovery Hub",
- "checkedAt": "2026-12-14T22:41:48.415Z",
+ "checkedAt": "2026-12-16T01:13:19.498Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -67,7 +67,7 @@
   {
    "fingerprint": "sha256-5e8c3f7f248b0c95eabd60c1fd91f48c34bc47c94f40dae4fa951ab9d7cbbb38",
    "firstSeen": "2026-12-13T20:01:16.283Z",
-   "lastSeen": "2026-12-14T22:41:48.415Z"
+   "lastSeen": "2026-12-16T01:13:19.498Z"
   }
  ],
  "changedRecently": true,

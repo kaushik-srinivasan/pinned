@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://wagefloor.delvir.co/wage_floor",
+ "name": "Wage Floor",
+ "checkedAt": "2026-12-16T01:13:47.259Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_wage_facts, website_find_occupation, website_find_worksite, website_get_prevailing_wage, website_check_offer, website_show_lookup",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_wage_facts, website_find_occupation, website_find_worksite, website_get_prevailing_wage, website_check_offer, website_show_lookup.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_wage_facts",
+   "destination": "website_get_wage_facts",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_occupation",
+   "destination": "website_find_occupation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_worksite",
+   "destination": "website_find_worksite",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_prevailing_wage",
+   "destination": "website_get_prevailing_wage",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_offer",
+   "destination": "website_check_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_lookup",
+   "destination": "website_show_lookup",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://wagefloor.delvir.co",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-4c086ae8c9290b7bd962520f8e57beb0ca56febf2b1a0a595ad15b4832cddb04",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4c086ae8c9290b7bd962520f8e57beb0ca56febf2b1a0a595ad15b4832cddb04",
+   "firstSeen": "2026-12-16T01:13:47.259Z",
+   "lastSeen": "2026-12-16T01:13:47.259Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/wagefloor.delvir.co_wage_floor.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

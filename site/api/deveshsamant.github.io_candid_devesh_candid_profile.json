@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://deveshsamant.github.io/candid/devesh/candid_profile",
+ "name": "Candid résumé agent",
+ "checkedAt": "2026-12-16T01:17:29.164Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_profile, website_find_evidence, website_check_fit, website_show_fit_on_page, website_draft_email_to_candidate",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_profile, website_find_evidence, website_check_fit, website_show_fit_on_page, website_draft_email_to_candidate.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_profile",
+   "destination": "website_get_profile",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_evidence",
+   "destination": "website_find_evidence",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_fit",
+   "destination": "website_check_fit",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_fit_on_page",
+   "destination": "website_show_fit_on_page",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_draft_email_to_candidate",
+   "destination": "website_draft_email_to_candidate",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://deveshsamant.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-d2b244bbb409efec1e8168bb21b199df60a7b8539cf515055e4d10cb0a9e56c8",
+   "firstSeen": "2026-12-16T01:17:29.164Z",
+   "lastSeen": "2026-12-16T01:17:29.164Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/deveshsamant.github.io_candid_devesh_candid_profile.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

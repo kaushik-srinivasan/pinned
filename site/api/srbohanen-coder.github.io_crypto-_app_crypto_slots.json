@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://srbohanen-coder.github.io/Crypto-/app/crypto_slots",
+ "name": "Virtual Crypto Slots Assistant",
+ "checkedAt": "2026-12-16T01:16:23.658Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://srbohanen-coder.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-c3b3cea9ab1f9fb52745b81b9ec4cd6effdcb7d7e3cc793b244968cf98bd87a0",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c3b3cea9ab1f9fb52745b81b9ec4cd6effdcb7d7e3cc793b244968cf98bd87a0",
+   "firstSeen": "2026-12-16T01:16:23.658Z",
+   "lastSeen": "2026-12-16T01:16:23.658Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/srbohanen-coder.github.io_crypto-_app_crypto_slots.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

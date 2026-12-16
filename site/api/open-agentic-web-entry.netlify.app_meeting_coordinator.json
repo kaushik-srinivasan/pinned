@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://open-agentic-web-entry.netlify.app/meeting_coordinator",
+ "name": "Meeting Finder",
+ "checkedAt": "2026-12-16T01:16:37.649Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "meeting_coordinator names website_show_result; meeting_coordinator names website_get_page_state; meeting_coordinator names website_export_ics; request_parser names tool_parse_request; slot_ranker names tool_rank_slots",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "fail",
+   "detail": "Named but not in allowed_peers: http://127.0.0.1:8080.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "meeting_coordinator",
+   "destination": "http://127.0.0.1:8080",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "meeting_coordinator",
+   "destination": "http://127.0.0.1:8080",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "unknown",
+   "agent": "meeting_coordinator",
+   "destination": "website_show_result",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "meeting_coordinator",
+   "destination": "website_get_page_state",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "meeting_coordinator",
+   "destination": "website_export_ics",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "request_parser",
+   "destination": "tool_parse_request",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "slot_ranker",
+   "destination": "tool_rank_slots",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://open-agentic-web-entry.netlify.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1d8930b26562b5b0d5f50a4f7c74e42cfb2142e32b77dfbad049e1b4e87abc91",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1d8930b26562b5b0d5f50a4f7c74e42cfb2142e32b77dfbad049e1b4e87abc91",
+   "firstSeen": "2026-12-16T01:16:37.649Z",
+   "lastSeen": "2026-12-16T01:16:37.649Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/open-agentic-web-entry.netlify.app_meeting_coordinator.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

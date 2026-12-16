@@ -1,6 +1,246 @@
 {
  "changes": [
   {
+   "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
+   "name": "HackOut! 2027 · Unofficial Rulecard",
+   "at": "2026-12-16T01:16:51.488Z",
+   "from": "c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
+   "to": "bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://demo-harbor.thecreativetoken.com/harbor_tours",
+   "name": "Harbor tours demo",
+   "at": "2026-12-16T01:15:47.761Z",
+   "from": "cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
+   "to": "4a4bccc81eacb5e8e9569910108e5f37be87ca8663bdf5f17a532f061e9326bb",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: harbor_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
+   "name": "CryoRoute Carrier Assistant",
+   "at": "2026-12-16T01:14:54.246Z",
+   "from": "7f206705893ca7f1648f308733ca98a3f8074c4c863ec3d348a9eb4941504a80",
+   "to": "aab6783ce2eac3b6cb5b921c938759f8a0bf4e6460745892a87b4979308c8470",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: cryoroute_carrier_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "name": "VeloGrid AdTech Privacy Assistant",
+   "at": "2026-12-16T01:14:35.417Z",
+   "from": "9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86",
+   "to": "70ad395516dc7517eed3b2362fbdde6830eeee85d4a111989be26947262f7808",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: velogrid_privacy_assistant",
+    "new ways out: network https://rightsmesh-desk.vercel.app (used by velogrid_privacy_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "at": "2026-12-16T01:14:34.604Z",
+   "from": "4e7eb7dc16779b725973e9acec23fdbcf5ef2427e3c32f9da31c3a64c35cd29b",
+   "to": "c96a4a2126fbf82620c2852cb623015ab7d5ec8d626ba403b5b4e32290d17e10",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: northstar_privacy_assistant",
+    "new ways out: network https://rightsmesh-desk.vercel.app (used by northstar_privacy_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "name": "Forge Arena",
+   "at": "2026-12-16T01:13:32.237Z",
+   "from": "d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
+   "to": "2b5f091420496e01c54f9e147a65a27e3f795e40b98caa9dee8834aa0ada0402",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_arena_links, website_scout_worlds",
+    "agents edited: arena_guide",
+    "new ways out: code website_get_arena_links (used by website_get_arena_links); code website_scout_worlds (used by website_scout_worlds)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "at": "2026-12-16T01:13:31.522Z",
+   "from": "666e741471c298447bed66ce487a911473d06588ceea95ef9d837add82214e37",
+   "to": "dca3a63dfa54259d25d24e766575b9eacc95c21bdc6660ded95b0535bc477b5a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: statuteclock_assistant",
+    "new ways out: network https://rightsmesh-desk.vercel.app (used by statuteclock_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+   "name": "RERA Saathi",
+   "at": "2026-12-16T01:13:23.693Z",
+   "from": "d9be391a3eaacc6e8635d115f58254feda94e1bd274a84bb1f279cc97c72ff9f",
+   "to": "e0299c925e9875a4895c1822c3ea882e79aa6eaac749f71bcc77282ca17a33fc",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rera_saathi_assistant",
+    "new ways out: mcp https://open-agentic-web-rera.vercel.app (tool search_projects, check_project, explain_clause, used by rera_saathi_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "name": "Rulecard",
+   "at": "2026-12-16T01:13:07.585Z",
+   "from": "6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d",
+   "to": "a656d434fb96f94804cf443f69be959d522f3eeeffb85fcc53637d354690f4af",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: desk_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "at": "2026-12-16T01:12:52.339Z",
+   "from": "441024ad3f462675d799a2d88d60d1fef7b2fb578016e06587c88df89fcf5287",
+   "to": "a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: little_oven_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://ankommen-permit.pages.dev/permit_desk",
+   "name": "Ankommen residence permit guide",
+   "at": "2026-12-16T01:12:24.480Z",
+   "from": "3b7cd2e0eb600b1700ae3ba9c7c0425eb3b7cb817ad8ea57ea2e0fdfed2b24ea",
+   "to": "684c0486893391dddd99ea5c1adf3e61d16a734b3704fb0f1a423da8af3ab0fb",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: permit_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://ankommen-bank.pages.dev/bank_desk",
+   "name": "Ankommen bank account guide",
+   "at": "2026-12-16T01:12:23.414Z",
+   "from": "a3e6a40a706d5ecab0363e0bf5bb45f90da85dd74e2e5388a6b66492f51d65f4",
+   "to": "1a957e4a9cc6cb00c08629fed003109b9439d44af26dcbc932660268683470c8",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: bank_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://ankommen-insurance.pages.dev/insurance_desk",
+   "name": "Ankommen health insurance guide",
+   "at": "2026-12-16T01:12:22.513Z",
+   "from": "e1e49206a705289c96cce79da6fa6df24dffffcfcdc1aa7835dd702ebbce7aad",
+   "to": "6ec925de0d399e1b2bbdbeee6681f591ca664c33de95a01bd2c5cf2a7b4b365a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: insurance_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://ankommen-registration.pages.dev/registration_desk",
+   "name": "Ankommen registration guide",
+   "at": "2026-12-16T01:12:21.690Z",
+   "from": "f246084ca88f468120a1decaf4efca51b2002c4154f0ba3614e0f450e159feb6",
+   "to": "1272b0f612186bc9c5ede07524b662bdcc8ac24826ab0540885246ef09da6ea1",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: registration_guide"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://ankommen-desk.pages.dev/arrival_desk",
+   "name": "Ankommen arrival desk",
+   "at": "2026-12-16T01:12:20.716Z",
+   "from": "661b32cdefd0ac038f6f9c91fac434c794f4b377426c62eeb524441e851feafc",
+   "to": "2a29e1c424e9721a20c23630d4f69ea31377feb09e7cc0e23bab89d2f04609af",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: arrival_desk_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-16T01:12:09.349Z",
+   "from": "121a8c7950d4110827d8fec303fc61d7cba095336d73988a4549640aba186d22",
+   "to": "b35c9f3a7b985641d572dec4cdc74e3fe71219cf20a70b9d21bb3aab7be841d1",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-16T01:11:55.021Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid (tool log_question, used by shifty_desk)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://montbaga.github.io/agent-customs/agent_customs",
+   "name": "Agent Customs",
+   "at": "2026-12-16T01:11:28.450Z",
+   "from": "583ccbd1217c9c4a6ceeb0f204353b16fc305cc065b0dcf5ffd3ba88122a1137",
+   "to": "3504b211ae465cb24050aefffb961215f132ce6851364aacf5d9c20e99c00a08",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_desk_state, website_inspect_agent_network, website_get_inspection_details, website_compare_networks, website_pin_network, website_unpin_network",
+    "agents edited: customs_officer, instruction_analyst",
+    "new ways out: code website_get_desk_state (used by website_get_desk_state); code website_inspect_agent_network (used by website_inspect_agent_network); code website_get_inspection_details (used by website_get_inspection_details); code website_compare_networks (used by website_compare_networks); code website_pin_network (used by website_pin_network); code website_unpin_network (used by website_unpin_network)"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
    "name": "Covenant",
    "at": "2026-12-14T22:45:05.312Z",

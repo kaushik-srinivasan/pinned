@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
  "name": "VeloGrid AdTech Privacy Assistant",
- "checkedAt": "2026-12-14T22:43:00.649Z",
+ "checkedAt": "2026-12-16T01:14:35.417Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -27,22 +27,48 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "network",
+   "agent": "velogrid_privacy_assistant",
+   "destination": "https://rightsmesh-desk.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://velogrid-privacy.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86",
+ "fingerprint": "sha256-70ad395516dc7517eed3b2362fbdde6830eeee85d4a111989be26947262f7808",
  "fingerprints": [
   {
    "fingerprint": "sha256-9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86",
    "firstSeen": "2026-12-14T22:43:00.649Z",
    "lastSeen": "2026-12-14T22:43:00.649Z"
+  },
+  {
+   "fingerprint": "sha256-70ad395516dc7517eed3b2362fbdde6830eeee85d4a111989be26947262f7808",
+   "firstSeen": "2026-12-16T01:14:35.417Z",
+   "lastSeen": "2026-12-16T01:14:35.417Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "name": "VeloGrid AdTech Privacy Assistant",
+   "at": "2026-12-16T01:14:35.417Z",
+   "from": "9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86",
+   "to": "70ad395516dc7517eed3b2362fbdde6830eeee85d4a111989be26947262f7808",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: velogrid_privacy_assistant",
+    "new ways out: network https://rightsmesh-desk.vercel.app (used by velogrid_privacy_assistant)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/velogrid-privacy.vercel.app_velogrid_privacy.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

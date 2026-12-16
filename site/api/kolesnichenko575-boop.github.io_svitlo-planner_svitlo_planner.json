@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
  "name": "Svitlo Planner",
- "checkedAt": "2026-12-14T22:42:02.167Z",
+ "checkedAt": "2026-12-16T01:13:32.982Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-d7d856f5de254b369262f1730d14516bf17a9d8fffc958081512e76a21e12af0",
    "firstSeen": "2026-12-14T22:42:02.167Z",
-   "lastSeen": "2026-12-14T22:42:02.167Z"
+   "lastSeen": "2026-12-16T01:13:32.982Z"
   }
  ],
  "changedRecently": false,

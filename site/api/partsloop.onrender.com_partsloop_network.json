@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://partsloop.onrender.com/partsloop_network",
+ "name": "PartsLoop",
+ "checkedAt": "2026-12-16T01:13:59.237Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_site_state",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_site_state.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_site_state",
+   "destination": "website_get_site_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://partsloop.onrender.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-25f4dba1a670a4b7387f005344d9e55fe8deaf9d3c0bd94bd8d3e27111671600",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-25f4dba1a670a4b7387f005344d9e55fe8deaf9d3c0bd94bd8d3e27111671600",
+   "firstSeen": "2026-12-16T01:13:59.237Z",
+   "lastSeen": "2026-12-16T01:13:59.237Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/partsloop.onrender.com_partsloop_network.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

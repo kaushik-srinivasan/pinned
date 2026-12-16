@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
+ "name": "Off-Grid Planner",
+ "checkedAt": "2026-12-16T01:13:34.594Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_plan, website_estimate_days, website_typical_loads, website_set_system, website_set_devices, website_use_preset.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "offgrid_planner_assistant",
+   "destination": "https://kolesnichenko575-boop.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "offgrid_planner_assistant",
+   "destination": "https://power-corner.mddatatools.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_plan",
+   "destination": "website_get_plan",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_estimate_days",
+   "destination": "website_estimate_days",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_typical_loads",
+   "destination": "website_typical_loads",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_system",
+   "destination": "website_set_system",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_devices",
+   "destination": "website_set_devices",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_use_preset",
+   "destination": "website_use_preset",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://offgrid.mddatatools.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
+   "firstSeen": "2026-12-16T01:13:34.594Z",
+   "lastSeen": "2026-12-16T01:13:34.594Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/offgrid.mddatatools.com_offgrid_planner.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

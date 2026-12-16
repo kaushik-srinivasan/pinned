@@ -1,17 +1,30 @@
 {
  "networkUrl": "https://arena.timeprooflabs.com/agentic/forge_arena",
  "name": "Forge Arena",
- "checkedAt": "2026-12-14T22:42:01.167Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-16T01:13:32.237Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 17,
+  "passed": 15,
   "of": 17
  },
- "problems": [],
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_arena_links, website_scout_worlds",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_arena_links, website_scout_worlds.",
+   "specSection": "2.2"
+  }
+ ],
  "waysOut": [
   {
    "kind": "network",
@@ -32,22 +45,55 @@
    "what": "can send tool arguments to this MCP service"
   },
   {
+   "kind": "code",
+   "agent": "website_get_arena_links",
+   "destination": "website_get_arena_links",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_scout_worlds",
+   "destination": "website_scout_worlds",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://arena.timeprooflabs.com",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
+ "fingerprint": "sha256-2b5f091420496e01c54f9e147a65a27e3f795e40b98caa9dee8834aa0ada0402",
  "fingerprints": [
   {
    "fingerprint": "sha256-d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
    "firstSeen": "2026-12-14T22:42:01.167Z",
    "lastSeen": "2026-12-14T22:42:01.167Z"
+  },
+  {
+   "fingerprint": "sha256-2b5f091420496e01c54f9e147a65a27e3f795e40b98caa9dee8834aa0ada0402",
+   "firstSeen": "2026-12-16T01:13:32.237Z",
+   "lastSeen": "2026-12-16T01:13:32.237Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "name": "Forge Arena",
+   "at": "2026-12-16T01:13:32.237Z",
+   "from": "d4baee40cfd3d2f4f2e07c025f89f44c0086bc94e808a87548566dac390f21c4",
+   "to": "2b5f091420496e01c54f9e147a65a27e3f795e40b98caa9dee8834aa0ada0402",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_arena_links, website_scout_worlds",
+    "agents edited: arena_guide",
+    "new ways out: code website_get_arena_links (used by website_get_arena_links); code website_scout_worlds (used by website_scout_worlds)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/arena.timeprooflabs.com_agentic_forge_arena.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

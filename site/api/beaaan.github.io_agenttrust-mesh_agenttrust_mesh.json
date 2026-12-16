@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://beaaan.github.io/agenttrust-mesh/agenttrust_mesh",
+ "name": "AgentTrust Mesh",
+ "checkedAt": "2026-12-16T01:16:33.483Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://beaaan.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-97cdfbd912a6d72c602ba17b5593198d4b140e207d1e5946187244e8c682499d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-97cdfbd912a6d72c602ba17b5593198d4b140e207d1e5946187244e8c682499d",
+   "firstSeen": "2026-12-16T01:16:33.483Z",
+   "lastSeen": "2026-12-16T01:16:33.483Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/beaaan.github.io_agenttrust-mesh_agenttrust_mesh.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

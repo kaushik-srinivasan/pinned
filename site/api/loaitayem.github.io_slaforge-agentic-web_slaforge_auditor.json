@@ -1,0 +1,102 @@
+{
+ "networkUrl": "https://loaitayem.github.io/slaforge-agentic-web/slaforge_auditor",
+ "name": "SLAForge — Cloud & Vendor SLA Breach Auditor",
+ "checkedAt": "2026-12-16T01:15:13.255Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "peer_federator names self/slaforge_bridge",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_audit_state, website_list_sla_templates, website_calculate_sla_breach, website_add_incident, website_seal_claim_dossier, website_get_sla_summary, website_calculate_credit_tier",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_audit_state, website_list_sla_templates, website_calculate_sla_breach, website_add_incident, website_seal_claim_dossier, website_get_sla_summary, website_calculate_credit_tier.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "peer_federator",
+   "destination": "self/slaforge_bridge",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_audit_state",
+   "destination": "website_get_audit_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_sla_templates",
+   "destination": "website_list_sla_templates",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_sla_breach",
+   "destination": "website_calculate_sla_breach",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_incident",
+   "destination": "website_add_incident",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_claim_dossier",
+   "destination": "website_seal_claim_dossier",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_sla_summary",
+   "destination": "website_get_sla_summary",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_credit_tier",
+   "destination": "website_calculate_credit_tier",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://loaitayem.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-37358c1e40bc64d2ed743000c000cccb8883e8df861f7c9526c99ddc65d9a478",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-37358c1e40bc64d2ed743000c000cccb8883e8df861f7c9526c99ddc65d9a478",
+   "firstSeen": "2026-12-16T01:15:13.255Z",
+   "lastSeen": "2026-12-16T01:15:13.255Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/loaitayem.github.io_slaforge-agentic-web_slaforge_auditor.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

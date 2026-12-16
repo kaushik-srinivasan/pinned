@@ -1,0 +1,28 @@
+{
+ "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor",
+ "name": "AgenticMesh License Auditor Peer",
+ "checkedAt": "2026-12-16T01:17:26.724Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [],
+ "fingerprint": "sha256-3b6985457b143ec00a8d31c77885f9a42e4d0f2dc61d2b67ef159812d3fe95f9",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3b6985457b143ec00a8d31c77885f9a42e4d0f2dc61d2b67ef159812d3fe95f9",
+   "firstSeen": "2026-12-16T01:17:26.724Z",
+   "lastSeen": "2026-12-16T01:17:26.724Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zoupeng-ai.github.io_agentic-mesh_peers_license-auditor_license_auditor.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

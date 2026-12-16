@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://pafdesk.delvir.co/paf_desk",
+ "name": "PAF Desk",
+ "checkedAt": "2026-12-16T01:13:48.107Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_paf_state, website_work_out_dates, website_set_case_details, website_mark_document",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_paf_state, website_work_out_dates, website_set_case_details, website_mark_document.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "paf_desk_assistant",
+   "destination": "https://wagefloor.delvir.co",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_paf_state",
+   "destination": "website_get_paf_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_work_out_dates",
+   "destination": "website_work_out_dates",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_case_details",
+   "destination": "website_set_case_details",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_mark_document",
+   "destination": "website_mark_document",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pafdesk.delvir.co",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-dd04861a060aae484a5627d918e155296cb0371dc7c5dfaac5e0453e6226ab15",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-dd04861a060aae484a5627d918e155296cb0371dc7c5dfaac5e0453e6226ab15",
+   "firstSeen": "2026-12-16T01:13:48.107Z",
+   "lastSeen": "2026-12-16T01:13:48.107Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pafdesk.delvir.co_paf_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pinjam-aman.vercel.app/pinjam_aman",
  "name": "Pinjam Aman",
- "checkedAt": "2026-12-14T22:41:58.079Z",
+ "checkedAt": "2026-12-16T01:13:28.913Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-cea36a911638cffe52509b3db1c188de9a2fcb67517754d4d093ff04c45d026a",
    "firstSeen": "2026-12-14T22:41:58.079Z",
-   "lastSeen": "2026-12-14T22:41:58.079Z"
+   "lastSeen": "2026-12-16T01:13:28.913Z"
   }
  ],
  "changedRecently": false,

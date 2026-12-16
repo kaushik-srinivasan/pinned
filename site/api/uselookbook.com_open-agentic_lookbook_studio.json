@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://uselookbook.com/open-agentic/lookbook_studio",
+ "name": "Lookbook Open Agentic Portrait Studio",
+ "checkedAt": "2026-12-16T01:13:46.197Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_studio_state, website_recommend_portrait_style, website_configure_portrait_brief, website_lock_portrait_brief",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_studio_state, website_recommend_portrait_style, website_configure_portrait_brief, website_lock_portrait_brief.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_studio_state",
+   "destination": "website_get_studio_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_recommend_portrait_style",
+   "destination": "website_recommend_portrait_style",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_configure_portrait_brief",
+   "destination": "website_configure_portrait_brief",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lock_portrait_brief",
+   "destination": "website_lock_portrait_brief",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://uselookbook.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
+   "firstSeen": "2026-12-16T01:13:46.197Z",
+   "lastSeen": "2026-12-16T01:13:46.197Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/uselookbook.com_open-agentic_lookbook_studio.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

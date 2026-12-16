@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://openscout.nuelbuilds.dev/openscout_node",
+ "name": "OpenScout Agentic Web Node",
+ "checkedAt": "2026-12-16T01:14:22.074Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "scout_front names peer_trust_verifier",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "scout_front",
+   "destination": "peer_trust_verifier",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://openscout.nuelbuilds.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ff183928de0c7cc06680c19cce6f44098f02a7507b3753ae71942feb251bbeaf",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ff183928de0c7cc06680c19cce6f44098f02a7507b3753ae71942feb251bbeaf",
+   "firstSeen": "2026-12-16T01:14:22.074Z",
+   "lastSeen": "2026-12-16T01:14:22.074Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/openscout.nuelbuilds.dev_openscout_node.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
+ "name": "AgenticMesh",
+ "checkedAt": "2026-12-16T01:13:50.873Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_release_bundle, website_analyze_dependencies, website_record_release_decision",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_release_bundle, website_analyze_dependencies, website_record_release_decision.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "release_coordinator_front",
+   "destination": "https://zoupeng-ai.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "release_coordinator_front",
+   "destination": "https://zoupeng-ai.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_release_bundle",
+   "destination": "website_get_release_bundle",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_analyze_dependencies",
+   "destination": "website_analyze_dependencies",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_record_release_decision",
+   "destination": "website_record_release_decision",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://zoupeng-ai.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-97c48a86a9ffb17d4dbc0d92c7b76f6ca8943a6cbcae7e40ce0605e8aeebc69e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-97c48a86a9ffb17d4dbc0d92c7b76f6ca8943a6cbcae7e40ce0605e8aeebc69e",
+   "firstSeen": "2026-12-16T01:13:50.873Z",
+   "lastSeen": "2026-12-16T01:13:50.873Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zoupeng-ai.github.io_agentic-mesh_release_coordinator.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

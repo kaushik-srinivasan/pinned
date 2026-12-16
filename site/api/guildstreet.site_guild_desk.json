@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://guildstreet.site/guild_desk",
+ "name": "Guild Street",
+ "checkedAt": "2026-12-16T01:13:35.994Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://guildstreet.site",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3ca3ae38f45b2b8c8e1afa959c5c2d2626b006cecd95536c4e386a09cb257c74",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3ca3ae38f45b2b8c8e1afa959c5c2d2626b006cecd95536c4e386a09cb257c74",
+   "firstSeen": "2026-12-16T01:13:35.994Z",
+   "lastSeen": "2026-12-16T01:13:35.994Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/guildstreet.site_guild_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

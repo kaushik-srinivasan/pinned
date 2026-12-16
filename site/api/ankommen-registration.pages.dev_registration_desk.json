@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ankommen-registration.pages.dev/registration_desk",
  "name": "Ankommen registration guide",
- "checkedAt": "2026-12-14T22:40:46.939Z",
+ "checkedAt": "2026-12-16T01:12:21.690Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -27,16 +27,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-f246084ca88f468120a1decaf4efca51b2002c4154f0ba3614e0f450e159feb6",
+ "fingerprint": "sha256-1272b0f612186bc9c5ede07524b662bdcc8ac24826ab0540885246ef09da6ea1",
  "fingerprints": [
   {
    "fingerprint": "sha256-f246084ca88f468120a1decaf4efca51b2002c4154f0ba3614e0f450e159feb6",
    "firstSeen": "2026-12-03T05:03:02.983Z",
    "lastSeen": "2026-12-14T22:40:46.939Z"
+  },
+  {
+   "fingerprint": "sha256-1272b0f612186bc9c5ede07524b662bdcc8ac24826ab0540885246ef09da6ea1",
+   "firstSeen": "2026-12-16T01:12:21.690Z",
+   "lastSeen": "2026-12-16T01:12:21.690Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://ankommen-registration.pages.dev/registration_desk",
+   "name": "Ankommen registration guide",
+   "at": "2026-12-16T01:12:21.690Z",
+   "from": "f246084ca88f468120a1decaf4efca51b2002c4154f0ba3614e0f450e159feb6",
+   "to": "1272b0f612186bc9c5ede07524b662bdcc8ac24826ab0540885246ef09da6ea1",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: registration_guide"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ankommen-registration.pages.dev_registration_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

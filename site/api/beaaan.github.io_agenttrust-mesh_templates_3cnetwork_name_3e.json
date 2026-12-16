@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://beaaan.github.io/agenttrust-mesh/templates/%3Cnetwork_name%3E",
+ "name": "<Site name> Assistant",
+ "checkedAt": "2026-12-16T01:17:19.726Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
+ "fileChecks": {
+  "passed": 5,
+  "of": 7
+ },
+ "problems": [
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "The manifest has no complete entry named %3Cnetwork_name%3E.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "No definition URL.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": null,
+ "fingerprints": [],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/beaaan.github.io_agenttrust-mesh_templates_3cnetwork_name_3e.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}
