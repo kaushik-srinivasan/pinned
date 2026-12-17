@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
  "name": "Lotus Pharmacy",
- "checkedAt": "2026-12-16T16:00:30.250Z",
+ "checkedAt": "2026-12-17T11:43:40.188Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -87,16 +87,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
+ "fingerprint": "sha256-f6f499cea7beefb008117859f7174a8dfccbede9c26191128cde3d8b2f55b3ab",
  "fingerprints": [
   {
    "fingerprint": "sha256-69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
    "firstSeen": "2026-12-16T01:13:39.312Z",
    "lastSeen": "2026-12-16T16:00:30.250Z"
+  },
+  {
+   "fingerprint": "sha256-f6f499cea7beefb008117859f7174a8dfccbede9c26191128cde3d8b2f55b3ab",
+   "firstSeen": "2026-12-17T11:43:40.188Z",
+   "lastSeen": "2026-12-17T11:43:40.188Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+   "name": "Lotus Pharmacy",
+   "at": "2026-12-17T11:43:40.188Z",
+   "from": "69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
+   "to": "f6f499cea7beefb008117859f7174a8dfccbede9c26191128cde3d8b2f55b3ab",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/djwthd98lrnlp.cloudfront.net_pharmacy.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

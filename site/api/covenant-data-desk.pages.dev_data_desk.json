@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://covenant-data-desk.pages.dev/data_desk",
  "name": "Covenant",
- "checkedAt": "2026-12-16T16:04:08.409Z",
+ "checkedAt": "2026-12-17T11:46:45.033Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-c3783819b5015819e1386e5764bde353dc96825c63b192420d1b049815220da6",
    "firstSeen": "2026-12-14T22:45:05.312Z",
-   "lastSeen": "2026-12-16T16:04:08.409Z"
+   "lastSeen": "2026-12-17T11:46:45.033Z"
   }
  ],
  "changedRecently": true,

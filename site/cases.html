@@ -59,13 +59,69 @@
       </section>
       <section class="card" style="margin-top: 20px">
         <h2>What changed between versions</h2>
-        <p>Every edit to an existing network that the crawl has recorded so far (<!--pre:diff-count-->111 edits<!--/pre:diff-count-->), newest first. Each block shows what the crawl saw
+        <p>Every edit to an existing network that the crawl has recorded so far (<!--pre:diff-count-->124 edits<!--/pre:diff-count-->), newest first. Each block shows what the crawl saw
           differ between the two versions: <span class="dadd">+</span> added, <span class="ddel">-</span> removed,
-          <span class="dmod">~</span> edited. Only edits by other publishers are listed: <!--pre:diff-note-->39 changes on this project's own networks and test fixtures, and 198 first listings (a network appearing in the index, not an edit), are left out<!--/pre:diff-note-->.
+          <span class="dmod">~</span> edited. Only edits by other publishers are listed: <!--pre:diff-note-->40 changes on this project's own networks and test fixtures, and 221 first listings (a network appearing in the index, not an edit), are left out<!--/pre:diff-note-->.
           Again, a change is not a fault: most of these are a publisher improving its agent.
           The record names the agents, ways out and partners that changed, but not the wording of an edit, so an edited agent
           is shown as edited and nothing more. Source: <a href="data/drift.json">data/drift.json</a>, which comes from the committed crawls.</p>
-        <div id="diff-view"><!--pre:diff-view--><h3>2026-12-16: 28 edits</h3><ul class="pins"><li><strong>Agent Crash Test</strong> <span class="host">https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test</span><span class="small">seen in the crawl of 2026-12-16 16:04 UTC, fingerprint <span class="mono">a5d61632</span> to <span class="mono">b0050ad3</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_page_state</span>
+        <div id="diff-view"><!--pre:diff-view--><h3>2026-12-17: 13 edits</h3><ul class="pins"><li><strong>Rayo</strong> <span class="host">https://akshit9162.github.io/rayo/rayo</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">75af1981</span> to <span class="mono">a8a478bb</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: compare_desk</span>
+<span class="dadd">+ agents added: website_line_up_sites</span>
+<span class="dadd">+ agents added: website_compare_offers</span>
+<span class="dmod">~ agents edited: rayo_search</span>
+<span class="dadd">+ new ways out: unknown site_1</span>
+<span class="dadd">+ new ways out: unknown site_2</span>
+<span class="dadd">+ new ways out: unknown site_3</span>
+<span class="dadd">+ new ways out: code website_line_up_sites</span>
+<span class="dadd">+ new ways out: code website_compare_offers</span></pre></li><li><strong>MoMo Proof</strong> <span class="host">https://momo-proof-oaw.vercel.app/momo_proof</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">6ec99328</span> to <span class="mono">213b7d42</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_proof_state</span>
+<span class="dadd">+ agents added: website_get_approved_summary</span>
+<span class="dadd">+ agents added: website_evaluate_borrower_offer</span>
+<span class="dadd">+ agents added: website_accept_offer</span>
+<span class="dmod">~ agents edited: momo_advocate</span>
+<span class="dmod">~ agents edited: statement_reader</span>
+<span class="dmod">~ agents edited: cashflow_summariser</span>
+<span class="dadd">+ new ways out: code website_get_proof_state</span>
+<span class="dadd">+ new ways out: code website_get_approved_summary</span>
+<span class="dadd">+ new ways out: code website_evaluate_borrower_offer</span>
+<span class="dadd">+ new ways out: code website_accept_offer</span>
+<span class="dmod">~ reach: declared to undeclared</span>
+<span class="dmod">~ verdict: Check first to Don't call</span></pre></li><li><strong>Demo Lender (Fictional)</strong> <span class="host">https://demo-lender-oaw.vercel.app/demo_lender</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">1b4eea85</span> to <span class="mono">89eb51aa</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_lender_rules</span>
+<span class="dadd">+ agents added: website_calculate_loan_offer</span>
+<span class="dadd">+ agents added: website_evaluate_counter_offer</span>
+<span class="dadd">+ agents added: website_issue_offer_letter</span>
+<span class="dmod">~ agents edited: lender_underwriter</span>
+<span class="dmod">~ agents edited: offer_clerk</span>
+<span class="dadd">+ new ways out: code website_get_lender_rules</span>
+<span class="dadd">+ new ways out: code website_calculate_loan_offer</span>
+<span class="dadd">+ new ways out: code website_evaluate_counter_offer</span>
+<span class="dadd">+ new ways out: code website_issue_offer_letter</span>
+<span class="dmod">~ reach: declared to undeclared</span>
+<span class="dmod">~ verdict: Check first to Don't call</span></pre></li><li><strong>Mandate Desk</strong> <span class="host">https://jm-03.github.io/mandate-desk/mandate_desk</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">401916c3</span> to <span class="mono">19287f59</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: mandate_clerk</span>
+<span class="dadd">+ agents added: mandate_auditor</span>
+<span class="dadd">+ new ways out: network https://pnrs.is-a.dev</span>
+<span class="dadd">+ now calls: https://pnrs.is-a.dev/experiences/metropass_experiences</span>
+<span class="dadd">+ now calls: https://pnrs.is-a.dev/rides/cityglide_transfer</span>
+<span class="dmod">~ reach: own to declared</span></pre></li><li><strong>AgenticMesh License Auditor Peer</strong> <span class="host">https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">3b698545</span> to <span class="mono">2254fb8a</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_audit_license_compatibility</span>
+<span class="dadd">+ agents added: website_list_spdx_policies</span>
+<span class="dadd">+ agents added: website_summarize_attribution_obligations</span>
+<span class="dmod">~ agents edited: license_auditor_front</span>
+<span class="dmod">~ agents edited: spdx_policy_checker</span>
+<span class="dadd">+ new ways out: code website_audit_license_compatibility</span>
+<span class="dadd">+ new ways out: code website_list_spdx_policies</span>
+<span class="dadd">+ new ways out: code website_summarize_attribution_obligations</span>
+<span class="dadd">+ new ways out: bridge https://zoupeng-ai.github.io</span>
+<span class="dmod">~ reach: static to undeclared</span>
+<span class="dmod">~ verdict: Passes checks to Don't call</span></pre></li><li><strong>AgenticMesh Security Advisory Peer</strong> <span class="host">https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">c0c7fa67</span> to <span class="mono">469861c5</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_lookup_public_advisories</span>
+<span class="dadd">+ agents added: website_check_typosquat_indicators</span>
+<span class="dadd">+ agents added: website_summarize_security_posture</span>
+<span class="dmod">~ agents edited: security_advisory_front</span>
+<span class="dmod">~ agents edited: cve_triage_analyst</span>
+<span class="dadd">+ new ways out: code website_lookup_public_advisories</span>
+<span class="dadd">+ new ways out: code website_check_typosquat_indicators</span>
+<span class="dadd">+ new ways out: code website_summarize_security_posture</span>
+<span class="dadd">+ new ways out: bridge https://zoupeng-ai.github.io</span>
+<span class="dmod">~ reach: declared to undeclared</span>
+<span class="dmod">~ verdict: Check first to Don't call</span></pre></li><li><strong>Off-Grid Planner</strong> <span class="host">https://offgrid.mddatatools.com/offgrid_planner</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">cd171e1a</span> to <span class="mono">7d9682c4</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: offgrid_planner_assistant</span></pre></li><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">f7eb2746</span> to <span class="mono">65f2e438</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Lotus Family Clinic</strong> <span class="host">https://d3o16d19ewibyc.cloudfront.net/clinic</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">135e2ca4</span> to <span class="mono">667ef434</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Lotus Pharmacy</strong> <span class="host">https://djwthd98lrnlp.cloudfront.net/pharmacy</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">69b588b4</span> to <span class="mono">f6f499ce</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>AgenticMesh</strong> <span class="host">https://zoupeng-ai.github.io/agentic-mesh/release_coordinator</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">97c48a86</span> to <span class="mono">bb39ad6e</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>ContractLens</strong> <span class="host">https://zoupeng-ai.github.io/contractlens/contractlens</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">1e49f18e</span> to <span class="mono">85724621</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>FlightRights</strong> <span class="host">https://zoupeng-ai.github.io/flightrights/flightrights</span><span class="small">seen in the crawl of 2026-12-17 11:47 UTC, fingerprint <span class="mono">ce6206bf</span> to <span class="mono">4f590285</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-16: 28 edits</h3><ul class="pins"><li><strong>Agent Crash Test</strong> <span class="host">https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test</span><span class="small">seen in the crawl of 2026-12-16 16:04 UTC, fingerprint <span class="mono">a5d61632</span> to <span class="mono">b0050ad3</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_page_state</span>
 <span class="dadd">+ agents added: website_run_demo_crash_test</span>
 <span class="dadd">+ agents added: website_get_report</span>
 <span class="dmod">~ agents edited: crash_test_guide</span>

@@ -1,35 +1,93 @@
 {
  "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
  "name": "AgenticMesh Security Advisory Peer",
- "checkedAt": "2026-12-16T16:03:58.199Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-17T11:46:01.793Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 17,
+  "passed": 15,
   "of": 17
  },
- "problems": [],
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_lookup_public_advisories, website_check_typosquat_indicators, website_summarize_security_posture",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_lookup_public_advisories, website_check_typosquat_indicators, website_summarize_security_posture.",
+   "specSection": "2.2"
+  }
+ ],
  "waysOut": [
   {
    "kind": "mcp",
    "agent": "cve_triage_analyst",
    "destination": "https://osv.agentic-mesh.example",
    "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lookup_public_advisories",
+   "destination": "website_lookup_public_advisories",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_typosquat_indicators",
+   "destination": "website_check_typosquat_indicators",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_summarize_security_posture",
+   "destination": "website_summarize_security_posture",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://zoupeng-ai.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f",
+ "fingerprint": "sha256-469861c5c34ab7f0b5e26ca2aaf41f19f8da4ef091674c37989df013ba000306",
  "fingerprints": [
   {
    "fingerprint": "sha256-c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f",
    "firstSeen": "2026-12-16T01:17:27.214Z",
    "lastSeen": "2026-12-16T16:03:58.199Z"
+  },
+  {
+   "fingerprint": "sha256-469861c5c34ab7f0b5e26ca2aaf41f19f8da4ef091674c37989df013ba000306",
+   "firstSeen": "2026-12-17T11:46:01.793Z",
+   "lastSeen": "2026-12-17T11:46:01.793Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
+   "name": "AgenticMesh Security Advisory Peer",
+   "at": "2026-12-17T11:46:01.793Z",
+   "from": "c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f",
+   "to": "469861c5c34ab7f0b5e26ca2aaf41f19f8da4ef091674c37989df013ba000306",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_lookup_public_advisories, website_check_typosquat_indicators, website_summarize_security_posture",
+    "agents edited: security_advisory_front, cve_triage_analyst",
+    "new ways out: code website_lookup_public_advisories (used by website_lookup_public_advisories); code website_check_typosquat_indicators (used by website_check_typosquat_indicators); code website_summarize_security_posture (used by website_summarize_security_posture); bridge https://zoupeng-ai.github.io (used by *)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zoupeng-ai.github.io_agentic-mesh_peers_security-advisory_security_advisory.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

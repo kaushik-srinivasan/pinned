@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://spare-hours-agent.vercel.app/spare_hours",
  "name": "Spare Hours",
- "checkedAt": "2026-12-16T15:58:42.785Z",
+ "checkedAt": "2026-12-17T11:41:21.768Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

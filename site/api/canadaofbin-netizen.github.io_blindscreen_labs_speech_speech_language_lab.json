@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://canadaofbin-netizen.github.io/blindscreen/labs/speech/speech_language_lab",
+ "name": "Bloomsbury Speech & Language Lab (Demo)",
+ "checkedAt": "2026-12-17T11:45:33.202Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_lab_state, website_get_study_protocol, website_list_open_slots",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_lab_state, website_get_study_protocol, website_list_open_slots.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_lab_state",
+   "destination": "website_get_lab_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_study_protocol",
+   "destination": "website_get_study_protocol",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_open_slots",
+   "destination": "website_list_open_slots",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://canadaofbin-netizen.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-841c1c8faece061a2009691a7d6e37b96b89967ae5bf3d4459db89824dbdd0ba",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-841c1c8faece061a2009691a7d6e37b96b89967ae5bf3d4459db89824dbdd0ba",
+   "firstSeen": "2026-12-17T11:45:33.202Z",
+   "lastSeen": "2026-12-17T11:45:33.202Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/canadaofbin-netizen.github.io_blindscreen_labs_speech_speech_language_lab.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

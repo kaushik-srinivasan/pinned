@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://anayamanik34-art.github.io/access-day/venues/kettlewick-cafe/kettlewick_cafe",
  "name": "Kettlewick Café Access Assistant",
- "checkedAt": "2026-12-16T16:04:15.941Z",
+ "checkedAt": "2026-12-17T11:46:59.064Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-6e2bf7a5514edb330ab655ae2cdbd052e339d25bbcc3786bf58b49654968a44d",
    "firstSeen": "2026-12-16T01:16:57.599Z",
-   "lastSeen": "2026-12-16T16:04:15.941Z"
+   "lastSeen": "2026-12-17T11:46:59.064Z"
   }
  ],
  "changedRecently": false,

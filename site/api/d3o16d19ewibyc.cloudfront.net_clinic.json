@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://d3o16d19ewibyc.cloudfront.net/clinic",
  "name": "Lotus Family Clinic",
- "checkedAt": "2026-12-16T16:00:29.675Z",
+ "checkedAt": "2026-12-17T11:43:39.555Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -105,16 +105,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af",
+ "fingerprint": "sha256-667ef4349ed92bcafe73befbc2e84e5903b64e7dce7dc9681f1fa28bfaf17ecb",
  "fingerprints": [
   {
    "fingerprint": "sha256-135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af",
    "firstSeen": "2026-12-16T01:13:38.713Z",
    "lastSeen": "2026-12-16T16:00:29.675Z"
+  },
+  {
+   "fingerprint": "sha256-667ef4349ed92bcafe73befbc2e84e5903b64e7dce7dc9681f1fa28bfaf17ecb",
+   "firstSeen": "2026-12-17T11:43:39.555Z",
+   "lastSeen": "2026-12-17T11:43:39.555Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+   "name": "Lotus Family Clinic",
+   "at": "2026-12-17T11:43:39.555Z",
+   "from": "135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af",
+   "to": "667ef4349ed92bcafe73befbc2e84e5903b64e7dce7dc9681f1fa28bfaf17ecb",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/d3o16d19ewibyc.cloudfront.net_clinic.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

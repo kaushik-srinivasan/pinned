@@ -1,17 +1,30 @@
 {
  "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
  "name": "Demo Lender (Fictional)",
- "checkedAt": "2026-12-16T16:00:16.590Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-17T11:43:27.717Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 17,
+  "passed": 15,
   "of": 17
  },
- "problems": [],
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_lender_rules, website_calculate_loan_offer, website_evaluate_counter_offer, website_issue_offer_letter",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_lender_rules, website_calculate_loan_offer, website_evaluate_counter_offer, website_issue_offer_letter.",
+   "specSection": "2.2"
+  }
+ ],
  "waysOut": [
   {
    "kind": "network",
@@ -20,22 +33,67 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "code",
+   "agent": "website_get_lender_rules",
+   "destination": "website_get_lender_rules",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_loan_offer",
+   "destination": "website_calculate_loan_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_evaluate_counter_offer",
+   "destination": "website_evaluate_counter_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_issue_offer_letter",
+   "destination": "website_issue_offer_letter",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://demo-lender-oaw.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c",
+ "fingerprint": "sha256-89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
  "fingerprints": [
   {
    "fingerprint": "sha256-1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c",
    "firstSeen": "2026-12-13T20:01:18.058Z",
    "lastSeen": "2026-12-16T16:00:16.590Z"
+  },
+  {
+   "fingerprint": "sha256-89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
+   "firstSeen": "2026-12-17T11:43:27.717Z",
+   "lastSeen": "2026-12-17T11:43:27.717Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "name": "Demo Lender (Fictional)",
+   "at": "2026-12-17T11:43:27.717Z",
+   "from": "1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c",
+   "to": "89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_lender_rules, website_calculate_loan_offer, website_evaluate_counter_offer, website_issue_offer_letter",
+    "agents edited: lender_underwriter, offer_clerk",
+    "new ways out: code website_get_lender_rules (used by website_get_lender_rules); code website_calculate_loan_offer (used by website_calculate_loan_offer); code website_evaluate_counter_offer (used by website_evaluate_counter_offer); code website_issue_offer_letter (used by website_issue_offer_letter)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/demo-lender-oaw.vercel.app_demo_lender.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

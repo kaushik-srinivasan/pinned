@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
  "name": "Off-Grid Planner",
- "checkedAt": "2026-12-16T16:00:25.545Z",
+ "checkedAt": "2026-12-17T11:43:35.503Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -87,7 +87,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998",
+ "fingerprint": "sha256-7d9682c447b05fccd259a60ea06e4b205651c8354f77435915b0fe0a3ed2b750",
  "fingerprints": [
   {
    "fingerprint": "sha256-f386b4c2257486f7f7b84b3ecafd88062f3ff5ae602b0e5e67b31a7646a6ab77",
@@ -98,10 +98,28 @@
    "fingerprint": "sha256-cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998",
    "firstSeen": "2026-12-16T16:00:25.545Z",
    "lastSeen": "2026-12-16T16:00:25.545Z"
+  },
+  {
+   "fingerprint": "sha256-7d9682c447b05fccd259a60ea06e4b205651c8354f77435915b0fe0a3ed2b750",
+   "firstSeen": "2026-12-17T11:43:35.503Z",
+   "lastSeen": "2026-12-17T11:43:35.503Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
+   "name": "Off-Grid Planner",
+   "at": "2026-12-17T11:43:35.503Z",
+   "from": "cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998",
+   "to": "7d9682c447b05fccd259a60ea06e4b205651c8354f77435915b0fe0a3ed2b750",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: offgrid_planner_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
    "name": "Off-Grid Planner",

@@ -1,17 +1,30 @@
 {
  "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
  "name": "MoMo Proof",
- "checkedAt": "2026-12-16T16:00:16.068Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-17T11:43:27.105Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 17,
+  "passed": 15,
   "of": 17
  },
- "problems": [],
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_proof_state, website_get_approved_summary, website_evaluate_borrower_offer, website_accept_offer",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_proof_state, website_get_approved_summary, website_evaluate_borrower_offer, website_accept_offer.",
+   "specSection": "2.2"
+  }
+ ],
  "waysOut": [
   {
    "kind": "network",
@@ -20,22 +33,67 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "code",
+   "agent": "website_get_proof_state",
+   "destination": "website_get_proof_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_approved_summary",
+   "destination": "website_get_approved_summary",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_evaluate_borrower_offer",
+   "destination": "website_evaluate_borrower_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_accept_offer",
+   "destination": "website_accept_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://momo-proof-oaw.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
+ "fingerprint": "sha256-213b7d4220190543c84813cc3e46df19c95bb3e2ca3ca27baf385c1876672517",
  "fingerprints": [
   {
    "fingerprint": "sha256-6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
    "firstSeen": "2026-12-13T20:01:17.498Z",
    "lastSeen": "2026-12-16T16:00:16.068Z"
+  },
+  {
+   "fingerprint": "sha256-213b7d4220190543c84813cc3e46df19c95bb3e2ca3ca27baf385c1876672517",
+   "firstSeen": "2026-12-17T11:43:27.105Z",
+   "lastSeen": "2026-12-17T11:43:27.105Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
+   "name": "MoMo Proof",
+   "at": "2026-12-17T11:43:27.105Z",
+   "from": "6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
+   "to": "213b7d4220190543c84813cc3e46df19c95bb3e2ca3ca27baf385c1876672517",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_proof_state, website_get_approved_summary, website_evaluate_borrower_offer, website_accept_offer",
+    "agents edited: momo_advocate, statement_reader, cashflow_summariser",
+    "new ways out: code website_get_proof_state (used by website_get_proof_state); code website_get_approved_summary (used by website_get_approved_summary); code website_evaluate_borrower_offer (used by website_evaluate_borrower_offer); code website_accept_offer (used by website_accept_offer)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/momo-proof-oaw.vercel.app_momo_proof.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

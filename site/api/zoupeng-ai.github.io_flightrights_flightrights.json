@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zoupeng-ai.github.io/flightrights/flightrights",
  "name": "FlightRights",
- "checkedAt": "2026-12-16T16:00:40.363Z",
+ "checkedAt": "2026-12-17T11:43:48.968Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -63,16 +63,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-ce6206bf7eac3be443a6641f43af537f0d26694438648077d819d7092984bebe",
+ "fingerprint": "sha256-4f5902855fb3e375ed3c6f18c779df9d8dbf5851224ea08b4be5793e1e690a58",
  "fingerprints": [
   {
    "fingerprint": "sha256-ce6206bf7eac3be443a6641f43af537f0d26694438648077d819d7092984bebe",
    "firstSeen": "2026-12-16T01:13:51.869Z",
    "lastSeen": "2026-12-16T16:00:40.363Z"
+  },
+  {
+   "fingerprint": "sha256-4f5902855fb3e375ed3c6f18c779df9d8dbf5851224ea08b4be5793e1e690a58",
+   "firstSeen": "2026-12-17T11:43:48.968Z",
+   "lastSeen": "2026-12-17T11:43:48.968Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/flightrights/flightrights",
+   "name": "FlightRights",
+   "at": "2026-12-17T11:43:48.968Z",
+   "from": "ce6206bf7eac3be443a6641f43af537f0d26694438648077d819d7092984bebe",
+   "to": "4f5902855fb3e375ed3c6f18c779df9d8dbf5851224ea08b4be5793e1e690a58",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zoupeng-ai.github.io_flightrights_flightrights.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

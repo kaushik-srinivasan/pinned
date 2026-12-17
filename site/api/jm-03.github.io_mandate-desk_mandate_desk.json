@@ -1,31 +1,30 @@
 {
  "networkUrl": "https://jm-03.github.io/mandate-desk/mandate_desk",
  "name": "Mandate Desk",
- "checkedAt": "2026-12-16T16:00:37.585Z",
+ "checkedAt": "2026-12-17T11:43:47.013Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "own",
+ "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 14,
-  "of": 16
+  "passed": 17,
+  "of": 17
  },
- "problems": [
+ "problems": [],
+ "waysOut": [
   {
-   "check": "The front agent named in the manifest exists",
-   "result": "fail",
-   "detail": "No agent named mandate_clerk.",
-   "specSection": "3.1"
+   "kind": "network",
+   "agent": "mandate_clerk",
+   "destination": "https://pnrs.is-a.dev",
+   "what": "can hand the request to another site's agents"
   },
   {
-   "check": "The network has two or more agents",
-   "result": "warn",
-   "detail": "0 agent.",
-   "specSection": "6"
-  }
- ],
- "waysOut": [
+   "kind": "network",
+   "agent": "mandate_clerk",
+   "destination": "https://pnrs.is-a.dev",
+   "what": "can hand the request to another site's agents"
+  },
   {
    "kind": "bridge",
    "agent": "*",
@@ -33,16 +32,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e",
+ "fingerprint": "sha256-19287f59d6d955bffc430226c12618b7cf4beb32f6f90e949f1d1c09e8ab9d4a",
  "fingerprints": [
   {
    "fingerprint": "sha256-401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e",
    "firstSeen": "2026-12-16T01:13:49.577Z",
    "lastSeen": "2026-12-16T16:00:37.585Z"
+  },
+  {
+   "fingerprint": "sha256-19287f59d6d955bffc430226c12618b7cf4beb32f6f90e949f1d1c09e8ab9d4a",
+   "firstSeen": "2026-12-17T11:43:47.013Z",
+   "lastSeen": "2026-12-17T11:43:47.013Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://jm-03.github.io/mandate-desk/mandate_desk",
+   "name": "Mandate Desk",
+   "at": "2026-12-17T11:43:47.013Z",
+   "from": "401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e",
+   "to": "19287f59d6d955bffc430226c12618b7cf4beb32f6f90e949f1d1c09e8ab9d4a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: mandate_clerk, mandate_auditor",
+    "new ways out: network https://pnrs.is-a.dev (used by mandate_clerk)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/jm-03.github.io_mandate-desk_mandate_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://brnrd.dev/demos/client-brief/client_constraints",
+ "name": "Synthetic client constraints",
+ "checkedAt": "2026-12-17T11:47:20.195Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-c8e0dea5fb743c41361fd3c7a4e1f8146463420008603fc93abaa2b191063eb8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c8e0dea5fb743c41361fd3c7a4e1f8146463420008603fc93abaa2b191063eb8",
+   "firstSeen": "2026-12-17T11:47:20.195Z",
+   "lastSeen": "2026-12-17T11:47:20.195Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/brnrd.dev_demos_client-brief_client_constraints.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

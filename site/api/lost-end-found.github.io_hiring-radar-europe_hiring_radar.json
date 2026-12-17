@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
+ "name": "Hiring Radar Europe Assistant",
+ "checkedAt": "2026-12-17T11:45:38.592Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_site_state, website_search_jobs, website_show_search, website_save_job, website_remove_job, website_hiring_stats, website_company_profile",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_site_state, website_search_jobs, website_show_search, website_save_job, website_remove_job, website_hiring_stats, website_company_profile.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_site_state",
+   "destination": "website_get_site_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_jobs",
+   "destination": "website_search_jobs",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_search",
+   "destination": "website_show_search",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_save_job",
+   "destination": "website_save_job",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_remove_job",
+   "destination": "website_remove_job",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_hiring_stats",
+   "destination": "website_hiring_stats",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_company_profile",
+   "destination": "website_company_profile",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lost-end-found.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
+   "firstSeen": "2026-12-17T11:45:38.592Z",
+   "lastSeen": "2026-12-17T11:45:38.592Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lost-end-found.github.io_hiring-radar-europe_hiring_radar.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
+ "name": "CMS Rate Oracle",
+ "checkedAt": "2026-12-17T11:43:59.019Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_oracle_catalog, website_lookup_cpt_benchmark, website_check_ncci_unbundling, website_evaluate_nsa_protection, website_lookup_federal_registry, website_seal_benchmark_attestation, website_register_nsa_ppdr_filing",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_oracle_catalog, website_lookup_cpt_benchmark, website_check_ncci_unbundling, website_evaluate_nsa_protection, website_lookup_federal_registry, website_seal_benchmark_attestation, website_register_nsa_ppdr_filing.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_oracle_catalog",
+   "destination": "website_get_oracle_catalog",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lookup_cpt_benchmark",
+   "destination": "website_lookup_cpt_benchmark",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_ncci_unbundling",
+   "destination": "website_check_ncci_unbundling",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_evaluate_nsa_protection",
+   "destination": "website_evaluate_nsa_protection",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lookup_federal_registry",
+   "destination": "website_lookup_federal_registry",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_benchmark_attestation",
+   "destination": "website_seal_benchmark_attestation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_register_nsa_ppdr_filing",
+   "destination": "website_register_nsa_ppdr_filing",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://cms-rate-oracle-oaw.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
+   "firstSeen": "2026-12-17T11:43:59.019Z",
+   "lastSeen": "2026-12-17T11:43:59.019Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/cms-rate-oracle-oaw.pages.dev_cms_rate_oracle.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

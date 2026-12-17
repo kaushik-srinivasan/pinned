@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://carebenefits-oracle.vercel.app/carebenefits_oracle",
  "name": "CareBenefits Oracle",
- "checkedAt": "2026-12-16T16:00:31.335Z",
+ "checkedAt": "2026-12-17T11:43:41.440Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-1cb8a98a322db2d630c3832e47ce2d2e3c7492486eef965f844af07bc0380911",
    "firstSeen": "2026-12-16T01:13:41.091Z",
-   "lastSeen": "2026-12-16T16:00:31.335Z"
+   "lastSeen": "2026-12-17T11:43:41.440Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://owed-bank-two.pages.dev/demo_bank_two",
+ "name": "Demo Bank Two (Owed)",
+ "checkedAt": "2026-12-17T11:44:00.750Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_loan_papers_status, website_get_credit_complaint_status",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_loan_papers_status, website_get_credit_complaint_status.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_loan_papers_status",
+   "destination": "website_get_loan_papers_status",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_credit_complaint_status",
+   "destination": "website_get_credit_complaint_status",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://owed-bank-two.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-51eea43d04476d3d6be1ed892581047aab0f6040da2a81b09411f2ef8bc8bdc3",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-51eea43d04476d3d6be1ed892581047aab0f6040da2a81b09411f2ef8bc8bdc3",
+   "firstSeen": "2026-12-17T11:44:00.750Z",
+   "lastSeen": "2026-12-17T11:44:00.750Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/owed-bank-two.pages.dev_demo_bank_two.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

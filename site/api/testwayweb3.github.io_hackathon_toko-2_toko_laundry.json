@@ -1,26 +1,39 @@
 {
  "networkUrl": "https://testwayweb3.github.io/Hackathon/toko-2/toko_laundry",
  "name": "Laundry Kilat",
- "checkedAt": "2026-12-16T16:02:38.356Z",
- "verdict": "cannot_call",
- "verdictText": "Can't be called",
- "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
- "reach": "unknown",
- "callableFromOtherSites": false,
+ "checkedAt": "2026-12-17T11:45:24.658Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 6,
-  "of": 7
+  "passed": 16,
+  "of": 17
  },
  "problems": [
   {
-   "check": "The network definition is readable and is plain JSON",
-   "result": "fail",
-   "detail": "The definition could not be read as JSON.",
-   "specSection": "3.3"
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
   }
  ],
- "waysOut": [],
- "fingerprint": null,
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "asisten_laundry",
+   "destination": "https://testwayweb-mitra.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://testwayweb3.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-e6ec9473cbc7188842931c93f683133cbba9bf5dcf39963978cdfb902d336140",
  "fingerprints": [
   {
    "fingerprint": "sha256-cbf20c6a8bfdc5b967a6946061ceb5cc7e6e13c9e4a223a0300be142e05d6091",
@@ -30,7 +43,7 @@
   {
    "fingerprint": "sha256-e6ec9473cbc7188842931c93f683133cbba9bf5dcf39963978cdfb902d336140",
    "firstSeen": "2026-12-03T05:04:10.229Z",
-   "lastSeen": "2026-12-16T01:15:30.950Z"
+   "lastSeen": "2026-12-17T11:45:24.658Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,96 @@
+{
+ "networkUrl": "https://mnbvcxzz1375.github.io/clearremit-desk/clearremit_desk",
+ "name": "ClearRemit Desk",
+ "checkedAt": "2026-12-17T11:44:01.396Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_desk_state, website_get_midmarket_rate, website_audit_transfer_quote, website_get_corridor_history, website_load_quote_scenario, website_seal_audit_receipt",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_desk_state, website_get_midmarket_rate, website_audit_transfer_quote, website_get_corridor_history, website_load_quote_scenario, website_seal_audit_receipt.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "remit_concierge",
+   "destination": "https://lingo-bridge-271272218381.us-central1.run.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "remit_concierge",
+   "destination": "https://sainath998.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_desk_state",
+   "destination": "website_get_desk_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_midmarket_rate",
+   "destination": "website_get_midmarket_rate",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_audit_transfer_quote",
+   "destination": "website_audit_transfer_quote",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_corridor_history",
+   "destination": "website_get_corridor_history",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_quote_scenario",
+   "destination": "website_load_quote_scenario",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_audit_receipt",
+   "destination": "website_seal_audit_receipt",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://mnbvcxzz1375.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f582f55e5b79fa4e19f34490cb9f46b0f86b2c17f4fbd822aca8d3ef04f77169",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f582f55e5b79fa4e19f34490cb9f46b0f86b2c17f4fbd822aca8d3ef04f77169",
+   "firstSeen": "2026-12-17T11:44:01.396Z",
+   "lastSeen": "2026-12-17T11:44:01.396Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/mnbvcxzz1375.github.io_clearremit-desk_clearremit_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://heliodesk-wujwo.netlify.app/heliodesk_solar",
+ "name": "HelioDesk",
+ "checkedAt": "2026-12-17T11:43:56.748Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_solar_state, website_evaluate_quote, website_update_system_config, website_seal_rfp_dossier",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_solar_state, website_evaluate_quote, website_update_system_config, website_seal_rfp_dossier.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "heliodesk_advisor",
+   "destination": "https://tariffledger-wujwo.netlify.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_solar_state",
+   "destination": "website_get_solar_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_evaluate_quote",
+   "destination": "website_evaluate_quote",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_update_system_config",
+   "destination": "website_update_system_config",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_rfp_dossier",
+   "destination": "website_seal_rfp_dossier",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://heliodesk-wujwo.netlify.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-0790fcf44b75b3a5605b9fe0abcb220ecbd870825c16152414801be7e96621f8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0790fcf44b75b3a5605b9fe0abcb220ecbd870825c16152414801be7e96621f8",
+   "firstSeen": "2026-12-17T11:43:56.748Z",
+   "lastSeen": "2026-12-17T11:43:56.748Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/heliodesk-wujwo.netlify.app_heliodesk_solar.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

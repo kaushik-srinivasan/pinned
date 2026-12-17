@@ -1,0 +1,102 @@
+{
+ "networkUrl": "https://medbill-shield-oaw.pages.dev/medbill_shield",
+ "name": "MedBill Shield",
+ "checkedAt": "2026-12-17T11:43:58.419Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_bill_state, website_load_sample_bill, website_audit_bill_lines, website_add_bill_line, website_redact_patient_pii, website_set_surface_mode, website_audit_anonymized_cpt_lines, website_seal_dispute_dossier",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_bill_state, website_load_sample_bill, website_audit_bill_lines, website_add_bill_line, website_redact_patient_pii, website_set_surface_mode, website_audit_anonymized_cpt_lines, website_seal_dispute_dossier.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "shield_concierge",
+   "destination": "https://cms-rate-oracle-oaw.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_bill_state",
+   "destination": "website_get_bill_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_sample_bill",
+   "destination": "website_load_sample_bill",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_audit_bill_lines",
+   "destination": "website_audit_bill_lines",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_bill_line",
+   "destination": "website_add_bill_line",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_redact_patient_pii",
+   "destination": "website_redact_patient_pii",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_surface_mode",
+   "destination": "website_set_surface_mode",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_audit_anonymized_cpt_lines",
+   "destination": "website_audit_anonymized_cpt_lines",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_dispute_dossier",
+   "destination": "website_seal_dispute_dossier",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://medbill-shield-oaw.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
+   "firstSeen": "2026-12-17T11:43:58.419Z",
+   "lastSeen": "2026-12-17T11:43:58.419Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/medbill-shield-oaw.pages.dev_medbill_shield.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

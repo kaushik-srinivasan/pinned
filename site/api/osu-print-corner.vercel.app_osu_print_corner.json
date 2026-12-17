@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://osu-print-corner.vercel.app/osu_print_corner",
  "name": "Osu Print Corner Assistant",
- "checkedAt": "2026-12-16T16:02:24.027Z",
+ "checkedAt": "2026-12-17T11:45:03.890Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-99ba82c0d4dd4aba8b40c640764d3f0e3ab357233f6fe6f826a08beb763aa99d",
    "firstSeen": "2026-12-16T01:15:15.308Z",
-   "lastSeen": "2026-12-16T16:02:24.027Z"
+   "lastSeen": "2026-12-17T11:45:03.890Z"
   }
  ],
  "changedRecently": false,

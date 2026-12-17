@@ -1,6 +1,190 @@
 {
  "changes": [
   {
+   "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
+   "name": "AgenticMesh Security Advisory Peer",
+   "at": "2026-12-17T11:46:01.793Z",
+   "from": "c0c7fa679c3812da6bd59d93e38a9f6a556022d8a1aacfd6a19075a015233b2f",
+   "to": "469861c5c34ab7f0b5e26ca2aaf41f19f8da4ef091674c37989df013ba000306",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_lookup_public_advisories, website_check_typosquat_indicators, website_summarize_security_posture",
+    "agents edited: security_advisory_front, cve_triage_analyst",
+    "new ways out: code website_lookup_public_advisories (used by website_lookup_public_advisories); code website_check_typosquat_indicators (used by website_check_typosquat_indicators); code website_summarize_security_posture (used by website_summarize_security_posture); bridge https://zoupeng-ai.github.io (used by *)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor",
+   "name": "AgenticMesh License Auditor Peer",
+   "at": "2026-12-17T11:46:01.170Z",
+   "from": "3b6985457b143ec00a8d31c77885f9a42e4d0f2dc61d2b67ef159812d3fe95f9",
+   "to": "2254fb8a06cabbe53c091b46e92d413666ffe584d2de7612c3faff02ba720535",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_audit_license_compatibility, website_list_spdx_policies, website_summarize_attribution_obligations",
+    "agents edited: license_auditor_front, spdx_policy_checker",
+    "new ways out: code website_audit_license_compatibility (used by website_audit_license_compatibility); code website_list_spdx_policies (used by website_list_spdx_policies); code website_summarize_attribution_obligations (used by website_summarize_attribution_obligations); bridge https://zoupeng-ai.github.io (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/flightrights/flightrights",
+   "name": "FlightRights",
+   "at": "2026-12-17T11:43:48.968Z",
+   "from": "ce6206bf7eac3be443a6641f43af537f0d26694438648077d819d7092984bebe",
+   "to": "4f5902855fb3e375ed3c6f18c779df9d8dbf5851224ea08b4be5793e1e690a58",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/contractlens/contractlens",
+   "name": "ContractLens",
+   "at": "2026-12-17T11:43:48.340Z",
+   "from": "1e49f18eba02bfd43063f0879e5f686f6de5ce8f87edb19be17e72ea636e0a85",
+   "to": "85724621f035203c981a2c183985b8b2450c04d0d3df570c476c2c4257eea471",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
+   "name": "AgenticMesh",
+   "at": "2026-12-17T11:43:47.784Z",
+   "from": "97c48a86a9ffb17d4dbc0d92c7b76f6ca8943a6cbcae7e40ce0605e8aeebc69e",
+   "to": "bb39ad6eacfc3386b66c9cd1ab8a9bc6d10b9b2ea082a095b8c75b741e22e02e",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://jm-03.github.io/mandate-desk/mandate_desk",
+   "name": "Mandate Desk",
+   "at": "2026-12-17T11:43:47.013Z",
+   "from": "401916c3e5465116ec8e9522f1ca745aca54d9bf6a6aa236acad4f07dd591a3e",
+   "to": "19287f59d6d955bffc430226c12618b7cf4beb32f6f90e949f1d1c09e8ab9d4a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: mandate_clerk, mandate_auditor",
+    "new ways out: network https://pnrs.is-a.dev (used by mandate_clerk)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+   "name": "Lotus Pharmacy",
+   "at": "2026-12-17T11:43:40.188Z",
+   "from": "69b588b4bdb81ca4ccb593fd7ce2a8ad3c803d40af03c0792ce3455e5b594b99",
+   "to": "f6f499cea7beefb008117859f7174a8dfccbede9c26191128cde3d8b2f55b3ab",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+   "name": "Lotus Family Clinic",
+   "at": "2026-12-17T11:43:39.555Z",
+   "from": "135e2ca45626154dde34c1d4c29bb249636b55407826e81f9a4199109f95a3af",
+   "to": "667ef4349ed92bcafe73befbc2e84e5903b64e7dce7dc9681f1fa28bfaf17ecb",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
+   "name": "Off-Grid Planner",
+   "at": "2026-12-17T11:43:35.503Z",
+   "from": "cd171e1a52f77907b58fb493d3c672e0a239688914e76b4c3ce9489d7b1e8998",
+   "to": "7d9682c447b05fccd259a60ea06e4b205651c8354f77435915b0fe0a3ed2b750",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: offgrid_planner_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "name": "Demo Lender (Fictional)",
+   "at": "2026-12-17T11:43:27.717Z",
+   "from": "1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c",
+   "to": "89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_lender_rules, website_calculate_loan_offer, website_evaluate_counter_offer, website_issue_offer_letter",
+    "agents edited: lender_underwriter, offer_clerk",
+    "new ways out: code website_get_lender_rules (used by website_get_lender_rules); code website_calculate_loan_offer (used by website_calculate_loan_offer); code website_evaluate_counter_offer (used by website_evaluate_counter_offer); code website_issue_offer_letter (used by website_issue_offer_letter)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
+   "name": "MoMo Proof",
+   "at": "2026-12-17T11:43:27.105Z",
+   "from": "6ec993289c72f2b3205abb960b6c177dd0276ec3437e34c46bddbc6012ae3faa",
+   "to": "213b7d4220190543c84813cc3e46df19c95bb3e2ca3ca27baf385c1876672517",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_proof_state, website_get_approved_summary, website_evaluate_borrower_offer, website_accept_offer",
+    "agents edited: momo_advocate, statement_reader, cashflow_summariser",
+    "new ways out: code website_get_proof_state (used by website_get_proof_state); code website_get_approved_summary (used by website_get_approved_summary); code website_evaluate_borrower_offer (used by website_evaluate_borrower_offer); code website_accept_offer (used by website_accept_offer)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-17T11:42:31.426Z",
+   "from": "f7eb2746499b3fd1ab1592c69c4f1fc1c9107ed7b53f7b31f0d22c73cb6272a1",
+   "to": "65f2e438edd282ffed0eedb6cdcb9e464b368eae2e812073d976ac1e6eb3121b",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-17T11:42:13.677Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid (tool log_question, used by shifty_desk)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://akshit9162.github.io/rayo/rayo",
+   "name": "Rayo",
+   "at": "2026-12-17T11:41:28.155Z",
+   "from": "75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
+   "to": "a8a478bb136d2f103e2ef1e3c41081fa5e91274550d0533442d8a358a0e33603",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: compare_desk, website_line_up_sites, website_compare_offers",
+    "agents edited: rayo_search",
+    "new ways out: unknown site_1 (used by compare_desk); unknown site_2 (used by compare_desk); unknown site_3 (used by compare_desk); code website_line_up_sites (used by website_line_up_sites); code website_compare_offers (used by website_compare_offers)"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
    "name": "VeloGrid AdTech Privacy Assistant",
    "at": "2026-12-16T16:01:28.516Z",

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://review.whyiyhw.com/review_desk",
  "name": "Review Desk",
- "checkedAt": "2026-12-16T16:03:47.414Z",
+ "checkedAt": "2026-12-17T11:45:37.044Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-690cc5b0144aafabc3c523623d09f82a5da0e30be05cb638c2b4f15332ec3351",
    "firstSeen": "2026-12-16T16:03:47.414Z",
-   "lastSeen": "2026-12-16T16:03:47.414Z"
+   "lastSeen": "2026-12-17T11:45:37.044Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,102 @@
+{
+ "networkUrl": "https://alybama.github.io/agentweb-index/agentweb_index",
+ "name": "AgentWeb Index",
+ "checkedAt": "2026-12-17T11:46:29.047Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 14,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "index_guide names peer_one; index_guide names peer_two; index_guide names peer_three",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_directory, website_get_listing, website_list_facets, website_select_listing, website_check_site",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_search_directory, website_get_listing, website_list_facets, website_select_listing, website_check_site.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "index_guide",
+   "destination": "peer_one",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "index_guide",
+   "destination": "peer_two",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "index_guide",
+   "destination": "peer_three",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_directory",
+   "destination": "website_search_directory",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_listing",
+   "destination": "website_get_listing",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_facets",
+   "destination": "website_list_facets",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_select_listing",
+   "destination": "website_select_listing",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_site",
+   "destination": "website_check_site",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://alybama.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-d0a281e19d3bde77224ebf4a912e0aa21fd70a72c9bf7837c824efca8dd51794",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-d0a281e19d3bde77224ebf4a912e0aa21fd70a72c9bf7837c824efca8dd51794",
+   "firstSeen": "2026-12-17T11:46:29.047Z",
+   "lastSeen": "2026-12-17T11:46:29.047Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/alybama.github.io_agentweb-index_agentweb_index.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

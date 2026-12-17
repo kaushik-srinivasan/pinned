@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://akshit9162.github.io/rayo/rayo",
  "name": "Rayo",
- "checkedAt": "2026-12-16T15:58:50.235Z",
+ "checkedAt": "2026-12-17T11:41:28.155Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -15,19 +15,19 @@
   {
    "check": "Every agent a tool list names exists",
    "result": "warn",
-   "detail": "rayo_search names chosen_agent",
+   "detail": "rayo_search names chosen_agent; compare_desk names site_1; compare_desk names site_2; compare_desk names site_3",
    "specSection": "3.1"
   },
   {
    "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "website_search_agentic_web, website_get_network_report, website_get_index_info",
+   "detail": "website_search_agentic_web, website_get_network_report, website_get_index_info, website_line_up_sites, website_compare_offers",
    "specSection": "2.1"
   },
   {
    "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "Runs publisher code: website_search_agentic_web, website_get_network_report, website_get_index_info.",
+   "detail": "Runs publisher code: website_search_agentic_web, website_get_network_report, website_get_index_info, website_line_up_sites, website_compare_offers.",
    "specSection": "2.2"
   }
  ],
@@ -36,6 +36,24 @@
    "kind": "unknown",
    "agent": "rayo_search",
    "destination": "chosen_agent",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "compare_desk",
+   "destination": "site_1",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "compare_desk",
+   "destination": "site_2",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "compare_desk",
+   "destination": "site_3",
    "what": "names a tool or link that is not an agent in this network"
   },
   {
@@ -57,13 +75,25 @@
    "what": "runs publisher code instead of published instructions"
   },
   {
+   "kind": "code",
+   "agent": "website_line_up_sites",
+   "destination": "website_line_up_sites",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_offers",
+   "destination": "website_compare_offers",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://akshit9162.github.io",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
+ "fingerprint": "sha256-a8a478bb136d2f103e2ef1e3c41081fa5e91274550d0533442d8a358a0e33603",
  "fingerprints": [
   {
    "fingerprint": "sha256-8e21b6e95ce7ee33b4e102fbf06e1f97bfbb3c68ff2437f2f55ae9197c319cef",
@@ -74,10 +104,30 @@
    "fingerprint": "sha256-75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
    "firstSeen": "2026-12-14T22:39:59.673Z",
    "lastSeen": "2026-12-16T15:58:50.235Z"
+  },
+  {
+   "fingerprint": "sha256-a8a478bb136d2f103e2ef1e3c41081fa5e91274550d0533442d8a358a0e33603",
+   "firstSeen": "2026-12-17T11:41:28.155Z",
+   "lastSeen": "2026-12-17T11:41:28.155Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://akshit9162.github.io/rayo/rayo",
+   "name": "Rayo",
+   "at": "2026-12-17T11:41:28.155Z",
+   "from": "75af1981a564b523da4d16b0e99c6c7209ae043b2e837e6ef37c1e219f9f12e5",
+   "to": "a8a478bb136d2f103e2ef1e3c41081fa5e91274550d0533442d8a358a0e33603",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: compare_desk, website_line_up_sites, website_compare_offers",
+    "agents edited: rayo_search",
+    "new ways out: unknown site_1 (used by compare_desk); unknown site_2 (used by compare_desk); unknown site_3 (used by compare_desk); code website_line_up_sites (used by website_line_up_sites); code website_compare_offers (used by website_compare_offers)"
+   ],
+   "opened": true
+  },
   {
    "networkUrl": "https://akshit9162.github.io/rayo/rayo",
    "name": "Rayo",

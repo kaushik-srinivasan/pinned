@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
  "name": "StatuteClock",
- "checkedAt": "2026-12-16T16:00:22.841Z",
+ "checkedAt": "2026-12-17T11:43:32.609Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -48,7 +48,7 @@
   {
    "fingerprint": "sha256-8a48cb619caa5bdfd5a4c0aaaf2a68b66e143448a92c7e7a760f56db9b0f338f",
    "firstSeen": "2026-12-16T16:00:22.841Z",
-   "lastSeen": "2026-12-16T16:00:22.841Z"
+   "lastSeen": "2026-12-17T11:43:32.609Z"
   }
  ],
  "changedRecently": true,

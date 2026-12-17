@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://owed-bank-one.pages.dev/demo_bank_one",
+ "name": "Demo Bank One (Owed)",
+ "checkedAt": "2026-12-17T11:44:00.197Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_payment_status, website_get_card_status",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_payment_status, website_get_card_status.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_payment_status",
+   "destination": "website_get_payment_status",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_card_status",
+   "destination": "website_get_card_status",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://owed-bank-one.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-cc4e4efba3fc9f03f337fc359a0dd4cbc1d61ebab507cddfedf43133fd6d3e23",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-cc4e4efba3fc9f03f337fc359a0dd4cbc1d61ebab507cddfedf43133fd6d3e23",
+   "firstSeen": "2026-12-17T11:44:00.197Z",
+   "lastSeen": "2026-12-17T11:44:00.197Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/owed-bank-one.pages.dev_demo_bank_one.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

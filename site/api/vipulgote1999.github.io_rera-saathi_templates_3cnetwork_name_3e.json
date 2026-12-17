@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://vipulgote1999.github.io/rera-saathi/templates/%3Cnetwork_name%3E",
  "name": "<Site name> Assistant",
- "checkedAt": "2026-12-16T16:04:43.700Z",
+ "checkedAt": "2026-12-17T11:47:30.491Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

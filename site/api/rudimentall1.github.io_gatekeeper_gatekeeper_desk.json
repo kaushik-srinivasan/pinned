@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://rudimentall1.github.io/gatekeeper/gatekeeper_desk",
+ "name": "Gatekeeper Desk",
+ "checkedAt": "2026-12-17T11:47:29.440Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_state, website_add_to_ledger, website_scan_text, website_check_payment",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_state, website_add_to_ledger, website_scan_text, website_check_payment.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_state",
+   "destination": "website_get_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_to_ledger",
+   "destination": "website_add_to_ledger",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_scan_text",
+   "destination": "website_scan_text",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_payment",
+   "destination": "website_check_payment",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rudimentall1.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3e0bda4b2eb221edd95b5be07e5c16cfd765484d99c09e3897a70baacb6ab46c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3e0bda4b2eb221edd95b5be07e5c16cfd765484d99c09e3897a70baacb6ab46c",
+   "firstSeen": "2026-12-17T11:47:29.440Z",
+   "lastSeen": "2026-12-17T11:47:29.440Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rudimentall1.github.io_gatekeeper_gatekeeper_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://trido.vercel.app/trido_classroom",
  "name": "Trido",
- "checkedAt": "2026-12-16T16:00:12.886Z",
+ "checkedAt": "2026-12-17T11:43:24.091Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-5b2f608055a90d6f434d63c669baff1f309af1203d6fe944d9bccc717d3a67ba",
    "firstSeen": "2026-12-13T20:01:21.447Z",
-   "lastSeen": "2026-12-16T16:00:12.886Z"
+   "lastSeen": "2026-12-17T11:43:24.091Z"
   }
  ],
  "changedRecently": false,

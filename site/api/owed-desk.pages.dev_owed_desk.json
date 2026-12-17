@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://owed-desk.pages.dev/owed_desk",
+ "name": "Owed",
+ "checkedAt": "2026-12-17T11:43:59.660Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_load_cases, website_calculate_owed, website_draft_complaint, website_suggest_cases",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_load_cases, website_calculate_owed, website_draft_complaint, website_suggest_cases.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "ask_bank_one",
+   "destination": "https://owed-bank-one.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "ask_bank_two",
+   "destination": "https://owed-bank-two.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_cases",
+   "destination": "website_load_cases",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_owed",
+   "destination": "website_calculate_owed",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_draft_complaint",
+   "destination": "website_draft_complaint",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_suggest_cases",
+   "destination": "website_suggest_cases",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://owed-desk.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-09c48984b75a49470896512ba10ce795d87d425dd5860b2cb38b01dd21adb753",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-09c48984b75a49470896512ba10ce795d87d425dd5860b2cb38b01dd21adb753",
+   "firstSeen": "2026-12-17T11:43:59.660Z",
+   "lastSeen": "2026-12-17T11:43:59.660Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/owed-desk.pages.dev_owed_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

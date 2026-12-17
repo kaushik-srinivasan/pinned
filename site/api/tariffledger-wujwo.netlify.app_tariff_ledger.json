@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://tariffledger-wujwo.netlify.app/tariff_ledger",
+ "name": "TariffLedger",
+ "checkedAt": "2026-12-17T11:43:57.820Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_tariff_catalog, website_lookup_region_tariff, website_estimate_incentives, website_select_region, website_seal_tariff_citation",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_tariff_catalog, website_lookup_region_tariff, website_estimate_incentives, website_select_region, website_seal_tariff_citation.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_tariff_catalog",
+   "destination": "website_get_tariff_catalog",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lookup_region_tariff",
+   "destination": "website_lookup_region_tariff",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_estimate_incentives",
+   "destination": "website_estimate_incentives",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_select_region",
+   "destination": "website_select_region",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_tariff_citation",
+   "destination": "website_seal_tariff_citation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://tariffledger-wujwo.netlify.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-c469fa2ff5ab42c2d75601b2ff8cfb582059a6e278165893f03ff273a5c446ff",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c469fa2ff5ab42c2d75601b2ff8cfb582059a6e278165893f03ff273a5c446ff",
+   "firstSeen": "2026-12-17T11:43:57.820Z",
+   "lastSeen": "2026-12-17T11:43:57.820Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/tariffledger-wujwo.netlify.app_tariff_ledger.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

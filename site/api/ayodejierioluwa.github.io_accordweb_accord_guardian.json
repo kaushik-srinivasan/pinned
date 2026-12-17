@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ayodejierioluwa.github.io/accordweb/accord_guardian",
  "name": "AccordWeb",
- "checkedAt": "2026-12-16T16:00:18.089Z",
+ "checkedAt": "2026-12-17T11:43:29.089Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-6e000c6a664566204416e9cae14a85a4403a19fa77e51a04421ac62aaeb7c2a0",
    "firstSeen": "2026-12-14T22:41:56.083Z",
-   "lastSeen": "2026-12-16T16:00:18.089Z"
+   "lastSeen": "2026-12-17T11:43:29.089Z"
   }
  ],
  "changedRecently": false,
