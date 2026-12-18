@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lantern-lane-market.github.io/stinky-tofu/lin_family_stinky_tofu",
  "name": "Lin Family Stinky Tofu Assistant",
- "checkedAt": "2026-12-17T11:44:11.815Z",
+ "checkedAt": "2026-12-18T11:22:19.320Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -27,16 +27,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-203564d37e499c472363a59573aabf0a50da4cde513f2a45692d5ae187b01a10",
+ "fingerprint": "sha256-3d349f7b97ccb6ed4e765f5ffc8e8673a2397c0a2f8e164090020a09a0d1758d",
  "fingerprints": [
   {
    "fingerprint": "sha256-203564d37e499c472363a59573aabf0a50da4cde513f2a45692d5ae187b01a10",
    "firstSeen": "2026-11-30T16:29:07.605Z",
    "lastSeen": "2026-12-17T11:44:11.815Z"
+  },
+  {
+   "fingerprint": "sha256-3d349f7b97ccb6ed4e765f5ffc8e8673a2397c0a2f8e164090020a09a0d1758d",
+   "firstSeen": "2026-12-18T11:22:19.320Z",
+   "lastSeen": "2026-12-18T11:22:19.320Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://lantern-lane-market.github.io/stinky-tofu/lin_family_stinky_tofu",
+   "name": "Lin Family Stinky Tofu Assistant",
+   "at": "2026-12-18T11:22:19.320Z",
+   "from": "203564d37e499c472363a59573aabf0a50da4cde513f2a45692d5ae187b01a10",
+   "to": "3d349f7b97ccb6ed4e765f5ffc8e8673a2397c0a2f8e164090020a09a0d1758d",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lantern-lane-market.github.io_stinky-tofu_lin_family_stinky_tofu.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

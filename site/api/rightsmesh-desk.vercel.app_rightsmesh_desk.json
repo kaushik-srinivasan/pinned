@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
  "name": "RightsMesh Desk",
- "checkedAt": "2026-12-17T11:43:31.962Z",
+ "checkedAt": "2026-12-18T11:20:58.777Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -51,16 +51,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-3cbc734ad425f560c47b9abe3517e4cf2f6d70494d35492942411c69c05f3a03",
+ "fingerprint": "sha256-aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
  "fingerprints": [
   {
    "fingerprint": "sha256-3cbc734ad425f560c47b9abe3517e4cf2f6d70494d35492942411c69c05f3a03",
    "firstSeen": "2026-12-14T22:41:59.460Z",
    "lastSeen": "2026-12-17T11:43:31.962Z"
+  },
+  {
+   "fingerprint": "sha256-aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
+   "firstSeen": "2026-12-18T11:20:58.777Z",
+   "lastSeen": "2026-12-18T11:20:58.777Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "name": "RightsMesh Desk",
+   "at": "2026-12-18T11:20:58.777Z",
+   "from": "3cbc734ad425f560c47b9abe3517e4cf2f6d70494d35492942411c69c05f3a03",
+   "to": "aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rightsmesh_desk_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rightsmesh-desk.vercel.app_rightsmesh_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

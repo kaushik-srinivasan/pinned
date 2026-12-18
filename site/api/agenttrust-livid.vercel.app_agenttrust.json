@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://agenttrust-livid.vercel.app/agenttrust",
+ "name": "AgentTrust",
+ "checkedAt": "2026-12-18T11:21:46.060Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_lookup_security_rule, website_analyze_supplied_agent_artifacts, website_get_demo_report, website_explain_finding",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_lookup_security_rule, website_analyze_supplied_agent_artifacts, website_get_demo_report, website_explain_finding.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_lookup_security_rule",
+   "destination": "website_lookup_security_rule",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_analyze_supplied_agent_artifacts",
+   "destination": "website_analyze_supplied_agent_artifacts",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_demo_report",
+   "destination": "website_get_demo_report",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_explain_finding",
+   "destination": "website_explain_finding",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://agenttrust-livid.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1b7a6097280eadce4f52f129ee8fe80a6c1de2e6518f3766a071c5962ee1cc23",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1b7a6097280eadce4f52f129ee8fe80a6c1de2e6518f3766a071c5962ee1cc23",
+   "firstSeen": "2026-12-18T11:21:46.060Z",
+   "lastSeen": "2026-12-18T11:21:46.060Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agenttrust-livid.vercel.app_agenttrust.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

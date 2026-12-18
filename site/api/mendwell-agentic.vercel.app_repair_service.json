@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+ "name": "Mendwell",
+ "checkedAt": "2026-12-18T11:21:41.429Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_list_repair_services, website_get_labor_quote, website_get_open_slots, website_book_appointment, website_get_booking_dates",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_list_repair_services, website_get_labor_quote, website_get_open_slots, website_book_appointment, website_get_booking_dates.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "repair_assistant",
+   "destination": "https://voltparts-agentic.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "repair_assistant",
+   "destination": "https://w3gent.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_repair_services",
+   "destination": "website_list_repair_services",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_labor_quote",
+   "destination": "website_get_labor_quote",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_open_slots",
+   "destination": "website_get_open_slots",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_book_appointment",
+   "destination": "website_book_appointment",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_booking_dates",
+   "destination": "website_get_booking_dates",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://mendwell-agentic.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
+   "firstSeen": "2026-12-18T11:21:41.429Z",
+   "lastSeen": "2026-12-18T11:21:41.429Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/mendwell-agentic.vercel.app_repair_service.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

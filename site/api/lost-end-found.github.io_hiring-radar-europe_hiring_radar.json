@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
  "name": "Hiring Radar Europe Assistant",
- "checkedAt": "2026-12-17T11:45:38.592Z",
+ "checkedAt": "2026-12-18T11:23:43.954Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
    "firstSeen": "2026-12-17T11:45:38.592Z",
-   "lastSeen": "2026-12-17T11:45:38.592Z"
+   "lastSeen": "2026-12-18T11:23:43.954Z"
   }
  ],
  "changedRecently": false,

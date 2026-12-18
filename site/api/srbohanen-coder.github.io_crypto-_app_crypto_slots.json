@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://srbohanen-coder.github.io/Crypto-/app/crypto_slots",
  "name": "Virtual Crypto Slots Assistant",
- "checkedAt": "2026-12-17T11:46:17.979Z",
+ "checkedAt": "2026-12-18T11:24:29.003Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-c3b3cea9ab1f9fb52745b81b9ec4cd6effdcb7d7e3cc793b244968cf98bd87a0",
    "firstSeen": "2026-12-16T01:16:23.658Z",
-   "lastSeen": "2026-12-17T11:46:17.979Z"
+   "lastSeen": "2026-12-18T11:24:29.003Z"
   }
  ],
  "changedRecently": false,

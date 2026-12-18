@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://ajfaysal.github.io/orbitpay-agent/orbitpay_agentic_web",
+ "name": "OrbitPay Agentic Web",
+ "checkedAt": "2026-12-18T11:26:04.020Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_wallet_state, website_ensure_wallet, website_quote_service, website_check_budget, website_pay_for_service, website_verify_receipt, website_get_ledger",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_wallet_state, website_ensure_wallet, website_quote_service, website_check_budget, website_pay_for_service, website_verify_receipt, website_get_ledger.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_wallet_state",
+   "destination": "website_get_wallet_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_ensure_wallet",
+   "destination": "website_ensure_wallet",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_quote_service",
+   "destination": "website_quote_service",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_budget",
+   "destination": "website_check_budget",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_pay_for_service",
+   "destination": "website_pay_for_service",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_verify_receipt",
+   "destination": "website_verify_receipt",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_ledger",
+   "destination": "website_get_ledger",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ajfaysal.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-c6126a8f5ed9d5d8940d4d2b207ef2e6e6729abcdd5b9ed2c121dfb60646b090",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c6126a8f5ed9d5d8940d4d2b207ef2e6e6729abcdd5b9ed2c121dfb60646b090",
+   "firstSeen": "2026-12-18T11:26:04.020Z",
+   "lastSeen": "2026-12-18T11:26:04.020Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ajfaysal.github.io_orbitpay-agent_orbitpay_agentic_web.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

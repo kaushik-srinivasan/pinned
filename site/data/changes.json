@@ -1,6 +1,170 @@
 {
  "changes": [
   {
+   "networkUrl": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/evidence_gate",
+   "name": "Evidence Gate",
+   "at": "2026-12-18T11:23:08.527Z",
+   "from": "3e6d0197fd8cd001e45707ecfc921839641cb36edc8e8279bc4a31575899edcd",
+   "to": "0753b586306a67c0e8564e63b3060d7cdd14ea190e71ecb21d61ade2e7e1fff6",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: evidence_auditor, gate_approver, website_get_pipeline_state, website_list_evidence, website_get_diff_summary, website_request_approval, website_approve_stage, website_reject_stage, website_reset_demo",
+    "agents edited: evidence_gate_assistant",
+    "new ways out: code website_get_pipeline_state (used by website_get_pipeline_state); code website_list_evidence (used by website_list_evidence); code website_get_diff_summary (used by website_get_diff_summary); code website_request_approval (used by website_request_approval); code website_approve_stage (used by website_approve_stage); code website_reject_stage (used by website_reject_stage); code website_reset_demo (used by website_reset_demo)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://lantern-lane-market.github.io/stinky-tofu/lin_family_stinky_tofu",
+   "name": "Lin Family Stinky Tofu Assistant",
+   "at": "2026-12-18T11:22:19.320Z",
+   "from": "203564d37e499c472363a59573aabf0a50da4cde513f2a45692d5ae187b01a10",
+   "to": "3d349f7b97ccb6ed4e765f5ffc8e8673a2397c0a2f8e164090020a09a0d1758d",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://lantern-lane-market.github.io/pepper-bun/ah_ming_pepper_buns",
+   "name": "Ah-Ming Pepper Buns Assistant",
+   "at": "2026-12-18T11:22:18.806Z",
+   "from": "7eaef29dc6e9b5c8a302a2beb6de6f3cda91829e70a3d54d4980c9dc7f0c70b8",
+   "to": "2e51db47455138a456bc021bf24806dadfee594b48beb9cf9dcd857401300ace",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://lantern-lane-market.github.io/pearl-corner/pearl_corner_tea",
+   "name": "Pearl Corner Assistant",
+   "at": "2026-12-18T11:22:18.120Z",
+   "from": "f38de26758e91f1bb43944516134c34d9d54c7515b5e36caee011f4e7cbbed43",
+   "to": "7821e4c0d590b8102c1302e97f64a3c55a4feda8dff8ffd6cee73d2b0a0097a0",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "name": "VeloGrid AdTech Privacy Assistant",
+   "at": "2026-12-18T11:22:05.731Z",
+   "from": "7395b9d1ef64e2ae26a640bd1d65122f1649c59eed574ac3dbe0d4ab6aca8d06",
+   "to": "660229e9e0e13131d315c533581a34cfebf492879ec8008fe4dab2380a10b952",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: velogrid_privacy_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "at": "2026-12-18T11:22:04.628Z",
+   "from": "ef0f7fe28e3e9fdd3995993c0676e467cba74bbd93ee58e2458da4e11276677d",
+   "to": "5cf9279ae68488fbe47e2caacbd88dc747ee8b92fe84f546f45907ba5536d3cf",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: northstar_privacy_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "at": "2026-12-18T11:20:59.617Z",
+   "from": "8a48cb619caa5bdfd5a4c0aaaf2a68b66e143448a92c7e7a760f56db9b0f338f",
+   "to": "aa5ae6c055bd6371c1e4f976b4f614d54d776787d9ef0101806d43872235b249",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: statuteclock_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "name": "RightsMesh Desk",
+   "at": "2026-12-18T11:20:58.777Z",
+   "from": "3cbc734ad425f560c47b9abe3517e4cf2f6d70494d35492942411c69c05f3a03",
+   "to": "aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rightsmesh_desk_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "name": "ShiftRelay",
+   "at": "2026-12-18T11:20:46.627Z",
+   "from": "31c901014cf51e8dff51413f581d0ce67194721b4d7a68168b97c2bd9da80c23",
+   "to": "af6be5c0127bdf573534d3d73f6215532135b122fb65e57731cc02fbb6ee5e6b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: shiftrelay_brief"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-18T11:19:55.135Z",
+   "from": "65f2e438edd282ffed0eedb6cdcb9e464b368eae2e812073d976ac1e6eb3121b",
+   "to": "8283c3d48a7dc18c8b21255d9d37867b118e7a8142c1eee61d3566b0b852906e",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide",
+   "name": "Lantern Lane",
+   "at": "2026-12-18T11:19:51.993Z",
+   "from": "fc2503390556e5f8256a608dfca8616bd0ef2bf24fa3b6c07448882efde148dd",
+   "to": "2492673b712bcb5e7e15fedaa1adda1385b58cf66db4e6f0ac5b7fabeae8927e",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-18T11:19:39.356Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://bezen-reader.netlify.app/bezen_reader",
+   "name": "BEZEN Reader",
+   "at": "2026-12-18T11:19:27.790Z",
+   "from": "e83dc0eea08b4508f3bb64b336d914888e5bdeff6c20430d663296dbb2b52b32",
+   "to": "eb65c052f9f41ea96914e57e75c6cbc69ba1506de2b4b93e73fd780d544b193d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_reading_checklist",
+    "agents edited: bezen_reader",
+    "new ways out: code website_get_reading_checklist (used by website_get_reading_checklist); bridge https://bezen-reader.netlify.app (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
    "name": "AgenticMesh Security Advisory Peer",
    "at": "2026-12-17T11:46:01.793Z",

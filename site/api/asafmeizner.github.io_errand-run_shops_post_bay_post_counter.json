@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://asafmeizner.github.io/errand-run/shops/post/bay_post_counter",
  "name": "Bay Post Counter (demo peer) Assistant",
- "checkedAt": "2026-12-17T11:45:35.511Z",
+ "checkedAt": "2026-12-18T11:23:39.830Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-bd5db299b9b323fb00562afccd234ebbf2d7fee484af9d79f8b6743106647814",
    "firstSeen": "2026-12-17T11:45:35.511Z",
-   "lastSeen": "2026-12-17T11:45:35.511Z"
+   "lastSeen": "2026-12-18T11:23:39.830Z"
   }
  ],
  "changedRecently": false,

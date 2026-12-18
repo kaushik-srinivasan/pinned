@@ -1,22 +1,28 @@
 {
  "networkUrl": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/evidence_gate",
  "name": "Evidence Gate",
- "checkedAt": "2026-12-17T11:44:38.176Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-18T11:23:08.527Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 16,
+  "passed": 15,
   "of": 17
  },
  "problems": [
   {
-   "check": "The network has two or more agents",
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_pipeline_state, website_list_evidence, website_get_diff_summary, website_request_approval, website_approve_stage, website_reject_stage, website_reset_demo",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "1 agent.",
-   "specSection": "6"
+   "detail": "Runs publisher code: website_get_pipeline_state, website_list_evidence, website_get_diff_summary, website_request_approval, website_approve_stage, website_reject_stage, website_reset_demo.",
+   "specSection": "2.2"
   }
  ],
  "waysOut": [
@@ -33,22 +39,85 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "code",
+   "agent": "website_get_pipeline_state",
+   "destination": "website_get_pipeline_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_evidence",
+   "destination": "website_list_evidence",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_diff_summary",
+   "destination": "website_get_diff_summary",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_request_approval",
+   "destination": "website_request_approval",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_approve_stage",
+   "destination": "website_approve_stage",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reject_stage",
+   "destination": "website_reject_stage",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reset_demo",
+   "destination": "website_reset_demo",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://zjungang462-netizen.github.io",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-3e6d0197fd8cd001e45707ecfc921839641cb36edc8e8279bc4a31575899edcd",
+ "fingerprint": "sha256-0753b586306a67c0e8564e63b3060d7cdd14ea190e71ecb21d61ade2e7e1fff6",
  "fingerprints": [
   {
    "fingerprint": "sha256-3e6d0197fd8cd001e45707ecfc921839641cb36edc8e8279bc4a31575899edcd",
    "firstSeen": "2026-11-30T16:30:02.286Z",
    "lastSeen": "2026-12-17T11:44:38.176Z"
+  },
+  {
+   "fingerprint": "sha256-0753b586306a67c0e8564e63b3060d7cdd14ea190e71ecb21d61ade2e7e1fff6",
+   "firstSeen": "2026-12-18T11:23:08.527Z",
+   "lastSeen": "2026-12-18T11:23:08.527Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/evidence_gate",
+   "name": "Evidence Gate",
+   "at": "2026-12-18T11:23:08.527Z",
+   "from": "3e6d0197fd8cd001e45707ecfc921839641cb36edc8e8279bc4a31575899edcd",
+   "to": "0753b586306a67c0e8564e63b3060d7cdd14ea190e71ecb21d61ade2e7e1fff6",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: evidence_auditor, gate_approver, website_get_pipeline_state, website_list_evidence, website_get_diff_summary, website_request_approval, website_approve_stage, website_reject_stage, website_reset_demo",
+    "agents edited: evidence_gate_assistant",
+    "new ways out: code website_get_pipeline_state (used by website_get_pipeline_state); code website_list_evidence (used by website_list_evidence); code website_get_diff_summary (used by website_get_diff_summary); code website_request_approval (used by website_request_approval); code website_approve_stage (used by website_approve_stage); code website_reject_stage (used by website_reject_stage); code website_reset_demo (used by website_reset_demo)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zjungang462-netizen.github.io_ai-pipeline-hackathon_evidence_gate.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

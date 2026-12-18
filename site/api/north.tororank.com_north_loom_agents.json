@@ -1,0 +1,96 @@
+{
+ "networkUrl": "https://north.tororank.com/north_loom_agents",
+ "name": "North Loom Assistant",
+ "checkedAt": "2026-12-18T11:25:30.339Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_site_info, website_search_content, website_read_content, website_search_products, website_get_cart, website_add_to_cart, website_set_cart_quantity, website_send_to_cart",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_site_info, website_search_content, website_read_content, website_search_products, website_get_cart, website_add_to_cart, website_set_cart_quantity, website_send_to_cart.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_site_info",
+   "destination": "website_get_site_info",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_content",
+   "destination": "website_search_content",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_read_content",
+   "destination": "website_read_content",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_products",
+   "destination": "website_search_products",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_cart",
+   "destination": "website_get_cart",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_to_cart",
+   "destination": "website_add_to_cart",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_cart_quantity",
+   "destination": "website_set_cart_quantity",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_send_to_cart",
+   "destination": "website_send_to_cart",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://north.tororank.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1e1e48bc92effcfb5dfd5b564985ad2e8f3e7a5d3f2a06347a8990738f5489e8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1e1e48bc92effcfb5dfd5b564985ad2e8f3e7a5d3f2a06347a8990738f5489e8",
+   "firstSeen": "2026-12-18T11:25:30.339Z",
+   "lastSeen": "2026-12-18T11:25:30.339Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/north.tororank.com_north_loom_agents.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

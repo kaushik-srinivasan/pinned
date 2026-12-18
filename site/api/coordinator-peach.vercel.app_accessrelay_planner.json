@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://coordinator-peach.vercel.app/accessrelay_planner",
  "name": "AccessRelay",
- "checkedAt": "2026-12-17T11:43:38.341Z",
+ "checkedAt": "2026-12-18T11:21:05.680Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-710c9ba834416671b0bce0edf32eafef1304e7d41618cf4c433e9e29bb52caf5",
    "firstSeen": "2026-12-16T01:13:37.557Z",
-   "lastSeen": "2026-12-17T11:43:38.341Z"
+   "lastSeen": "2026-12-18T11:21:05.680Z"
   }
  ],
  "changedRecently": false,

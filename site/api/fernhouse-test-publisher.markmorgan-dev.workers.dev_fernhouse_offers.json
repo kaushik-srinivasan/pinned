@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://fernhouse-test-publisher.markmorgan-dev.workers.dev/fernhouse_offers",
  "name": "Fernhouse (test publisher)",
- "checkedAt": "2026-12-17T11:46:41.680Z",
+ "checkedAt": "2026-12-18T11:24:56.695Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-f03efa0a2f6651402b5b94f3a581256a5b02db1756a318cb25247418e6af346f",
    "firstSeen": "2026-12-16T01:16:44.793Z",
-   "lastSeen": "2026-12-17T11:46:41.680Z"
+   "lastSeen": "2026-12-18T11:24:56.695Z"
   }
  ],
  "changedRecently": false,

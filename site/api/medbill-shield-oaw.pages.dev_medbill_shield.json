@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://medbill-shield-oaw.pages.dev/medbill_shield",
  "name": "MedBill Shield",
- "checkedAt": "2026-12-17T11:43:58.419Z",
+ "checkedAt": "2026-12-18T11:21:35.307Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -92,7 +92,7 @@
   {
    "fingerprint": "sha256-1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
    "firstSeen": "2026-12-17T11:43:58.419Z",
-   "lastSeen": "2026-12-17T11:43:58.419Z"
+   "lastSeen": "2026-12-18T11:21:35.307Z"
   }
  ],
  "changedRecently": false,

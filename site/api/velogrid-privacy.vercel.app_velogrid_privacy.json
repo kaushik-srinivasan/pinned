@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
  "name": "VeloGrid AdTech Privacy Assistant",
- "checkedAt": "2026-12-17T11:44:17.472Z",
+ "checkedAt": "2026-12-18T11:22:05.731Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -39,7 +39,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-7395b9d1ef64e2ae26a640bd1d65122f1649c59eed574ac3dbe0d4ab6aca8d06",
+ "fingerprint": "sha256-660229e9e0e13131d315c533581a34cfebf492879ec8008fe4dab2380a10b952",
  "fingerprints": [
   {
    "fingerprint": "sha256-9f5d04505924252767e784f9432e09e5b974e39b47e0bc19bb1a9c5428aacf86",
@@ -55,10 +55,28 @@
    "fingerprint": "sha256-7395b9d1ef64e2ae26a640bd1d65122f1649c59eed574ac3dbe0d4ab6aca8d06",
    "firstSeen": "2026-12-16T16:01:28.516Z",
    "lastSeen": "2026-12-17T11:44:17.472Z"
+  },
+  {
+   "fingerprint": "sha256-660229e9e0e13131d315c533581a34cfebf492879ec8008fe4dab2380a10b952",
+   "firstSeen": "2026-12-18T11:22:05.731Z",
+   "lastSeen": "2026-12-18T11:22:05.731Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "name": "VeloGrid AdTech Privacy Assistant",
+   "at": "2026-12-18T11:22:05.731Z",
+   "from": "7395b9d1ef64e2ae26a640bd1d65122f1649c59eed574ac3dbe0d4ab6aca8d06",
+   "to": "660229e9e0e13131d315c533581a34cfebf492879ec8008fe4dab2380a10b952",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: velogrid_privacy_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://velogrid-privacy.vercel.app/velogrid_privacy",
    "name": "VeloGrid AdTech Privacy Assistant",

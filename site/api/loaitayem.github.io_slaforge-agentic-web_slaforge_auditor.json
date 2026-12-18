@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://loaitayem.github.io/slaforge-agentic-web/slaforge_auditor",
  "name": "SLAForge — Cloud & Vendor SLA Breach Auditor",
- "checkedAt": "2026-12-17T11:46:26.349Z",
+ "checkedAt": "2026-12-18T11:24:40.911Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -92,7 +92,7 @@
   {
    "fingerprint": "sha256-37358c1e40bc64d2ed743000c000cccb8883e8df861f7c9526c99ddc65d9a478",
    "firstSeen": "2026-12-16T01:15:13.255Z",
-   "lastSeen": "2026-12-17T11:46:26.349Z"
+   "lastSeen": "2026-12-18T11:24:40.911Z"
   }
  ],
  "changedRecently": false,

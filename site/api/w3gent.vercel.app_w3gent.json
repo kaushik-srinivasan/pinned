@@ -1,0 +1,186 @@
+{
+ "networkUrl": "https://w3gent.vercel.app/w3gent",
+ "name": "W3GENT",
+ "checkedAt": "2026-12-18T11:21:39.680Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_workspace_state, website_list_activity, website_list_sites, website_inspect_site, website_list_connections, website_prepare_connection, website_save_connection, website_get_partner_links, website_search_index, website_list_capabilities, website_prepare_share, website_publish_share, website_revoke_share, website_find_watchable, website_watch_provider, website_prepare_watch, website_activate_watch, website_list_watches, website_pause_watch, website_list_public_watchable, website_start_watch",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_workspace_state, website_list_activity, website_list_sites, website_inspect_site, website_list_connections, website_prepare_connection, website_save_connection, website_get_partner_links, website_search_index, website_list_capabilities, website_prepare_share, website_publish_share, website_revoke_share, website_find_watchable, website_watch_provider, website_prepare_watch, website_activate_watch, website_list_watches, website_pause_watch, website_list_public_watchable, website_start_watch.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "network_specialist",
+   "destination": "https://voltparts-agentic.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "network_specialist",
+   "destination": "https://mendwell-agentic.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_workspace_state",
+   "destination": "website_get_workspace_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_activity",
+   "destination": "website_list_activity",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_sites",
+   "destination": "website_list_sites",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_inspect_site",
+   "destination": "website_inspect_site",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_connections",
+   "destination": "website_list_connections",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_prepare_connection",
+   "destination": "website_prepare_connection",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_save_connection",
+   "destination": "website_save_connection",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_partner_links",
+   "destination": "website_get_partner_links",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_index",
+   "destination": "website_search_index",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_capabilities",
+   "destination": "website_list_capabilities",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_prepare_share",
+   "destination": "website_prepare_share",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_publish_share",
+   "destination": "website_publish_share",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_revoke_share",
+   "destination": "website_revoke_share",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_watchable",
+   "destination": "website_find_watchable",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_watch_provider",
+   "destination": "website_watch_provider",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_prepare_watch",
+   "destination": "website_prepare_watch",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_activate_watch",
+   "destination": "website_activate_watch",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_watches",
+   "destination": "website_list_watches",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_pause_watch",
+   "destination": "website_pause_watch",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_public_watchable",
+   "destination": "website_list_public_watchable",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_start_watch",
+   "destination": "website_start_watch",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://w3gent.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
+   "firstSeen": "2026-12-18T11:21:39.680Z",
+   "lastSeen": "2026-12-18T11:21:39.680Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/w3gent.vercel.app_w3gent.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://promptbiblejp.github.io/hitokoto/hitokoto",
+ "name": "Hitokoto",
+ "checkedAt": "2026-12-18T11:21:47.543Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_study_state, website_find_phrases, website_save_phrase, website_unsave_phrase, website_start_quiz, website_check_answer, website_erase_study_record",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_study_state, website_find_phrases, website_save_phrase, website_unsave_phrase, website_start_quiz, website_check_answer, website_erase_study_record.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_study_state",
+   "destination": "website_get_study_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_phrases",
+   "destination": "website_find_phrases",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_save_phrase",
+   "destination": "website_save_phrase",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_unsave_phrase",
+   "destination": "website_unsave_phrase",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_start_quiz",
+   "destination": "website_start_quiz",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_answer",
+   "destination": "website_check_answer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_erase_study_record",
+   "destination": "website_erase_study_record",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://promptbiblejp.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-e18ef8f6b9664a0a271e4a629987514e8fe81ad87926d692a8244dfac7290724",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-e18ef8f6b9664a0a271e4a629987514e8fe81ad87926d692a8244dfac7290724",
+   "firstSeen": "2026-12-18T11:21:47.543Z",
+   "lastSeen": "2026-12-18T11:21:47.543Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/promptbiblejp.github.io_hitokoto_hitokoto.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ankommen-desk.pages.dev/arrival_desk",
  "name": "Ankommen arrival desk",
- "checkedAt": "2026-12-17T11:42:39.644Z",
+ "checkedAt": "2026-12-18T11:20:03.814Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -54,7 +54,7 @@
   {
    "fingerprint": "sha256-2a29e1c424e9721a20c23630d4f69ea31377feb09e7cc0e23bab89d2f04609af",
    "firstSeen": "2026-12-16T01:12:20.716Z",
-   "lastSeen": "2026-12-17T11:42:39.644Z"
+   "lastSeen": "2026-12-18T11:20:03.814Z"
   }
  ],
  "changedRecently": true,

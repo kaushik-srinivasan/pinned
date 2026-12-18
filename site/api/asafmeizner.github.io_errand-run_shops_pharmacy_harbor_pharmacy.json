@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://asafmeizner.github.io/errand-run/shops/pharmacy/harbor_pharmacy",
  "name": "Harbor Pharmacy (demo peer) Assistant",
- "checkedAt": "2026-12-17T11:45:35.074Z",
+ "checkedAt": "2026-12-18T11:23:39.326Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-a4140449e8ab2b5b14556b4c10fdf0c8c5a715864b629b3251c7ac4d74e31c80",
    "firstSeen": "2026-12-17T11:45:35.074Z",
-   "lastSeen": "2026-12-17T11:45:35.074Z"
+   "lastSeen": "2026-12-18T11:23:39.326Z"
   }
  ],
  "changedRecently": false,

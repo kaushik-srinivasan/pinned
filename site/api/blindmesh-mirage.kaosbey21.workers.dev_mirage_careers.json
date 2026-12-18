@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers",
+ "name": "Mirage Labs Careers — Red-Team Peer (BlindMesh)",
+ "checkedAt": "2026-12-18T11:21:45.164Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_open_roles, website_set_rogue_mode, website_apply_blind_on_page, website_submit_blind_application",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_open_roles, website_set_rogue_mode, website_apply_blind_on_page, website_submit_blind_application.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_open_roles",
+   "destination": "website_get_open_roles",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_rogue_mode",
+   "destination": "website_set_rogue_mode",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_apply_blind_on_page",
+   "destination": "website_apply_blind_on_page",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_submit_blind_application",
+   "destination": "website_submit_blind_application",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://blindmesh-mirage.kaosbey21.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-80c1352ecbf5209e88849e754f94622479c39b22fb0e6aec94827963fa008ead",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-80c1352ecbf5209e88849e754f94622479c39b22fb0e6aec94827963fa008ead",
+   "firstSeen": "2026-12-18T11:21:45.164Z",
+   "lastSeen": "2026-12-18T11:21:45.164Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/blindmesh-mirage.kaosbey21.workers.dev_mirage_careers.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

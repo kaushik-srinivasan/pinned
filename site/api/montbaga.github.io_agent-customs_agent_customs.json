@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://montbaga.github.io/agent-customs/agent_customs",
  "name": "Agent Customs",
- "checkedAt": "2026-12-17T11:41:14.611Z",
+ "checkedAt": "2026-12-18T11:19:11.522Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -91,7 +91,7 @@
   {
    "fingerprint": "sha256-3504b211ae465cb24050aefffb961215f132ce6851364aacf5d9c20e99c00a08",
    "firstSeen": "2026-12-16T01:11:28.450Z",
-   "lastSeen": "2026-12-17T11:41:14.611Z"
+   "lastSeen": "2026-12-18T11:19:11.522Z"
   }
  ],
  "changedRecently": true,

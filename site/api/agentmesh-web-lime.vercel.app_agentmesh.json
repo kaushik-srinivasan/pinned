@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://agentmesh-web-lime.vercel.app/agentmesh",
+ "name": "AgentMesh Web",
+ "checkedAt": "2026-12-18T11:24:52.057Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: discover_agents, negotiate_task, verify_guardrails.",
+   "specSection": "2.2"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "discover_agents",
+   "destination": "website_read",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "negotiate_task",
+   "destination": "website_write",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "verify_guardrails",
+   "destination": "website_read",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://agentmesh-web-lime.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-7381e517d25d8074cf00c32f0fedd0002d8318593e3c952db77543b9d130a084",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-7381e517d25d8074cf00c32f0fedd0002d8318593e3c952db77543b9d130a084",
+   "firstSeen": "2026-12-18T11:24:52.057Z",
+   "lastSeen": "2026-12-18T11:24:52.057Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agentmesh-web-lime.vercel.app_agentmesh.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

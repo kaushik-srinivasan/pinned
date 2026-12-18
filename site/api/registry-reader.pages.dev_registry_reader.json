@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://registry-reader.pages.dev/registry_reader",
  "name": "Registry Reader",
- "checkedAt": "2026-12-17T11:43:22.310Z",
+ "checkedAt": "2026-12-18T11:20:48.763Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-a8d308fd8cab3b1b916c2637deb3a24101c760392d9dc6462fc0019423132729",
    "firstSeen": "2026-12-12T20:46:00.271Z",
-   "lastSeen": "2026-12-17T11:43:22.310Z"
+   "lastSeen": "2026-12-18T11:20:48.763Z"
   }
  ],
  "changedRecently": false,

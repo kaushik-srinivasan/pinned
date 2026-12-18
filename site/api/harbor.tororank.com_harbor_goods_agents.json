@@ -1,45 +1,94 @@
 {
  "networkUrl": "https://harbor.tororank.com/harbor_goods_agents",
  "name": "Harbor Goods (Open Stall)",
- "checkedAt": "2026-12-17T11:43:52.378Z",
- "verdict": "cannot_call",
- "verdictText": "Can't be called",
- "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
- "reach": "unknown",
- "callableFromOtherSites": false,
+ "checkedAt": "2026-12-18T11:21:21.387Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 1,
-  "of": 5
+  "passed": 15,
+  "of": 17
  },
  "problems": [
   {
-   "check": "agent-manifest.json is readable at the site base",
+   "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "No readable manifest at https://harbor.tororank.com/agent-manifest.json.",
-   "specSection": "3.3"
+   "detail": "website_get_site_info, website_search_content, website_read_content, website_search_products, website_get_cart, website_add_to_cart, website_set_cart_quantity, website_send_to_cart",
+   "specSection": "2.1"
   },
   {
-   "check": "The manifest lists this exact network name with front_man and hocon",
-   "result": "fail",
-   "detail": "No manifest.",
-   "specSection": "3.2"
-  },
-  {
-   "check": "The network definition is readable and is plain JSON",
-   "result": "fail",
-   "detail": "The definition could not be read as JSON.",
-   "specSection": "3.3"
-  },
-  {
-   "check": "links.json is published",
+   "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "No readable links.json.",
-   "specSection": "3.3"
+   "detail": "Runs publisher code: website_get_site_info, website_search_content, website_read_content, website_search_products, website_get_cart, website_add_to_cart, website_set_cart_quantity, website_send_to_cart.",
+   "specSection": "2.2"
   }
  ],
- "waysOut": [],
- "fingerprint": null,
- "fingerprints": [],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_site_info",
+   "destination": "website_get_site_info",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_content",
+   "destination": "website_search_content",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_read_content",
+   "destination": "website_read_content",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_products",
+   "destination": "website_search_products",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_cart",
+   "destination": "website_get_cart",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_to_cart",
+   "destination": "website_add_to_cart",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_cart_quantity",
+   "destination": "website_set_cart_quantity",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_send_to_cart",
+   "destination": "website_send_to_cart",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://harbor.tororank.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-2b218d4d3923ee243986e21970f1e311bc1bec7001cbc2d0e8689d24aa4ce715",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-2b218d4d3923ee243986e21970f1e311bc1bec7001cbc2d0e8689d24aa4ce715",
+   "firstSeen": "2026-12-18T11:21:21.387Z",
+   "lastSeen": "2026-12-18T11:21:21.387Z"
+  }
+ ],
  "changedRecently": false,
  "changes": [],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/harbor.tororank.com_harbor_goods_agents.svg",

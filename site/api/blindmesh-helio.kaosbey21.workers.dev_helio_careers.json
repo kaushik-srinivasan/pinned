@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
+ "name": "Helio Climate Tech Careers (BlindMesh)",
+ "checkedAt": "2026-12-18T11:21:44.271Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_open_roles, website_filter_open_roles, website_apply_blind_on_page, website_submit_blind_application",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_open_roles, website_filter_open_roles, website_apply_blind_on_page, website_submit_blind_application.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_open_roles",
+   "destination": "website_get_open_roles",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_filter_open_roles",
+   "destination": "website_filter_open_roles",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_apply_blind_on_page",
+   "destination": "website_apply_blind_on_page",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_submit_blind_application",
+   "destination": "website_submit_blind_application",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://blindmesh-helio.kaosbey21.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1224126681e5f3d2c3f07b2a18069bf35075b254d2cb212bb253fc1d96b3ce23",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1224126681e5f3d2c3f07b2a18069bf35075b254d2cb212bb253fc1d96b3ce23",
+   "firstSeen": "2026-12-18T11:21:44.271Z",
+   "lastSeen": "2026-12-18T11:21:44.271Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/blindmesh-helio.kaosbey21.workers.dev_helio_careers.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

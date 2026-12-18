@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tariffledger-wujwo.netlify.app/tariff_ledger",
  "name": "TariffLedger",
- "checkedAt": "2026-12-17T11:43:57.820Z",
+ "checkedAt": "2026-12-18T11:21:38.247Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-c469fa2ff5ab42c2d75601b2ff8cfb582059a6e278165893f03ff273a5c446ff",
    "firstSeen": "2026-12-17T11:43:57.820Z",
-   "lastSeen": "2026-12-17T11:43:57.820Z"
+   "lastSeen": "2026-12-18T11:21:38.247Z"
   }
  ],
  "changedRecently": false,
