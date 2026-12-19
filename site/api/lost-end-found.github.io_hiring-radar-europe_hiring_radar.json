@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
  "name": "Hiring Radar Europe Assistant",
- "checkedAt": "2026-12-18T11:23:43.954Z",
+ "checkedAt": "2026-12-19T10:50:58.005Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -15,13 +15,13 @@
   {
    "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "website_get_site_state, website_search_jobs, website_show_search, website_save_job, website_remove_job, website_hiring_stats, website_company_profile",
+   "detail": "website_get_site_state, website_search_jobs, website_show_search, website_save_job, website_unsave_job, website_hiring_stats, website_company_profile",
    "specSection": "2.1"
   },
   {
    "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "Runs publisher code: website_get_site_state, website_search_jobs, website_show_search, website_save_job, website_remove_job, website_hiring_stats, website_company_profile.",
+   "detail": "Runs publisher code: website_get_site_state, website_search_jobs, website_show_search, website_save_job, website_unsave_job, website_hiring_stats, website_company_profile.",
    "specSection": "2.2"
   }
  ],
@@ -52,8 +52,8 @@
   },
   {
    "kind": "code",
-   "agent": "website_remove_job",
-   "destination": "website_remove_job",
+   "agent": "website_unsave_job",
+   "destination": "website_unsave_job",
    "what": "runs publisher code instead of published instructions"
   },
   {
@@ -75,16 +75,38 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
+ "fingerprint": "sha256-a300f4f9b7515180322cc2c0f3cc85102bc3033ca5d42c77dbaf7f11eb379d17",
  "fingerprints": [
   {
    "fingerprint": "sha256-4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
    "firstSeen": "2026-12-17T11:45:38.592Z",
    "lastSeen": "2026-12-18T11:23:43.954Z"
+  },
+  {
+   "fingerprint": "sha256-a300f4f9b7515180322cc2c0f3cc85102bc3033ca5d42c77dbaf7f11eb379d17",
+   "firstSeen": "2026-12-19T10:50:58.005Z",
+   "lastSeen": "2026-12-19T10:50:58.005Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
+   "name": "Hiring Radar Europe Assistant",
+   "at": "2026-12-19T10:50:58.005Z",
+   "from": "4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
+   "to": "a300f4f9b7515180322cc2c0f3cc85102bc3033ca5d42c77dbaf7f11eb379d17",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_unsave_job",
+    "agents removed: website_remove_job",
+    "agents edited: hiring_radar",
+    "new ways out: code website_unsave_job (used by website_unsave_job)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lost-end-found.github.io_hiring-radar-europe_hiring_radar.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

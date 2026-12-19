@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub",
  "name": "BlindMesh Candidate Vault Hub",
- "checkedAt": "2026-12-18T11:21:42.354Z",
+ "checkedAt": "2026-12-19T10:49:29.454Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -86,7 +86,7 @@
   {
    "fingerprint": "sha256-342959fb69ea2aec7b1c560efa569ec495029de897a4821f5bc48d3799bb43a4",
    "firstSeen": "2026-12-18T11:21:42.354Z",
-   "lastSeen": "2026-12-18T11:21:42.354Z"
+   "lastSeen": "2026-12-19T10:49:29.454Z"
   }
  ],
  "changedRecently": false,

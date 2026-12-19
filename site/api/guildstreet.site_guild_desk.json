@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://guildstreet.site/guild_desk",
  "name": "Guild Street",
- "checkedAt": "2026-12-18T11:21:03.998Z",
+ "checkedAt": "2026-12-19T10:48:56.538Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-3ca3ae38f45b2b8c8e1afa959c5c2d2626b006cecd95536c4e386a09cb257c74",
    "firstSeen": "2026-12-16T01:13:35.994Z",
-   "lastSeen": "2026-12-18T11:21:03.998Z"
+   "lastSeen": "2026-12-19T10:48:56.538Z"
   }
  ],
  "changedRecently": false,

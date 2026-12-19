@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://jm-03.github.io/mandate-desk/mandate_desk",
  "name": "Mandate Desk",
- "checkedAt": "2026-12-18T11:21:14.303Z",
+ "checkedAt": "2026-12-19T10:49:06.487Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -42,7 +42,7 @@
   {
    "fingerprint": "sha256-19287f59d6d955bffc430226c12618b7cf4beb32f6f90e949f1d1c09e8ab9d4a",
    "firstSeen": "2026-12-17T11:43:47.013Z",
-   "lastSeen": "2026-12-18T11:21:14.303Z"
+   "lastSeen": "2026-12-19T10:49:06.487Z"
   }
  ],
  "changedRecently": true,

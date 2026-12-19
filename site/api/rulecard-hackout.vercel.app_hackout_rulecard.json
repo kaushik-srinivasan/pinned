@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-hackout.vercel.app/hackout_rulecard",
  "name": "HackOut! 2027 · Unofficial Rulecard",
- "checkedAt": "2026-12-18T11:25:33.380Z",
+ "checkedAt": "2026-12-19T10:53:26.740Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -35,7 +35,7 @@
   {
    "fingerprint": "sha256-bc2a3be13c7ef65f6ab2c200f2eb57a06506bc419796bd3a1f556cc350d4920f",
    "firstSeen": "2026-12-16T01:16:51.488Z",
-   "lastSeen": "2026-12-18T11:25:33.380Z"
+   "lastSeen": "2026-12-19T10:53:26.740Z"
   }
  ],
  "changedRecently": true,

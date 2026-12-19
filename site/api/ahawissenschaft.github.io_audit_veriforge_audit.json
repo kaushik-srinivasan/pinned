@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ahawissenschaft.github.io/audit/veriforge_audit",
  "name": "VeriForge Audit",
- "checkedAt": "2026-12-18T11:21:46.841Z",
+ "checkedAt": "2026-12-19T10:49:33.867Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-6fd8bbc334fd6d29fb7293a4328740d8054bc73cf02300f41c65e17d665f635b",
    "firstSeen": "2026-12-18T11:21:46.841Z",
-   "lastSeen": "2026-12-18T11:21:46.841Z"
+   "lastSeen": "2026-12-19T10:49:33.867Z"
   }
  ],
  "changedRecently": false,

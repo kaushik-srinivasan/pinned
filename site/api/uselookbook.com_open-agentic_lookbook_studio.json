@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://uselookbook.com/open-agentic/lookbook_studio",
  "name": "Lookbook Open Agentic Portrait Studio",
- "checkedAt": "2026-12-18T11:21:12.124Z",
+ "checkedAt": "2026-12-19T10:49:04.228Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
    "firstSeen": "2026-12-16T01:13:46.197Z",
-   "lastSeen": "2026-12-18T11:21:12.124Z"
+   "lastSeen": "2026-12-19T10:49:04.228Z"
   }
  ],
  "changedRecently": false,

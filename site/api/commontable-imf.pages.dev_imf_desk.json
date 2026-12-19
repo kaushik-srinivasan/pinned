@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://commontable-imf.pages.dev/imf_desk",
  "name": "CommonTable IMF desk",
- "checkedAt": "2026-12-18T11:20:16.952Z",
+ "checkedAt": "2026-12-19T10:48:10.095Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -27,16 +27,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-669eee78982f9dcc8b2a66c6fa9be5879226eb0040dd6a000ff6c75d616e7ac0",
+ "fingerprint": "sha256-202faa3fa828a453399e005a60ef847026ca3912699c8c82af15f49dc92c5db8",
  "fingerprints": [
   {
    "fingerprint": "sha256-669eee78982f9dcc8b2a66c6fa9be5879226eb0040dd6a000ff6c75d616e7ac0",
    "firstSeen": "2026-12-03T23:21:18.799Z",
    "lastSeen": "2026-12-18T11:20:16.952Z"
+  },
+  {
+   "fingerprint": "sha256-202faa3fa828a453399e005a60ef847026ca3912699c8c82af15f49dc92c5db8",
+   "firstSeen": "2026-12-19T10:48:10.095Z",
+   "lastSeen": "2026-12-19T10:48:10.095Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://commontable-imf.pages.dev/imf_desk",
+   "name": "CommonTable IMF desk",
+   "at": "2026-12-19T10:48:10.095Z",
+   "from": "669eee78982f9dcc8b2a66c6fa9be5879226eb0040dd6a000ff6c75d616e7ac0",
+   "to": "202faa3fa828a453399e005a60ef847026ca3912699c8c82af15f49dc92c5db8",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: imf_desk"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/commontable-imf.pages.dev_imf_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

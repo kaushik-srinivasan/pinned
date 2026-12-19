@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://w3gent.vercel.app/w3gent",
  "name": "W3GENT",
- "checkedAt": "2026-12-18T11:21:39.680Z",
+ "checkedAt": "2026-12-19T10:49:27.273Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -171,16 +171,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
+ "fingerprint": "sha256-e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
  "fingerprints": [
   {
    "fingerprint": "sha256-65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
    "firstSeen": "2026-12-18T11:21:39.680Z",
    "lastSeen": "2026-12-18T11:21:39.680Z"
+  },
+  {
+   "fingerprint": "sha256-e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
+   "firstSeen": "2026-12-19T10:49:27.273Z",
+   "lastSeen": "2026-12-19T10:49:27.273Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://w3gent.vercel.app/w3gent",
+   "name": "W3GENT",
+   "at": "2026-12-19T10:49:27.273Z",
+   "from": "65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
+   "to": "e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: front_coordinator"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/w3gent.vercel.app_w3gent.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

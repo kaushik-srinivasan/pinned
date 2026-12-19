@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://museum-five-sable.vercel.app/museum_access",
  "name": "AccessRelay Museum Assistant",
- "checkedAt": "2026-12-18T11:25:54.188Z",
+ "checkedAt": "2026-12-19T10:53:44.659Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-173f5cf749f084f944108b5d9845e1aab8907238e5c7f15463c279139dbc10f6",
    "firstSeen": "2026-12-16T01:17:17.746Z",
-   "lastSeen": "2026-12-18T11:25:54.188Z"
+   "lastSeen": "2026-12-19T10:53:44.659Z"
   }
  ],
  "changedRecently": false,

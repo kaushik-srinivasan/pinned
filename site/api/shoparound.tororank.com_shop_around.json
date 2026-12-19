@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://shoparound.tororank.com/shop_around",
  "name": "Shop Around",
- "checkedAt": "2026-12-18T11:21:17.746Z",
+ "checkedAt": "2026-12-19T10:49:09.773Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -69,16 +69,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-c74ead333eca98b9e9de54969757c2685cb529e3a1261dd74fc0945c53763b78",
+ "fingerprint": "sha256-b3195a2701e88a675fde5a2b9277b6ce955790785171219d9abbcebf956c8cfc",
  "fingerprints": [
   {
    "fingerprint": "sha256-c74ead333eca98b9e9de54969757c2685cb529e3a1261dd74fc0945c53763b78",
    "firstSeen": "2026-12-18T11:21:17.746Z",
    "lastSeen": "2026-12-18T11:21:17.746Z"
+  },
+  {
+   "fingerprint": "sha256-b3195a2701e88a675fde5a2b9277b6ce955790785171219d9abbcebf956c8cfc",
+   "firstSeen": "2026-12-19T10:49:09.773Z",
+   "lastSeen": "2026-12-19T10:49:09.773Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://shoparound.tororank.com/shop_around",
+   "name": "Shop Around",
+   "at": "2026-12-19T10:49:09.773Z",
+   "from": "c74ead333eca98b9e9de54969757c2685cb529e3a1261dd74fc0945c53763b78",
+   "to": "b3195a2701e88a675fde5a2b9277b6ce955790785171219d9abbcebf956c8cfc",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: shopping_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/shoparound.tororank.com_shop_around.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

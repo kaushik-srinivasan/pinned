@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://sally-gaohuang.github.io/hanzi-tutor/hanzi_laoshi",
  "name": "Hanzi Tutor Assistant",
- "checkedAt": "2026-12-18T11:23:44.856Z",
+ "checkedAt": "2026-12-19T10:51:00.048Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -31,7 +31,7 @@
   {
    "fingerprint": "sha256-e3ac649931c330d3448ccd63593f3dc3d5a4ca7e3bea83a9c9ab0dd08f711eba",
    "firstSeen": "2026-12-17T11:45:39.456Z",
-   "lastSeen": "2026-12-18T11:23:44.856Z"
+   "lastSeen": "2026-12-19T10:51:00.048Z"
   }
  ],
  "changedRecently": false,

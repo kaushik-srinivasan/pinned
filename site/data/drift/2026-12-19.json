@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-19",
+ "crawls": 1,
+ "counted": 25,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
+   "name": "Hiring Radar Europe Assistant",
+   "origin": "https://lost-end-found.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_unsave_job"
+    },
+    {
+     "kind": "agent_removed",
+     "text": "agents removed: website_remove_job"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: hiring_radar"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_unsave_job"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: code website_remove_job"
+    }
+   ],
+   "fromSha": "4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
+   "toSha": "a300f4f9b7515180322cc2c0f3cc85102bc3033ca5d42c77dbaf7f11eb379d17"
+  },
+  {
+   "networkUrl": "https://shambalink.codewitheugene.top/shambalink",
+   "name": "ShambaLink",
+   "origin": "https://shambalink.codewitheugene.top",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: shamba_agent, reservation_desk, website_get_need_state, website_set_need, website_record_quotes, website_get_public_dealer_reference, website_confirm_reservation, website_record_receipt (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "3faa6f0241868a7accae203d2690cf9aa93f87cf37216b90fae4fca921b34c52"
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "origin": "https://scilab-12-368646961693.asia-southeast1.run.app",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 14 agents: SciLab_Front_Coordinator, Physics_Simulator_Agent, Chemistry_Titration_Agent, Calculation_Verifier_Agent, Journal_Scribe_Agent, Adaptive_Learning_Agent, website_list_practicals, website_get_practical_protocol, website_calculate_lab_reading, website_check_color_reaction, website_open_practical_simulator, website_get_student_progress_summary, website_recommend_next_experiment, website_record_verified_note (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e"
+  },
+  {
+   "networkUrl": "https://sokorelay.pages.dev/soko_buyer",
+   "name": "SokoRelay Procurement Desk",
+   "origin": "https://sokorelay.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: soko_buyer_front, soko_order_dispatcher, website_get_buyer_state, website_set_basket, website_audit_and_plan_split, website_stage_purchase_order (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "7247e2836487e6c63090e7fd9501633c6482e6db539e42ba383c2f9252a2456d"
+  },
+  {
+   "networkUrl": "https://mzigo-oracle.pages.dev/mzigo_oracle",
+   "name": "Mzigo Price Oracle",
+   "origin": "https://mzigo-oracle.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: mzigo_oracle_front, website_get_oracle_overview, website_list_markets, website_get_market_benchmark, website_check_quote_fairness, website_get_county_watchlist (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "67fec1fb14f575c578088aca4d89ea48271e609dc9b8a14d92e4c7a1becab617"
+  },
+  {
+   "networkUrl": "https://rift-coop.pages.dev/rift_coop",
+   "name": "Rift Valley Grain & Livestock Co-op",
+   "origin": "https://rift-coop.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: rift_coop_front, website_get_catalog, website_quote_lot, website_reserve_lot (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "a572d854978b5868dcd4d94ebd25635de57d7c43083996e30df4d1e6a899ba1e"
+  },
+  {
+   "networkUrl": "https://coastal-depot.pages.dev/coastal_depot",
+   "name": "Coastal & ASAL Supply Depot",
+   "origin": "https://coastal-depot.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: coastal_depot_front, website_get_catalog, website_quote_lot, website_reserve_lot (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "d60af2b64897af4d8d5b4e9235579c875949aaf9b027a997bcf2f18592b4dbb0"
+  },
+  {
+   "networkUrl": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
+   "name": "OCTOPUS Chaos Lab",
+   "origin": "https://ari-octopus.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 12 agents: octopus_frontman, chaos_director, homeostasis_auditor, receipt_verifier, peer_resilience_prober, website_get_organism_state, website_inject_chaos_fault, website_verify_receipt_chain, website_simulate_receipt_tamper, website_probe_peer_site, website_pull_emergency_halt, website_authorize_grant_recovery (found through: proposed for the public list in pull request #285)"
+    }
+   ],
+   "toSha": "16a38aa073f14ad49e3edb475886fe0aaddce138f7677712ef05862fec3013a5"
+  },
+  {
+   "networkUrl": "https://eldoret.shambalink.codewitheugene.top/eldoret_farm_inputs",
+   "name": "Eldoret Farm Inputs",
+   "origin": "https://eldoret.shambalink.codewitheugene.top",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: eldoret_farm_desk, website_get_price_book, website_quote, website_reserve_stock (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "e96b2e575252e42e9a6f6b581e9c2fa2c77a98b4c44d989cf182d2ae3cd57bea"
+  },
+  {
+   "networkUrl": "https://tqthinh704.github.io/trademesh-web/carrier/pacificline_carrier",
+   "name": "PacificLine Freight Assistant",
+   "origin": "https://tqthinh704.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: pacificline_assistant, website_get_carrier_state, website_search_sailings, website_select_sailing, website_reserve_container_slot (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "4bfba9f85d1cb54341fa89c2dec02fd415dee8bb4302299f6fdcd364070158f9"
+  },
+  {
+   "networkUrl": "https://tqthinh704.github.io/trademesh-web/customs/asean_customs",
+   "name": "ASEAN Customs Desk Assistant",
+   "origin": "https://tqthinh704.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: customs_assistant, website_get_customs_state, website_calculate_duty, website_draft_clearance_dossier, website_file_customs_precheck (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "76afdc4d13608d04ffc496fb493090f70594abccdbfd19a9b1031f021917a9c6"
+  },
+  {
+   "networkUrl": "https://tqthinh704.github.io/trademesh-web/trademesh_desk",
+   "name": "TradeMesh Export Desk Assistant",
+   "origin": "https://tqthinh704.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: trademesh_concierge, booking_specialist, compliance_coordinator, website_get_desk_state, website_quote_shipment, website_add_shipment_leg, website_place_shipment_booking, website_cancel_shipment_booking (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "da43c0ecadedbd998cb1f794808d398b8ce1b1310eeb6e6cdf935bfa46f30c26"
+  },
+  {
+   "networkUrl": "https://keiruff.github.io/civicspan-opportunity-navigator/civicspan_navigator",
+   "name": "CivicSpan Opportunity Navigator",
+   "origin": "https://keiruff.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: navigator, opportunity_analyst, readiness_reviewer, bid_planner, website_read_workspace, website_read_opportunity (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "0e7373936cb7a4dfe4222913884abfe55c49e2c36b6804eaf5f4cb260aa327e6"
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "name": "SciLab 12 — Open Agentic Science Laboratory",
+   "origin": "https://scilab-12-368646961693.asia-southeast1.run.app",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 14 agents: SciLab_Front_Coordinator, Physics_Simulator_Agent, Chemistry_Titration_Agent, Calculation_Verifier_Agent, Journal_Scribe_Agent, Adaptive_Learning_Agent, website_list_practicals, website_get_practical_protocol, website_calculate_lab_reading, website_check_color_reaction, website_open_practical_simulator, website_get_student_progress_summary, website_recommend_next_experiment, website_record_verified_note (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e"
+  },
+  {
+   "networkUrl": "https://kitale.shambalink.codewitheugene.top/kitale_agro",
+   "name": "Kitale Agro Supplies",
+   "origin": "https://kitale.shambalink.codewitheugene.top",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: kitale_agro_desk, website_get_price_book, website_quote, website_reserve_stock (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "19eae26f949c59806c0fcf9488a4393eaa9dd917b161b82ae3c6e7b804d0d52e"
+  },
+  {
+   "networkUrl": "https://molo.shambalink.codewitheugene.top/molo_seed_feed",
+   "name": "Molo Seed and Feed",
+   "origin": "https://molo.shambalink.codewitheugene.top",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: molo_seed_desk, website_get_price_book, website_quote, website_reserve_stock (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3"
+  },
+  {
+   "networkUrl": "https://commontable-occ.pages.dev/occ_desk",
+   "name": "CommonTable official creditors desk",
+   "origin": "https://commontable-occ.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: occ_desk"
+    }
+   ],
+   "fromSha": "19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
+   "toSha": "783c1c57844fe2198e82bcae3b0df65a7787e328f607472bc0c6da9965833f99"
+  },
+  {
+   "networkUrl": "https://commontable-bondholders.pages.dev/bondholders_desk",
+   "name": "CommonTable bondholders desk",
+   "origin": "https://commontable-bondholders.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: bondholders_desk"
+    }
+   ],
+   "fromSha": "5d18d765333d8f95320b368b72d8a832bf0e28f580ed251d20359e4d8f12b9c6",
+   "toSha": "f81ad06f7a968c4c2b94f8c4c1b96b20a74418b59a01330c8314dfc4b7b66b78"
+  },
+  {
+   "networkUrl": "https://commontable-ethiopia.pages.dev/ministry_desk",
+   "name": "CommonTable Ethiopia desk",
+   "origin": "https://commontable-ethiopia.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: ministry_desk"
+    }
+   ],
+   "fromSha": "57f20b03c77ab033d138671bac863160ae5daa2ddcc3de247b9b2736f280d2a9",
+   "toSha": "5cd320b2853acc04f42dc202a8be7dd4962a168a7a078d764a81c522931146bd"
+  },
+  {
+   "networkUrl": "https://commontable-imf.pages.dev/imf_desk",
+   "name": "CommonTable IMF desk",
+   "origin": "https://commontable-imf.pages.dev",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: imf_desk"
+    }
+   ],
+   "fromSha": "669eee78982f9dcc8b2a66c6fa9be5879226eb0040dd6a000ff6c75d616e7ac0",
+   "toSha": "202faa3fa828a453399e005a60ef847026ca3912699c8c82af15f49dc92c5db8"
+  },
+  {
+   "networkUrl": "https://shoparound.tororank.com/shop_around",
+   "name": "Shop Around",
+   "origin": "https://shoparound.tororank.com",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shopping_assistant"
+    }
+   ],
+   "fromSha": "c74ead333eca98b9e9de54969757c2685cb529e3a1261dd74fc0945c53763b78",
+   "toSha": "b3195a2701e88a675fde5a2b9277b6ce955790785171219d9abbcebf956c8cfc"
+  },
+  {
+   "networkUrl": "https://w3gent.vercel.app/w3gent",
+   "name": "W3GENT",
+   "origin": "https://w3gent.vercel.app",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: front_coordinator"
+    }
+   ],
+   "fromSha": "65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
+   "toSha": "e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de"
+  },
+  {
+   "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
+   "name": "VoltParts",
+   "origin": "https://voltparts-agentic.vercel.app",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: parts_assistant"
+    }
+   ],
+   "fromSha": "44180daab0a13ab0f7c227068756c198f403e6815b79420323b0203dad8a6776",
+   "toSha": "a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624"
+  },
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "origin": "https://mendwell-agentic.vercel.app",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: repair_assistant"
+    }
+   ],
+   "fromSha": "8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
+   "toSha": "eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-19T10:54:05.152Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "8283c3d48a7dc18c8b21255d9d37867b118e7a8142c1eee61d3566b0b852906e",
+   "toSha": "5c9c47b42ffe9eaf1c9479b52524a17c96360eee3047e762d1be03a5c5d157a0"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://machmoon.github.io/speciate/speciate_lab",
+   "name": "Speciate",
+   "at": "2026-12-19T10:54:05.152Z",
+   "state": "unreadable",
+   "own": false
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

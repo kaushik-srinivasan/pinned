@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://replication-desk.pages.dev/replication_desk",
  "name": "Replication Desk",
- "checkedAt": "2026-12-18T11:21:09.865Z",
+ "checkedAt": "2026-12-19T10:49:02.132Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-ee99ef914974a26036a6de534299042602bb2222bed8715889ee80ca38963e6f",
    "firstSeen": "2026-12-16T01:13:43.124Z",
-   "lastSeen": "2026-12-18T11:21:09.865Z"
+   "lastSeen": "2026-12-19T10:49:02.132Z"
   }
  ],
  "changedRecently": false,

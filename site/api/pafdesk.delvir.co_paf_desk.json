@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pafdesk.delvir.co/paf_desk",
  "name": "PAF Desk",
- "checkedAt": "2026-12-18T11:21:13.633Z",
+ "checkedAt": "2026-12-19T10:49:05.854Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-dd04861a060aae484a5627d918e155296cb0371dc7c5dfaac5e0453e6226ab15",
    "firstSeen": "2026-12-16T01:13:48.107Z",
-   "lastSeen": "2026-12-18T11:21:13.633Z"
+   "lastSeen": "2026-12-19T10:49:05.854Z"
   }
  ],
  "changedRecently": false,

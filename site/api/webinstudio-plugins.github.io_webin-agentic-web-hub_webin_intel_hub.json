@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
  "name": "Webin Agentic Intel Hub",
- "checkedAt": "2026-12-18T11:20:49.901Z",
+ "checkedAt": "2026-12-19T10:48:42.234Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -86,7 +86,7 @@
   {
    "fingerprint": "sha256-bd8aa00d40c12341314a8f419e7d29bb619ca3b879cb6efb385693057053a59f",
    "firstSeen": "2026-12-13T20:01:22.225Z",
-   "lastSeen": "2026-12-18T11:20:49.901Z"
+   "lastSeen": "2026-12-19T10:48:42.234Z"
   }
  ],
  "changedRecently": false,

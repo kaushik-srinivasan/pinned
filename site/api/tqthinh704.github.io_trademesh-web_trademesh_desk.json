@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://tqthinh704.github.io/trademesh-web/trademesh_desk",
+ "name": "TradeMesh Export Desk Assistant",
+ "checkedAt": "2026-12-19T10:51:36.122Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_desk_state, website_quote_shipment, website_add_shipment_leg, website_place_shipment_booking, website_cancel_shipment_booking",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_desk_state, website_quote_shipment, website_add_shipment_leg, website_place_shipment_booking, website_cancel_shipment_booking.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "trademesh_concierge",
+   "destination": "https://tqthinh704.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "trademesh_concierge",
+   "destination": "https://tqthinh704.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_desk_state",
+   "destination": "website_get_desk_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_quote_shipment",
+   "destination": "website_quote_shipment",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_shipment_leg",
+   "destination": "website_add_shipment_leg",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_place_shipment_booking",
+   "destination": "website_place_shipment_booking",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_cancel_shipment_booking",
+   "destination": "website_cancel_shipment_booking",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://tqthinh704.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-da43c0ecadedbd998cb1f794808d398b8ce1b1310eeb6e6cdf935bfa46f30c26",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-da43c0ecadedbd998cb1f794808d398b8ce1b1310eeb6e6cdf935bfa46f30c26",
+   "firstSeen": "2026-12-19T10:51:36.122Z",
+   "lastSeen": "2026-12-19T10:51:36.122Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/tqthinh704.github.io_trademesh-web_trademesh_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

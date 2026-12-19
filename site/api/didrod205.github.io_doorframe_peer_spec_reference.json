@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://didrod205.github.io/doorframe/peer/spec_reference",
  "name": "Doorframe spec reference",
- "checkedAt": "2026-12-18T11:25:07.449Z",
+ "checkedAt": "2026-12-19T10:53:01.801Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-3d2392ed371f62572101b45886fa8202702910073a9769cf2dad0b2666e389dc",
    "firstSeen": "2026-12-18T11:25:07.449Z",
-   "lastSeen": "2026-12-18T11:25:07.449Z"
+   "lastSeen": "2026-12-19T10:53:01.801Z"
   }
  ],
  "changedRecently": false,

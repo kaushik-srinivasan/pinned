@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
  "name": "VoltParts",
- "checkedAt": "2026-12-18T11:21:40.607Z",
+ "checkedAt": "2026-12-19T10:49:27.927Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -69,16 +69,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-44180daab0a13ab0f7c227068756c198f403e6815b79420323b0203dad8a6776",
+ "fingerprint": "sha256-a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624",
  "fingerprints": [
   {
    "fingerprint": "sha256-44180daab0a13ab0f7c227068756c198f403e6815b79420323b0203dad8a6776",
    "firstSeen": "2026-12-18T11:21:40.607Z",
    "lastSeen": "2026-12-18T11:21:40.607Z"
+  },
+  {
+   "fingerprint": "sha256-a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624",
+   "firstSeen": "2026-12-19T10:49:27.927Z",
+   "lastSeen": "2026-12-19T10:49:27.927Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
+   "name": "VoltParts",
+   "at": "2026-12-19T10:49:27.927Z",
+   "from": "44180daab0a13ab0f7c227068756c198f403e6815b79420323b0203dad8a6776",
+   "to": "a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: parts_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/voltparts-agentic.vercel.app_parts_supply.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

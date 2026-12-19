@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rudimentall1.github.io/gatekeeper/gatekeeper_desk",
  "name": "Gatekeeper Desk",
- "checkedAt": "2026-12-18T11:26:02.486Z",
+ "checkedAt": "2026-12-19T10:53:56.096Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-3e0bda4b2eb221edd95b5be07e5c16cfd765484d99c09e3897a70baacb6ab46c",
    "firstSeen": "2026-12-17T11:47:29.440Z",
-   "lastSeen": "2026-12-18T11:26:02.486Z"
+   "lastSeen": "2026-12-19T10:53:56.096Z"
   }
  ],
  "changedRecently": false,

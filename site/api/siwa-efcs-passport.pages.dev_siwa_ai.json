@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://siwa-efcs-passport.pages.dev/siwa_ai",
  "name": "Siwa AI",
- "checkedAt": "2026-12-18T11:24:37.685Z",
+ "checkedAt": "2026-12-19T10:52:31.550Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-c5a9a208a7c9bf4e30357d660fca193cc6dc36bc982bd81ce7935b874a33a5e1",
    "firstSeen": "2026-12-18T11:24:37.685Z",
-   "lastSeen": "2026-12-18T11:24:37.685Z"
+   "lastSeen": "2026-12-19T10:52:31.550Z"
   }
  ],
  "changedRecently": false,

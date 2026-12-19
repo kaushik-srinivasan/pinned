@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://anayamanik34-art.github.io/access-day/access_day_planner",
  "name": "Access Day Planner",
- "checkedAt": "2026-12-18T11:22:27.577Z",
+ "checkedAt": "2026-12-19T10:50:19.264Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -116,7 +116,7 @@
   {
    "fingerprint": "sha256-a6425f676ac34fe2da2ddc33f5dba060414ac4303901894ef2b0d3d61f5a746a",
    "firstSeen": "2026-12-16T01:14:36.509Z",
-   "lastSeen": "2026-12-18T11:22:27.577Z"
+   "lastSeen": "2026-12-19T10:50:19.264Z"
   }
  ],
  "changedRecently": false,

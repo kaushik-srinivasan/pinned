@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
  "name": "Demo Lender (Fictional)",
- "checkedAt": "2026-12-18T11:20:54.403Z",
+ "checkedAt": "2026-12-19T10:48:46.758Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -73,7 +73,7 @@
   {
    "fingerprint": "sha256-89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
    "firstSeen": "2026-12-17T11:43:27.717Z",
-   "lastSeen": "2026-12-18T11:20:54.403Z"
+   "lastSeen": "2026-12-19T10:48:46.758Z"
   }
  ],
  "changedRecently": true,

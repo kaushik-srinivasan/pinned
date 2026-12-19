@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rewaskc02-lang.github.io/repair-desk-agentic-web/repair_desk",
  "name": "Repair Desk",
- "checkedAt": "2026-12-18T11:24:45.779Z",
+ "checkedAt": "2026-12-19T10:52:39.552Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-9d5b2f961837af467058a4b131079ccea2e187d18779f402608e6e42ef16a01b",
    "firstSeen": "2026-12-16T01:16:34.200Z",
-   "lastSeen": "2026-12-18T11:24:45.779Z"
+   "lastSeen": "2026-12-19T10:52:39.552Z"
   }
  ],
  "changedRecently": false,

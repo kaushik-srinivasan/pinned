@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://beaaan.github.io/agenttrust-mesh/templates/%3Cnetwork_name%3E",
  "name": "<Site name> Assistant",
- "checkedAt": "2026-12-18T11:26:00.827Z",
+ "checkedAt": "2026-12-19T10:53:53.980Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://fixworks.onrender.com/fixworks_network",
  "name": "FixWorks",
- "checkedAt": "2026-12-18T11:21:25.072Z",
+ "checkedAt": "2026-12-19T10:49:16.676Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-dacf743a74fd3ec04e1330fa64441c242b51d533957e3f16b6dcf92155f0c057",
    "firstSeen": "2026-12-16T01:13:57.930Z",
-   "lastSeen": "2026-12-18T11:21:25.072Z"
+   "lastSeen": "2026-12-19T10:49:16.676Z"
   }
  ],
  "changedRecently": false,

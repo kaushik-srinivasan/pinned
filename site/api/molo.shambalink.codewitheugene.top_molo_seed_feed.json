@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://molo.shambalink.codewitheugene.top/molo_seed_feed",
+ "name": "Molo Seed and Feed",
+ "checkedAt": "2026-12-19T10:53:20.974Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_price_book, website_quote, website_reserve_stock",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_price_book, website_quote, website_reserve_stock.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_price_book",
+   "destination": "website_get_price_book",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_quote",
+   "destination": "website_quote",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reserve_stock",
+   "destination": "website_reserve_stock",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://molo.shambalink.codewitheugene.top",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3",
+   "firstSeen": "2026-12-19T10:53:20.974Z",
+   "lastSeen": "2026-12-19T10:53:20.974Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/molo.shambalink.codewitheugene.top_molo_seed_feed.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

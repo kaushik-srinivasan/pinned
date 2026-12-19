@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://openscout.nuelbuilds.dev/openscout_node",
  "name": "OpenScout Agentic Web Node",
- "checkedAt": "2026-12-18T11:23:19.313Z",
+ "checkedAt": "2026-12-19T10:51:14.219Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-ff183928de0c7cc06680c19cce6f44098f02a7507b3753ae71942feb251bbeaf",
    "firstSeen": "2026-12-16T01:14:22.074Z",
-   "lastSeen": "2026-12-18T11:23:19.313Z"
+   "lastSeen": "2026-12-19T10:51:14.219Z"
   }
  ],
  "changedRecently": false,

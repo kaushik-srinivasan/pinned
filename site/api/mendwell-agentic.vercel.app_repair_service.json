@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
  "name": "Mendwell",
- "checkedAt": "2026-12-18T11:21:41.429Z",
+ "checkedAt": "2026-12-19T10:49:28.626Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -75,16 +75,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
+ "fingerprint": "sha256-eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
  "fingerprints": [
   {
    "fingerprint": "sha256-8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
    "firstSeen": "2026-12-18T11:21:41.429Z",
    "lastSeen": "2026-12-18T11:21:41.429Z"
+  },
+  {
+   "fingerprint": "sha256-eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
+   "firstSeen": "2026-12-19T10:49:28.626Z",
+   "lastSeen": "2026-12-19T10:49:28.626Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "at": "2026-12-19T10:49:28.626Z",
+   "from": "8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
+   "to": "eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: repair_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/mendwell-agentic.vercel.app_repair_service.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

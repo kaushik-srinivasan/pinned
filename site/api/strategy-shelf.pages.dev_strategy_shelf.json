@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://strategy-shelf.pages.dev/strategy_shelf",
  "name": "Strategy shelf (demo)",
- "checkedAt": "2026-12-18T11:21:11.305Z",
+ "checkedAt": "2026-12-19T10:49:03.514Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -55,7 +55,7 @@
   {
    "fingerprint": "sha256-e3c7c5f26a9aaabfe96ac3cc36ca1226f3aaae4f79f98a821af51d2b63e4b524",
    "firstSeen": "2026-12-16T16:00:34.115Z",
-   "lastSeen": "2026-12-18T11:21:11.305Z"
+   "lastSeen": "2026-12-19T10:49:03.514Z"
   }
  ],
  "changedRecently": true,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://didrod205.github.io/doorframe/doorframe_desk",
  "name": "Doorframe",
- "checkedAt": "2026-12-18T11:24:52.898Z",
+ "checkedAt": "2026-12-19T10:52:47.814Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-c5419b1c4c5515d0f8d08eeb52014ff84a93b6c9a6e4d7d1827fc33e70d57aa6",
    "firstSeen": "2026-12-18T11:24:52.898Z",
-   "lastSeen": "2026-12-18T11:24:52.898Z"
+   "lastSeen": "2026-12-19T10:52:47.814Z"
   }
  ],
  "changedRecently": false,

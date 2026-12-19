@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
  "name": "CMS Rate Oracle",
- "checkedAt": "2026-12-18T11:21:36.232Z",
+ "checkedAt": "2026-12-19T10:49:23.110Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
    "firstSeen": "2026-12-17T11:43:59.019Z",
-   "lastSeen": "2026-12-18T11:21:36.232Z"
+   "lastSeen": "2026-12-19T10:49:23.110Z"
   }
  ],
  "changedRecently": false,

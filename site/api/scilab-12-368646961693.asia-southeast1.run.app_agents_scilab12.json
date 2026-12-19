@@ -1,0 +1,120 @@
+{
+ "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+ "name": "SciLab 12",
+ "checkedAt": "2026-12-19T10:49:38.205Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 8,
+  "of": 14
+ },
+ "problems": [
+  {
+   "check": "agent-manifest.json is readable at the site base",
+   "result": "fail",
+   "detail": "No readable manifest at https://scilab-12-368646961693.asia-southeast1.run.app/agents/agent-manifest.json.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_list_practicals, website_get_practical_protocol, website_calculate_lab_reading, website_check_color_reaction, website_open_practical_simulator, website_get_student_progress_summary, website_recommend_next_experiment, website_record_verified_note",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_list_practicals, website_get_practical_protocol, website_calculate_lab_reading, website_check_color_reaction, website_open_practical_simulator, website_get_student_progress_summary, website_recommend_next_experiment, website_record_verified_note.",
+   "specSection": "2.2"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "mcp",
+   "agent": "SciLab_Front_Coordinator",
+   "destination": "https://scilab-12-368646961693.asia-southeast1.run.app",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_practicals",
+   "destination": "website_list_practicals",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_practical_protocol",
+   "destination": "website_get_practical_protocol",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_lab_reading",
+   "destination": "website_calculate_lab_reading",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_color_reaction",
+   "destination": "website_check_color_reaction",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_open_practical_simulator",
+   "destination": "website_open_practical_simulator",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_student_progress_summary",
+   "destination": "website_get_student_progress_summary",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_recommend_next_experiment",
+   "destination": "website_recommend_next_experiment",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_record_verified_note",
+   "destination": "website_record_verified_note",
+   "what": "runs publisher code instead of published instructions"
+  }
+ ],
+ "fingerprint": "sha256-a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+   "firstSeen": "2026-12-19T10:49:38.205Z",
+   "lastSeen": "2026-12-19T10:49:38.205Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/scilab-12-368646961693.asia-southeast1.run.app_agents_scilab12.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

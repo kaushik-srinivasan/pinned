@@ -1,0 +1,120 @@
+{
+ "networkUrl": "https://shambalink.codewitheugene.top/shambalink",
+ "name": "ShambaLink",
+ "checkedAt": "2026-12-19T10:49:36.874Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_need_state, website_set_need, website_record_quotes, website_get_public_dealer_reference, website_confirm_reservation, website_record_receipt",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_need_state, website_set_need, website_record_quotes, website_get_public_dealer_reference, website_confirm_reservation, website_record_receipt.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "shamba_agent",
+   "destination": "https://eldoret.shambalink.codewitheugene.top",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "shamba_agent",
+   "destination": "https://kitale.shambalink.codewitheugene.top",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "shamba_agent",
+   "destination": "https://molo.shambalink.codewitheugene.top",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "reservation_desk",
+   "destination": "https://eldoret.shambalink.codewitheugene.top",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "reservation_desk",
+   "destination": "https://kitale.shambalink.codewitheugene.top",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "reservation_desk",
+   "destination": "https://molo.shambalink.codewitheugene.top",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_need_state",
+   "destination": "website_get_need_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_need",
+   "destination": "website_set_need",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_record_quotes",
+   "destination": "website_record_quotes",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_public_dealer_reference",
+   "destination": "website_get_public_dealer_reference",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_confirm_reservation",
+   "destination": "website_confirm_reservation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_record_receipt",
+   "destination": "website_record_receipt",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://shambalink.codewitheugene.top",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3faa6f0241868a7accae203d2690cf9aa93f87cf37216b90fae4fca921b34c52",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3faa6f0241868a7accae203d2690cf9aa93f87cf37216b90fae4fca921b34c52",
+   "firstSeen": "2026-12-19T10:49:36.874Z",
+   "lastSeen": "2026-12-19T10:49:36.874Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/shambalink.codewitheugene.top_shambalink.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

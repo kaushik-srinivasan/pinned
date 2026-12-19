@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://commontable-occ.pages.dev/occ_desk",
  "name": "CommonTable official creditors desk",
- "checkedAt": "2026-12-18T11:20:14.925Z",
+ "checkedAt": "2026-12-19T10:48:08.096Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -27,16 +27,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
+ "fingerprint": "sha256-783c1c57844fe2198e82bcae3b0df65a7787e328f607472bc0c6da9965833f99",
  "fingerprints": [
   {
    "fingerprint": "sha256-19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
    "firstSeen": "2026-12-03T23:21:16.793Z",
    "lastSeen": "2026-12-18T11:20:14.925Z"
+  },
+  {
+   "fingerprint": "sha256-783c1c57844fe2198e82bcae3b0df65a7787e328f607472bc0c6da9965833f99",
+   "firstSeen": "2026-12-19T10:48:08.096Z",
+   "lastSeen": "2026-12-19T10:48:08.096Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://commontable-occ.pages.dev/occ_desk",
+   "name": "CommonTable official creditors desk",
+   "at": "2026-12-19T10:48:08.096Z",
+   "from": "19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
+   "to": "783c1c57844fe2198e82bcae3b0df65a7787e328f607472bc0c6da9965833f99",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: occ_desk"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/commontable-occ.pages.dev_occ_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

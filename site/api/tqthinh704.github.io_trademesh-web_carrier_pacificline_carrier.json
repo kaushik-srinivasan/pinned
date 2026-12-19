@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://tqthinh704.github.io/trademesh-web/carrier/pacificline_carrier",
+ "name": "PacificLine Freight Assistant",
+ "checkedAt": "2026-12-19T10:51:31.543Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_carrier_state, website_search_sailings, website_select_sailing, website_reserve_container_slot",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_carrier_state, website_search_sailings, website_select_sailing, website_reserve_container_slot.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_carrier_state",
+   "destination": "website_get_carrier_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_sailings",
+   "destination": "website_search_sailings",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_select_sailing",
+   "destination": "website_select_sailing",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reserve_container_slot",
+   "destination": "website_reserve_container_slot",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://tqthinh704.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-4bfba9f85d1cb54341fa89c2dec02fd415dee8bb4302299f6fdcd364070158f9",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4bfba9f85d1cb54341fa89c2dec02fd415dee8bb4302299f6fdcd364070158f9",
+   "firstSeen": "2026-12-19T10:51:31.543Z",
+   "lastSeen": "2026-12-19T10:51:31.543Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/tqthinh704.github.io_trademesh-web_carrier_pacificline_carrier.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

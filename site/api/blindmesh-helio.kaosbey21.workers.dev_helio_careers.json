@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
  "name": "Helio Climate Tech Careers (BlindMesh)",
- "checkedAt": "2026-12-18T11:21:44.271Z",
+ "checkedAt": "2026-12-19T10:49:31.335Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-1224126681e5f3d2c3f07b2a18069bf35075b254d2cb212bb253fc1d96b3ce23",
    "firstSeen": "2026-12-18T11:21:44.271Z",
-   "lastSeen": "2026-12-18T11:21:44.271Z"
+   "lastSeen": "2026-12-19T10:49:31.335Z"
   }
  ],
  "changedRecently": false,

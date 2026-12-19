@@ -1,6 +1,152 @@
 {
  "changes": [
   {
+   "networkUrl": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
+   "name": "Hiring Radar Europe Assistant",
+   "at": "2026-12-19T10:50:58.005Z",
+   "from": "4b2e265bdf8e714ebeb6346dc280f0853786b5deaba45f45cc64e081929857f2",
+   "to": "a300f4f9b7515180322cc2c0f3cc85102bc3033ca5d42c77dbaf7f11eb379d17",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_unsave_job",
+    "agents removed: website_remove_job",
+    "agents edited: hiring_radar",
+    "new ways out: code website_unsave_job (used by website_unsave_job)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "at": "2026-12-19T10:49:28.626Z",
+   "from": "8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
+   "to": "eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: repair_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
+   "name": "VoltParts",
+   "at": "2026-12-19T10:49:27.927Z",
+   "from": "44180daab0a13ab0f7c227068756c198f403e6815b79420323b0203dad8a6776",
+   "to": "a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: parts_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://w3gent.vercel.app/w3gent",
+   "name": "W3GENT",
+   "at": "2026-12-19T10:49:27.273Z",
+   "from": "65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
+   "to": "e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: front_coordinator"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://shoparound.tororank.com/shop_around",
+   "name": "Shop Around",
+   "at": "2026-12-19T10:49:09.773Z",
+   "from": "c74ead333eca98b9e9de54969757c2685cb529e3a1261dd74fc0945c53763b78",
+   "to": "b3195a2701e88a675fde5a2b9277b6ce955790785171219d9abbcebf956c8cfc",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: shopping_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://commontable-imf.pages.dev/imf_desk",
+   "name": "CommonTable IMF desk",
+   "at": "2026-12-19T10:48:10.095Z",
+   "from": "669eee78982f9dcc8b2a66c6fa9be5879226eb0040dd6a000ff6c75d616e7ac0",
+   "to": "202faa3fa828a453399e005a60ef847026ca3912699c8c82af15f49dc92c5db8",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: imf_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://commontable-ethiopia.pages.dev/ministry_desk",
+   "name": "CommonTable Ethiopia desk",
+   "at": "2026-12-19T10:48:09.422Z",
+   "from": "57f20b03c77ab033d138671bac863160ae5daa2ddcc3de247b9b2736f280d2a9",
+   "to": "5cd320b2853acc04f42dc202a8be7dd4962a168a7a078d764a81c522931146bd",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: ministry_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://commontable-bondholders.pages.dev/bondholders_desk",
+   "name": "CommonTable bondholders desk",
+   "at": "2026-12-19T10:48:08.786Z",
+   "from": "5d18d765333d8f95320b368b72d8a832bf0e28f580ed251d20359e4d8f12b9c6",
+   "to": "f81ad06f7a968c4c2b94f8c4c1b96b20a74418b59a01330c8314dfc4b7b66b78",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: bondholders_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://commontable-occ.pages.dev/occ_desk",
+   "name": "CommonTable official creditors desk",
+   "at": "2026-12-19T10:48:08.096Z",
+   "from": "19a4a0fe46063279319d1d1bff427dafb9e2982063f363863f8042072fedf550",
+   "to": "783c1c57844fe2198e82bcae3b0df65a7787e328f607472bc0c6da9965833f99",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: occ_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-19T10:47:48.539Z",
+   "from": "8283c3d48a7dc18c8b21255d9d37867b118e7a8142c1eee61d3566b0b852906e",
+   "to": "5c9c47b42ffe9eaf1c9479b52524a17c96360eee3047e762d1be03a5c5d157a0",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-19T10:47:33.145Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid (tool log_question, used by shifty_desk)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/evidence_gate",
    "name": "Evidence Gate",
    "at": "2026-12-18T11:23:08.527Z",

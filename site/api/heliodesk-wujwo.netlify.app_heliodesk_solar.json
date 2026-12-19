@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://heliodesk-wujwo.netlify.app/heliodesk_solar",
  "name": "HelioDesk",
- "checkedAt": "2026-12-18T11:21:37.164Z",
+ "checkedAt": "2026-12-19T10:49:23.987Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-0790fcf44b75b3a5605b9fe0abcb220ecbd870825c16152414801be7e96621f8",
    "firstSeen": "2026-12-17T11:43:56.748Z",
-   "lastSeen": "2026-12-18T11:21:37.164Z"
+   "lastSeen": "2026-12-19T10:49:23.987Z"
   }
  ],
  "changedRecently": false,

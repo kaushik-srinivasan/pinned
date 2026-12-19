@@ -1,0 +1,96 @@
+{
+ "networkUrl": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
+ "name": "OCTOPUS Chaos Lab",
+ "checkedAt": "2026-12-19T10:49:41.798Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_organism_state, website_inject_chaos_fault, website_verify_receipt_chain, website_simulate_receipt_tamper, website_probe_peer_site, website_pull_emergency_halt, website_authorize_grant_recovery",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_organism_state, website_inject_chaos_fault, website_verify_receipt_chain, website_simulate_receipt_tamper, website_probe_peer_site, website_pull_emergency_halt, website_authorize_grant_recovery.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "peer_resilience_prober",
+   "destination": "https://worldwideagenticweb.org",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_organism_state",
+   "destination": "website_get_organism_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_inject_chaos_fault",
+   "destination": "website_inject_chaos_fault",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_verify_receipt_chain",
+   "destination": "website_verify_receipt_chain",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_simulate_receipt_tamper",
+   "destination": "website_simulate_receipt_tamper",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_probe_peer_site",
+   "destination": "website_probe_peer_site",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_pull_emergency_halt",
+   "destination": "website_pull_emergency_halt",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_authorize_grant_recovery",
+   "destination": "website_authorize_grant_recovery",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ari-octopus.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-16a38aa073f14ad49e3edb475886fe0aaddce138f7677712ef05862fec3013a5",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-16a38aa073f14ad49e3edb475886fe0aaddce138f7677712ef05862fec3013a5",
+   "firstSeen": "2026-12-19T10:49:41.798Z",
+   "lastSeen": "2026-12-19T10:49:41.798Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ari-octopus.github.io_octopus-chaos-lab_octopus_chaos_lab.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

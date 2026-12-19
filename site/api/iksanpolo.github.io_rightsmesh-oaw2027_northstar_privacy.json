@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
  "name": "Northstar Cloud Privacy Assistant",
- "checkedAt": "2026-12-18T11:22:04.628Z",
+ "checkedAt": "2026-12-19T10:49:57.105Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -59,7 +59,7 @@
   {
    "fingerprint": "sha256-5cf9279ae68488fbe47e2caacbd88dc747ee8b92fe84f546f45907ba5536d3cf",
    "firstSeen": "2026-12-18T11:22:04.628Z",
-   "lastSeen": "2026-12-18T11:22:04.628Z"
+   "lastSeen": "2026-12-19T10:49:57.105Z"
   }
  ],
  "changedRecently": true,

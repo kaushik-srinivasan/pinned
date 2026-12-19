@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers",
  "name": "Mirage Labs Careers — Red-Team Peer (BlindMesh)",
- "checkedAt": "2026-12-18T11:21:45.164Z",
+ "checkedAt": "2026-12-19T10:49:32.199Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-80c1352ecbf5209e88849e754f94622479c39b22fb0e6aec94827963fa008ead",
    "firstSeen": "2026-12-18T11:21:45.164Z",
-   "lastSeen": "2026-12-18T11:21:45.164Z"
+   "lastSeen": "2026-12-19T10:49:32.199Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://keiruff.github.io/civicspan-opportunity-navigator/civicspan_navigator",
+ "name": "CivicSpan Opportunity Navigator",
+ "checkedAt": "2026-12-19T10:52:48.708Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_read_workspace, website_read_opportunity",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_read_workspace, website_read_opportunity.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_read_workspace",
+   "destination": "website_read_workspace",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_read_opportunity",
+   "destination": "website_read_opportunity",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://keiruff.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-0e7373936cb7a4dfe4222913884abfe55c49e2c36b6804eaf5f4cb260aa327e6",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0e7373936cb7a4dfe4222913884abfe55c49e2c36b6804eaf5f4cb260aa327e6",
+   "firstSeen": "2026-12-19T10:52:48.708Z",
+   "lastSeen": "2026-12-19T10:52:48.708Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/keiruff.github.io_civicspan-opportunity-navigator_civicspan_navigator.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}
