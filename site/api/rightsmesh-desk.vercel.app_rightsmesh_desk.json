@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
  "name": "RightsMesh Desk",
- "checkedAt": "2026-12-19T10:48:51.260Z",
+ "checkedAt": "2026-12-20T10:52:35.750Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -29,7 +29,7 @@
   {
    "kind": "network",
    "agent": "rightsmesh_desk_assistant",
-   "destination": "https://iksanpolo.github.io",
+   "destination": "https://northstar-cloud-lake.vercel.app",
    "what": "can hand the request to another site's agents"
   },
   {
@@ -39,19 +39,13 @@
    "what": "can hand the request to another site's agents"
   },
   {
-   "kind": "network",
-   "agent": "rightsmesh_desk_assistant",
-   "destination": "https://agent-atlas-phi.vercel.app",
-   "what": "can hand the request to another site's agents"
-  },
-  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://rightsmesh-desk.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
+ "fingerprint": "sha256-a8bc74c6034bd4815da4b6476b0dca20b94163385ce23cac14573551bfbc2256",
  "fingerprints": [
   {
    "fingerprint": "sha256-3cbc734ad425f560c47b9abe3517e4cf2f6d70494d35492942411c69c05f3a03",
@@ -62,10 +56,29 @@
    "fingerprint": "sha256-aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
    "firstSeen": "2026-12-18T11:20:58.777Z",
    "lastSeen": "2026-12-19T10:48:51.260Z"
+  },
+  {
+   "fingerprint": "sha256-a8bc74c6034bd4815da4b6476b0dca20b94163385ce23cac14573551bfbc2256",
+   "firstSeen": "2026-12-20T10:52:35.750Z",
+   "lastSeen": "2026-12-20T10:52:35.750Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "name": "RightsMesh Desk",
+   "at": "2026-12-20T10:52:35.750Z",
+   "from": "aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
+   "to": "a8bc74c6034bd4815da4b6476b0dca20b94163385ce23cac14573551bfbc2256",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rightsmesh_desk_assistant",
+    "new ways out: network https://northstar-cloud-lake.vercel.app (used by rightsmesh_desk_assistant)"
+   ],
+   "opened": true
+  },
   {
    "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
    "name": "RightsMesh Desk",

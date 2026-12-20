@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
  "name": "SciLab 12",
- "checkedAt": "2026-12-19T10:49:38.205Z",
+ "checkedAt": "2026-12-20T10:53:24.152Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -105,16 +105,35 @@
    "what": "runs publisher code instead of published instructions"
   }
  ],
- "fingerprint": "sha256-a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+ "fingerprint": "sha256-6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
  "fingerprints": [
   {
    "fingerprint": "sha256-a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
    "firstSeen": "2026-12-19T10:49:38.205Z",
    "lastSeen": "2026-12-19T10:49:38.205Z"
+  },
+  {
+   "fingerprint": "sha256-6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "firstSeen": "2026-12-20T10:53:24.152Z",
+   "lastSeen": "2026-12-20T10:53:24.152Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "at": "2026-12-20T10:53:24.152Z",
+   "from": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+   "to": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: SciLab_Front_Coordinator"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/scilab-12-368646961693.asia-southeast1.run.app_agents_scilab12.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

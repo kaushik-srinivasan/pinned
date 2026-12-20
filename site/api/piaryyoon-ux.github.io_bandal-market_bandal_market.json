@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
  "name": "Bandal Market",
- "checkedAt": "2026-12-19T10:48:37.733Z",
+ "checkedAt": "2026-12-20T10:52:21.319Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-43ce34d06732c290cf354a99fe01e363fa6f38342666c05f28852114c24eb9d2",
    "firstSeen": "2026-12-11T21:59:55.888Z",
-   "lastSeen": "2026-12-19T10:48:37.733Z"
+   "lastSeen": "2026-12-20T10:52:21.319Z"
   }
  ],
  "changedRecently": false,

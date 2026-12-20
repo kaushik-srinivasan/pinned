@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pic-islands.pic-free-chat.workers.dev/pic_the_seal",
  "name": "Pic the seal",
- "checkedAt": "2026-12-19T10:53:30.625Z",
+ "checkedAt": "2026-12-20T10:57:37.609Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-894a1227f280cb353f03ba584771579205a30ecdfc7243c4b0497867f588344b",
    "firstSeen": "2026-12-16T01:17:04.893Z",
-   "lastSeen": "2026-12-19T10:53:30.625Z"
+   "lastSeen": "2026-12-20T10:57:37.609Z"
   }
  ],
  "changedRecently": false,

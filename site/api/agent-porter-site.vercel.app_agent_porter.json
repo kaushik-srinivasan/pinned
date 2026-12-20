@@ -1,25 +1,121 @@
 {
  "networkUrl": "https://agent-porter-site.vercel.app/agent_porter",
  "name": "Agent Porter",
- "checkedAt": "2026-12-19T10:48:10.787Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
+ "checkedAt": "2026-12-20T10:51:55.265Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 16,
+  "passed": 15,
   "of": 17
  },
  "problems": [
   {
-   "check": "The network has two or more agents",
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_porter_state, website_load_example, website_load_github_folder, website_set_input_files, website_undo_input_files, website_set_options, website_convert_files, website_get_output_file, website_check_network, website_export_network, website_get_exported_file, website_list_formats, website_convert_agent_config, website_get_security_partner",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "1 agent.",
-   "specSection": "6"
+   "detail": "Runs publisher code: website_get_porter_state, website_load_example, website_load_github_folder, website_set_input_files, website_undo_input_files, website_set_options, website_convert_files, website_get_output_file, website_check_network, website_export_network, website_get_exported_file, website_list_formats, website_convert_agent_config, website_get_security_partner.",
+   "specSection": "2.2"
   }
  ],
  "waysOut": [
+  {
+   "kind": "network",
+   "agent": "network_inspector",
+   "destination": "https://montbaga.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_porter_state",
+   "destination": "website_get_porter_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_example",
+   "destination": "website_load_example",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_github_folder",
+   "destination": "website_load_github_folder",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_input_files",
+   "destination": "website_set_input_files",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_undo_input_files",
+   "destination": "website_undo_input_files",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_options",
+   "destination": "website_set_options",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_convert_files",
+   "destination": "website_convert_files",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_output_file",
+   "destination": "website_get_output_file",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_network",
+   "destination": "website_check_network",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_export_network",
+   "destination": "website_export_network",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_exported_file",
+   "destination": "website_get_exported_file",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_formats",
+   "destination": "website_list_formats",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_convert_agent_config",
+   "destination": "website_convert_agent_config",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_security_partner",
+   "destination": "website_get_security_partner",
+   "what": "runs publisher code instead of published instructions"
+  },
   {
    "kind": "bridge",
    "agent": "*",
@@ -27,7 +123,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-2157165b33658a9d62831bb7b02e3a5b04eb200d2660527f27441cd01221974a",
+ "fingerprint": "sha256-29406a3859c6c6f70c25b1ea20494517c8b3f2bea845d027555ae3a2bbc79889",
  "fingerprints": [
   {
    "fingerprint": "sha256-e3dada37a3a9b50c96a3123490c26c0410daeffbdfa1a7ee9986eaa249bc8d70",
@@ -38,10 +134,30 @@
    "fingerprint": "sha256-2157165b33658a9d62831bb7b02e3a5b04eb200d2660527f27441cd01221974a",
    "firstSeen": "2026-12-05T14:23:59.164Z",
    "lastSeen": "2026-12-19T10:48:10.787Z"
+  },
+  {
+   "fingerprint": "sha256-29406a3859c6c6f70c25b1ea20494517c8b3f2bea845d027555ae3a2bbc79889",
+   "firstSeen": "2026-12-20T10:51:55.265Z",
+   "lastSeen": "2026-12-20T10:51:55.265Z"
   }
  ],
- "changedRecently": false,
+ "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://agent-porter-site.vercel.app/agent_porter",
+   "name": "Agent Porter",
+   "at": "2026-12-20T10:51:55.265Z",
+   "from": "2157165b33658a9d62831bb7b02e3a5b04eb200d2660527f27441cd01221974a",
+   "to": "29406a3859c6c6f70c25b1ea20494517c8b3f2bea845d027555ae3a2bbc79889",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: network_inspector, website_get_porter_state, website_load_example, website_load_github_folder, website_set_input_files, website_undo_input_files, website_set_options, website_convert_files, website_get_output_file, website_check_network, website_export_network, website_get_exported_file, website_list_formats, website_convert_agent_config, website_get_security_partner",
+    "agents edited: porter_assistant",
+    "new ways out: network https://montbaga.github.io (used by network_inspector); code website_get_porter_state (used by website_get_porter_state); code website_load_example (used by website_load_example); code website_load_github_folder (used by website_load_github_folder); code website_set_input_files (used by website_set_input_files); code website_undo_input_files (used by website_undo_input_files); code website_set_options (used by website_set_options); code website_convert_files (used by website_convert_files); code website_get_output_file (used by website_get_output_file); code website_check_network (used by website_check_network); code website_export_network (used by website_export_network); code website_get_exported_file (used by website_get_exported_file); code website_list_formats (used by website_list_formats); code website_convert_agent_config (used by website_convert_agent_config); code website_get_security_partner (used by website_get_security_partner)"
+   ],
+   "opened": true
+  },
   {
    "networkUrl": "https://agent-porter-site.vercel.app/agent_porter",
    "name": "Agent Porter",

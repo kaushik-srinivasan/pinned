@@ -59,13 +59,74 @@
       </section>
       <section class="card" style="margin-top: 20px">
         <h2>What changed between versions</h2>
-        <p>Every edit to an existing network that the crawl has recorded so far (<!--pre:diff-count-->146 edits<!--/pre:diff-count-->), newest first. Each block shows what the crawl saw
+        <p>Every edit to an existing network that the crawl has recorded so far (<!--pre:diff-count-->157 edits<!--/pre:diff-count-->), newest first. Each block shows what the crawl saw
           differ between the two versions: <span class="dadd">+</span> added, <span class="ddel">-</span> removed,
-          <span class="dmod">~</span> edited. Only edits by other publishers are listed: <!--pre:diff-note-->42 changes on this project's own networks and test fixtures, and 258 first listings (a network appearing in the index, not an edit), are left out<!--/pre:diff-note-->.
+          <span class="dmod">~</span> edited. Only edits by other publishers are listed: <!--pre:diff-note-->43 changes on this project's own networks and test fixtures, and 279 first listings (a network appearing in the index, not an edit), are left out<!--/pre:diff-note-->.
           Again, a change is not a fault: most of these are a publisher improving its agent.
           The record names the agents, ways out and partners that changed, but not the wording of an edit, so an edited agent
           is shown as edited and nothing more. Source: <a href="data/drift.json">data/drift.json</a>, which comes from the committed crawls.</p>
-        <div id="diff-view"><!--pre:diff-view--><h3>2026-12-19: 10 edits</h3><ul class="pins"><li><strong>Hiring Radar Europe Assistant</strong> <span class="host">https://lost-end-found.github.io/hiring-radar-europe/hiring_radar</span><span class="small">seen in the crawl of 2026-12-19 10:54 UTC, fingerprint <span class="mono">4b2e265b</span> to <span class="mono">a300f4f9</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_unsave_job</span>
+        <div id="diff-view"><!--pre:diff-view--><h3>2026-12-20: 11 edits</h3><ul class="pins"><li><strong>Agent Porter</strong> <span class="host">https://agent-porter-site.vercel.app/agent_porter</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">2157165b</span> to <span class="mono">29406a38</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: network_inspector</span>
+<span class="dadd">+ agents added: website_get_porter_state</span>
+<span class="dadd">+ agents added: website_load_example</span>
+<span class="dadd">+ agents added: website_load_github_folder</span>
+<span class="dadd">+ agents added: website_set_input_files</span>
+<span class="dadd">+ agents added: website_undo_input_files</span>
+<span class="dadd">+ agents added: website_set_options</span>
+<span class="dadd">+ agents added: website_convert_files</span>
+<span class="dadd">+ agents added: website_get_output_file</span>
+<span class="dadd">+ agents added: website_check_network</span>
+<span class="dadd">+ agents added: website_export_network</span>
+<span class="dadd">+ agents added: website_get_exported_file</span>
+<span class="dadd">+ agents added: website_list_formats</span>
+<span class="dadd">+ agents added: website_convert_agent_config</span>
+<span class="dadd">+ agents added: website_get_security_partner</span>
+<span class="dmod">~ agents edited: porter_assistant</span>
+<span class="dadd">+ new ways out: network https://montbaga.github.io</span>
+<span class="dadd">+ new ways out: code website_get_porter_state</span>
+<span class="dadd">+ new ways out: code website_load_example</span>
+<span class="dadd">+ new ways out: code website_load_github_folder</span>
+<span class="dadd">+ new ways out: code website_set_input_files</span>
+<span class="dadd">+ new ways out: code website_undo_input_files</span>
+<span class="dadd">+ new ways out: code website_set_options</span>
+<span class="dadd">+ new ways out: code website_convert_files</span>
+<span class="dadd">+ new ways out: code website_get_output_file</span>
+<span class="dadd">+ new ways out: code website_check_network</span>
+<span class="dadd">+ new ways out: code website_export_network</span>
+<span class="dadd">+ new ways out: code website_get_exported_file</span>
+<span class="dadd">+ new ways out: code website_list_formats</span>
+<span class="dadd">+ new ways out: code website_convert_agent_config</span>
+<span class="dadd">+ new ways out: code website_get_security_partner</span>
+<span class="dadd">+ now calls: https://montbaga.github.io/agent-customs/agent_customs</span>
+<span class="dmod">~ reach: own to undeclared</span>
+<span class="dmod">~ verdict: Passes checks to Don't call</span></pre></li><li><strong>RightsMesh Desk</strong> <span class="host">https://rightsmesh-desk.vercel.app/rightsmesh_desk</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">aab7b84e</span> to <span class="mono">a8bc74c6</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: rightsmesh_desk_assistant</span>
+<span class="dadd">+ new ways out: network https://northstar-cloud-lake.vercel.app</span>
+<span class="ddel">- ways out closed: network https://iksanpolo.github.io</span>
+<span class="ddel">- ways out closed: network https://agent-atlas-phi.vercel.app</span>
+<span class="dadd">+ now calls: https://northstar-cloud-lake.vercel.app/northstar_privacy</span>
+<span class="ddel">- no longer calls: https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy</span>
+<span class="ddel">- no longer calls: https://agent-atlas-phi.vercel.app/agent_atlas</span></pre></li><li><strong>AgentGuard Safety Gate</strong> <span class="host">https://singularity713.github.io/agentguard/agentguard</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">e938faec</span> to <span class="mono">0b543c43</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: fare_adviser</span>
+<span class="dadd">+ agents added: website_get_scanner_state</span>
+<span class="dadd">+ agents added: website_scan_fixture</span>
+<span class="dadd">+ agents added: website_scan_html</span>
+<span class="dadd">+ agents added: website_audit_peer_site</span>
+<span class="dadd">+ agents added: website_compare_fares</span>
+<span class="dmod">~ agents edited: agentguard_assistant</span>
+<span class="dadd">+ new ways out: code website_get_scanner_state</span>
+<span class="dadd">+ new ways out: code website_scan_fixture</span>
+<span class="dadd">+ new ways out: code website_scan_html</span>
+<span class="dadd">+ new ways out: code website_audit_peer_site</span>
+<span class="dadd">+ new ways out: code website_compare_fares</span>
+<span class="dmod">~ reach: own to undeclared</span>
+<span class="dmod">~ verdict: Passes checks to Don't call</span></pre></li><li><strong>Yabloko Labs</strong> <span class="host">https://yablokolabs.com/yabloko_site_guide</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">bc9798b8</span> to <span class="mono">be13702b</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_get_services</span>
+<span class="dadd">+ agents added: website_draft_consultation</span>
+<span class="dmod">~ agents edited: site_guide</span>
+<span class="dmod">~ agents edited: company_guide</span>
+<span class="dmod">~ agents edited: services_guide</span>
+<span class="dadd">+ new ways out: code website_get_services</span>
+<span class="dadd">+ new ways out: code website_draft_consultation</span>
+<span class="dadd">+ new ways out: bridge https://yablokolabs.com</span>
+<span class="dmod">~ reach: static to undeclared</span>
+<span class="dmod">~ verdict: Check first to Don't call</span></pre></li><li><strong>SciLab 12</strong> <span class="host">https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">a4e15004</span> to <span class="mono">6e96e82d</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: SciLab_Front_Coordinator</span></pre></li><li><strong>SciLab 12 — Open Agentic Science Laboratory</strong> <span class="host">https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">a4e15004</span> to <span class="mono">6e96e82d</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ agents edited: SciLab_Front_Coordinator</span></pre></li><li><strong>Gatehouse</strong> <span class="host">https://zuhairhalawa.github.io/gatehouse/gatehouse</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">5c9c47b4</span> to <span class="mono">ade72e04</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Little Oven Pizza (Conveyor)</strong> <span class="host">https://conveyor-pizza.pages.dev/little_oven_pizza</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">a1cdaae6</span> to <span class="mono">efdbf1b6</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>Lookbook Open Agentic Portrait Studio</strong> <span class="host">https://uselookbook.com/open-agentic/lookbook_studio</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">8a9dbdc6</span> to <span class="mono">c08cccb2</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>MedBill Shield</strong> <span class="host">https://medbill-shield-oaw.pages.dev/medbill_shield</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">1be40b10</span> to <span class="mono">ab832367</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li><li><strong>CMS Rate Oracle</strong> <span class="host">https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle</span><span class="small">seen in the crawl of 2026-12-20 10:58 UTC, fingerprint <span class="mono">d3cf03e4</span> to <span class="mono">d2c50c61</span></span><pre class="diff" aria-label="What changed"><span class="dmod">~ definition edited (wording or settings; no agent, way out or partner changed)</span></pre></li></ul><h3>2026-12-19: 10 edits</h3><ul class="pins"><li><strong>Hiring Radar Europe Assistant</strong> <span class="host">https://lost-end-found.github.io/hiring-radar-europe/hiring_radar</span><span class="small">seen in the crawl of 2026-12-19 10:54 UTC, fingerprint <span class="mono">4b2e265b</span> to <span class="mono">a300f4f9</span></span><pre class="diff" aria-label="What changed"><span class="dadd">+ agents added: website_unsave_job</span>
 <span class="ddel">- agents removed: website_remove_job</span>
 <span class="dmod">~ agents edited: hiring_radar</span>
 <span class="dadd">+ new ways out: code website_unsave_job</span>

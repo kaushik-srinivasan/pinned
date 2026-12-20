@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://asafmeizner.github.io/errand-run/shops/cobbler/stitch_cobbler",
  "name": "Stitch Cobbler (demo peer) Assistant",
- "checkedAt": "2026-12-19T10:50:51.338Z",
+ "checkedAt": "2026-12-20T10:55:02.614Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-a31714d1941872d93c7c98d24f8f0c628becc9f8b659ded9af7ec8e7fbf2a4b8",
    "firstSeen": "2026-12-17T11:45:34.626Z",
-   "lastSeen": "2026-12-19T10:50:51.338Z"
+   "lastSeen": "2026-12-20T10:55:02.614Z"
   }
  ],
  "changedRecently": false,

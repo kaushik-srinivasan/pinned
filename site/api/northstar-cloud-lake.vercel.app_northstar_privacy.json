@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://northstar-cloud-lake.vercel.app/northstar_privacy",
+ "name": "Northstar Cloud Privacy Assistant",
+ "checkedAt": "2026-12-20T10:53:58.876Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "northstar_privacy_assistant",
+   "destination": "https://statuteclock-peer.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "northstar_privacy_assistant",
+   "destination": "https://rightsmesh-desk.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://northstar-cloud-lake.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-5cf9279ae68488fbe47e2caacbd88dc747ee8b92fe84f546f45907ba5536d3cf",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-5cf9279ae68488fbe47e2caacbd88dc747ee8b92fe84f546f45907ba5536d3cf",
+   "firstSeen": "2026-12-20T10:53:58.876Z",
+   "lastSeen": "2026-12-20T10:53:58.876Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/northstar-cloud-lake.vercel.app_northstar_privacy.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

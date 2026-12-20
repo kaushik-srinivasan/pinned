@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
  "name": "SciLab 12 — Open Agentic Science Laboratory",
- "checkedAt": "2026-12-19T10:52:57.514Z",
+ "checkedAt": "2026-12-20T10:56:00.519Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -93,16 +93,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+ "fingerprint": "sha256-6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
  "fingerprints": [
   {
    "fingerprint": "sha256-a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
    "firstSeen": "2026-12-19T10:52:57.514Z",
    "lastSeen": "2026-12-19T10:52:57.514Z"
+  },
+  {
+   "fingerprint": "sha256-6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "firstSeen": "2026-12-20T10:56:00.519Z",
+   "lastSeen": "2026-12-20T10:56:00.519Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "name": "SciLab 12 — Open Agentic Science Laboratory",
+   "at": "2026-12-20T10:56:00.519Z",
+   "from": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+   "to": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: SciLab_Front_Coordinator"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/scilab-12-368646961693.asia-southeast1.run.app_scilab_12_stem_practical_network.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

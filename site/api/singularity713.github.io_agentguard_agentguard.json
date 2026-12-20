@@ -1,25 +1,61 @@
 {
  "networkUrl": "https://singularity713.github.io/agentguard/agentguard",
  "name": "AgentGuard Safety Gate",
- "checkedAt": "2026-12-19T10:51:01.895Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
+ "checkedAt": "2026-12-20T10:55:13.876Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 16,
+  "passed": 15,
   "of": 17
  },
  "problems": [
   {
-   "check": "The network has two or more agents",
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_scanner_state, website_scan_fixture, website_scan_html, website_audit_peer_site, website_compare_fares",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "1 agent.",
-   "specSection": "6"
+   "detail": "Runs publisher code: website_get_scanner_state, website_scan_fixture, website_scan_html, website_audit_peer_site, website_compare_fares.",
+   "specSection": "2.2"
   }
  ],
  "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_scanner_state",
+   "destination": "website_get_scanner_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_scan_fixture",
+   "destination": "website_scan_fixture",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_scan_html",
+   "destination": "website_scan_html",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_audit_peer_site",
+   "destination": "website_audit_peer_site",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_fares",
+   "destination": "website_compare_fares",
+   "what": "runs publisher code instead of published instructions"
+  },
   {
    "kind": "bridge",
    "agent": "*",
@@ -27,16 +63,37 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-e938faecc3a3cf2cca1be4e2a6cb245eede653e1e9c4431526ef8f5ea2ee7f25",
+ "fingerprint": "sha256-0b543c4340e2e8c1169474f4f7837013d32ea4f4b59b80a87f92e6d5818279ea",
  "fingerprints": [
   {
    "fingerprint": "sha256-e938faecc3a3cf2cca1be4e2a6cb245eede653e1e9c4431526ef8f5ea2ee7f25",
    "firstSeen": "2026-12-16T01:15:16.635Z",
    "lastSeen": "2026-12-19T10:51:01.895Z"
+  },
+  {
+   "fingerprint": "sha256-0b543c4340e2e8c1169474f4f7837013d32ea4f4b59b80a87f92e6d5818279ea",
+   "firstSeen": "2026-12-20T10:55:13.876Z",
+   "lastSeen": "2026-12-20T10:55:13.876Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://singularity713.github.io/agentguard/agentguard",
+   "name": "AgentGuard Safety Gate",
+   "at": "2026-12-20T10:55:13.876Z",
+   "from": "e938faecc3a3cf2cca1be4e2a6cb245eede653e1e9c4431526ef8f5ea2ee7f25",
+   "to": "0b543c4340e2e8c1169474f4f7837013d32ea4f4b59b80a87f92e6d5818279ea",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: fare_adviser, website_get_scanner_state, website_scan_fixture, website_scan_html, website_audit_peer_site, website_compare_fares",
+    "agents edited: agentguard_assistant",
+    "new ways out: code website_get_scanner_state (used by website_get_scanner_state); code website_scan_fixture (used by website_scan_fixture); code website_scan_html (used by website_scan_html); code website_audit_peer_site (used by website_audit_peer_site); code website_compare_fares (used by website_compare_fares)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/singularity713.github.io_agentguard_agentguard.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

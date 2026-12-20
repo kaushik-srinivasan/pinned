@@ -1,0 +1,629 @@
+{
+ "date": "2026-12-20",
+ "crawls": 1,
+ "counted": 32,
+ "changes": [
+  {
+   "networkUrl": "https://agent-porter-site.vercel.app/agent_porter",
+   "name": "Agent Porter",
+   "origin": "https://agent-porter-site.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: network_inspector, website_get_porter_state, website_load_example, website_load_github_folder, website_set_input_files, website_undo_input_files, website_set_options, website_convert_files, website_get_output_file, website_check_network, website_export_network, website_get_exported_file, website_list_formats, website_convert_agent_config, website_get_security_partner"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: porter_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://montbaga.github.io; code website_get_porter_state; code website_load_example; code website_load_github_folder; code website_set_input_files; code website_undo_input_files; code website_set_options; code website_convert_files; code website_get_output_file; code website_check_network; code website_export_network; code website_get_exported_file; code website_list_formats; code website_convert_agent_config; code website_get_security_partner"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://montbaga.github.io/agent-customs/agent_customs"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Don't call"
+    }
+   ],
+   "fromSha": "2157165b33658a9d62831bb7b02e3a5b04eb200d2660527f27441cd01221974a",
+   "toSha": "29406a3859c6c6f70c25b1ea20494517c8b3f2bea845d027555ae3a2bbc79889"
+  },
+  {
+   "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "name": "RightsMesh Desk",
+   "origin": "https://rightsmesh-desk.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: rightsmesh_desk_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: network https://northstar-cloud-lake.vercel.app"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: network https://iksanpolo.github.io; network https://agent-atlas-phi.vercel.app"
+    },
+    {
+     "kind": "partner_added",
+     "text": "now calls: https://northstar-cloud-lake.vercel.app/northstar_privacy"
+    },
+    {
+     "kind": "partner_dropped",
+     "text": "no longer calls: https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy, https://agent-atlas-phi.vercel.app/agent_atlas"
+    }
+   ],
+   "fromSha": "aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
+   "toSha": "a8bc74c6034bd4815da4b6476b0dca20b94163385ce23cac14573551bfbc2256"
+  },
+  {
+   "networkUrl": "https://singularity713.github.io/agentguard/agentguard",
+   "name": "AgentGuard Safety Gate",
+   "origin": "https://singularity713.github.io",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: fare_adviser, website_get_scanner_state, website_scan_fixture, website_scan_html, website_audit_peer_site, website_compare_fares"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: agentguard_assistant"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_get_scanner_state; code website_scan_fixture; code website_scan_html; code website_audit_peer_site; code website_compare_fares"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: own to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Don't call"
+    }
+   ],
+   "fromSha": "e938faecc3a3cf2cca1be4e2a6cb245eede653e1e9c4431526ef8f5ea2ee7f25",
+   "toSha": "0b543c4340e2e8c1169474f4f7837013d32ea4f4b59b80a87f92e6d5818279ea"
+  },
+  {
+   "networkUrl": "https://yablokolabs.com/yabloko_site_guide",
+   "name": "Yabloko Labs",
+   "origin": "https://yablokolabs.com",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_added",
+     "text": "agents added: website_get_services, website_draft_consultation"
+    },
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: site_guide, company_guide, services_guide"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: code website_get_services; code website_draft_consultation; bridge https://yablokolabs.com"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to undeclared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Don't call"
+    }
+   ],
+   "fromSha": "bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
+   "toSha": "be13702b94699708b6e887fd24f7656b3728183184eefc4db15fe4dd48116a8e"
+  },
+  {
+   "networkUrl": "https://ask-the-sender.github.io/ask_the_sender",
+   "name": "Ask the Sender",
+   "origin": "https://ask-the-sender.github.io",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: sender_check_desk, sender_liaison (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "c978cc514e67bc248fc4e3b0f2f2bb8903965d2ce751e9a24473a6cd003ed4e9"
+  },
+  {
+   "networkUrl": "https://marrow-point-parcel.github.io/parcel_desk",
+   "name": "Marrow Point Parcel",
+   "origin": "https://marrow-point-parcel.github.io",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: parcel_desk_agent (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "73d2154e4c430aab2a5eb098e585c43b1e50242c81521fd2f380bc03f4b72d7c"
+  },
+  {
+   "networkUrl": "https://marrow-point-savings.github.io/savings_desk",
+   "name": "Marrow Point Savings",
+   "origin": "https://marrow-point-savings.github.io",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: savings_desk_agent (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "62a08b847750dc8c8a89bebb39ea68406feb7b2de674063dc7a6fdb82181c327"
+  },
+  {
+   "networkUrl": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
+   "name": "Somali Opportunity Network",
+   "origin": "https://somali-opportunity-network.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 9 agents: opportunity_concierge, opportunity_researcher, website_get_partner_sites, website_save_opportunity, website_search_opportunities, website_filter_opportunities, website_get_opportunity_details, website_compare_opportunities, website_check_my_readiness (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "0bb3dc430ddb7e3cc099a5b5ab9276444b8a4b2dffdeec8c235f9667c7d4264e"
+  },
+  {
+   "networkUrl": "https://fairrelay-hub.pages.dev/fairrelay_hub",
+   "name": "FairRelay Coordinator Hub",
+   "origin": "https://fairrelay-hub.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: fairrelay_coordinator, equity_analyst, dispatch_guard, website_get_hub_state, website_set_scenario, website_set_strategy, website_inspect_privacy, website_seal_dispatch_plan (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "b9dd76df5a02f17fe42352d6884860af662273eb89fc0a71caf9dc28c83de18d"
+  },
+  {
+   "networkUrl": "https://fairrelay-arbiter.pages.dev/fair_arbiter",
+   "name": "FairRelay Pareto Arbiter",
+   "origin": "https://fairrelay-arbiter.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: arbiter_front, audit_explainer, website_get_arbiter_state, website_evaluate_fair_split (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "65d1d0c4a1865fd036afacec5d407a92eeddbb75fd291dc3f56765c9261f4e0d"
+  },
+  {
+   "networkUrl": "https://fairrelay-clinic.pages.dev/mercy_clinic",
+   "name": "Mercy Community Clinic (FairRelay)",
+   "origin": "https://fairrelay-clinic.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: clinic_steward, inventory_guard, website_get_clinic_status, website_hold_clinic_lot (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "2907558ea3e24005ce76e0fa095a372201a43069753df3463179bf871a5b8ec6"
+  },
+  {
+   "networkUrl": "https://fairrelay-coop.pages.dev/harbor_coop",
+   "name": "Harbor Aid Co-op (FairRelay)",
+   "origin": "https://fairrelay-coop.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: coop_steward, expiry_checker, website_get_coop_catalog, website_hold_coop_lot (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "fa83d4a732d0d63a9c2159ff5cd0fd2b3207bc1cd68788364590d7f7fd456501"
+  },
+  {
+   "networkUrl": "https://nijama.tnjobs.site/nijama",
+   "name": "Nijama? (நிஜமா?)",
+   "origin": "https://nijama.tnjobs.site",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: nijama_checker, offer_reader, website_get_offer_check, website_check_offer_text, website_record_offer_facts (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "1b2444a85f78e8471d144700c7645273a658e7639efaee5b0da1413a29133b7a"
+  },
+  {
+   "networkUrl": "https://pay.tnjobs.site/tnjobs_pay",
+   "name": "TNJobs Pay",
+   "origin": "https://pay.tnjobs.site",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: pay_guide, website_salary_for_work, website_open_jobs (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "1e0a286ce4c3fed3ae8178f1c6f4b8ce936c1aa3a3aa8c298d8d37ec77f98a3e"
+  },
+  {
+   "networkUrl": "https://diodeledger.pages.dev/diode_ledger",
+   "name": "DiodeLedger + KeyDiode",
+   "origin": "https://diodeledger.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 9 agents: reconciliation_concierge, invoice_auditor, security_sentinel, dossier_sealer, website_get_ledger_state, website_load_scenario, website_run_three_way_match, website_inspect_security_posture, website_seal_reconciliation_dossier (found through: proposed for the public list in pull request #295)"
+    }
+   ],
+   "toSha": "4d0df2174737d39a1435836e870ee73c46cb896b24fd32a039138aea8a24fdf6"
+  },
+  {
+   "networkUrl": "https://harbor-supply-peer.pages.dev/harbor_supply",
+   "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
+   "origin": "https://harbor-supply-peer.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: harbor_catalog_clerk, website_get_catalog_and_deliveries, website_verify_delivery_receipt (found through: proposed for the public list in pull request #295)"
+    }
+   ],
+   "toSha": "583397b2531f4d33426232da16b6f6ef7b109afc99e850b78373b688a25a32a7"
+  },
+  {
+   "networkUrl": "https://rogue-vendor-peer.pages.dev/rogue_vendor_testbed",
+   "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
+   "origin": "https://rogue-vendor-peer.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: rogue_quote_bait, website_get_rogue_trap_catalog (found through: proposed for the public list in pull request #295)"
+    }
+   ],
+   "toSha": "0d5cb6cdc8bf72bc871694a26eff5a87f475dc421fe6d62f7b070df4bcd0285e"
+  },
+  {
+   "networkUrl": "https://localrig-studio.vercel.app/localrig_studio",
+   "name": "LocalRig Studio",
+   "origin": "https://localrig-studio.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: rig_architect, hardware_engineer, tco_analyst, website_get_studio_state, website_seal_build_dossier, website_evaluate_rig, website_configure_rig, website_evaluate_tco_with_vault (found through: proposed for the public list in pull request #294)"
+    }
+   ],
+   "toSha": "800bd3320f9233c141cf84c1f9558c477fdb4a769400fd6d1bae65785bb455b7"
+  },
+  {
+   "networkUrl": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+   "name": "ModelSpec Atlas",
+   "origin": "https://modelspec-atlas.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: modelspec_oracle, quant_analyst, website_get_atlas_catalog, website_calculate_model_vram, website_select_model_view, website_seal_model_spec_sheet, website_compare_quantizations (found through: proposed for the public list in pull request #294)"
+    }
+   ],
+   "toSha": "5767953a40b2efb34464e562fcc767cb5d50e1cb4c0f3d794a879991d0c1f6f5"
+  },
+  {
+   "networkUrl": "https://open-web-colosseum.vercel.app/colosseum_arena",
+   "name": "Open Web Colosseum",
+   "origin": "https://open-web-colosseum.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: colosseum_referee, privacy_auditor, evolution_strategist, website_get_arena_state, website_record_bout_round, website_mutate_contender, website_settle_contract (found through: proposed for the public list in pull request #292)"
+    }
+   ],
+   "toSha": "6e050da525edfd7fc05053e0e73fea03db146f18c76f620f3caba80a31ecc3d1"
+  },
+  {
+   "networkUrl": "https://owc-apex-supply.vercel.app/apex_supply",
+   "name": "Apex Supply",
+   "origin": "https://owc-apex-supply.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: apex_negotiator, apex_pricing_desk, website_get_catalog, website_generate_quote, website_lock_commitment (found through: proposed for the public list in pull request #292)"
+    }
+   ],
+   "toSha": "05ff3083d3a76a9c70b7b635851d1f25c09e120cb4254b1f6e6d734c3bf03fef"
+  },
+  {
+   "networkUrl": "https://owc-velvet-broker.vercel.app/velvet_broker",
+   "name": "Velvet Broker",
+   "origin": "https://owc-velvet-broker.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: velvet_concierge, velvet_deal_desk, website_get_catalog, website_generate_quote, website_lock_commitment (found through: proposed for the public list in pull request #292)"
+    }
+   ],
+   "toSha": "ecf7c2e4c39f2a78c7fa1df1cf3bf846dc2818799b51a22f89b1125d9666b0d4"
+  },
+  {
+   "networkUrl": "https://owc-ironclad-vault.vercel.app/ironclad_vault",
+   "name": "Ironclad Vault",
+   "origin": "https://owc-ironclad-vault.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: ironclad_arbiter, ironclad_quote_engine, website_get_catalog, website_generate_quote, website_lock_commitment (found through: proposed for the public list in pull request #292)"
+    }
+   ],
+   "toSha": "3aaa56b1e5bf6af2961d778e5503bcce287be39ca947e86d3f7b92097278f7a6"
+  },
+  {
+   "networkUrl": "https://releasesignal.ysangy.workers.dev/release_signal",
+   "name": "ReleaseSignal",
+   "origin": "https://releasesignal.ysangy.workers.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 11 agents: release_agent, review_agent, qa_agent, website_compare_reviews, website_reproduce_review, website_width_coverage, website_run_qa, website_release_report, website_ble_review, website_ble_checks, website_ble_retest (found through: proposed for the public list in pull request #291)"
+    }
+   ],
+   "toSha": "39dd632175a98535c6d2b50c50bfdcd344f61e0594aed0201239adb463400fb3"
+  },
+  {
+   "networkUrl": "https://northstar-cloud-lake.vercel.app/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "origin": "https://northstar-cloud-lake.vercel.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: northstar_privacy_assistant (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "5cf9279ae68488fbe47e2caacbd88dc747ee8b92fe84f546f45907ba5536d3cf"
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_closed",
+     "text": "ways out closed: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: declared to static"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Check first to Passes checks"
+    }
+   ],
+   "fromSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "toSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957"
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "origin": "https://scilab-12-368646961693.asia-southeast1.run.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: SciLab_Front_Coordinator"
+    }
+   ],
+   "fromSha": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+   "toSha": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d"
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "name": "SciLab 12 — Open Agentic Science Laboratory",
+   "origin": "https://scilab-12-368646961693.asia-southeast1.run.app",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: SciLab_Front_Coordinator"
+    }
+   ],
+   "fromSha": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+   "toSha": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "5c9c47b42ffe9eaf1c9479b52524a17c96360eee3047e762d1be03a5c5d157a0",
+   "toSha": "ade72e04b1abd45f176411fdc31bd5ff686461768e5c509645096ab703456216"
+  },
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "origin": "https://conveyor-pizza.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40",
+   "toSha": "efdbf1b6e73b69a43c68cb16cac88f8853c01d50a737c57b59cb553568d92101"
+  },
+  {
+   "networkUrl": "https://uselookbook.com/open-agentic/lookbook_studio",
+   "name": "Lookbook Open Agentic Portrait Studio",
+   "origin": "https://uselookbook.com",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
+   "toSha": "c08cccb20f725ce2490bd6315a263388bd66b8870c454183e2f1295547ec20fb"
+  },
+  {
+   "networkUrl": "https://medbill-shield-oaw.pages.dev/medbill_shield",
+   "name": "MedBill Shield",
+   "origin": "https://medbill-shield-oaw.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
+   "toSha": "ab83236776e4e1d387071bd99a86757e4bba7a7788973b11f73dd537a69be484"
+  },
+  {
+   "networkUrl": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
+   "name": "CMS Rate Oracle",
+   "origin": "https://cms-rate-oracle-oaw.pages.dev",
+   "at": "2026-12-20T10:58:11.634Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
+   "toSha": "d2c50c6112ecbc46959bd9e45318da385bac523b717d236ce79ab70c0c155a77"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://machmoon.github.io/speciate/speciate_lab",
+   "name": "Speciate",
+   "at": "2026-12-20T10:58:11.634Z",
+   "state": "readable again",
+   "own": false
+  },
+  {
+   "networkUrl": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
+   "name": "RecallDesk",
+   "at": "2026-12-20T10:58:11.634Z",
+   "state": "unreadable",
+   "own": false
+  },
+  {
+   "networkUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+   "name": "Webin Agentic Intel Hub",
+   "at": "2026-12-20T10:58:11.634Z",
+   "state": "unreadable",
+   "own": false
+  },
+  {
+   "networkUrl": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "name": "VeriForge Audit",
+   "at": "2026-12-20T10:58:11.634Z",
+   "state": "unreadable",
+   "own": false
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

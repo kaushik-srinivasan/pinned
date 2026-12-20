@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
  "name": "VoltParts",
- "checkedAt": "2026-12-19T10:49:27.927Z",
+ "checkedAt": "2026-12-20T10:53:12.080Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -79,7 +79,7 @@
   {
    "fingerprint": "sha256-a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624",
    "firstSeen": "2026-12-19T10:49:27.927Z",
-   "lastSeen": "2026-12-19T10:49:27.927Z"
+   "lastSeen": "2026-12-20T10:53:12.080Z"
   }
  ],
  "changedRecently": true,

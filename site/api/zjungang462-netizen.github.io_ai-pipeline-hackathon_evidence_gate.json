@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/evidence_gate",
  "name": "Evidence Gate",
- "checkedAt": "2026-12-19T10:51:04.019Z",
+ "checkedAt": "2026-12-20T10:55:16.255Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -97,7 +97,7 @@
   {
    "fingerprint": "sha256-0753b586306a67c0e8564e63b3060d7cdd14ea190e71ecb21d61ade2e7e1fff6",
    "firstSeen": "2026-12-18T11:23:08.527Z",
-   "lastSeen": "2026-12-19T10:51:04.019Z"
+   "lastSeen": "2026-12-20T10:55:16.255Z"
   }
  ],
  "changedRecently": true,

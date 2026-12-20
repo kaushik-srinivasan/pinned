@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://wagefloor.delvir.co/wage_floor",
  "name": "Wage Floor",
- "checkedAt": "2026-12-19T10:49:05.129Z",
+ "checkedAt": "2026-12-20T10:52:49.299Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-4c086ae8c9290b7bd962520f8e57beb0ca56febf2b1a0a595ad15b4832cddb04",
    "firstSeen": "2026-12-16T01:13:47.259Z",
-   "lastSeen": "2026-12-19T10:49:05.129Z"
+   "lastSeen": "2026-12-20T10:52:49.299Z"
   }
  ],
  "changedRecently": false,

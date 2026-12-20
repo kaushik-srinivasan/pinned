@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agenttrust-livid.vercel.app/agenttrust",
  "name": "AgentTrust",
- "checkedAt": "2026-12-19T10:49:33.050Z",
+ "checkedAt": "2026-12-20T10:53:17.416Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-1b7a6097280eadce4f52f129ee8fe80a6c1de2e6518f3766a071c5962ee1cc23",
    "firstSeen": "2026-12-18T11:21:46.060Z",
-   "lastSeen": "2026-12-19T10:49:33.050Z"
+   "lastSeen": "2026-12-20T10:53:17.416Z"
   }
  ],
  "changedRecently": false,

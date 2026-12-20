@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://ask-the-sender.github.io/ask_the_sender",
+ "name": "Ask the Sender",
+ "checkedAt": "2026-12-20T10:53:29.049Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "sender_liaison",
+   "destination": "https://marrow-point-parcel.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "sender_liaison",
+   "destination": "https://marrow-point-savings.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ask-the-sender.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-c978cc514e67bc248fc4e3b0f2f2bb8903965d2ce751e9a24473a6cd003ed4e9",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-c978cc514e67bc248fc4e3b0f2f2bb8903965d2ce751e9a24473a6cd003ed4e9",
+   "firstSeen": "2026-12-20T10:53:29.049Z",
+   "lastSeen": "2026-12-20T10:53:29.049Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ask-the-sender.github.io_ask_the_sender.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

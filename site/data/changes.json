@@ -1,6 +1,160 @@
 {
  "changes": [
   {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "name": "SciLab 12 — Open Agentic Science Laboratory",
+   "at": "2026-12-20T10:56:00.519Z",
+   "from": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+   "to": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: SciLab_Front_Coordinator"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://yablokolabs.com/yabloko_site_guide",
+   "name": "Yabloko Labs",
+   "at": "2026-12-20T10:55:15.575Z",
+   "from": "bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
+   "to": "be13702b94699708b6e887fd24f7656b3728183184eefc4db15fe4dd48116a8e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_services, website_draft_consultation",
+    "agents edited: site_guide, company_guide, services_guide",
+    "new ways out: code website_get_services (used by website_get_services); code website_draft_consultation (used by website_draft_consultation); bridge https://yablokolabs.com (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://singularity713.github.io/agentguard/agentguard",
+   "name": "AgentGuard Safety Gate",
+   "at": "2026-12-20T10:55:13.876Z",
+   "from": "e938faecc3a3cf2cca1be4e2a6cb245eede653e1e9c4431526ef8f5ea2ee7f25",
+   "to": "0b543c4340e2e8c1169474f4f7837013d32ea4f4b59b80a87f92e6d5818279ea",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: fare_adviser, website_get_scanner_state, website_scan_fixture, website_scan_html, website_audit_peer_site, website_compare_fares",
+    "agents edited: agentguard_assistant",
+    "new ways out: code website_get_scanner_state (used by website_get_scanner_state); code website_scan_fixture (used by website_scan_fixture); code website_scan_html (used by website_scan_html); code website_audit_peer_site (used by website_audit_peer_site); code website_compare_fares (used by website_compare_fares)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "at": "2026-12-20T10:53:24.152Z",
+   "from": "a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
+   "to": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: SciLab_Front_Coordinator"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
+   "name": "CMS Rate Oracle",
+   "at": "2026-12-20T10:53:06.876Z",
+   "from": "d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
+   "to": "d2c50c6112ecbc46959bd9e45318da385bac523b717d236ce79ab70c0c155a77",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://medbill-shield-oaw.pages.dev/medbill_shield",
+   "name": "MedBill Shield",
+   "at": "2026-12-20T10:53:06.083Z",
+   "from": "1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
+   "to": "ab83236776e4e1d387071bd99a86757e4bba7a7788973b11f73dd537a69be484",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://uselookbook.com/open-agentic/lookbook_studio",
+   "name": "Lookbook Open Agentic Portrait Studio",
+   "at": "2026-12-20T10:52:48.546Z",
+   "from": "8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
+   "to": "c08cccb20f725ce2490bd6315a263388bd66b8870c454183e2f1295547ec20fb",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "name": "RightsMesh Desk",
+   "at": "2026-12-20T10:52:35.750Z",
+   "from": "aab7b84e2056cc64f7feec31190f0eb24985f6b3600362a7383e37967f068d60",
+   "to": "a8bc74c6034bd4815da4b6476b0dca20b94163385ce23cac14573551bfbc2256",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: rightsmesh_desk_assistant",
+    "new ways out: network https://northstar-cloud-lake.vercel.app (used by rightsmesh_desk_assistant)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "name": "Little Oven Pizza (Conveyor)",
+   "at": "2026-12-20T10:52:05.760Z",
+   "from": "a1cdaae6cc6790e07d7c39771a1aa1cfa960b51625a3de0c9e2f536772c49b40",
+   "to": "efdbf1b6e73b69a43c68cb16cac88f8853c01d50a737c57b59cb553568d92101",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://agent-porter-site.vercel.app/agent_porter",
+   "name": "Agent Porter",
+   "at": "2026-12-20T10:51:55.265Z",
+   "from": "2157165b33658a9d62831bb7b02e3a5b04eb200d2660527f27441cd01221974a",
+   "to": "29406a3859c6c6f70c25b1ea20494517c8b3f2bea845d027555ae3a2bbc79889",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: network_inspector, website_get_porter_state, website_load_example, website_load_github_folder, website_set_input_files, website_undo_input_files, website_set_options, website_convert_files, website_get_output_file, website_check_network, website_export_network, website_get_exported_file, website_list_formats, website_convert_agent_config, website_get_security_partner",
+    "agents edited: porter_assistant",
+    "new ways out: network https://montbaga.github.io (used by network_inspector); code website_get_porter_state (used by website_get_porter_state); code website_load_example (used by website_load_example); code website_load_github_folder (used by website_load_github_folder); code website_set_input_files (used by website_set_input_files); code website_undo_input_files (used by website_undo_input_files); code website_set_options (used by website_set_options); code website_convert_files (used by website_convert_files); code website_get_output_file (used by website_get_output_file); code website_check_network (used by website_check_network); code website_export_network (used by website_export_network); code website_get_exported_file (used by website_get_exported_file); code website_list_formats (used by website_list_formats); code website_convert_agent_config (used by website_convert_agent_config); code website_get_security_partner (used by website_get_security_partner)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-20T10:51:33.183Z",
+   "from": "5c9c47b42ffe9eaf1c9479b52524a17c96360eee3047e762d1be03a5c5d157a0",
+   "to": "ade72e04b1abd45f176411fdc31bd5ff686461768e5c509645096ab703456216",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-20T10:51:17.778Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
    "name": "Hiring Radar Europe Assistant",
    "at": "2026-12-19T10:50:58.005Z",

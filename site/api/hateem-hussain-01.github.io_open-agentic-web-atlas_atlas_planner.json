@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://hateem-hussain-01.github.io/open-agentic-web-atlas/atlas_planner",
  "name": "Atlas — Open Agentic Study Abroad Planner",
- "checkedAt": "2026-12-19T10:52:58.412Z",
+ "checkedAt": "2026-12-20T10:57:05.901Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-f658750fabfb7069ecfa6364872b6e5228c8861e2a46878b56d83baa2d5bfe9f",
    "firstSeen": "2026-12-16T01:16:21.651Z",
-   "lastSeen": "2026-12-19T10:52:58.412Z"
+   "lastSeen": "2026-12-20T10:57:05.901Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,108 @@
+{
+ "networkUrl": "https://releasesignal.ysangy.workers.dev/release_signal",
+ "name": "ReleaseSignal",
+ "checkedAt": "2026-12-20T10:53:43.799Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_compare_reviews, website_reproduce_review, website_width_coverage, website_run_qa, website_release_report, website_ble_review, website_ble_checks, website_ble_retest.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "release_agent",
+   "destination": "https://aaaa255.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "release_agent",
+   "destination": "https://montbaga.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "release_agent",
+   "destination": "https://cocvn157.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_reviews",
+   "destination": "website_compare_reviews",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reproduce_review",
+   "destination": "website_reproduce_review",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_width_coverage",
+   "destination": "website_width_coverage",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_run_qa",
+   "destination": "website_run_qa",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_release_report",
+   "destination": "website_release_report",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_ble_review",
+   "destination": "website_ble_review",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_ble_checks",
+   "destination": "website_ble_checks",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_ble_retest",
+   "destination": "website_ble_retest",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://releasesignal.ysangy.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-39dd632175a98535c6d2b50c50bfdcd344f61e0594aed0201239adb463400fb3",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-39dd632175a98535c6d2b50c50bfdcd344f61e0594aed0201239adb463400fb3",
+   "firstSeen": "2026-12-20T10:53:43.799Z",
+   "lastSeen": "2026-12-20T10:53:43.799Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/releasesignal.ysangy.workers.dev_release_signal.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

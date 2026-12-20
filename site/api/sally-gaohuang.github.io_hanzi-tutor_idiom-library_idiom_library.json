@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://sally-gaohuang.github.io/hanzi-tutor/idiom-library/idiom_library",
  "name": "Idiom Library Assistant",
- "checkedAt": "2026-12-19T10:50:43.497Z",
+ "checkedAt": "2026-12-20T10:54:58.873Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-1b4e17931112c59887fda5deef38f4cdf09ed21b598c21b1832c3b4e5e2d4edf",
    "firstSeen": "2026-12-17T11:45:17.089Z",
-   "lastSeen": "2026-12-19T10:50:43.497Z"
+   "lastSeen": "2026-12-20T10:54:58.873Z"
   }
  ],
  "changedRecently": false,

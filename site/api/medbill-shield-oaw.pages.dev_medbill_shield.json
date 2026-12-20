@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://medbill-shield-oaw.pages.dev/medbill_shield",
  "name": "MedBill Shield",
- "checkedAt": "2026-12-19T10:49:22.223Z",
+ "checkedAt": "2026-12-20T10:53:06.083Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -87,16 +87,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
+ "fingerprint": "sha256-ab83236776e4e1d387071bd99a86757e4bba7a7788973b11f73dd537a69be484",
  "fingerprints": [
   {
    "fingerprint": "sha256-1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
    "firstSeen": "2026-12-17T11:43:58.419Z",
    "lastSeen": "2026-12-19T10:49:22.223Z"
+  },
+  {
+   "fingerprint": "sha256-ab83236776e4e1d387071bd99a86757e4bba7a7788973b11f73dd537a69be484",
+   "firstSeen": "2026-12-20T10:53:06.083Z",
+   "lastSeen": "2026-12-20T10:53:06.083Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://medbill-shield-oaw.pages.dev/medbill_shield",
+   "name": "MedBill Shield",
+   "at": "2026-12-20T10:53:06.083Z",
+   "from": "1be40b10e75f55e8d64c701b6d4636428fb5bf93f08a5debd44bc51fb01dd0ec",
+   "to": "ab83236776e4e1d387071bd99a86757e4bba7a7788973b11f73dd537a69be484",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/medbill-shield-oaw.pages.dev_medbill_shield.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

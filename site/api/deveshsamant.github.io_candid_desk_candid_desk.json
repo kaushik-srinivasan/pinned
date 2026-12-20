@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://deveshsamant.github.io/candid/desk/candid_desk",
  "name": "Candid Desk",
- "checkedAt": "2026-12-19T10:52:18.074Z",
+ "checkedAt": "2026-12-20T10:56:28.727Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -98,7 +98,7 @@
   {
    "fingerprint": "sha256-f5852e06bfb7ddc78ee66aad68880e71b9f133a3f83e87eea956988233550ce4",
    "firstSeen": "2026-12-16T01:16:20.470Z",
-   "lastSeen": "2026-12-19T10:52:18.074Z"
+   "lastSeen": "2026-12-20T10:56:28.727Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://pay.tnjobs.site/tnjobs_pay",
+ "name": "TNJobs Pay",
+ "checkedAt": "2026-12-20T10:53:36.323Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_salary_for_work, website_open_jobs",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_salary_for_work, website_open_jobs.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_salary_for_work",
+   "destination": "website_salary_for_work",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_open_jobs",
+   "destination": "website_open_jobs",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pay.tnjobs.site",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1e0a286ce4c3fed3ae8178f1c6f4b8ce936c1aa3a3aa8c298d8d37ec77f98a3e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1e0a286ce4c3fed3ae8178f1c6f4b8ce936c1aa3a3aa8c298d8d37ec77f98a3e",
+   "firstSeen": "2026-12-20T10:53:36.323Z",
+   "lastSeen": "2026-12-20T10:53:36.323Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pay.tnjobs.site_tnjobs_pay.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://power-corner.mddatatools.com/power_corner",
  "name": "Power Corner (demo)",
- "checkedAt": "2026-12-19T10:48:54.196Z",
+ "checkedAt": "2026-12-20T10:52:38.499Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -55,7 +55,7 @@
   {
    "fingerprint": "sha256-a1a6041bc4c040aa13bb282298502530425f351b04a9a9d89333bee7ad40f846",
    "firstSeen": "2026-12-16T16:00:24.866Z",
-   "lastSeen": "2026-12-19T10:48:54.196Z"
+   "lastSeen": "2026-12-20T10:52:38.499Z"
   }
  ],
  "changedRecently": true,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://carerelay-desk.vercel.app/carerelay_desk",
  "name": "CareRelay Desk",
- "checkedAt": "2026-12-19T10:48:59.650Z",
+ "checkedAt": "2026-12-20T10:52:43.997Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-5b7ce98c25d503ebef9518f7cb293ba01a6e09f0fde19a19a21fdeaf5ce59784",
    "firstSeen": "2026-12-16T01:13:40.164Z",
-   "lastSeen": "2026-12-19T10:48:59.650Z"
+   "lastSeen": "2026-12-20T10:52:43.997Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
  "name": "OCTOPUS Chaos Lab",
- "checkedAt": "2026-12-19T10:49:41.798Z",
+ "checkedAt": "2026-12-20T10:53:28.095Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -86,7 +86,7 @@
   {
    "fingerprint": "sha256-16a38aa073f14ad49e3edb475886fe0aaddce138f7677712ef05862fec3013a5",
    "firstSeen": "2026-12-19T10:49:41.798Z",
-   "lastSeen": "2026-12-19T10:49:41.798Z"
+   "lastSeen": "2026-12-20T10:53:28.095Z"
   }
  ],
  "changedRecently": false,

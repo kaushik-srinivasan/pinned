@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://nijama.tnjobs.site/nijama",
+ "name": "Nijama? (நிஜமா?)",
+ "checkedAt": "2026-12-20T10:53:34.777Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_offer_check, website_check_offer_text, website_record_offer_facts",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_offer_check, website_check_offer_text, website_record_offer_facts.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "nijama_checker",
+   "destination": "https://pay.tnjobs.site",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_offer_check",
+   "destination": "website_get_offer_check",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_offer_text",
+   "destination": "website_check_offer_text",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_record_offer_facts",
+   "destination": "website_record_offer_facts",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://nijama.tnjobs.site",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1b2444a85f78e8471d144700c7645273a658e7639efaee5b0da1413a29133b7a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1b2444a85f78e8471d144700c7645273a658e7639efaee5b0da1413a29133b7a",
+   "firstSeen": "2026-12-20T10:53:34.777Z",
+   "lastSeen": "2026-12-20T10:53:34.777Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/nijama.tnjobs.site_nijama.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

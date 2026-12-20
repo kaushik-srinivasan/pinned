@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://harbor-supply-peer.pages.dev/harbor_supply",
+ "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
+ "checkedAt": "2026-12-20T10:53:37.823Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_catalog_and_deliveries, website_verify_delivery_receipt",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_catalog_and_deliveries, website_verify_delivery_receipt.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_catalog_and_deliveries",
+   "destination": "website_get_catalog_and_deliveries",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_verify_delivery_receipt",
+   "destination": "website_verify_delivery_receipt",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://harbor-supply-peer.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-583397b2531f4d33426232da16b6f6ef7b109afc99e850b78373b688a25a32a7",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-583397b2531f4d33426232da16b6f6ef7b109afc99e850b78373b688a25a32a7",
+   "firstSeen": "2026-12-20T10:53:37.823Z",
+   "lastSeen": "2026-12-20T10:53:37.823Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/harbor-supply-peer.pages.dev_harbor_supply.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

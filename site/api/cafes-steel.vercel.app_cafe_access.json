@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cafes-steel.vercel.app/cafe_access",
  "name": "AccessRelay Cafés Assistant",
- "checkedAt": "2026-12-19T10:52:13.449Z",
+ "checkedAt": "2026-12-20T10:56:25.745Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-9fcf01eaddc1e4ac36e649af15f0914d4a7557b1b2f32b1226df59284441075e",
    "firstSeen": "2026-12-16T01:16:15.658Z",
-   "lastSeen": "2026-12-19T10:52:13.449Z"
+   "lastSeen": "2026-12-20T10:56:25.745Z"
   }
  ],
  "changedRecently": false,

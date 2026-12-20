@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://legalease-agentic.nuelbuilds.dev/legalease_node",
  "name": "LegalEase Agentic Web Node",
- "checkedAt": "2026-12-19T10:52:15.803Z",
+ "checkedAt": "2026-12-20T10:56:27.009Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -38,7 +38,7 @@
   {
    "fingerprint": "sha256-dc4015a788b6edf110e0981133bcc5e801c065b14530802f10a82b85eb8f1af3",
    "firstSeen": "2026-12-16T01:15:09.765Z",
-   "lastSeen": "2026-12-19T10:52:15.803Z"
+   "lastSeen": "2026-12-20T10:56:27.009Z"
   }
  ],
  "changedRecently": false,

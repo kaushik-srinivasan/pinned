@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://harbor.tororank.com/harbor_goods_agents",
  "name": "Harbor Goods (Open Stall)",
- "checkedAt": "2026-12-19T10:49:12.911Z",
+ "checkedAt": "2026-12-20T10:52:57.650Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -86,7 +86,7 @@
   {
    "fingerprint": "sha256-2b218d4d3923ee243986e21970f1e311bc1bec7001cbc2d0e8689d24aa4ce715",
    "firstSeen": "2026-12-18T11:21:21.387Z",
-   "lastSeen": "2026-12-19T10:49:12.911Z"
+   "lastSeen": "2026-12-20T10:52:57.650Z"
   }
  ],
  "changedRecently": false,

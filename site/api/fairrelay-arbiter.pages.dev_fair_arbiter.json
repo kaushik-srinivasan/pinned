@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://fairrelay-arbiter.pages.dev/fair_arbiter",
+ "name": "FairRelay Pareto Arbiter",
+ "checkedAt": "2026-12-20T10:53:32.343Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_arbiter_state, website_evaluate_fair_split",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_arbiter_state, website_evaluate_fair_split.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_arbiter_state",
+   "destination": "website_get_arbiter_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_evaluate_fair_split",
+   "destination": "website_evaluate_fair_split",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://fairrelay-arbiter.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-65d1d0c4a1865fd036afacec5d407a92eeddbb75fd291dc3f56765c9261f4e0d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-65d1d0c4a1865fd036afacec5d407a92eeddbb75fd291dc3f56765c9261f4e0d",
+   "firstSeen": "2026-12-20T10:53:32.343Z",
+   "lastSeen": "2026-12-20T10:53:32.343Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/fairrelay-arbiter.pages.dev_fair_arbiter.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

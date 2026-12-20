@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
  "name": "AgenticMesh Security Advisory Peer",
- "checkedAt": "2026-12-19T10:50:40.952Z",
+ "checkedAt": "2026-12-20T10:54:56.286Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -67,7 +67,7 @@
   {
    "fingerprint": "sha256-469861c5c34ab7f0b5e26ca2aaf41f19f8da4ef091674c37989df013ba000306",
    "firstSeen": "2026-12-17T11:46:01.793Z",
-   "lastSeen": "2026-12-19T10:50:40.952Z"
+   "lastSeen": "2026-12-20T10:54:56.286Z"
   }
  ],
  "changedRecently": true,

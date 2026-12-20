@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://seed949.github.io/dramadesk/dramadesk",
  "name": "DramaDesk",
- "checkedAt": "2026-12-19T10:48:38.403Z",
+ "checkedAt": "2026-12-20T10:52:22.043Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -36,7 +36,7 @@
   {
    "fingerprint": "sha256-cdf7a362f87780c0dbbc0112e1f6c8bfa696d877a7ca2978717a0ee1de0efef9",
    "firstSeen": "2026-12-16T16:00:08.099Z",
-   "lastSeen": "2026-12-19T10:48:38.403Z"
+   "lastSeen": "2026-12-20T10:52:22.043Z"
   }
  ],
  "changedRecently": true,

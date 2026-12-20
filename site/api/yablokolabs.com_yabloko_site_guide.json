@@ -1,17 +1,29 @@
 {
  "networkUrl": "https://yablokolabs.com/yabloko_site_guide",
  "name": "Yabloko Labs",
- "checkedAt": "2026-12-19T10:52:10.845Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "static",
+ "checkedAt": "2026-12-20T10:55:15.575Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 16,
+  "passed": 14,
   "of": 17
  },
  "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_services, website_draft_consultation",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_services, website_draft_consultation.",
+   "specSection": "2.2"
+  },
   {
    "check": "The manifest declares an LLM router",
    "result": "fail",
@@ -19,17 +31,58 @@
    "specSection": "3.3"
   }
  ],
- "waysOut": [],
- "fingerprint": "sha256-bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_services",
+   "destination": "website_get_services",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_draft_consultation",
+   "destination": "website_draft_consultation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://yablokolabs.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-be13702b94699708b6e887fd24f7656b3728183184eefc4db15fe4dd48116a8e",
  "fingerprints": [
   {
    "fingerprint": "sha256-bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
    "firstSeen": "2026-11-30T16:29:56.656Z",
    "lastSeen": "2026-12-19T10:52:10.845Z"
+  },
+  {
+   "fingerprint": "sha256-be13702b94699708b6e887fd24f7656b3728183184eefc4db15fe4dd48116a8e",
+   "firstSeen": "2026-12-20T10:55:15.575Z",
+   "lastSeen": "2026-12-20T10:55:15.575Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://yablokolabs.com/yabloko_site_guide",
+   "name": "Yabloko Labs",
+   "at": "2026-12-20T10:55:15.575Z",
+   "from": "bc9798b8a645feda49d78e4649fd5405791352a660330661af89dd8f91702216",
+   "to": "be13702b94699708b6e887fd24f7656b3728183184eefc4db15fe4dd48116a8e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_get_services, website_draft_consultation",
+    "agents edited: site_guide, company_guide, services_guide",
+    "new ways out: code website_get_services (used by website_get_services); code website_draft_consultation (used by website_draft_consultation); bridge https://yablokolabs.com (used by *)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/yablokolabs.com_yabloko_site_guide.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

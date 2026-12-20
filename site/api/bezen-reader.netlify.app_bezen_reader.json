@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://bezen-reader.netlify.app/bezen_reader",
  "name": "BEZEN Reader",
- "checkedAt": "2026-12-19T10:47:25.009Z",
+ "checkedAt": "2026-12-20T10:51:08.797Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -55,7 +55,7 @@
   {
    "fingerprint": "sha256-eb65c052f9f41ea96914e57e75c6cbc69ba1506de2b4b93e73fd780d544b193d",
    "firstSeen": "2026-12-18T11:19:27.790Z",
-   "lastSeen": "2026-12-19T10:47:25.009Z"
+   "lastSeen": "2026-12-20T10:51:08.797Z"
   }
  ],
  "changedRecently": true,

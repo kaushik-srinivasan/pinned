@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://rogue-vendor-peer.pages.dev/rogue_vendor_testbed",
+ "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
+ "checkedAt": "2026-12-20T10:53:38.411Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_rogue_trap_catalog",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_rogue_trap_catalog.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_rogue_trap_catalog",
+   "destination": "website_get_rogue_trap_catalog",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rogue-vendor-peer.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-0d5cb6cdc8bf72bc871694a26eff5a87f475dc421fe6d62f7b070df4bcd0285e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0d5cb6cdc8bf72bc871694a26eff5a87f475dc421fe6d62f7b070df4bcd0285e",
+   "firstSeen": "2026-12-20T10:53:38.411Z",
+   "lastSeen": "2026-12-20T10:53:38.411Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rogue-vendor-peer.pages.dev_rogue_vendor_testbed.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

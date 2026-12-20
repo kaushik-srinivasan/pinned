@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://north.tororank.com/north_loom_agents",
  "name": "North Loom Assistant",
- "checkedAt": "2026-12-19T10:53:23.970Z",
+ "checkedAt": "2026-12-20T10:57:27.579Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -86,7 +86,7 @@
   {
    "fingerprint": "sha256-1e1e48bc92effcfb5dfd5b564985ad2e8f3e7a5d3f2a06347a8990738f5489e8",
    "firstSeen": "2026-12-18T11:25:30.339Z",
-   "lastSeen": "2026-12-19T10:53:23.970Z"
+   "lastSeen": "2026-12-20T10:57:27.579Z"
   }
  ],
  "changedRecently": false,

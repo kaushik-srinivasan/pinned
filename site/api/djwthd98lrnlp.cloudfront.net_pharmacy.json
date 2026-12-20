@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
  "name": "pharmacy",
- "checkedAt": "2026-12-19T10:53:42.979Z",
+ "checkedAt": "2026-12-20T10:57:48.777Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -97,7 +97,7 @@
   {
    "fingerprint": "sha256-f6f499cea7beefb008117859f7174a8dfccbede9c26191128cde3d8b2f55b3ab",
    "firstSeen": "2026-12-17T11:43:40.188Z",
-   "lastSeen": "2026-12-19T10:53:42.979Z"
+   "lastSeen": "2026-12-20T10:57:48.777Z"
   }
  ],
  "changedRecently": true,

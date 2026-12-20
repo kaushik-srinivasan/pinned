@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tqthinh704.github.io/trademesh-web/carrier/pacificline_carrier",
  "name": "PacificLine Freight Assistant",
- "checkedAt": "2026-12-19T10:51:31.543Z",
+ "checkedAt": "2026-12-20T10:55:42.675Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-4bfba9f85d1cb54341fa89c2dec02fd415dee8bb4302299f6fdcd364070158f9",
    "firstSeen": "2026-12-19T10:51:31.543Z",
-   "lastSeen": "2026-12-19T10:51:31.543Z"
+   "lastSeen": "2026-12-20T10:55:42.675Z"
   }
  ],
  "changedRecently": false,

@@ -1,32 +1,44 @@
 {
  "networkUrl": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
  "name": "RecallDesk",
- "checkedAt": "2026-12-19T10:48:12.239Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
- "callableFromOtherSites": true,
+ "checkedAt": "2026-12-20T10:51:56.505Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
  "fileChecks": {
-  "passed": 17,
-  "of": 17
+  "passed": 1,
+  "of": 5
  },
- "problems": [],
- "waysOut": [
+ "problems": [
   {
-   "kind": "network",
-   "agent": "recall_desk_assistant",
-   "destination": "https://agent-atlas-phi.vercel.app",
-   "what": "can hand the request to another site's agents"
+   "check": "agent-manifest.json is readable at the site base",
+   "result": "fail",
+   "detail": "No readable manifest at https://webinstudio-plugins.github.io/recalldesk/agent-manifest.json.",
+   "specSection": "3.3"
   },
   {
-   "kind": "bridge",
-   "agent": "*",
-   "destination": "https://webinstudio-plugins.github.io",
-   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "The definition could not be read as JSON.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
   }
  ],
- "fingerprint": "sha256-fd827ad83b04965697410a7d42106066823e3cfcc97e66eedeb944e367ca5c10",
+ "waysOut": [],
+ "fingerprint": null,
  "fingerprints": [
   {
    "fingerprint": "sha256-fd827ad83b04965697410a7d42106066823e3cfcc97e66eedeb944e367ca5c10",

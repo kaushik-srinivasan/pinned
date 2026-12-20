@@ -1,87 +1,44 @@
 {
  "networkUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
  "name": "Webin Agentic Intel Hub",
- "checkedAt": "2026-12-19T10:48:42.234Z",
- "verdict": "dont_call",
- "verdictText": "Don't call",
- "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
- "reach": "undeclared",
- "callableFromOtherSites": true,
+ "checkedAt": "2026-12-20T10:52:27.085Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
  "fileChecks": {
-  "passed": 15,
-  "of": 17
+  "passed": 1,
+  "of": 5
  },
  "problems": [
   {
-   "check": "Every agent has a function description",
+   "check": "agent-manifest.json is readable at the site base",
    "result": "fail",
-   "detail": "website_get_hub_state, website_save_audit_note, website_seal_audit_dossier, website_fetch_ai_mcp_intel, website_scan_mcp_config, website_fetch_kr_corporate_signals, website_fetch_saas_pricing",
-   "specSection": "2.1"
+   "detail": "No readable manifest at https://webinstudio-plugins.github.io/webin-agentic-web-hub/agent-manifest.json.",
+   "specSection": "3.3"
   },
   {
-   "check": "No agent is defined by publisher code",
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "The definition could not be read as JSON.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
    "result": "warn",
-   "detail": "Runs publisher code: website_get_hub_state, website_save_audit_note, website_seal_audit_dossier, website_fetch_ai_mcp_intel, website_scan_mcp_config, website_fetch_kr_corporate_signals, website_fetch_saas_pricing.",
-   "specSection": "2.2"
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
   }
  ],
- "waysOut": [
-  {
-   "kind": "network",
-   "agent": "coordinator_agent",
-   "destination": "https://agent-atlas-phi.vercel.app",
-   "what": "can hand the request to another site's agents"
-  },
-  {
-   "kind": "code",
-   "agent": "website_get_hub_state",
-   "destination": "website_get_hub_state",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "code",
-   "agent": "website_save_audit_note",
-   "destination": "website_save_audit_note",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "code",
-   "agent": "website_seal_audit_dossier",
-   "destination": "website_seal_audit_dossier",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "code",
-   "agent": "website_fetch_ai_mcp_intel",
-   "destination": "website_fetch_ai_mcp_intel",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "code",
-   "agent": "website_scan_mcp_config",
-   "destination": "website_scan_mcp_config",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "code",
-   "agent": "website_fetch_kr_corporate_signals",
-   "destination": "website_fetch_kr_corporate_signals",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "code",
-   "agent": "website_fetch_saas_pricing",
-   "destination": "website_fetch_saas_pricing",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "bridge",
-   "agent": "*",
-   "destination": "https://webinstudio-plugins.github.io",
-   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
-  }
- ],
- "fingerprint": "sha256-bd8aa00d40c12341314a8f419e7d29bb619ca3b879cb6efb385693057053a59f",
+ "waysOut": [],
+ "fingerprint": null,
  "fingerprints": [
   {
    "fingerprint": "sha256-bd8aa00d40c12341314a8f419e7d29bb619ca3b879cb6efb385693057053a59f",

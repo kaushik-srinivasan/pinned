@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://asafmeizner.github.io/errand-run/errand_run",
  "name": "Errand Run Assistant",
- "checkedAt": "2026-12-19T10:52:17.494Z",
+ "checkedAt": "2026-12-20T10:56:28.189Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-de50131d51de257402f71a8821ef3142757753a1b66c849dbe9ee15be36803ce",
    "firstSeen": "2026-12-17T11:46:29.556Z",
-   "lastSeen": "2026-12-19T10:52:17.494Z"
+   "lastSeen": "2026-12-20T10:56:28.189Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rift-coop.pages.dev/rift_coop",
  "name": "Rift Valley Grain & Livestock Co-op",
- "checkedAt": "2026-12-19T10:49:40.500Z",
+ "checkedAt": "2026-12-20T10:53:26.748Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-a572d854978b5868dcd4d94ebd25635de57d7c43083996e30df4d1e6a899ba1e",
    "firstSeen": "2026-12-19T10:49:40.500Z",
-   "lastSeen": "2026-12-19T10:49:40.500Z"
+   "lastSeen": "2026-12-20T10:53:26.748Z"
   }
  ],
  "changedRecently": false,

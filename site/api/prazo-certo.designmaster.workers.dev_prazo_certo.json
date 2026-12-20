@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
  "name": "Prazo Certo",
- "checkedAt": "2026-12-19T10:48:48.829Z",
+ "checkedAt": "2026-12-20T10:52:33.603Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-32374a8a73d3b8a1e57da1b638cbd2d74a33684baa043435fa911175cfa7e4c1",
    "firstSeen": "2026-12-14T22:41:57.237Z",
-   "lastSeen": "2026-12-19T10:48:48.829Z"
+   "lastSeen": "2026-12-20T10:52:33.603Z"
   }
  ],
  "changedRecently": false,

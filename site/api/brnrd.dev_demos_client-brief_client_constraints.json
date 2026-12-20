@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://brnrd.dev/demos/client-brief/client_constraints",
  "name": "Synthetic client constraints",
- "checkedAt": "2026-12-19T10:53:50.898Z",
+ "checkedAt": "2026-12-20T10:57:55.552Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-c8e0dea5fb743c41361fd3c7a4e1f8146463420008603fc93abaa2b191063eb8",
    "firstSeen": "2026-12-17T11:47:20.195Z",
-   "lastSeen": "2026-12-19T10:53:50.898Z"
+   "lastSeen": "2026-12-20T10:57:55.552Z"
   }
  ],
  "changedRecently": false,

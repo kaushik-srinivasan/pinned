@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://offgrid.mddatatools.com/offgrid_planner",
  "name": "Off-Grid Planner",
- "checkedAt": "2026-12-19T10:48:55.047Z",
+ "checkedAt": "2026-12-20T10:52:39.440Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -102,7 +102,7 @@
   {
    "fingerprint": "sha256-7d9682c447b05fccd259a60ea06e4b205651c8354f77435915b0fe0a3ed2b750",
    "firstSeen": "2026-12-17T11:43:35.503Z",
-   "lastSeen": "2026-12-19T10:48:55.047Z"
+   "lastSeen": "2026-12-20T10:52:39.440Z"
   }
  ],
  "changedRecently": true,

@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://marrow-point-parcel.github.io/parcel_desk",
+ "name": "Marrow Point Parcel",
+ "checkedAt": "2026-12-20T10:53:29.886Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://marrow-point-parcel.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-73d2154e4c430aab2a5eb098e585c43b1e50242c81521fd2f380bc03f4b72d7c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-73d2154e4c430aab2a5eb098e585c43b1e50242c81521fd2f380bc03f4b72d7c",
+   "firstSeen": "2026-12-20T10:53:29.886Z",
+   "lastSeen": "2026-12-20T10:53:29.886Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/marrow-point-parcel.github.io_parcel_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

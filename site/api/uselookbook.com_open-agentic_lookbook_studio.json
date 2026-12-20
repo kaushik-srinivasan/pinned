@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://uselookbook.com/open-agentic/lookbook_studio",
  "name": "Lookbook Open Agentic Portrait Studio",
- "checkedAt": "2026-12-19T10:49:04.228Z",
+ "checkedAt": "2026-12-20T10:52:48.546Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -57,16 +57,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
+ "fingerprint": "sha256-c08cccb20f725ce2490bd6315a263388bd66b8870c454183e2f1295547ec20fb",
  "fingerprints": [
   {
    "fingerprint": "sha256-8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
    "firstSeen": "2026-12-16T01:13:46.197Z",
    "lastSeen": "2026-12-19T10:49:04.228Z"
+  },
+  {
+   "fingerprint": "sha256-c08cccb20f725ce2490bd6315a263388bd66b8870c454183e2f1295547ec20fb",
+   "firstSeen": "2026-12-20T10:52:48.546Z",
+   "lastSeen": "2026-12-20T10:52:48.546Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://uselookbook.com/open-agentic/lookbook_studio",
+   "name": "Lookbook Open Agentic Portrait Studio",
+   "at": "2026-12-20T10:52:48.546Z",
+   "from": "8a9dbdc6cfdc526d959878c944ad2169449371f84e0abce19bf95b2671eb66e4",
+   "to": "c08cccb20f725ce2490bd6315a263388bd66b8870c454183e2f1295547ec20fb",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/uselookbook.com_open-agentic_lookbook_studio.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

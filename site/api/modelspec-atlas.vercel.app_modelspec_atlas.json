@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+ "name": "ModelSpec Atlas",
+ "checkedAt": "2026-12-20T10:53:40.132Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_atlas_catalog, website_calculate_model_vram, website_select_model_view, website_seal_model_spec_sheet, website_compare_quantizations",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_atlas_catalog, website_calculate_model_vram, website_select_model_view, website_seal_model_spec_sheet, website_compare_quantizations.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_atlas_catalog",
+   "destination": "website_get_atlas_catalog",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_model_vram",
+   "destination": "website_calculate_model_vram",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_select_model_view",
+   "destination": "website_select_model_view",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_model_spec_sheet",
+   "destination": "website_seal_model_spec_sheet",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_quantizations",
+   "destination": "website_compare_quantizations",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://modelspec-atlas.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-5767953a40b2efb34464e562fcc767cb5d50e1cb4c0f3d794a879991d0c1f6f5",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-5767953a40b2efb34464e562fcc767cb5d50e1cb4c0f3d794a879991d0c1f6f5",
+   "firstSeen": "2026-12-20T10:53:40.132Z",
+   "lastSeen": "2026-12-20T10:53:40.132Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/modelspec-atlas.vercel.app_modelspec_atlas.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://diodeledger.pages.dev/diode_ledger",
+ "name": "DiodeLedger + KeyDiode",
+ "checkedAt": "2026-12-20T10:53:37.180Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_ledger_state, website_load_scenario, website_run_three_way_match, website_inspect_security_posture, website_seal_reconciliation_dossier",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_ledger_state, website_load_scenario, website_run_three_way_match, website_inspect_security_posture, website_seal_reconciliation_dossier.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "reconciliation_concierge",
+   "destination": "https://harbor-supply-peer.pages.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_ledger_state",
+   "destination": "website_get_ledger_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_scenario",
+   "destination": "website_load_scenario",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_run_three_way_match",
+   "destination": "website_run_three_way_match",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_inspect_security_posture",
+   "destination": "website_inspect_security_posture",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_reconciliation_dossier",
+   "destination": "website_seal_reconciliation_dossier",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://diodeledger.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-4d0df2174737d39a1435836e870ee73c46cb896b24fd32a039138aea8a24fdf6",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-4d0df2174737d39a1435836e870ee73c46cb896b24fd32a039138aea8a24fdf6",
+   "firstSeen": "2026-12-20T10:53:37.180Z",
+   "lastSeen": "2026-12-20T10:53:37.180Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/diodeledger.pages.dev_diode_ledger.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

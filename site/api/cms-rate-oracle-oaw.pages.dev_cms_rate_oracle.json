@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
  "name": "CMS Rate Oracle",
- "checkedAt": "2026-12-19T10:49:23.110Z",
+ "checkedAt": "2026-12-20T10:53:06.876Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -75,16 +75,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
+ "fingerprint": "sha256-d2c50c6112ecbc46959bd9e45318da385bac523b717d236ce79ab70c0c155a77",
  "fingerprints": [
   {
    "fingerprint": "sha256-d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
    "firstSeen": "2026-12-17T11:43:59.019Z",
    "lastSeen": "2026-12-19T10:49:23.110Z"
+  },
+  {
+   "fingerprint": "sha256-d2c50c6112ecbc46959bd9e45318da385bac523b717d236ce79ab70c0c155a77",
+   "firstSeen": "2026-12-20T10:53:06.876Z",
+   "lastSeen": "2026-12-20T10:53:06.876Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
+   "name": "CMS Rate Oracle",
+   "at": "2026-12-20T10:53:06.876Z",
+   "from": "d3cf03e4b75d6d71d074d90ed956b2e6d27a9e6b9b4bf4e0cf3572d5c85d792d",
+   "to": "d2c50c6112ecbc46959bd9e45318da385bac523b717d236ce79ab70c0c155a77",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/cms-rate-oracle-oaw.pages.dev_cms_rate_oracle.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }
