@@ -52,6 +52,9 @@ jobs:
         run: node crawler/prerender.mjs
       - name: Test
         run: node --test "tests/*.test.mjs"
+        env:
+          # After a fresh crawl (not on a plain push) the baked front-page crawl must be recent.
+          CRAWL_MAX_AGE_DAYS: ${{ github.event_name != 'push' && '2' || '' }}
       - name: Commit the crawl
         if: github.event_name != 'push'
         run: |

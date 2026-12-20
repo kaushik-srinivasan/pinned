@@ -1,6 +1,8 @@
-// The front page's live blocked call. Your browser does what Pin Guard does on the test caller:
-// it fetches the test publisher's agent file now, hashes it, and compares it with the pin the
-// test caller keeps in its agents.lock.json. Nothing runs and no model is called.
+// The front page's live blocked call. When the visitor presses "Re-check it live", their browser does
+// what Pin Guard does on the test caller: it fetches the test publisher's agent file now, hashes it,
+// and compares it with the pin the test caller keeps in its agents.lock.json. Nothing runs; it only reads and compares files. Nothing is fetched from the publisher before that press: spec 3.2 (Consent)
+// requires the visitor's approval before each contact with a third-party origin, so the page shows
+// the last crawl's result until then.
 import { PinGuard } from "./pin-guard.js";
 import { QuietCheck } from "./quiet-check.js";
 
@@ -20,7 +22,7 @@ const make = (tag, text = "", className = "") => {
 
 /** Fetch, hash and compare; resolve to what the card shows. */
 async function check() {
-  const fetchFn = (url, options) => fetch(url, { ...options, cache: "no-store" });
+  const fetchFn = (url, options) => fetch(url, { ...options, cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" });
   const [result] = await PinGuard.verifyHost(LOCK, new URL(NETWORK).host, fetchFn);
   const live = await QuietCheck.fetchAndInspect(NETWORK, fetchFn);
   let allowed = [];
@@ -39,14 +41,21 @@ async function check() {
 }
 
 /** Draw the card from a check, or say plainly that the check could not finish. */
-async function draw() {
-  const box = document.querySelector("#live-block");
-  if (!box) return;
+async function draw(box, button) {
   const body = box.querySelector(".lb-body");
+  box.dataset.state = "loading";
+  button.disabled = true;
+  button.textContent = "Checking…";
+  const loading = make("p", " Checking live in your browser…", "loading");
+  const spinner = make("span", "", "spinner");
+  spinner.setAttribute("aria-hidden", "true");
+  loading.prepend(spinner);
+  body.append(loading);
   const timer = new Promise((_, reject) => setTimeout(() => reject(new Error("timed out")), TIMEOUT_MS));
   try {
     const { result, ways } = await Promise.race([check(), timer]);
     body.replaceChildren();
+    box.querySelector(".lb-title").textContent = "A test site's partner changed after it was pinned. Checked live in your browser just now.";
     const rows = make("dl", "", "lb-rows");
     const row = (term, value, className = "") => {
       rows.append(make("dt", term));
@@ -79,7 +88,15 @@ async function draw() {
     if (loading) loading.replaceWith(note);
     else body.append(note);
     box.dataset.state = "error";
+    button.disabled = false;
+    button.textContent = "Try again";
   }
 }
 
-draw();
+const box = document.querySelector("#live-block");
+const button = box?.querySelector(".lb-recheck");
+if (button) {
+  button.addEventListener("click", () => { if (!button.disabled) draw(box, button); });
+  // Hidden until the script is ready, so a click is never lost and scripts-off visitors see no dead button.
+  box.querySelector(".lb-ask").hidden = false;
+}

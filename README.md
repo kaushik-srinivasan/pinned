@@ -33,6 +33,19 @@ Built for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.
 | Test fixture: leaky | `https://kaushik-srinivasan.github.io/pinned/fixtures/leaky/leaky_policy_desk` |
 | Test fixture: changes daily | `https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk` |
 
+## Tools for site owners (free; no key, no Pinned account)
+
+| You want to | Use | Command or place |
+|---|---|---|
+| Vet a published agent network against the spec | the vetter on the front page | paste a network URL at `https://kaushik-srinivasan.github.io/pinned/`; it reads the public files in your browser (the network must allow cross-site reads) |
+| Lock the partners your site calls | `agents.lock.json` (network URL to `sha256-...`) | start from the example: `curl -O https://kaushik-srinivasan.github.io/pinned/data/agents.lock.json`, then keep only your partners |
+| Refuse a partner that changed after you pinned it | Pin Guard (`site/js/pin-guard.js`) | see "Enforce a pin" below |
+| Fail CI when a locked partner changes | GitHub Action or CLI | `uses: kaushik-srinivasan/pinned@c46845d2042cbd5edabd77006642cad54e1f4771` (a full commit, as in "Enforce a pin" below) with `lockfile: agents.lock.json`, or `node tools/check-lock.mjs agents.lock.json` from a clone (Node 22+, no dependencies) |
+| Ask "has this changed?" from your own agent | local MCP server | `mcp/pinned-mcp.mjs` (see "Call Pinned from your agent") |
+
+The front page's live re-check of the test publisher runs only when you press its button, which
+names the origin first (MVP Profile section 3.2, consent); until then it shows the last crawl's result.
+
 ## What it checks
 
 Seventeen checks that can be decided from published files, each with its spec section

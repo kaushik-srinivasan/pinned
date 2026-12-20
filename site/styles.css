@@ -265,6 +265,11 @@ body > dialog button { margin-right: 8px; }
 .lb-verdict.bad { background: #fbe4e1; color: #a3351c; }
 .lb-verdict.ok { background: #e3f3ec; color: #1e6b52; }
 .live-block .loading { margin: 4px 0; color: #44516b; }
+.lb-ask { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 6px 0 0; }
+.lb-ask .button { cursor: pointer; background: #22304a; color: #fff; border: 0; font: inherit; font-weight: 700; padding: 9px 14px; border-radius: 8px; }
+.lb-ask .button:disabled { opacity: 0.6; cursor: default; }
+.lb-ask[hidden] { display: none; }
+.lb-consent { font-size: 14px; color: #44516b; flex: 1 1 320px; }
 .lb-last { margin: 0 0 4px; font-size: 14px; color: #44516b; }
 .quick-steps { max-width: 980px; margin: 6px 0 0; }
 .quick-steps h2 { font-size: 20px; margin: 6px 0 4px; }
