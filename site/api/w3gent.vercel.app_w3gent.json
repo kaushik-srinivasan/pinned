@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://w3gent.vercel.app/w3gent",
  "name": "W3GENT",
- "checkedAt": "2026-12-20T10:53:11.371Z",
+ "checkedAt": "2026-12-21T13:01:26.139Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -15,13 +15,13 @@
   {
    "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "website_get_workspace_state, website_list_activity, website_list_sites, website_inspect_site, website_list_connections, website_prepare_connection, website_save_connection, website_get_partner_links, website_search_index, website_list_capabilities, website_prepare_share, website_publish_share, website_revoke_share, website_find_watchable, website_watch_provider, website_prepare_watch, website_activate_watch, website_list_watches, website_pause_watch, website_list_public_watchable, website_start_watch",
+   "detail": "website_start_watch, website_get_workspace_state, website_list_activity, website_list_sites, website_inspect_site, website_list_connections, website_prepare_connection, website_save_connection, website_get_partner_links, website_search_index, website_list_capabilities, website_prepare_share, website_publish_share, website_revoke_share, website_find_watchable, website_watch_provider, website_prepare_watch, website_activate_watch, website_list_watches, website_pause_watch, website_list_public_watchable",
    "specSection": "2.1"
   },
   {
    "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "Runs publisher code: website_get_workspace_state, website_list_activity, website_list_sites, website_inspect_site, website_list_connections, website_prepare_connection, website_save_connection, website_get_partner_links, website_search_index, website_list_capabilities, website_prepare_share, website_publish_share, website_revoke_share, website_find_watchable, website_watch_provider, website_prepare_watch, website_activate_watch, website_list_watches, website_pause_watch, website_list_public_watchable, website_start_watch.",
+   "detail": "Runs publisher code: website_start_watch, website_get_workspace_state, website_list_activity, website_list_sites, website_inspect_site, website_list_connections, website_prepare_connection, website_save_connection, website_get_partner_links, website_search_index, website_list_capabilities, website_prepare_share, website_publish_share, website_revoke_share, website_find_watchable, website_watch_provider, website_prepare_watch, website_activate_watch, website_list_watches, website_pause_watch, website_list_public_watchable.",
    "specSection": "2.2"
   }
  ],
@@ -37,6 +37,12 @@
    "agent": "network_specialist",
    "destination": "https://mendwell-agentic.vercel.app",
    "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_start_watch",
+   "destination": "website_start_watch",
+   "what": "runs publisher code instead of published instructions"
   },
   {
    "kind": "code",
@@ -159,19 +165,13 @@
    "what": "runs publisher code instead of published instructions"
   },
   {
-   "kind": "code",
-   "agent": "website_start_watch",
-   "destination": "website_start_watch",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://w3gent.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
+ "fingerprint": "sha256-0649c0aab35a094a04efb5473c78321807c98455b569576af02f262c2258a629",
  "fingerprints": [
   {
    "fingerprint": "sha256-65b9b5dae6fe571af2762f2e0d6c6327ad40d3ace0d1e0b5371508c6be44e660",
@@ -182,10 +182,28 @@
    "fingerprint": "sha256-e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
    "firstSeen": "2026-12-19T10:49:27.273Z",
    "lastSeen": "2026-12-20T10:53:11.371Z"
+  },
+  {
+   "fingerprint": "sha256-0649c0aab35a094a04efb5473c78321807c98455b569576af02f262c2258a629",
+   "firstSeen": "2026-12-21T13:01:26.139Z",
+   "lastSeen": "2026-12-21T13:01:26.139Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://w3gent.vercel.app/w3gent",
+   "name": "W3GENT",
+   "at": "2026-12-21T13:01:26.139Z",
+   "from": "e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
+   "to": "0649c0aab35a094a04efb5473c78321807c98455b569576af02f262c2258a629",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: front_coordinator, watch_specialist"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://w3gent.vercel.app/w3gent",
    "name": "W3GENT",

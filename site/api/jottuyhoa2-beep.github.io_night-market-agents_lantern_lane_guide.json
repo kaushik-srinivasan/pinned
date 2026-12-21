@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide",
  "name": "Lantern Lane",
- "checkedAt": "2026-12-20T10:51:28.668Z",
+ "checkedAt": "2026-12-21T12:59:35.744Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -55,7 +55,7 @@
   {
    "fingerprint": "sha256-2492673b712bcb5e7e15fedaa1adda1385b58cf66db4e6f0ac5b7fabeae8927e",
    "firstSeen": "2026-12-18T11:19:51.993Z",
-   "lastSeen": "2026-12-20T10:51:28.668Z"
+   "lastSeen": "2026-12-21T12:59:35.744Z"
   }
  ],
  "changedRecently": true,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://partsloop.onrender.com/partsloop_network",
  "name": "PartsLoop",
- "checkedAt": "2026-12-20T10:53:02.178Z",
+ "checkedAt": "2026-12-21T13:01:16.753Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-25f4dba1a670a4b7387f005344d9e55fe8deaf9d3c0bd94bd8d3e27111671600",
    "firstSeen": "2026-12-16T01:13:59.237Z",
-   "lastSeen": "2026-12-20T10:53:02.178Z"
+   "lastSeen": "2026-12-21T13:01:16.753Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://azizulabedinazmi.github.io/Leaf-or-Lab-Desk/leaf_or_lab_desk",
  "name": "Leaf or Lab Research Desk",
- "checkedAt": "2026-12-20T10:55:05.468Z",
+ "checkedAt": "2026-12-21T13:04:09.650Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -110,7 +110,7 @@
   {
    "fingerprint": "sha256-521d28e9e8f5cf4dc914c06912f1791c939512db792bc98d583fd52e6d6dccf5",
    "firstSeen": "2026-12-16T01:15:11.158Z",
-   "lastSeen": "2026-12-20T10:55:05.468Z"
+   "lastSeen": "2026-12-21T13:04:09.650Z"
   }
  ],
  "changedRecently": false,

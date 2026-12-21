@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://aaaa255.github.io/memory-court/memory_court",
  "name": "Memory Court",
- "checkedAt": "2026-12-20T10:53:19.733Z",
+ "checkedAt": "2026-12-21T13:01:37.044Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -98,7 +98,7 @@
   {
    "fingerprint": "sha256-a471e5fedb1fa0e6ac24494d016f87168eff78435879df5c3e8b359a3c3b2bb2",
    "firstSeen": "2026-12-18T11:21:49.076Z",
-   "lastSeen": "2026-12-20T10:53:19.733Z"
+   "lastSeen": "2026-12-21T13:01:37.044Z"
   }
  ],
  "changedRecently": false,

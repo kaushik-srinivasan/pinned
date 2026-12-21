@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
  "name": "Mendwell",
- "checkedAt": "2026-12-20T10:53:12.847Z",
+ "checkedAt": "2026-12-21T13:01:28.636Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -75,7 +75,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
+ "fingerprint": "sha256-b3d23441ebe7e7f06b4438a44df8a1877cda478e1b038d2ef83c16bb7ebff902",
  "fingerprints": [
   {
    "fingerprint": "sha256-8d81f5904e144a96c3c08beeb52ef513eeead64dd8be4c2c021852dd421cf07c",
@@ -86,10 +86,28 @@
    "fingerprint": "sha256-eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
    "firstSeen": "2026-12-19T10:49:28.626Z",
    "lastSeen": "2026-12-20T10:53:12.847Z"
+  },
+  {
+   "fingerprint": "sha256-b3d23441ebe7e7f06b4438a44df8a1877cda478e1b038d2ef83c16bb7ebff902",
+   "firstSeen": "2026-12-21T13:01:28.636Z",
+   "lastSeen": "2026-12-21T13:01:28.636Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "at": "2026-12-21T13:01:28.636Z",
+   "from": "eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
+   "to": "b3d23441ebe7e7f06b4438a44df8a1877cda478e1b038d2ef83c16bb7ebff902",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: repair_assistant"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
    "name": "Mendwell",

@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://lotgate-oracle.pages.dev/lotgate_oracle",
+ "name": "LotGate Oracle",
+ "checkedAt": "2026-12-21T13:02:33.137Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_design_plan, website_design_plan_tightened, website_oc_curve, website_p_accept, website_switching_state, website_spc_check, website_capability",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_design_plan, website_design_plan_tightened, website_oc_curve, website_p_accept, website_switching_state, website_spc_check, website_capability.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_design_plan",
+   "destination": "website_design_plan",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_design_plan_tightened",
+   "destination": "website_design_plan_tightened",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_oc_curve",
+   "destination": "website_oc_curve",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_p_accept",
+   "destination": "website_p_accept",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_switching_state",
+   "destination": "website_switching_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_spc_check",
+   "destination": "website_spc_check",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_capability",
+   "destination": "website_capability",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lotgate-oracle.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-0e9c2aa96ffac5f5932266d13870cdc62c1da6645b7b343437a364698372c27c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0e9c2aa96ffac5f5932266d13870cdc62c1da6645b7b343437a364698372c27c",
+   "firstSeen": "2026-12-21T13:02:33.137Z",
+   "lastSeen": "2026-12-21T13:02:33.137Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lotgate-oracle.pages.dev_lotgate_oracle.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

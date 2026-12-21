@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://localstay.mentarich.com/local_stay",
+ "name": "LocalStay (WayWeave)",
+ "checkedAt": "2026-12-21T13:02:31.028Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "The peer policy is open: any origin may be contacted.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://localstay.mentarich.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-1ef0aaa7bf50cc6a06f5b9fd6f221a136b91678f788a5419fd43759192b3abbe",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-1ef0aaa7bf50cc6a06f5b9fd6f221a136b91678f788a5419fd43759192b3abbe",
+   "firstSeen": "2026-12-21T13:02:31.028Z",
+   "lastSeen": "2026-12-21T13:02:31.028Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/localstay.mentarich.com_local_stay.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

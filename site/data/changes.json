@@ -1,6 +1,150 @@
 {
  "changes": [
   {
+   "networkUrl": "https://sally-gaohuang.github.io/hanzi-tutor/hanzi_laoshi",
+   "name": "Hanzi Tutor Assistant",
+   "at": "2026-12-21T13:04:18.169Z",
+   "from": "e3ac649931c330d3448ccd63593f3dc3d5a4ca7e3bea83a9c9ab0dd08f711eba",
+   "to": "fba61a4da5b325a7520efa496b98ba2802d23efdc7e056d24532930ba373978b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: character_explainer, race_master"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "name": "SciLab 12 — Open Agentic Science Laboratory",
+   "at": "2026-12-21T13:03:32.477Z",
+   "from": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "to": "ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: SciLab_Front_Coordinator"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "at": "2026-12-21T13:01:41.454Z",
+   "from": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "to": "ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: SciLab_Front_Coordinator"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "name": "VeriForge Audit",
+   "at": "2026-12-21T13:01:34.944Z",
+   "from": "6fd8bbc334fd6d29fb7293a4328740d8054bc73cf02300f41c65e17d665f635b",
+   "to": "63dc88679715ff1cb87d95d80629cc6f04390dbc5dba5e5bc5f4e07baf88f689",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: veriforge_audit_assistant, website_get_audit_documentation",
+    "new ways out: code website_get_audit_documentation (used by website_get_audit_documentation); bridge https://ahawissenschaft.github.io (used by *)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "at": "2026-12-21T13:01:28.636Z",
+   "from": "eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
+   "to": "b3d23441ebe7e7f06b4438a44df8a1877cda478e1b038d2ef83c16bb7ebff902",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: repair_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
+   "name": "VoltParts",
+   "at": "2026-12-21T13:01:27.355Z",
+   "from": "a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624",
+   "to": "672d172e4db2741400ffe8930f87e98f7145942bf59ac839c17f14b64d4012e2",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: parts_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://w3gent.vercel.app/w3gent",
+   "name": "W3GENT",
+   "at": "2026-12-21T13:01:26.139Z",
+   "from": "e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
+   "to": "0649c0aab35a094a04efb5473c78321807c98455b569576af02f262c2258a629",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: front_coordinator, watch_specialist"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "name": "Demo Lender (Fictional)",
+   "at": "2026-12-21T13:00:44.127Z",
+   "from": "89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
+   "to": "c8c95126215295550c33197947943b7512a84f91ecf120b3b0293224534c2a1e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: lender_underwriter"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
+   "name": "MoMo Proof",
+   "at": "2026-12-21T13:00:43.452Z",
+   "from": "213b7d4220190543c84813cc3e46df19c95bb3e2ca3ca27baf385c1876672517",
+   "to": "c3babaaa8fe592fa333b662f1e1eebbfce7d3451fc0f829cd05656adbd15273a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: momo_advocate"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-21T12:59:41.609Z",
+   "from": "ade72e04b1abd45f176411fdc31bd5ff686461768e5c509645096ab703456216",
+   "to": "7bd34c1cba3fad758c7f4e360f3cef99cd548781731f67151ddb728ac0e6c945",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-21T12:59:23.520Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid (tool log_question, used by shifty_desk)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
    "name": "SciLab 12 — Open Agentic Science Laboratory",
    "at": "2026-12-20T10:56:00.519Z",

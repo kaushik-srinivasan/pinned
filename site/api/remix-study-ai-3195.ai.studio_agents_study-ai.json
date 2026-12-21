@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
+ "name": "Study AI",
+ "checkedAt": "2026-12-21T13:02:26.002Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 8,
+  "of": 14
+ },
+ "problems": [
+  {
+   "check": "agent-manifest.json is readable at the site base",
+   "result": "fail",
+   "detail": "No readable manifest at https://remix-study-ai-3195.ai.studio/agents/agent-manifest.json.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "Study_AI_Coordinator names list_learning_modes; Study_AI_Coordinator names explain_concept_levels; Study_AI_Coordinator names get_study_plan_template; Study_AI_Coordinator names save_study_note",
+   "specSection": "3.1"
+  },
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "Study_AI_Coordinator, Virtual_Lab_Referral_Specialist",
+   "specSection": "2.1"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "Study_AI_Coordinator",
+   "destination": "list_learning_modes",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "Study_AI_Coordinator",
+   "destination": "explain_concept_levels",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "Study_AI_Coordinator",
+   "destination": "get_study_plan_template",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "Study_AI_Coordinator",
+   "destination": "save_study_note",
+   "what": "names a tool or link that is not an agent in this network"
+  }
+ ],
+ "fingerprint": "sha256-395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641",
+   "firstSeen": "2026-12-21T13:02:26.002Z",
+   "lastSeen": "2026-12-21T13:02:26.002Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/remix-study-ai-3195.ai.studio_agents_study-ai.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

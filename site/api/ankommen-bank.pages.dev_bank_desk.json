@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ankommen-bank.pages.dev/bank_desk",
  "name": "Ankommen bank account guide",
- "checkedAt": "2026-12-20T10:51:42.682Z",
+ "checkedAt": "2026-12-21T12:59:51.332Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-1a957e4a9cc6cb00c08629fed003109b9439d44af26dcbc932660268683470c8",
    "firstSeen": "2026-12-16T01:12:23.414Z",
-   "lastSeen": "2026-12-20T10:51:42.682Z"
+   "lastSeen": "2026-12-21T12:59:51.332Z"
   }
  ],
  "changedRecently": true,

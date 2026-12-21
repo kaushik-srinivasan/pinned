@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://canadaofbin-netizen.github.io/blindscreen/labs/neuroimaging/neuroimaging_lab",
  "name": "Bloomsbury Neuroimaging Lab (Demo)",
- "checkedAt": "2026-12-20T10:55:00.667Z",
+ "checkedAt": "2026-12-21T13:04:02.476Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-57f9b28dcbeb1a58c11db543549bbab002737e896faf5030ffa7fa80a38dcc01",
    "firstSeen": "2026-12-17T11:45:32.722Z",
-   "lastSeen": "2026-12-20T10:55:00.667Z"
+   "lastSeen": "2026-12-21T13:04:02.476Z"
   }
  ],
  "changedRecently": false,

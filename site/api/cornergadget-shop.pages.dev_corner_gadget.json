@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://cornergadget-shop.pages.dev/corner_gadget",
+ "name": "Corner Gadget (Firm Offer)",
+ "checkedAt": "2026-12-21T13:02:03.181Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_find_items",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_find_items.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_find_items",
+   "destination": "website_find_items",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://cornergadget-shop.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-7f9434a9ee4403552b6c9ace5b6713ec307d993e58110391a7eccaf86a6b1952",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-7f9434a9ee4403552b6c9ace5b6713ec307d993e58110391a7eccaf86a6b1952",
+   "firstSeen": "2026-12-21T13:02:03.181Z",
+   "lastSeen": "2026-12-21T13:02:03.181Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/cornergadget-shop.pages.dev_corner_gadget.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

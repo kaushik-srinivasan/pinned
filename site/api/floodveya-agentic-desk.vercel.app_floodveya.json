@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://floodveya-agentic-desk.vercel.app/floodveya",
  "name": "FloodVeya Open Agentic Desk",
- "checkedAt": "2026-12-20T10:52:32.151Z",
+ "checkedAt": "2026-12-21T13:00:45.141Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-8fff791d665b51459380e8226f5429cb8623259214b7be237b50e006b53b61dd",
    "firstSeen": "2026-12-16T16:01:06.635Z",
-   "lastSeen": "2026-12-20T10:52:32.151Z"
+   "lastSeen": "2026-12-21T13:00:45.141Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,120 @@
+{
+ "networkUrl": "https://enque.live/enque",
+ "name": "Enque",
+ "checkedAt": "2026-12-21T13:02:14.350Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_dashboard, website_get_queue_details, website_join_queue, website_toggle_availability, website_leave_queue, website_create_queue, website_update_queue, website_create_batch, website_manage_batch",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_dashboard, website_get_queue_details, website_join_queue, website_toggle_availability, website_leave_queue, website_create_queue, website_update_queue, website_create_batch, website_manage_batch.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "enque_assistant",
+   "destination": "https://lingo-bridge-271272218381.us-central1.run.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "enque_assistant",
+   "destination": "https://linhnguyen-gt.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "enque_assistant",
+   "destination": "https://brandosabatini.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_dashboard",
+   "destination": "website_get_dashboard",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_queue_details",
+   "destination": "website_get_queue_details",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_join_queue",
+   "destination": "website_join_queue",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_toggle_availability",
+   "destination": "website_toggle_availability",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_leave_queue",
+   "destination": "website_leave_queue",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_create_queue",
+   "destination": "website_create_queue",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_update_queue",
+   "destination": "website_update_queue",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_create_batch",
+   "destination": "website_create_batch",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_manage_batch",
+   "destination": "website_manage_batch",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://enque.live",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-d5517c64917b7d034ff61088165e87fdab408218b003827318a1392d38ad8d5a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-d5517c64917b7d034ff61088165e87fdab408218b003827318a1392d38ad8d5a",
+   "firstSeen": "2026-12-21T13:02:14.350Z",
+   "lastSeen": "2026-12-21T13:02:14.350Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/enque.live_enque.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

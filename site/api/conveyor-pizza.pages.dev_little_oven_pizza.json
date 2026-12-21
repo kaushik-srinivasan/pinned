@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://conveyor-pizza.pages.dev/little_oven_pizza",
  "name": "Little Oven Pizza (Conveyor)",
- "checkedAt": "2026-12-20T10:52:05.760Z",
+ "checkedAt": "2026-12-21T13:00:16.139Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -53,7 +53,7 @@
   {
    "fingerprint": "sha256-efdbf1b6e73b69a43c68cb16cac88f8853c01d50a737c57b59cb553568d92101",
    "firstSeen": "2026-12-20T10:52:05.760Z",
-   "lastSeen": "2026-12-20T10:52:05.760Z"
+   "lastSeen": "2026-12-21T13:00:16.139Z"
   }
  ],
  "changedRecently": true,

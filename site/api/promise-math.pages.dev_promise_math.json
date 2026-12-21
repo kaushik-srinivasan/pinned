@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://promise-math.pages.dev/promise_math",
+ "name": "Promise Math",
+ "checkedAt": "2026-12-21T13:02:33.832Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_erlang_c, website_mmc_metrics, website_kingman_wait, website_little_check, website_lead_time_quantiles, website_lead_time_exact",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_erlang_c, website_mmc_metrics, website_kingman_wait, website_little_check, website_lead_time_quantiles, website_lead_time_exact.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_erlang_c",
+   "destination": "website_erlang_c",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_mmc_metrics",
+   "destination": "website_mmc_metrics",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_kingman_wait",
+   "destination": "website_kingman_wait",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_little_check",
+   "destination": "website_little_check",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lead_time_quantiles",
+   "destination": "website_lead_time_quantiles",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lead_time_exact",
+   "destination": "website_lead_time_exact",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://promise-math.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3eefb0d02e8cc776f4022a857ea498406be1f21af8dbc76c83273a36d999aead",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3eefb0d02e8cc776f4022a857ea498406be1f21af8dbc76c83273a36d999aead",
+   "firstSeen": "2026-12-21T13:02:33.832Z",
+   "lastSeen": "2026-12-21T13:02:33.832Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/promise-math.pages.dev_promise_math.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

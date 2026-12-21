@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://youownauto-audit.vercel.app/carproof_audit_node",
+ "name": "YourOwnAuto NHTSA Audit Node",
+ "checkedAt": "2026-12-21T13:02:04.755Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_audit_vin_live, website_batch_audit_vins, website_compare_drivetrain",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_audit_vin_live, website_batch_audit_vins, website_compare_drivetrain.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_audit_vin_live",
+   "destination": "website_audit_vin_live",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_batch_audit_vins",
+   "destination": "website_batch_audit_vins",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_drivetrain",
+   "destination": "website_compare_drivetrain",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://youownauto-audit.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-2bd9d20c96444e4f968f89d83d0a19e5e0b0dcc07c121329c0c69e73d521009e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-2bd9d20c96444e4f968f89d83d0a19e5e0b0dcc07c121329c0c69e73d521009e",
+   "firstSeen": "2026-12-21T13:02:04.755Z",
+   "lastSeen": "2026-12-21T13:02:04.755Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/youownauto-audit.vercel.app_carproof_audit_node.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://d3o16d19ewibyc.cloudfront.net/clinic",
  "name": "clinic",
- "checkedAt": "2026-12-20T10:56:07.266Z",
+ "checkedAt": "2026-12-21T13:05:28.216Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -115,7 +115,7 @@
   {
    "fingerprint": "sha256-667ef4349ed92bcafe73befbc2e84e5903b64e7dce7dc9681f1fa28bfaf17ecb",
    "firstSeen": "2026-12-17T11:43:39.555Z",
-   "lastSeen": "2026-12-20T10:56:07.266Z"
+   "lastSeen": "2026-12-21T13:05:28.216Z"
   }
  ],
  "changedRecently": true,

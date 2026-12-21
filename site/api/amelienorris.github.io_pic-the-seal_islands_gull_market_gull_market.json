@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://amelienorris.github.io/pic-the-seal/islands/gull_market/gull_market",
  "name": "Gull Market",
- "checkedAt": "2026-12-20T10:56:57.399Z",
+ "checkedAt": "2026-12-21T13:06:28.996Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-e582ef640c2e92da37ba84569c8a8bbbbf019c85a6a322b5d98ef39ccaef37d0",
    "firstSeen": "2026-12-16T01:16:38.323Z",
-   "lastSeen": "2026-12-20T10:56:57.399Z"
+   "lastSeen": "2026-12-21T13:06:28.996Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,126 @@
+{
+ "networkUrl": "https://youownauto.vercel.app/carproof_concierge",
+ "name": "YourOwnAuto",
+ "checkedAt": "2026-12-21T13:02:03.916Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_site_state, website_list_models, website_search_models, website_research_model, website_get_model_photos, website_open_model_page, website_compare_models, website_match_models, website_search_listings, website_get_listing, website_manage_compare, website_inspect_peer_agent",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_site_state, website_list_models, website_search_models, website_research_model, website_get_model_photos, website_open_model_page, website_compare_models, website_match_models, website_search_listings, website_get_listing, website_manage_compare, website_inspect_peer_agent.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "concierge_assistant",
+   "destination": "https://youownauto-audit.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_site_state",
+   "destination": "website_get_site_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_models",
+   "destination": "website_list_models",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_models",
+   "destination": "website_search_models",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_research_model",
+   "destination": "website_research_model",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_model_photos",
+   "destination": "website_get_model_photos",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_open_model_page",
+   "destination": "website_open_model_page",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_models",
+   "destination": "website_compare_models",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_match_models",
+   "destination": "website_match_models",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_listings",
+   "destination": "website_search_listings",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_listing",
+   "destination": "website_get_listing",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_manage_compare",
+   "destination": "website_manage_compare",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_inspect_peer_agent",
+   "destination": "website_inspect_peer_agent",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://youownauto.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-73c6e703791c40c7caaed9ccf09d2f5b28cd10c5eda82ea7c91bafc820a7c17f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-73c6e703791c40c7caaed9ccf09d2f5b28cd10c5eda82ea7c91bafc820a7c17f",
+   "firstSeen": "2026-12-21T13:02:03.916Z",
+   "lastSeen": "2026-12-21T13:02:03.916Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/youownauto.vercel.app_carproof_concierge.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

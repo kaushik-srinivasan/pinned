@@ -1,33 +1,32 @@
 {
  "networkUrl": "https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk",
  "name": "Character Sheet Desk",
- "checkedAt": "2026-12-20T10:57:33.657Z",
- "verdict": "safe_to_call",
- "verdictText": "Passes checks",
- "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
- "reach": "own",
- "callableFromOtherSites": true,
+ "checkedAt": "2026-12-21T13:07:47.716Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
  "fileChecks": {
-  "passed": 16,
-  "of": 17
+  "passed": 5,
+  "of": 7
  },
  "problems": [
   {
-   "check": "The network has two or more agents",
-   "result": "warn",
-   "detail": "1 agent.",
-   "specSection": "6"
-  }
- ],
- "waysOut": [
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "The definition could not be read as JSON.",
+   "specSection": "3.3"
+  },
   {
-   "kind": "bridge",
-   "agent": "*",
-   "destination": "https://cdn.statically.io",
-   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
   }
  ],
- "fingerprint": "sha256-8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d",
+ "waysOut": [],
+ "fingerprint": null,
  "fingerprints": [
   {
    "fingerprint": "sha256-8112f53a84c0200eec46a78e261b4e74ba650f699c8ff16a1dd2d2927cc2f37d",

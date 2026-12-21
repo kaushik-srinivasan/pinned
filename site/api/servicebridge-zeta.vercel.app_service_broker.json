@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://servicebridge-zeta.vercel.app/service_broker",
  "name": "ServiceBridge",
- "checkedAt": "2026-12-20T10:52:17.421Z",
+ "checkedAt": "2026-12-21T13:00:29.249Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -36,7 +36,7 @@
   {
    "fingerprint": "sha256-19a4f50621e066470cb700fdd1f769afd3ea00b11ec18dac920b1ce6803df879",
    "firstSeen": "2026-12-11T21:59:51.452Z",
-   "lastSeen": "2026-12-20T10:52:17.421Z"
+   "lastSeen": "2026-12-21T13:00:29.249Z"
   }
  ],
  "changedRecently": false,

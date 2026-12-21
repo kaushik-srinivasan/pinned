@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://owed-bank-one.pages.dev/demo_bank_one",
  "name": "Demo Bank One (Owed)",
- "checkedAt": "2026-12-20T10:53:04.793Z",
+ "checkedAt": "2026-12-21T13:01:19.301Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-cc4e4efba3fc9f03f337fc359a0dd4cbc1d61ebab507cddfedf43133fd6d3e23",
    "firstSeen": "2026-12-17T11:44:00.197Z",
-   "lastSeen": "2026-12-20T10:53:04.793Z"
+   "lastSeen": "2026-12-21T13:01:19.301Z"
   }
  ],
  "changedRecently": false,

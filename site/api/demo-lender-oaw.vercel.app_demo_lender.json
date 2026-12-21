@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
  "name": "Demo Lender (Fictional)",
- "checkedAt": "2026-12-20T10:52:31.448Z",
+ "checkedAt": "2026-12-21T13:00:44.127Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -63,7 +63,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
+ "fingerprint": "sha256-c8c95126215295550c33197947943b7512a84f91ecf120b3b0293224534c2a1e",
  "fingerprints": [
   {
    "fingerprint": "sha256-1b4eea855ef37eb2f8cdc2df68eb4a0860f0f9d5a533795eda12d59301b11d8c",
@@ -74,10 +74,28 @@
    "fingerprint": "sha256-89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
    "firstSeen": "2026-12-17T11:43:27.717Z",
    "lastSeen": "2026-12-20T10:52:31.448Z"
+  },
+  {
+   "fingerprint": "sha256-c8c95126215295550c33197947943b7512a84f91ecf120b3b0293224534c2a1e",
+   "firstSeen": "2026-12-21T13:00:44.127Z",
+   "lastSeen": "2026-12-21T13:00:44.127Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "name": "Demo Lender (Fictional)",
+   "at": "2026-12-21T13:00:44.127Z",
+   "from": "89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
+   "to": "c8c95126215295550c33197947943b7512a84f91ecf120b3b0293224534c2a1e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: lender_underwriter"
+   ],
+   "opened": false
+  },
   {
    "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
    "name": "Demo Lender (Fictional)",

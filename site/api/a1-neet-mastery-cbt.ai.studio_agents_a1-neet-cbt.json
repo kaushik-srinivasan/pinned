@@ -1,0 +1,59 @@
+{
+ "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+ "name": "A1 NEET Mastery CBT",
+ "checkedAt": "2026-12-21T13:02:18.511Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "static",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 9,
+  "of": 14
+ },
+ "problems": [
+  {
+   "check": "agent-manifest.json is readable at the site base",
+   "result": "fail",
+   "detail": "No readable manifest at https://a1-neet-mastery-cbt.ai.studio/agents/agent-manifest.json.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "list_neet_chapters, get_test_modes, calculate_neet_score, bookmark_neet_topic",
+   "specSection": "2.1"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-20097dce044fa58415f7cbe263022977990110e179c33533e5a3bbe979904061",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-20097dce044fa58415f7cbe263022977990110e179c33533e5a3bbe979904061",
+   "firstSeen": "2026-12-21T13:02:18.511Z",
+   "lastSeen": "2026-12-21T13:02:18.511Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/a1-neet-mastery-cbt.ai.studio_agents_a1-neet-cbt.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

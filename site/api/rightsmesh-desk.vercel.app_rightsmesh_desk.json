@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
  "name": "RightsMesh Desk",
- "checkedAt": "2026-12-20T10:52:35.750Z",
+ "checkedAt": "2026-12-21T13:00:48.650Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -60,7 +60,7 @@
   {
    "fingerprint": "sha256-a8bc74c6034bd4815da4b6476b0dca20b94163385ce23cac14573551bfbc2256",
    "firstSeen": "2026-12-20T10:52:35.750Z",
-   "lastSeen": "2026-12-20T10:52:35.750Z"
+   "lastSeen": "2026-12-21T13:00:48.650Z"
   }
  ],
  "changedRecently": true,

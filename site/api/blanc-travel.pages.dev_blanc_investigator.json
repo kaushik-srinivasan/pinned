@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://blanc-travel.pages.dev/blanc_investigator",
+ "name": "Blanc",
+ "checkedAt": "2026-12-21T13:02:36.347Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_venues, website_get_investigation_state, website_verify_receipt_hash, website_get_protocol_directory",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_search_venues, website_get_investigation_state, website_verify_receipt_hash, website_get_protocol_directory.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "baggage_rights",
+   "destination": "https://flightrights-desk.bedir-ai.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_venues",
+   "destination": "website_search_venues",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_investigation_state",
+   "destination": "website_get_investigation_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_verify_receipt_hash",
+   "destination": "website_verify_receipt_hash",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_protocol_directory",
+   "destination": "website_get_protocol_directory",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://blanc-travel.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9983715b7fe0306a8e355130064ebfbd43dfee05a5932ae7adc1563ba442fd8d",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9983715b7fe0306a8e355130064ebfbd43dfee05a5932ae7adc1563ba442fd8d",
+   "firstSeen": "2026-12-21T13:02:36.347Z",
+   "lastSeen": "2026-12-21T13:02:36.347Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/blanc-travel.pages.dev_blanc_investigator.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

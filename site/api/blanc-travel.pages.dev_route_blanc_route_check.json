@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://blanc-travel.pages.dev/route/blanc_route_check",
+ "name": "Blanc — Route check for venues",
+ "checkedAt": "2026-12-21T13:06:13.570Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_route",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_search_route.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_search_route",
+   "destination": "website_search_route",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://blanc-travel.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-8c48fa114a62ed09ffb34b1f8758ef07694469a7fc8bce58241fadc83f82bd9e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-8c48fa114a62ed09ffb34b1f8758ef07694469a7fc8bce58241fadc83f82bd9e",
+   "firstSeen": "2026-12-21T13:06:13.570Z",
+   "lastSeen": "2026-12-21T13:06:13.570Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/blanc-travel.pages.dev_route_blanc_route_check.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

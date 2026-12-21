@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
  "name": "Agent Crash Test",
- "checkedAt": "2026-12-20T10:50:57.639Z",
+ "checkedAt": "2026-12-21T12:59:01.108Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-b0050ad3c09e76e34140e2fa9d081957e73b21e8a40684c7a313e3caa378c76f",
    "firstSeen": "2026-12-16T15:58:39.467Z",
-   "lastSeen": "2026-12-20T10:50:57.639Z"
+   "lastSeen": "2026-12-21T12:59:01.108Z"
   }
  ],
  "changedRecently": true,

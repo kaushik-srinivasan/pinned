@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://lotgate-plan-widget.pages.dev/plan_widget",
+ "name": "Sampling Plan Widget",
+ "checkedAt": "2026-12-21T13:02:34.909Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_widget_state",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_widget_state.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_widget_state",
+   "destination": "website_get_widget_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://lotgate-plan-widget.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ebc5ce4a01a7ec844779c70ecf28b9d9372a779d2073bb82ce76da6eeca2be74",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ebc5ce4a01a7ec844779c70ecf28b9d9372a779d2073bb82ce76da6eeca2be74",
+   "firstSeen": "2026-12-21T13:02:34.909Z",
+   "lastSeen": "2026-12-21T13:02:34.909Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lotgate-plan-widget.pages.dev_plan_widget.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

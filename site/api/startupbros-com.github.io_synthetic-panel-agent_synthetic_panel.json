@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
  "name": "Synthetic Panel",
- "checkedAt": "2026-12-20T10:55:14.503Z",
+ "checkedAt": "2026-12-21T13:04:21.483Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
    "firstSeen": "2026-12-12T20:46:33.470Z",
-   "lastSeen": "2026-12-20T10:55:14.503Z"
+   "lastSeen": "2026-12-21T13:04:21.483Z"
   }
  ],
  "changedRecently": false,

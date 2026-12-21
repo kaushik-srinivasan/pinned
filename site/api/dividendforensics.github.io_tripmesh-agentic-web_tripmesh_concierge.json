@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge",
+ "name": "TripMesh",
+ "checkedAt": "2026-12-21T13:02:32.451Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent a tool list names exists",
+   "result": "warn",
+   "detail": "tripmesh_concierge names harbor_stay; tripmesh_concierge names hearth_table; tripmesh_concierge names website_get_trip_state; tripmesh_concierge names website_add_itinerary_item; tripmesh_concierge names website_save_demo_hold; tripmesh_concierge names website_export_trip_plan",
+   "specSection": "3.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "unknown",
+   "agent": "tripmesh_concierge",
+   "destination": "harbor_stay",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "tripmesh_concierge",
+   "destination": "hearth_table",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "tripmesh_concierge",
+   "destination": "website_get_trip_state",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "tripmesh_concierge",
+   "destination": "website_add_itinerary_item",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "tripmesh_concierge",
+   "destination": "website_save_demo_hold",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "unknown",
+   "agent": "tripmesh_concierge",
+   "destination": "website_export_trip_plan",
+   "what": "names a tool or link that is not an agent in this network"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://dividendforensics.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-0f9504132dd5c341b1258378895a82bc06f321308e0a489bd62c11232778a673",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-0f9504132dd5c341b1258378895a82bc06f321308e0a489bd62c11232778a673",
+   "firstSeen": "2026-12-21T13:02:32.451Z",
+   "lastSeen": "2026-12-21T13:02:32.451Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/dividendforensics.github.io_tripmesh-agentic-web_tripmesh_concierge.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

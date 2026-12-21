@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://xgbtxy.github.io/open-agentic-costguard/open_agentic_costguard",
  "name": "Open Agentic CostGuard",
- "checkedAt": "2026-12-20T10:55:57.436Z",
+ "checkedAt": "2026-12-21T13:05:17.617Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -32,7 +32,7 @@
   {
    "fingerprint": "sha256-4658d208aafd78e94b8e97cd555c786d697f170f4c0138e795be5b1c40a1d506",
    "firstSeen": "2026-12-16T01:15:56.574Z",
-   "lastSeen": "2026-12-20T10:55:57.436Z"
+   "lastSeen": "2026-12-21T13:05:17.617Z"
   }
  ],
  "changedRecently": false,

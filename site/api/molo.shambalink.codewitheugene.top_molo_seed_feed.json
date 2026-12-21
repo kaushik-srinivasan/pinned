@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://molo.shambalink.codewitheugene.top/molo_seed_feed",
  "name": "Molo Seed and Feed",
- "checkedAt": "2026-12-20T10:57:31.301Z",
+ "checkedAt": "2026-12-21T13:07:00.698Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3",
    "firstSeen": "2026-12-19T10:53:20.974Z",
-   "lastSeen": "2026-12-20T10:57:31.301Z"
+   "lastSeen": "2026-12-21T13:07:00.698Z"
   }
  ],
  "changedRecently": false,

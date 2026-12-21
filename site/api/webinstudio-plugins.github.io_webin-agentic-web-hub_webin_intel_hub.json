@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
  "name": "Webin Agentic Intel Hub",
- "checkedAt": "2026-12-20T10:52:27.085Z",
+ "checkedAt": "2026-12-21T13:00:39.548Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

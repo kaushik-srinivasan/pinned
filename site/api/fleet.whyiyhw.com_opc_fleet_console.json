@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://fleet.whyiyhw.com/opc_fleet_console",
  "name": "OPC Fleet Studio",
- "checkedAt": "2026-12-20T10:55:44.450Z",
+ "checkedAt": "2026-12-21T13:05:00.560Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -116,7 +116,7 @@
   {
    "fingerprint": "sha256-af1d278b5eb3bdef1be3fa69df665adb6fc08f4e86442aaa1aab7785ba6afa33",
    "firstSeen": "2026-12-16T16:02:51.922Z",
-   "lastSeen": "2026-12-20T10:55:44.450Z"
+   "lastSeen": "2026-12-21T13:05:00.560Z"
   }
  ],
  "changedRecently": false,

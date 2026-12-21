@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://northbeam-electronics.pages.dev/northbeam_electronics",
+ "name": "Northbeam Electronics (Firm Offer)",
+ "checkedAt": "2026-12-21T13:02:02.463Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_find_items, website_request_offer, website_get_offer",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_find_items, website_request_offer, website_get_offer.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_find_items",
+   "destination": "website_find_items",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_request_offer",
+   "destination": "website_request_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_offer",
+   "destination": "website_get_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://northbeam-electronics.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9a0c484a0793b20a0dcdf3fcb5d287fed401e51c94d5143c2d3f2f433f96f14a",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9a0c484a0793b20a0dcdf3fcb5d287fed401e51c94d5143c2d3f2f433f96f14a",
+   "firstSeen": "2026-12-21T13:02:02.463Z",
+   "lastSeen": "2026-12-21T13:02:02.463Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/northbeam-electronics.pages.dev_northbeam_electronics.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

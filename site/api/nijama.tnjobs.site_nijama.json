@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://nijama.tnjobs.site/nijama",
  "name": "Nijama? (நிஜமா?)",
- "checkedAt": "2026-12-20T10:53:34.777Z",
+ "checkedAt": "2026-12-21T13:01:51.562Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-1b2444a85f78e8471d144700c7645273a658e7639efaee5b0da1413a29133b7a",
    "firstSeen": "2026-12-20T10:53:34.777Z",
-   "lastSeen": "2026-12-20T10:53:34.777Z"
+   "lastSeen": "2026-12-21T13:01:51.562Z"
   }
  ],
  "changedRecently": false,

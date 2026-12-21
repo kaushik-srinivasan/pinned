@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://mzigo-oracle.pages.dev/mzigo_oracle",
  "name": "Mzigo Price Oracle",
- "checkedAt": "2026-12-20T10:53:26.018Z",
+ "checkedAt": "2026-12-21T13:01:42.829Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-67fec1fb14f575c578088aca4d89ea48271e609dc9b8a14d92e4c7a1becab617",
    "firstSeen": "2026-12-19T10:49:39.880Z",
-   "lastSeen": "2026-12-20T10:53:26.018Z"
+   "lastSeen": "2026-12-21T13:01:42.829Z"
   }
  ],
  "changedRecently": false,

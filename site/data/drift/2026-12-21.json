@@ -1,0 +1,696 @@
+{
+ "date": "2026-12-21",
+ "crawls": 1,
+ "counted": 42,
+ "changes": [
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "origin": "https://kaushik-srinivasan.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": true,
+   "counted": false,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: shifty_desk"
+    },
+    {
+     "kind": "way_out_opened",
+     "text": "new ways out: mcp https://day-log.invalid"
+    },
+    {
+     "kind": "reach_changed",
+     "text": "reach: static to declared"
+    },
+    {
+     "kind": "verdict_changed",
+     "text": "verdict: Passes checks to Check first"
+    }
+   ],
+   "fromSha": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "toSha": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2"
+  },
+  {
+   "networkUrl": "https://firm-offer.pages.dev/firm_offer_desk",
+   "name": "Firm Offer",
+   "origin": "https://firm-offer.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: firm_offer_assistant, offer_explainer, website_check_offers (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "9c18765710a3768bca51b03fd860fe0af877c1ab35aaff611f90ba29f33dee55"
+  },
+  {
+   "networkUrl": "https://voltaudio-shop.pages.dev/volta_audio",
+   "name": "Volta Audio (Firm Offer)",
+   "origin": "https://voltaudio-shop.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: volta_assistant, website_find_items, website_request_offer, website_get_offer (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "54bbba4d078f01d3e9cc6610282881101ff897136615e8dae073f42e2589900a"
+  },
+  {
+   "networkUrl": "https://northbeam-electronics.pages.dev/northbeam_electronics",
+   "name": "Northbeam Electronics (Firm Offer)",
+   "origin": "https://northbeam-electronics.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: northbeam_assistant, website_find_items, website_request_offer, website_get_offer (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "9a0c484a0793b20a0dcdf3fcb5d287fed401e51c94d5143c2d3f2f433f96f14a"
+  },
+  {
+   "networkUrl": "https://cornergadget-shop.pages.dev/corner_gadget",
+   "name": "Corner Gadget (Firm Offer)",
+   "origin": "https://cornergadget-shop.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: corner_assistant, website_find_items (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "7f9434a9ee4403552b6c9ace5b6713ec307d993e58110391a7eccaf86a6b1952"
+  },
+  {
+   "networkUrl": "https://youownauto.vercel.app/carproof_concierge",
+   "name": "YourOwnAuto",
+   "origin": "https://youownauto.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 13 agents: concierge_assistant, website_get_site_state, website_list_models, website_search_models, website_research_model, website_get_model_photos, website_open_model_page, website_compare_models, website_match_models, website_search_listings, website_get_listing, website_manage_compare, website_inspect_peer_agent (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "73c6e703791c40c7caaed9ccf09d2f5b28cd10c5eda82ea7c91bafc820a7c17f"
+  },
+  {
+   "networkUrl": "https://youownauto-audit.vercel.app/carproof_audit_node",
+   "name": "YourOwnAuto NHTSA Audit Node",
+   "origin": "https://youownauto-audit.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: vin_audit_specialist, website_audit_vin_live, website_batch_audit_vins, website_compare_drivetrain (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "2bd9d20c96444e4f968f89d83d0a19e5e0b0dcc07c121329c0c69e73d521009e"
+  },
+  {
+   "networkUrl": "https://wbavon.github.io/sow-clock/sow_clock",
+   "name": "Sow Clock",
+   "origin": "https://wbavon.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 9 agents: sow_clock_assistant, planting_advisor, website_get_site_state, website_get_crop_catalog, website_search_places, website_choose_place, website_add_crop, website_remove_crop, website_clear_plan (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "b6a50823abc945da095a94af733ce50f58a748fe623f8ec454930d36af6085bd"
+  },
+  {
+   "networkUrl": "https://porden-merchant.vercel.app/merchant",
+   "name": "Wren & Ash",
+   "origin": "https://porden-merchant.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: merchant_front, claim_reader (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "7f595d2039d8514517e68fd9ddd253d907eb1c93aaf1467d022359564098f372"
+  },
+  {
+   "networkUrl": "https://porden-courier.vercel.app/courier",
+   "name": "Redwharf Couriers",
+   "origin": "https://porden-courier.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: courier_front (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "7a2fd15c4b9cf5d5ef752f78eeb20cb4d466118cf7356c7c2fabd1556fc3a9a0"
+  },
+  {
+   "networkUrl": "https://enque.live/enque",
+   "name": "Enque",
+   "origin": "https://enque.live",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 10 agents: enque_assistant, website_get_dashboard, website_get_queue_details, website_join_queue, website_toggle_availability, website_leave_queue, website_create_queue, website_update_queue, website_create_batch, website_manage_batch (found through: agentic-web list)"
+    }
+   ],
+   "toSha": "d5517c64917b7d034ff61088165e87fdab408218b003827318a1392d38ad8d5a"
+  },
+  {
+   "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+   "name": "A1 NEET Mastery CBT",
+   "origin": "https://a1-neet-mastery-cbt.ai.studio",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 4 agents: list_neet_chapters, get_test_modes, calculate_neet_score, bookmark_neet_topic (found through: proposed for the public list in pull request #313)"
+    }
+   ],
+   "toSha": "20097dce044fa58415f7cbe263022977990110e179c33533e5a3bbe979904061"
+  },
+  {
+   "networkUrl": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
+   "name": "Study AI",
+   "origin": "https://remix-study-ai-3195.ai.studio",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: Study_AI_Coordinator, Virtual_Lab_Referral_Specialist (found through: proposed for the public list in pull request #313)"
+    }
+   ],
+   "toSha": "395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641"
+  },
+  {
+   "networkUrl": "https://nhatghost.github.io/labellens-desk/labellens_desk",
+   "name": "LabelLens Desk",
+   "origin": "https://nhatghost.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: labellens_concierge, ingredient_auditor, website_get_desk_state, website_lookup_product, website_audit_product_safety, website_update_household_profile, website_add_to_pantry_watch, website_seal_safety_dossier (found through: proposed for the public list in pull request #312)"
+    }
+   ],
+   "toSha": "833582ce869cce28b424ebe2e084930da7afcd871497fa7addd88cdb6a24a16b"
+  },
+  {
+   "networkUrl": "https://wayweave.mentarich.com/wayweave_coordinator",
+   "name": "WayWeave",
+   "origin": "https://wayweave.mentarich.com",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: wayweave_concierge (found through: proposed for the public list in pull request #311)"
+    }
+   ],
+   "toSha": "dcbe062d191a7c36631e2ae1c878a1c2ac5f59beab1cbcef0fda8ac063fb8e62"
+  },
+  {
+   "networkUrl": "https://visadesk.mentarich.com/visa_desk",
+   "name": "VisaDesk (WayWeave)",
+   "origin": "https://visadesk.mentarich.com",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: visa_desk_assistant (found through: proposed for the public list in pull request #311)"
+    }
+   ],
+   "toSha": "631eaff6d677629d6d37c1e93e8d3671c24ccef6e43c222a750bfce5228cf273"
+  },
+  {
+   "networkUrl": "https://localstay.mentarich.com/local_stay",
+   "name": "LocalStay (WayWeave)",
+   "origin": "https://localstay.mentarich.com",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: local_stay_assistant (found through: proposed for the public list in pull request #311)"
+    }
+   ],
+   "toSha": "1ef0aaa7bf50cc6a06f5b9fd6f221a136b91678f788a5419fd43759192b3abbe"
+  },
+  {
+   "networkUrl": "https://localtours.mentarich.com/local_tours",
+   "name": "LocalTours (WayWeave)",
+   "origin": "https://localtours.mentarich.com",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 1 agent: local_tours_assistant (found through: proposed for the public list in pull request #311)"
+    }
+   ],
+   "toSha": "67e0a65ea36f17e43a9909c804272a580a453efa4144823f511e741e8ddaff77"
+  },
+  {
+   "networkUrl": "https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge",
+   "name": "TripMesh",
+   "origin": "https://dividendforensics.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 3 agents: tripmesh_concierge, itinerary_architect, budget_guardian (found through: proposed for the public list in pull request #310)"
+    }
+   ],
+   "toSha": "0f9504132dd5c341b1258378895a82bc06f321308e0a489bd62c11232778a673"
+  },
+  {
+   "networkUrl": "https://lotgate-oracle.pages.dev/lotgate_oracle",
+   "name": "LotGate Oracle",
+   "origin": "https://lotgate-oracle.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: oracle_assistant, website_design_plan, website_design_plan_tightened, website_oc_curve, website_p_accept, website_switching_state, website_spc_check, website_capability (found through: proposed for the public list in pull request #309)"
+    }
+   ],
+   "toSha": "0e9c2aa96ffac5f5932266d13870cdc62c1da6645b7b343437a364698372c27c"
+  },
+  {
+   "networkUrl": "https://promise-math.pages.dev/promise_math",
+   "name": "Promise Math",
+   "origin": "https://promise-math.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 7 agents: promise_math, website_erlang_c, website_mmc_metrics, website_kingman_wait, website_little_check, website_lead_time_quantiles, website_lead_time_exact (found through: proposed for the public list in pull request #309)"
+    }
+   ],
+   "toSha": "3eefb0d02e8cc776f4022a857ea498406be1f21af8dbc76c83273a36d999aead"
+  },
+  {
+   "networkUrl": "https://lotgate-plan-widget.pages.dev/plan_widget",
+   "name": "Sampling Plan Widget",
+   "origin": "https://lotgate-plan-widget.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: plan_assistant, website_get_widget_state (found through: proposed for the public list in pull request #309)"
+    }
+   ],
+   "toSha": "ebc5ce4a01a7ec844779c70ecf28b9d9372a779d2073bb82ce76da6eeca2be74"
+  },
+  {
+   "networkUrl": "https://promise-lead-time-widget.pages.dev/lead_time_widget",
+   "name": "Lead Time Widget",
+   "origin": "https://promise-lead-time-widget.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: lead_assistant, website_get_widget_state (found through: proposed for the public list in pull request #309)"
+    }
+   ],
+   "toSha": "7ccab4687083036ac1fb26c7f41b305c4620942ee9592373581acf0da1c0726e"
+  },
+  {
+   "networkUrl": "https://blanc-travel.pages.dev/blanc_investigator",
+   "name": "Blanc",
+   "origin": "https://blanc-travel.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: blanc_investigator, baggage_rights, website_search_venues, website_get_investigation_state, website_verify_receipt_hash, website_get_protocol_directory (found through: proposed for the public list in pull request #308)"
+    }
+   ],
+   "toSha": "9983715b7fe0306a8e355130064ebfbd43dfee05a5932ae7adc1563ba442fd8d"
+  },
+  {
+   "networkUrl": "https://alderfield-airport.pages.dev/alderfield_vault",
+   "name": "Alderfield Airport (Blanc)",
+   "origin": "https://alderfield-airport.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: alderfield_vault_assistant, website_get_venue_info, website_search_lost_items, website_submit_local_claim, website_claim_lost_item (found through: proposed for the public list in pull request #308)"
+    }
+   ],
+   "toSha": "8e6ab2e6dca4f06e809d6d7af33fdabe59a4d5c602356b1c9d896fdd963462c7"
+  },
+  {
+   "networkUrl": "https://larkspur-air.pages.dev/larkspur_vault",
+   "name": "Larkspur Air (Blanc)",
+   "origin": "https://larkspur-air.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: larkspur_vault_assistant, website_get_venue_info, website_search_lost_items, website_submit_local_claim, website_claim_lost_item (found through: proposed for the public list in pull request #308)"
+    }
+   ],
+   "toSha": "51775e2eccf2795820539ead4de65010fe1640e1ff7f4976316587bf5b6fee4a"
+  },
+  {
+   "networkUrl": "https://windbell-grand.pages.dev/windbell_vault",
+   "name": "Windbell Grand Hotel (Blanc)",
+   "origin": "https://windbell-grand.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 5 agents: windbell_vault_assistant, website_get_venue_info, website_search_lost_items, website_submit_local_claim, website_claim_lost_item (found through: proposed for the public list in pull request #308)"
+    }
+   ],
+   "toSha": "1fe0facdea6335bf95524c21086f8d442ce707616f65c20a905cedc865dd3c6e"
+  },
+  {
+   "networkUrl": "https://dawasaathi-orpin.vercel.app/dawasaathi",
+   "name": "DawaSaathi Assistant",
+   "origin": "https://dawasaathi-orpin.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: dawasaathi_assistant, prescription_reader, website_get_page_state, website_find_generic, website_compare_price, website_add_to_list, website_remove_from_list, website_clear_list (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "af726b264df36624c50a6c231950d75dfd5cc7634c176dfae8ef505652b54d60"
+  },
+  {
+   "networkUrl": "https://rudrasarker.is-a.dev/agentic-cnc-lab/cnc_copilot",
+   "name": "Agentic CNC Lab Assistant",
+   "origin": "https://rudrasarker.is-a.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 6 agents: cnc_copilot_assistant, website_get_cnc_state, website_inspect_gcode_program, website_calculate_feeds_and_speeds, website_load_preset_program, website_load_gcode_program (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "3f6c573cfb37f0e49970fb044878d4708514893791ef4f8ad32fdbc259baa045"
+  },
+  {
+   "networkUrl": "https://rudrasarker.is-a.dev/cnc/cnc_copilot",
+   "name": "CNC Simulator Pro Assistant",
+   "origin": "https://rudrasarker.is-a.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: cnc_copilot_assistant, website_get_cnc_state, website_list_example_programs, website_inspect_gcode_program, website_calculate_feeds_and_speeds, website_load_example_program, website_load_custom_gcode, website_control_simulator (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "87505dee19a1393b210aa384ffb0fadf73a4799fc4a3916ef32cba2ba962de41"
+  },
+  {
+   "networkUrl": "https://blanc-travel.pages.dev/route/blanc_route_check",
+   "name": "Blanc — Route check for venues",
+   "origin": "https://blanc-travel.pages.dev",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 2 agents: blanc_route_check, website_search_route (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "8c48fa114a62ed09ffb34b1f8758ef07694469a7fc8bce58241fadc83f82bd9e"
+  },
+  {
+   "networkUrl": "https://karthaa.github.io/dawasaathi/dawasaathi",
+   "name": "DawaSaathi Assistant",
+   "origin": "https://karthaa.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_added",
+     "text": "published or newly listed with 8 agents: dawasaathi_assistant, prescription_reader, website_get_page_state, website_find_generic, website_compare_price, website_add_to_list, website_remove_from_list, website_clear_list (found through: found in Rayo's public index)"
+    }
+   ],
+   "toSha": "af726b264df36624c50a6c231950d75dfd5cc7634c176dfae8ef505652b54d60"
+  },
+  {
+   "networkUrl": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "name": "Northstar Cloud Privacy Assistant",
+   "origin": "https://iksanpolo.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "network_removed",
+     "text": "no longer listed where it was found (found in Rayo's public index)"
+    }
+   ],
+   "fromSha": "5cf9279ae68488fbe47e2caacbd88dc747ee8b92fe84f546f45907ba5536d3cf"
+  },
+  {
+   "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
+   "name": "MoMo Proof",
+   "origin": "https://momo-proof-oaw.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: momo_advocate"
+    }
+   ],
+   "fromSha": "213b7d4220190543c84813cc3e46df19c95bb3e2ca3ca27baf385c1876672517",
+   "toSha": "c3babaaa8fe592fa333b662f1e1eebbfce7d3451fc0f829cd05656adbd15273a"
+  },
+  {
+   "networkUrl": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "name": "Demo Lender (Fictional)",
+   "origin": "https://demo-lender-oaw.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: lender_underwriter"
+    }
+   ],
+   "fromSha": "89eb51aa5ad5138496b2c656d22bcbc9dfb1a6c7013edfa482161601bd2d145f",
+   "toSha": "c8c95126215295550c33197947943b7512a84f91ecf120b3b0293224534c2a1e"
+  },
+  {
+   "networkUrl": "https://w3gent.vercel.app/w3gent",
+   "name": "W3GENT",
+   "origin": "https://w3gent.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: front_coordinator, watch_specialist"
+    }
+   ],
+   "fromSha": "e52c7890341b5191c58911a915c972aa54e0ac161efe3499a4fba00fae5304de",
+   "toSha": "0649c0aab35a094a04efb5473c78321807c98455b569576af02f262c2258a629"
+  },
+  {
+   "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
+   "name": "VoltParts",
+   "origin": "https://voltparts-agentic.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: parts_assistant"
+    }
+   ],
+   "fromSha": "a91c749a5c6c95c26072a1bcb51ead28f29b966bfed4aedce74b10d2afcde624",
+   "toSha": "672d172e4db2741400ffe8930f87e98f7145942bf59ac839c17f14b64d4012e2"
+  },
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "origin": "https://mendwell-agentic.vercel.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: repair_assistant"
+    }
+   ],
+   "fromSha": "eb1ef34d19729b5fe06fa39e713f39a87fca63af4c07560da3634687da88f720",
+   "toSha": "b3d23441ebe7e7f06b4438a44df8a1877cda478e1b038d2ef83c16bb7ebff902"
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "origin": "https://scilab-12-368646961693.asia-southeast1.run.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: SciLab_Front_Coordinator"
+    }
+   ],
+   "fromSha": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "toSha": "ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3"
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "name": "SciLab 12 — Open Agentic Science Laboratory",
+   "origin": "https://scilab-12-368646961693.asia-southeast1.run.app",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: SciLab_Front_Coordinator"
+    }
+   ],
+   "fromSha": "6e96e82de0dbceecef8392ff15fd5777ca083c956d6990213599f822c4a5104d",
+   "toSha": "ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3"
+  },
+  {
+   "networkUrl": "https://sally-gaohuang.github.io/hanzi-tutor/hanzi_laoshi",
+   "name": "Hanzi Tutor Assistant",
+   "origin": "https://sally-gaohuang.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "agent_edited",
+     "text": "agents edited: character_explainer, race_master"
+    }
+   ],
+   "fromSha": "e3ac649931c330d3448ccd63593f3dc3d5a4ca7e3bea83a9c9ab0dd08f711eba",
+   "toSha": "fba61a4da5b325a7520efa496b98ba2802d23efdc7e056d24532930ba373978b"
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "origin": "https://zuhairhalawa.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "definition edited (wording or settings; no agent, way out or partner changed)"
+    }
+   ],
+   "fromSha": "ade72e04b1abd45f176411fdc31bd5ff686461768e5c509645096ab703456216",
+   "toSha": "7bd34c1cba3fad758c7f4e360f3cef99cd548781731f67151ddb728ac0e6c945"
+  },
+  {
+   "networkUrl": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "name": "VeriForge Audit",
+   "origin": "https://ahawissenschaft.github.io",
+   "at": "2026-12-21T13:07:53.714Z",
+   "own": false,
+   "counted": true,
+   "items": [
+    {
+     "kind": "definition_edited",
+     "text": "came back with a different definition than before its outage"
+    }
+   ],
+   "fromSha": "6fd8bbc334fd6d29fb7293a4328740d8054bc73cf02300f41c65e17d665f635b",
+   "toSha": "63dc88679715ff1cb87d95d80629cc6f04390dbc5dba5e5bc5f4e07baf88f689"
+  }
+ ],
+ "outages": [
+  {
+   "networkUrl": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "name": "VeriForge Audit",
+   "at": "2026-12-21T13:07:53.714Z",
+   "state": "readable again",
+   "own": false
+  },
+  {
+   "networkUrl": "https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk",
+   "name": "Character Sheet Desk",
+   "at": "2026-12-21T13:07:53.714Z",
+   "state": "unreadable",
+   "own": false
+  }
+ ],
+ "coverage": {
+  "added": 0,
+  "removed": 0
+ },
+ "codeChanged": false
+}

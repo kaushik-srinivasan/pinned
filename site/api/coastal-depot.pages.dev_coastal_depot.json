@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://coastal-depot.pages.dev/coastal_depot",
  "name": "Coastal & ASAL Supply Depot",
- "checkedAt": "2026-12-20T10:53:27.498Z",
+ "checkedAt": "2026-12-21T13:01:43.937Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-d60af2b64897af4d8d5b4e9235579c875949aaf9b027a997bcf2f18592b4dbb0",
    "firstSeen": "2026-12-19T10:49:41.156Z",
-   "lastSeen": "2026-12-20T10:53:27.498Z"
+   "lastSeen": "2026-12-21T13:01:43.937Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://brandosabatini.github.io/upstream-agent/upstream_status",
  "name": "Upstream",
- "checkedAt": "2026-12-20T10:53:20.438Z",
+ "checkedAt": "2026-12-21T13:01:37.796Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-40d56c1ab3deef265fb90c1d883c12f0d495de6db9f83b2ae606c8748c32eae6",
    "firstSeen": "2026-12-18T11:21:48.249Z",
-   "lastSeen": "2026-12-20T10:53:20.438Z"
+   "lastSeen": "2026-12-21T13:01:37.796Z"
   }
  ],
  "changedRecently": false,

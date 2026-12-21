@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://modelspec-atlas.vercel.app/modelspec_atlas",
  "name": "ModelSpec Atlas",
- "checkedAt": "2026-12-20T10:53:40.132Z",
+ "checkedAt": "2026-12-21T13:01:58.241Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-5767953a40b2efb34464e562fcc767cb5d50e1cb4c0f3d794a879991d0c1f6f5",
    "firstSeen": "2026-12-20T10:53:40.132Z",
-   "lastSeen": "2026-12-20T10:53:40.132Z"
+   "lastSeen": "2026-12-21T13:01:58.241Z"
   }
  ],
  "changedRecently": false,

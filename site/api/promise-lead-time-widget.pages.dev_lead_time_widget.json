@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://promise-lead-time-widget.pages.dev/lead_time_widget",
+ "name": "Lead Time Widget",
+ "checkedAt": "2026-12-21T13:02:35.682Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_widget_state",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_widget_state.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_widget_state",
+   "destination": "website_get_widget_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://promise-lead-time-widget.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-7ccab4687083036ac1fb26c7f41b305c4620942ee9592373581acf0da1c0726e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-7ccab4687083036ac1fb26c7f41b305c4620942ee9592373581acf0da1c0726e",
+   "firstSeen": "2026-12-21T13:02:35.682Z",
+   "lastSeen": "2026-12-21T13:02:35.682Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/promise-lead-time-widget.pages.dev_lead_time_widget.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

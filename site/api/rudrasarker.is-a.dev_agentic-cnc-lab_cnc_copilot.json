@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://rudrasarker.is-a.dev/agentic-cnc-lab/cnc_copilot",
+ "name": "Agentic CNC Lab Assistant",
+ "checkedAt": "2026-12-21T13:05:05.844Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_cnc_state, website_inspect_gcode_program, website_calculate_feeds_and_speeds, website_load_preset_program, website_load_gcode_program",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_cnc_state, website_inspect_gcode_program, website_calculate_feeds_and_speeds, website_load_preset_program, website_load_gcode_program.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_cnc_state",
+   "destination": "website_get_cnc_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_inspect_gcode_program",
+   "destination": "website_inspect_gcode_program",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_feeds_and_speeds",
+   "destination": "website_calculate_feeds_and_speeds",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_preset_program",
+   "destination": "website_load_preset_program",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_load_gcode_program",
+   "destination": "website_load_gcode_program",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://rudrasarker.is-a.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3f6c573cfb37f0e49970fb044878d4708514893791ef4f8ad32fdbc259baa045",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3f6c573cfb37f0e49970fb044878d4708514893791ef4f8ad32fdbc259baa045",
+   "firstSeen": "2026-12-21T13:05:05.844Z",
+   "lastSeen": "2026-12-21T13:05:05.844Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/rudrasarker.is-a.dev_agentic-cnc-lab_cnc_copilot.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

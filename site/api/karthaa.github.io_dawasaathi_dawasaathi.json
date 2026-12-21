@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://karthaa.github.io/dawasaathi/dawasaathi",
+ "name": "DawaSaathi Assistant",
+ "checkedAt": "2026-12-21T13:07:14.138Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_page_state, website_find_generic, website_compare_price, website_add_to_list, website_remove_from_list, website_clear_list",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_page_state, website_find_generic, website_compare_price, website_add_to_list, website_remove_from_list, website_clear_list.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_page_state",
+   "destination": "website_get_page_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_generic",
+   "destination": "website_find_generic",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compare_price",
+   "destination": "website_compare_price",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_to_list",
+   "destination": "website_add_to_list",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_remove_from_list",
+   "destination": "website_remove_from_list",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_clear_list",
+   "destination": "website_clear_list",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://karthaa.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-af726b264df36624c50a6c231950d75dfd5cc7634c176dfae8ef505652b54d60",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-af726b264df36624c50a6c231950d75dfd5cc7634c176dfae8ef505652b54d60",
+   "firstSeen": "2026-12-21T13:07:14.138Z",
+   "lastSeen": "2026-12-21T13:07:14.138Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/karthaa.github.io_dawasaathi_dawasaathi.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

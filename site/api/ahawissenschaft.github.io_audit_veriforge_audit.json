@@ -1,35 +1,74 @@
 {
  "networkUrl": "https://ahawissenschaft.github.io/audit/veriforge_audit",
  "name": "VeriForge Audit",
- "checkedAt": "2026-12-20T10:53:18.374Z",
- "verdict": "cannot_call",
- "verdictText": "Can't be called",
- "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
- "reach": "unknown",
- "callableFromOtherSites": false,
+ "checkedAt": "2026-12-21T13:01:34.944Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 6,
-  "of": 7
+  "passed": 15,
+  "of": 17
  },
  "problems": [
   {
-   "check": "The network definition is readable and is plain JSON",
+   "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "The definition could not be read as JSON.",
-   "specSection": "3.3"
+   "detail": "website_get_audit_documentation",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_audit_documentation.",
+   "specSection": "2.2"
   }
  ],
- "waysOut": [],
- "fingerprint": null,
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_audit_documentation",
+   "destination": "website_get_audit_documentation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://ahawissenschaft.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-63dc88679715ff1cb87d95d80629cc6f04390dbc5dba5e5bc5f4e07baf88f689",
  "fingerprints": [
   {
    "fingerprint": "sha256-6fd8bbc334fd6d29fb7293a4328740d8054bc73cf02300f41c65e17d665f635b",
    "firstSeen": "2026-12-18T11:21:46.841Z",
    "lastSeen": "2026-12-19T10:49:33.867Z"
+  },
+  {
+   "fingerprint": "sha256-63dc88679715ff1cb87d95d80629cc6f04390dbc5dba5e5bc5f4e07baf88f689",
+   "firstSeen": "2026-12-21T13:01:34.944Z",
+   "lastSeen": "2026-12-21T13:01:34.944Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "name": "VeriForge Audit",
+   "at": "2026-12-21T13:01:34.944Z",
+   "from": "6fd8bbc334fd6d29fb7293a4328740d8054bc73cf02300f41c65e17d665f635b",
+   "to": "63dc88679715ff1cb87d95d80629cc6f04390dbc5dba5e5bc5f4e07baf88f689",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: veriforge_audit_assistant, website_get_audit_documentation",
+    "new ways out: code website_get_audit_documentation (used by website_get_audit_documentation); bridge https://ahawissenschaft.github.io (used by *)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/ahawissenschaft.github.io_audit_veriforge_audit.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

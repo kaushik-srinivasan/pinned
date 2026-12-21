@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://agentcontract-orchid-79059d8.pages.dev/shifted/store",
  "name": "Orchid Box Office",
- "checkedAt": "2026-12-20T10:58:11.258Z",
+ "checkedAt": "2026-12-21T13:07:53.322Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-f580c2f8c4df269628b2a4b27a576521d59fb5e0e7e346a1e035b2e7e5b96d8f",
    "firstSeen": "2026-12-14T22:45:37.721Z",
-   "lastSeen": "2026-12-20T10:58:11.258Z"
+   "lastSeen": "2026-12-21T13:07:53.322Z"
   }
  ],
  "changedRecently": false,
