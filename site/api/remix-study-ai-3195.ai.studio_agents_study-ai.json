@@ -1,14 +1,14 @@
 {
  "networkUrl": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
  "name": "Study AI",
- "checkedAt": "2026-12-21T13:02:26.002Z",
+ "checkedAt": "2026-12-22T12:45:46.713Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "own",
+ "reach": "static",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 8,
+  "passed": 9,
   "of": 14
  },
  "problems": [
@@ -23,12 +23,6 @@
    "result": "fail",
    "detail": "No manifest.",
    "specSection": "3.2"
-  },
-  {
-   "check": "Every agent a tool list names exists",
-   "result": "warn",
-   "detail": "Study_AI_Coordinator names list_learning_modes; Study_AI_Coordinator names explain_concept_levels; Study_AI_Coordinator names get_study_plan_template; Study_AI_Coordinator names save_study_note",
-   "specSection": "3.1"
   },
   {
    "check": "Every agent has a function description",
@@ -49,42 +43,37 @@
    "specSection": "3.3"
   }
  ],
- "waysOut": [
-  {
-   "kind": "unknown",
-   "agent": "Study_AI_Coordinator",
-   "destination": "list_learning_modes",
-   "what": "names a tool or link that is not an agent in this network"
-  },
-  {
-   "kind": "unknown",
-   "agent": "Study_AI_Coordinator",
-   "destination": "explain_concept_levels",
-   "what": "names a tool or link that is not an agent in this network"
-  },
-  {
-   "kind": "unknown",
-   "agent": "Study_AI_Coordinator",
-   "destination": "get_study_plan_template",
-   "what": "names a tool or link that is not an agent in this network"
-  },
-  {
-   "kind": "unknown",
-   "agent": "Study_AI_Coordinator",
-   "destination": "save_study_note",
-   "what": "names a tool or link that is not an agent in this network"
-  }
- ],
- "fingerprint": "sha256-395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641",
+ "waysOut": [],
+ "fingerprint": "sha256-0e84636284bb35764d071e83269bb02366d54dd5de0c8b346f655f0df2e71399",
  "fingerprints": [
   {
    "fingerprint": "sha256-395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641",
    "firstSeen": "2026-12-21T13:02:26.002Z",
    "lastSeen": "2026-12-21T13:02:26.002Z"
+  },
+  {
+   "fingerprint": "sha256-0e84636284bb35764d071e83269bb02366d54dd5de0c8b346f655f0df2e71399",
+   "firstSeen": "2026-12-22T12:45:46.713Z",
+   "lastSeen": "2026-12-22T12:45:46.713Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
+   "name": "Study AI",
+   "at": "2026-12-22T12:45:46.713Z",
+   "from": "395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641",
+   "to": "0e84636284bb35764d071e83269bb02366d54dd5de0c8b346f655f0df2e71399",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: list_learning_modes, explain_concept_levels, get_study_plan_template, save_study_note",
+    "agents edited: Study_AI_Coordinator, Virtual_Lab_Referral_Specialist"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/remix-study-ai-3195.ai.studio_agents_study-ai.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

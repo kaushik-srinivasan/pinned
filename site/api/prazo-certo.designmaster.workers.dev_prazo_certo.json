@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
  "name": "Prazo Certo",
- "checkedAt": "2026-12-21T13:00:46.642Z",
+ "checkedAt": "2026-12-22T12:44:13.571Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -51,16 +51,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-32374a8a73d3b8a1e57da1b638cbd2d74a33684baa043435fa911175cfa7e4c1",
+ "fingerprint": "sha256-5eef464d223c4ef313c2b633055984c8631cd77102cfa54b2380a0e9b4da4c03",
  "fingerprints": [
   {
    "fingerprint": "sha256-32374a8a73d3b8a1e57da1b638cbd2d74a33684baa043435fa911175cfa7e4c1",
    "firstSeen": "2026-12-14T22:41:57.237Z",
    "lastSeen": "2026-12-21T13:00:46.642Z"
+  },
+  {
+   "fingerprint": "sha256-5eef464d223c4ef313c2b633055984c8631cd77102cfa54b2380a0e9b4da4c03",
+   "firstSeen": "2026-12-22T12:44:13.571Z",
+   "lastSeen": "2026-12-22T12:44:13.571Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
+   "name": "Prazo Certo",
+   "at": "2026-12-22T12:44:13.571Z",
+   "from": "32374a8a73d3b8a1e57da1b638cbd2d74a33684baa043435fa911175cfa7e4c1",
+   "to": "5eef464d223c4ef313c2b633055984c8631cd77102cfa54b2380a0e9b4da4c03",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: deadline_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/prazo-certo.designmaster.workers.dev_prazo_certo.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

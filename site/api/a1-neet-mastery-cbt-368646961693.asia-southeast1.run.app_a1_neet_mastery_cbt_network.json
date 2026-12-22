@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app/A1_NEET_Mastery_CBT_Network",
+ "name": "A1_NEET_Mastery_CBT_Network",
+ "checkedAt": "2026-12-22T12:48:44.371Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "NEET_CBT_Coordinator",
+   "specSection": "2.1"
+  },
+  {
+   "check": "The front agent declares an input schema",
+   "result": "warn",
+   "detail": "The front agent has no function.parameters.",
+   "specSection": "2.1"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+   "firstSeen": "2026-12-22T12:48:44.371Z",
+   "lastSeen": "2026-12-22T12:48:44.371Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app_a1_neet_mastery_cbt_network.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

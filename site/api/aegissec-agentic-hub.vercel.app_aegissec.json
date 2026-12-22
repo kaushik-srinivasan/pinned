@@ -1,0 +1,108 @@
+{
+ "networkUrl": "https://aegissec-agentic-hub.vercel.app/aegissec",
+ "name": "AegisSec Security Assistant",
+ "checkedAt": "2026-12-22T12:48:47.530Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_tools, website_get_tool_details, website_get_plan_summary, website_get_compliance_matrix, website_get_remediation_roadmap, website_analyze_security_posture, website_add_to_plan, website_remove_from_plan, website_submit_rollout_plan",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_search_tools, website_get_tool_details, website_get_plan_summary, website_get_compliance_matrix, website_get_remediation_roadmap, website_analyze_security_posture, website_add_to_plan, website_remove_from_plan, website_submit_rollout_plan.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "posture_auditor",
+   "destination": "http://localhost:8081",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_search_tools",
+   "destination": "website_search_tools",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_tool_details",
+   "destination": "website_get_tool_details",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_plan_summary",
+   "destination": "website_get_plan_summary",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_compliance_matrix",
+   "destination": "website_get_compliance_matrix",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_remediation_roadmap",
+   "destination": "website_get_remediation_roadmap",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_analyze_security_posture",
+   "destination": "website_analyze_security_posture",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_to_plan",
+   "destination": "website_add_to_plan",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_remove_from_plan",
+   "destination": "website_remove_from_plan",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_submit_rollout_plan",
+   "destination": "website_submit_rollout_plan",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://aegissec-agentic-hub.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-7aa527106297398fcf924d877a9b6bfda4330b5fe77bab1d69d706bb8ccccf4e",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-7aa527106297398fcf924d877a9b6bfda4330b5fe77bab1d69d706bb8ccccf4e",
+   "firstSeen": "2026-12-22T12:48:47.530Z",
+   "lastSeen": "2026-12-22T12:48:47.530Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/aegissec-agentic-hub.vercel.app_aegissec.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

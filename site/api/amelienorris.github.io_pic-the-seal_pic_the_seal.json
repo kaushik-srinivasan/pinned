@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://amelienorris.github.io/pic-the-seal/pic_the_seal",
  "name": "Pic the seal",
- "checkedAt": "2026-12-21T13:04:08.882Z",
+ "checkedAt": "2026-12-22T12:48:18.167Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-894a1227f280cb353f03ba584771579205a30ecdfc7243c4b0497867f588344b",
    "firstSeen": "2026-12-16T01:15:10.576Z",
-   "lastSeen": "2026-12-21T13:04:08.882Z"
+   "lastSeen": "2026-12-22T12:48:18.167Z"
   }
  ],
  "changedRecently": false,

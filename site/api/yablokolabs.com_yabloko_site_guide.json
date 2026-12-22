@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://yablokolabs.com/yabloko_site_guide",
  "name": "Yabloko Labs",
- "checkedAt": "2026-12-21T13:04:23.427Z",
+ "checkedAt": "2026-12-22T12:47:25.057Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-be13702b94699708b6e887fd24f7656b3728183184eefc4db15fe4dd48116a8e",
    "firstSeen": "2026-12-20T10:55:15.575Z",
-   "lastSeen": "2026-12-21T13:04:23.427Z"
+   "lastSeen": "2026-12-22T12:47:25.057Z"
   }
  ],
  "changedRecently": true,

@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/posko_siaga",
+ "name": "Posko Siaga",
+ "checkedAt": "2026-12-22T12:45:55.617Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_site_state, website_list_posko, website_find_nearest_posko",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_site_state, website_list_posko, website_find_nearest_posko.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "posko_assistant",
+   "destination": "https://cheynax.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_site_state",
+   "destination": "website_get_site_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_list_posko",
+   "destination": "website_list_posko",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_nearest_posko",
+   "destination": "website_find_nearest_posko",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://cheynax.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-efcb65215ff632f66ac08ab66fea30246b5494192ea9b5958e3f5cbf0baad762",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-efcb65215ff632f66ac08ab66fea30246b5494192ea9b5958e3f5cbf0baad762",
+   "firstSeen": "2026-12-22T12:45:55.617Z",
+   "lastSeen": "2026-12-22T12:45:55.617Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/cheynax.github.io_siaga-agentic-web_posko-siaga_posko_siaga.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

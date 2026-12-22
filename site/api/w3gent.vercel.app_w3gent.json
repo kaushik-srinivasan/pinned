@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://w3gent.vercel.app/w3gent",
  "name": "W3GENT",
- "checkedAt": "2026-12-21T13:01:26.139Z",
+ "checkedAt": "2026-12-22T12:44:49.356Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -186,7 +186,7 @@
   {
    "fingerprint": "sha256-0649c0aab35a094a04efb5473c78321807c98455b569576af02f262c2258a629",
    "firstSeen": "2026-12-21T13:01:26.139Z",
-   "lastSeen": "2026-12-21T13:01:26.139Z"
+   "lastSeen": "2026-12-22T12:44:49.356Z"
   }
  ],
  "changedRecently": true,

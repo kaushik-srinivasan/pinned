@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://owc-ironclad-vault.vercel.app/ironclad_vault",
  "name": "Ironclad Vault",
- "checkedAt": "2026-12-21T13:01:57.040Z",
+ "checkedAt": "2026-12-22T12:45:15.290Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-3aaa56b1e5bf6af2961d778e5503bcce287be39ca947e86d3f7b92097278f7a6",
    "firstSeen": "2026-12-20T10:53:43.220Z",
-   "lastSeen": "2026-12-21T13:01:57.040Z"
+   "lastSeen": "2026-12-22T12:45:15.290Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
  "name": "Somali Opportunity Network",
- "checkedAt": "2026-12-21T13:01:47.935Z",
+ "checkedAt": "2026-12-22T12:45:06.559Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -86,7 +86,7 @@
   {
    "fingerprint": "sha256-0bb3dc430ddb7e3cc099a5b5ab9276444b8a4b2dffdeec8c235f9667c7d4264e",
    "firstSeen": "2026-12-20T10:53:31.153Z",
-   "lastSeen": "2026-12-21T13:01:47.935Z"
+   "lastSeen": "2026-12-22T12:45:06.559Z"
   }
  ],
  "changedRecently": false,

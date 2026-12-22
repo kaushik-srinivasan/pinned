@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://blanc-travel.pages.dev/blanc_investigator",
  "name": "Blanc",
- "checkedAt": "2026-12-21T13:02:36.347Z",
+ "checkedAt": "2026-12-22T12:45:26.090Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-9983715b7fe0306a8e355130064ebfbd43dfee05a5932ae7adc1563ba442fd8d",
    "firstSeen": "2026-12-21T13:02:36.347Z",
-   "lastSeen": "2026-12-21T13:02:36.347Z"
+   "lastSeen": "2026-12-22T12:45:26.090Z"
   }
  ],
  "changedRecently": false,

@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://agent-passport-ruby.vercel.app/agent_passport",
+ "name": "Agent Passport",
+ "checkedAt": "2026-12-22T12:45:56.408Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://agent-passport-ruby.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-27a31ada3a0ebc06b7e5e9f6f741e90ad395320c1b53a867c941cf8821cfb037",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-27a31ada3a0ebc06b7e5e9f6f741e90ad395320c1b53a867c941cf8821cfb037",
+   "firstSeen": "2026-12-22T12:45:56.408Z",
+   "lastSeen": "2026-12-22T12:45:56.408Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/agent-passport-ruby.vercel.app_agent_passport.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

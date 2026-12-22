@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
  "name": "Synthetic Panel",
- "checkedAt": "2026-12-21T13:04:21.483Z",
+ "checkedAt": "2026-12-22T12:46:05.199Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -15,33 +15,27 @@
   {
    "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "website_get_panel_state, website_set_variants, website_score_reactions",
+   "detail": "website_get_headlines, website_second_opinion",
    "specSection": "2.1"
   },
   {
    "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "Runs publisher code: website_get_panel_state, website_set_variants, website_score_reactions.",
+   "detail": "Runs publisher code: website_get_headlines, website_second_opinion.",
    "specSection": "2.2"
   }
  ],
  "waysOut": [
   {
    "kind": "code",
-   "agent": "website_get_panel_state",
-   "destination": "website_get_panel_state",
+   "agent": "website_get_headlines",
+   "destination": "website_get_headlines",
    "what": "runs publisher code instead of published instructions"
   },
   {
    "kind": "code",
-   "agent": "website_set_variants",
-   "destination": "website_set_variants",
-   "what": "runs publisher code instead of published instructions"
-  },
-  {
-   "kind": "code",
-   "agent": "website_score_reactions",
-   "destination": "website_score_reactions",
+   "agent": "website_second_opinion",
+   "destination": "website_second_opinion",
    "what": "runs publisher code instead of published instructions"
   },
   {
@@ -51,7 +45,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+ "fingerprint": "sha256-c8db620228800bb5fd08f9ff7132d2d29d19519d74b9fc4203deb4e6707e3b23",
  "fingerprints": [
   {
    "fingerprint": "sha256-18a177af893e41fbc2b3ee72667160662f6d26794ca3aa1fbc4d320d2317272e",
@@ -62,10 +56,30 @@
    "fingerprint": "sha256-5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
    "firstSeen": "2026-12-12T20:46:33.470Z",
    "lastSeen": "2026-12-21T13:04:21.483Z"
+  },
+  {
+   "fingerprint": "sha256-c8db620228800bb5fd08f9ff7132d2d29d19519d74b9fc4203deb4e6707e3b23",
+   "firstSeen": "2026-12-22T12:46:05.199Z",
+   "lastSeen": "2026-12-22T12:46:05.199Z"
   }
  ],
- "changedRecently": false,
+ "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "name": "Synthetic Panel",
+   "at": "2026-12-22T12:46:05.199Z",
+   "from": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+   "to": "c8db620228800bb5fd08f9ff7132d2d29d19519d74b9fc4203deb4e6707e3b23",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: panel_host, promise_checker, website_get_headlines, website_second_opinion",
+    "agents removed: panel_moderator, persona_alex, persona_priya, persona_jordan, website_get_panel_state, website_set_variants, website_score_reactions",
+    "new ways out: code website_get_headlines (used by website_get_headlines); code website_second_opinion (used by website_second_opinion)"
+   ],
+   "opened": true
+  },
   {
    "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
    "name": "Synthetic Panel",

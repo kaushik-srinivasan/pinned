@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://promise-lead-time-widget.pages.dev/lead_time_widget",
  "name": "Lead Time Widget",
- "checkedAt": "2026-12-21T13:02:35.682Z",
+ "checkedAt": "2026-12-22T12:45:30.379Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-7ccab4687083036ac1fb26c7f41b305c4620942ee9592373581acf0da1c0726e",
    "firstSeen": "2026-12-21T13:02:35.682Z",
-   "lastSeen": "2026-12-21T13:02:35.682Z"
+   "lastSeen": "2026-12-22T12:45:30.379Z"
   }
  ],
  "changedRecently": false,

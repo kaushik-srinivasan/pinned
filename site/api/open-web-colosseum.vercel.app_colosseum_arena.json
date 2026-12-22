@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://open-web-colosseum.vercel.app/colosseum_arena",
  "name": "Open Web Colosseum",
- "checkedAt": "2026-12-21T13:01:55.020Z",
+ "checkedAt": "2026-12-22T12:45:13.831Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-6e050da525edfd7fc05053e0e73fea03db146f18c76f620f3caba80a31ecc3d1",
    "firstSeen": "2026-12-20T10:53:40.901Z",
-   "lastSeen": "2026-12-21T13:01:55.020Z"
+   "lastSeen": "2026-12-22T12:45:13.831Z"
   }
  ],
  "changedRecently": false,

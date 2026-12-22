@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://mattering.ai/agents/mattering_tender",
+ "name": "Mattering sealed tenders",
+ "checkedAt": "2026-12-22T12:46:09.480Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_how_tenders_work, website_read_invitation, website_start_tender, website_join_tender",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_how_tenders_work, website_read_invitation, website_start_tender, website_join_tender.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_how_tenders_work",
+   "destination": "website_how_tenders_work",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_read_invitation",
+   "destination": "website_read_invitation",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_start_tender",
+   "destination": "website_start_tender",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_join_tender",
+   "destination": "website_join_tender",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://mattering.ai",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-af3870d2c119f6b0512c0f9c070eb90cfcc7b099f01d32438dc2019d282ad728",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-af3870d2c119f6b0512c0f9c070eb90cfcc7b099f01d32438dc2019d282ad728",
+   "firstSeen": "2026-12-22T12:46:09.480Z",
+   "lastSeen": "2026-12-22T12:46:09.480Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/mattering.ai_agents_mattering_tender.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

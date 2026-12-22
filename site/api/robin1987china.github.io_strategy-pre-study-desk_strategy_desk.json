@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://robin1987china.github.io/strategy-pre-study-desk/strategy_desk",
+ "name": "Strategy Pre-Study Desk",
+ "checkedAt": "2026-12-22T12:46:08.587Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_desk_state, website_compute_study, website_save_scenario, website_freeze_study",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_desk_state, website_compute_study, website_save_scenario, website_freeze_study.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_desk_state",
+   "destination": "website_get_desk_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compute_study",
+   "destination": "website_compute_study",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_save_scenario",
+   "destination": "website_save_scenario",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_freeze_study",
+   "destination": "website_freeze_study",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://robin1987china.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-27b126ba7ffc1af6af5e08f735b36347514e292ded85aab21b14b22bf65ae556",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-27b126ba7ffc1af6af5e08f735b36347514e292ded85aab21b14b22bf65ae556",
+   "firstSeen": "2026-12-22T12:46:08.587Z",
+   "lastSeen": "2026-12-22T12:46:08.587Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/robin1987china.github.io_strategy-pre-study-desk_strategy_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

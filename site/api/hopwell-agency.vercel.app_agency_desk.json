@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://hopwell-agency.vercel.app/agency_desk",
+ "name": "Chit · Hopwell agency",
+ "checkedAt": "2026-12-22T12:45:54.221Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_received_chit, website_sign_copy, website_prove_offer",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_received_chit, website_sign_copy, website_prove_offer.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "agency_agent",
+   "destination": "https://sponsordesk-eight.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_received_chit",
+   "destination": "website_get_received_chit",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_sign_copy",
+   "destination": "website_sign_copy",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_prove_offer",
+   "destination": "website_prove_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://hopwell-agency.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-94af763d912dbc20155c9e4c1e243331d144843cac80b10e8d474b84ba55989c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-94af763d912dbc20155c9e4c1e243331d144843cac80b10e8d474b84ba55989c",
+   "firstSeen": "2026-12-22T12:45:54.221Z",
+   "lastSeen": "2026-12-22T12:45:54.221Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/hopwell-agency.vercel.app_agency_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://pqtrust.hero-apps.com/cayo_cacao_buyer",
+ "name": "PQ Agent Trust",
+ "checkedAt": "2026-12-22T12:45:50.021Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_order_brief, website_get_trust_log",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_order_brief, website_get_trust_log.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "buying_assistant",
+   "destination": "https://pqtrust-isla.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "buying_assistant",
+   "destination": "https://pqtrust-quick.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "buying_assistant",
+   "destination": "https://pqtrust-oldmill.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_order_brief",
+   "destination": "website_get_order_brief",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_trust_log",
+   "destination": "website_get_trust_log",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pqtrust.hero-apps.com",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-827e2c660bb7c6cecfdbc4ca2bdd39c13f37e74b9f97d7a572cf23bc7974d494",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-827e2c660bb7c6cecfdbc4ca2bdd39c13f37e74b9f97d7a572cf23bc7974d494",
+   "firstSeen": "2026-12-22T12:45:50.021Z",
+   "lastSeen": "2026-12-22T12:45:50.021Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pqtrust.hero-apps.com_cayo_cacao_buyer.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
  "name": "Fresh Catch",
- "checkedAt": "2026-12-21T13:00:56.904Z",
+ "checkedAt": "2026-12-22T12:44:22.656Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -26,6 +26,18 @@
   }
  ],
  "waysOut": [
+  {
+   "kind": "network",
+   "agent": "fishmonger",
+   "destination": "https://kevin9327.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "fishmonger",
+   "destination": "https://muratbhh222-hub.github.io",
+   "what": "can hand the request to another site's agents"
+  },
   {
    "kind": "code",
    "agent": "website_search_new_repos",
@@ -69,16 +81,36 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
+ "fingerprint": "sha256-811049f3b058e57961d2b74af81c1a37b09fbc06280170258dfa75c798ccde35",
  "fingerprints": [
   {
    "fingerprint": "sha256-fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
    "firstSeen": "2026-12-16T01:13:38.153Z",
    "lastSeen": "2026-12-21T13:00:56.904Z"
+  },
+  {
+   "fingerprint": "sha256-811049f3b058e57961d2b74af81c1a37b09fbc06280170258dfa75c798ccde35",
+   "firstSeen": "2026-12-22T12:44:22.656Z",
+   "lastSeen": "2026-12-22T12:44:22.656Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "name": "Fresh Catch",
+   "at": "2026-12-22T12:44:22.656Z",
+   "from": "fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
+   "to": "811049f3b058e57961d2b74af81c1a37b09fbc06280170258dfa75c798ccde35",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: fishmonger",
+    "new ways out: network https://kevin9327.github.io (used by fishmonger); network https://muratbhh222-hub.github.io (used by fishmonger)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/lee2017-bit.github.io_fresh-catch_fresh_catch.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

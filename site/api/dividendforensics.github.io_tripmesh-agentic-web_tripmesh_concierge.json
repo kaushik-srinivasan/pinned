@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge",
  "name": "TripMesh",
- "checkedAt": "2026-12-21T13:02:32.451Z",
+ "checkedAt": "2026-12-22T12:45:31.096Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-0f9504132dd5c341b1258378895a82bc06f321308e0a489bd62c11232778a673",
    "firstSeen": "2026-12-21T13:02:32.451Z",
-   "lastSeen": "2026-12-21T13:02:32.451Z"
+   "lastSeen": "2026-12-22T12:45:31.096Z"
   }
  ],
  "changedRecently": false,

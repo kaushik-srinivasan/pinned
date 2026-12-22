@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://sketch-desk.vercel.app/sketch_desk",
+ "name": "Sketch Desk",
+ "checkedAt": "2026-12-22T12:46:02.082Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_board, website_apply_board_changes, website_auto_layout, website_set_review_notes, website_get_share_link, website_render_diagram, website_new_board",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_board, website_apply_board_changes, website_auto_layout, website_set_review_notes, website_get_share_link, website_render_diagram, website_new_board.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_board",
+   "destination": "website_get_board",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_apply_board_changes",
+   "destination": "website_apply_board_changes",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_auto_layout",
+   "destination": "website_auto_layout",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_review_notes",
+   "destination": "website_set_review_notes",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_share_link",
+   "destination": "website_get_share_link",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_render_diagram",
+   "destination": "website_render_diagram",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_new_board",
+   "destination": "website_new_board",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://sketch-desk.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-dcb0c9d59e3e6ccf6c15376b35c2bfea1f54aff91803239fdfa796c04a4d85be",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-dcb0c9d59e3e6ccf6c15376b35c2bfea1f54aff91803239fdfa796c04a4d85be",
+   "firstSeen": "2026-12-22T12:46:02.082Z",
+   "lastSeen": "2026-12-22T12:46:02.082Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/sketch-desk.vercel.app_sketch_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

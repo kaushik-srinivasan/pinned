@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://alderfield-airport.pages.dev/alderfield_vault",
  "name": "Alderfield Airport (Blanc)",
- "checkedAt": "2026-12-21T13:02:36.938Z",
+ "checkedAt": "2026-12-22T12:45:26.703Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -63,16 +63,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-8e6ab2e6dca4f06e809d6d7af33fdabe59a4d5c602356b1c9d896fdd963462c7",
+ "fingerprint": "sha256-effc7dd0cbc148b265660189a0bb0e8cf68544c7d30f8902ffe3ba2cec66526b",
  "fingerprints": [
   {
    "fingerprint": "sha256-8e6ab2e6dca4f06e809d6d7af33fdabe59a4d5c602356b1c9d896fdd963462c7",
    "firstSeen": "2026-12-21T13:02:36.938Z",
    "lastSeen": "2026-12-21T13:02:36.938Z"
+  },
+  {
+   "fingerprint": "sha256-effc7dd0cbc148b265660189a0bb0e8cf68544c7d30f8902ffe3ba2cec66526b",
+   "firstSeen": "2026-12-22T12:45:26.703Z",
+   "lastSeen": "2026-12-22T12:45:26.703Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://alderfield-airport.pages.dev/alderfield_vault",
+   "name": "Alderfield Airport (Blanc)",
+   "at": "2026-12-22T12:45:26.703Z",
+   "from": "8e6ab2e6dca4f06e809d6d7af33fdabe59a4d5c602356b1c9d896fdd963462c7",
+   "to": "effc7dd0cbc148b265660189a0bb0e8cf68544c7d30f8902ffe3ba2cec66526b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: alderfield_vault_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/alderfield-airport.pages.dev_alderfield_vault.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

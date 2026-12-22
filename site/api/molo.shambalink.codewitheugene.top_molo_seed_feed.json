@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://molo.shambalink.codewitheugene.top/molo_seed_feed",
  "name": "Molo Seed and Feed",
- "checkedAt": "2026-12-21T13:07:00.698Z",
+ "checkedAt": "2026-12-22T12:50:08.557Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -51,16 +51,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3",
+ "fingerprint": "sha256-6c7dd6844cbacb276dd231a38b1f32239946b39762ed6b5bf7addcdb9a21fd48",
  "fingerprints": [
   {
    "fingerprint": "sha256-7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3",
    "firstSeen": "2026-12-19T10:53:20.974Z",
    "lastSeen": "2026-12-21T13:07:00.698Z"
+  },
+  {
+   "fingerprint": "sha256-6c7dd6844cbacb276dd231a38b1f32239946b39762ed6b5bf7addcdb9a21fd48",
+   "firstSeen": "2026-12-22T12:50:08.557Z",
+   "lastSeen": "2026-12-22T12:50:08.557Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://molo.shambalink.codewitheugene.top/molo_seed_feed",
+   "name": "Molo Seed and Feed",
+   "at": "2026-12-22T12:50:08.557Z",
+   "from": "7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3",
+   "to": "6c7dd6844cbacb276dd231a38b1f32239946b39762ed6b5bf7addcdb9a21fd48",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: molo_seed_desk"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/molo.shambalink.codewitheugene.top_molo_seed_feed.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

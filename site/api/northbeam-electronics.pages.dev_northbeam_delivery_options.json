@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://northbeam-electronics.pages.dev/northbeam_delivery_options",
+ "name": "Northbeam Electronics Assistant",
+ "checkedAt": "2026-12-22T12:46:49.827Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_request_options, website_get_offer_options",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_request_options, website_get_offer_options.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_request_options",
+   "destination": "website_request_options",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_offer_options",
+   "destination": "website_get_offer_options",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://northbeam-electronics.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-50fa07ec7e664bc0aaea961ce36d768c222b8af733825992c1b69f8d8c9ea2af",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-50fa07ec7e664bc0aaea961ce36d768c222b8af733825992c1b69f8d8c9ea2af",
+   "firstSeen": "2026-12-22T12:46:49.827Z",
+   "lastSeen": "2026-12-22T12:46:49.827Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/northbeam-electronics.pages.dev_northbeam_delivery_options.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

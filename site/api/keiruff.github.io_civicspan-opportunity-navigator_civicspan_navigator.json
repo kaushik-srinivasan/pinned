@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://keiruff.github.io/civicspan-opportunity-navigator/civicspan_navigator",
  "name": "CivicSpan Opportunity Navigator",
- "checkedAt": "2026-12-21T13:06:18.457Z",
+ "checkedAt": "2026-12-22T12:48:59.317Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-0e7373936cb7a4dfe4222913884abfe55c49e2c36b6804eaf5f4cb260aa327e6",
    "firstSeen": "2026-12-19T10:52:48.708Z",
-   "lastSeen": "2026-12-21T13:06:18.457Z"
+   "lastSeen": "2026-12-22T12:48:59.317Z"
   }
  ],
  "changedRecently": false,

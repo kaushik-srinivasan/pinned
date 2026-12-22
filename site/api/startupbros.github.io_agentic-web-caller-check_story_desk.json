@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://startupbros.github.io/agentic-web-caller-check/story_desk",
+ "name": "Story Desk",
+ "checkedAt": "2026-12-22T12:46:05.933Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_draft, website_commit_pick, website_use_headline",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_draft, website_commit_pick, website_use_headline.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "desk_editor",
+   "destination": "https://startupbros-com.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_draft",
+   "destination": "website_get_draft",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_commit_pick",
+   "destination": "website_commit_pick",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_use_headline",
+   "destination": "website_use_headline",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://startupbros.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-50e66036090825701cc964a26d22f276c92d4b059c37ff2f2606eff11f03d13c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-50e66036090825701cc964a26d22f276c92d4b059c37ff2f2606eff11f03d13c",
+   "firstSeen": "2026-12-22T12:46:05.933Z",
+   "lastSeen": "2026-12-22T12:46:05.933Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/startupbros.github.io_agentic-web-caller-check_story_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

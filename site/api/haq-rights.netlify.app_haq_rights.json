@@ -1,0 +1,78 @@
+{
+ "networkUrl": "https://haq-rights.netlify.app/haq_rights",
+ "name": "Haq",
+ "checkedAt": "2026-12-22T12:45:49.474Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_rights, website_get_state, website_add_to_rights_card, website_remove_from_rights_card, website_request_workshop",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_search_rights, website_get_state, website_add_to_rights_card, website_remove_from_rights_card, website_request_workshop.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_search_rights",
+   "destination": "website_search_rights",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_state",
+   "destination": "website_get_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_to_rights_card",
+   "destination": "website_add_to_rights_card",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_remove_from_rights_card",
+   "destination": "website_remove_from_rights_card",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_request_workshop",
+   "destination": "website_request_workshop",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://haq-rights.netlify.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-94a6c3cb2acc63985e6751af99b767b8348fa17ad13cad583c55f3f5fbc2611b",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-94a6c3cb2acc63985e6751af99b767b8348fa17ad13cad583c55f3f5fbc2611b",
+   "firstSeen": "2026-12-22T12:45:49.474Z",
+   "lastSeen": "2026-12-22T12:45:49.474Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/haq-rights.netlify.app_haq_rights.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

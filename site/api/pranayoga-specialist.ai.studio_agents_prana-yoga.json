@@ -1,0 +1,59 @@
+{
+ "networkUrl": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
+ "name": "PranaYoga Specialist",
+ "checkedAt": "2026-12-22T12:46:00.220Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "static",
+ "callableFromOtherSites": false,
+ "fileChecks": {
+  "passed": 9,
+  "of": 14
+ },
+ "problems": [
+  {
+   "check": "agent-manifest.json is readable at the site base",
+   "result": "fail",
+   "detail": "No readable manifest at https://pranayoga-specialist.ai.studio/agents/agent-manifest.json.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest can be read from another origin",
+   "result": "fail",
+   "detail": "No Access-Control-Allow-Origin header.",
+   "specSection": "3.4"
+  },
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "Every outside origin the agents name is allowed by the peer policy",
+   "result": "warn",
+   "detail": "No peer_policy.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": "sha256-8ee2b888a651b0ce42c199a3e54c87fe44683a30dae1775f85a16e1f1094ae3f",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-8ee2b888a651b0ce42c199a3e54c87fe44683a30dae1775f85a16e1f1094ae3f",
+   "firstSeen": "2026-12-22T12:46:00.220Z",
+   "lastSeen": "2026-12-22T12:46:00.220Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pranayoga-specialist.ai.studio_agents_prana-yoga.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://dlate-1201.github.io/anyang-agent-helper/anyang_helper",
+ "name": "Anyang Agent Helper",
+ "checkedAt": "2026-12-22T12:48:48.302Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_about_site, website_find_disposal, website_plan_route, website_get_move_plan, website_plan_move, website_add_checklist_item, website_clear_checklist",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_about_site, website_find_disposal, website_plan_route, website_get_move_plan, website_plan_move, website_add_checklist_item, website_clear_checklist.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_about_site",
+   "destination": "website_about_site",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_disposal",
+   "destination": "website_find_disposal",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_plan_route",
+   "destination": "website_plan_route",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_move_plan",
+   "destination": "website_get_move_plan",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_plan_move",
+   "destination": "website_plan_move",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_checklist_item",
+   "destination": "website_add_checklist_item",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_clear_checklist",
+   "destination": "website_clear_checklist",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://dlate-1201.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9b90d4042ddefb5e46fe26e7dc65d9f418b81f58463d8b1324600cf9b6621a59",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9b90d4042ddefb5e46fe26e7dc65d9f418b81f58463d8b1324600cf9b6621a59",
+   "firstSeen": "2026-12-22T12:48:48.302Z",
+   "lastSeen": "2026-12-22T12:48:48.302Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/dlate-1201.github.io_anyang-agent-helper_anyang_helper.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

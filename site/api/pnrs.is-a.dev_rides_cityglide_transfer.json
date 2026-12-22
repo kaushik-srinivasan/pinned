@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pnrs.is-a.dev/rides/cityglide_transfer",
  "name": "CityGlide Autonomous Fleet",
- "checkedAt": "2026-12-21T12:59:58.354Z",
+ "checkedAt": "2026-12-22T12:43:30.444Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -43,7 +43,7 @@
   {
    "fingerprint": "sha256-dd22e02e77a02d30a43335f44d5590416a906a9ea394d150d9c7a4d176c92df2",
    "firstSeen": "2026-12-11T21:59:17.638Z",
-   "lastSeen": "2026-12-21T12:59:58.354Z"
+   "lastSeen": "2026-12-22T12:43:30.444Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kitale.shambalink.codewitheugene.top/kitale_agro",
  "name": "Kitale Agro Supplies",
- "checkedAt": "2026-12-21T13:06:55.507Z",
+ "checkedAt": "2026-12-22T12:50:03.165Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -51,16 +51,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-19eae26f949c59806c0fcf9488a4393eaa9dd917b161b82ae3c6e7b804d0d52e",
+ "fingerprint": "sha256-959b35a20dcf1e6d90f88794688d8b6c890b38ccb23edf62a7cc8370f4de2892",
  "fingerprints": [
   {
    "fingerprint": "sha256-19eae26f949c59806c0fcf9488a4393eaa9dd917b161b82ae3c6e7b804d0d52e",
    "firstSeen": "2026-12-19T10:53:15.948Z",
    "lastSeen": "2026-12-21T13:06:55.507Z"
+  },
+  {
+   "fingerprint": "sha256-959b35a20dcf1e6d90f88794688d8b6c890b38ccb23edf62a7cc8370f4de2892",
+   "firstSeen": "2026-12-22T12:50:03.165Z",
+   "lastSeen": "2026-12-22T12:50:03.165Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://kitale.shambalink.codewitheugene.top/kitale_agro",
+   "name": "Kitale Agro Supplies",
+   "at": "2026-12-22T12:50:03.165Z",
+   "from": "19eae26f949c59806c0fcf9488a4393eaa9dd917b161b82ae3c6e7b804d0d52e",
+   "to": "959b35a20dcf1e6d90f88794688d8b6c890b38ccb23edf62a7cc8370f4de2892",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: kitale_agro_desk"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/kitale.shambalink.codewitheugene.top_kitale_agro.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

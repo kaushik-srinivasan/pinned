@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://fairrelay-clinic.pages.dev/mercy_clinic",
  "name": "Mercy Community Clinic (FairRelay)",
- "checkedAt": "2026-12-21T13:01:49.543Z",
+ "checkedAt": "2026-12-22T12:45:08.630Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-2907558ea3e24005ce76e0fa095a372201a43069753df3463179bf871a5b8ec6",
    "firstSeen": "2026-12-20T10:53:32.894Z",
-   "lastSeen": "2026-12-21T13:01:49.543Z"
+   "lastSeen": "2026-12-22T12:45:08.630Z"
   }
  ],
  "changedRecently": false,

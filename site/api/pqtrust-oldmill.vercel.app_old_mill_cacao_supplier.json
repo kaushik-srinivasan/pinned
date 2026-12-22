@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://pqtrust-oldmill.vercel.app/old_mill_cacao_supplier",
+ "name": "Old Mill Cacao (PQ Agent Trust)",
+ "checkedAt": "2026-12-22T12:45:52.056Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_offer",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_offer.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_offer",
+   "destination": "website_get_offer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pqtrust-oldmill.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a90ea87470d822d313ea35bd4a64b01460ee5d338b57d074947fb4c78c775546",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a90ea87470d822d313ea35bd4a64b01460ee5d338b57d074947fb4c78c775546",
+   "firstSeen": "2026-12-22T12:45:52.056Z",
+   "lastSeen": "2026-12-22T12:45:52.056Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pqtrust-oldmill.vercel.app_old_mill_cacao_supplier.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

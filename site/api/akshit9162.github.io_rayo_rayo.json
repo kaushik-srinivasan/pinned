@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://akshit9162.github.io/rayo/rayo",
  "name": "Rayo",
- "checkedAt": "2026-12-21T12:59:11.210Z",
+ "checkedAt": "2026-12-22T12:42:48.946Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -108,7 +108,7 @@
   {
    "fingerprint": "sha256-a8a478bb136d2f103e2ef1e3c41081fa5e91274550d0533442d8a358a0e33603",
    "firstSeen": "2026-12-17T11:41:28.155Z",
-   "lastSeen": "2026-12-21T12:59:11.210Z"
+   "lastSeen": "2026-12-22T12:42:48.946Z"
   }
  ],
  "changedRecently": true,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://hugimuni-labs.github.io/brnrd/demos/handoff/handoff",
  "name": "brnrd handoff adapter",
- "checkedAt": "2026-12-21T13:06:17.746Z",
+ "checkedAt": "2026-12-22T12:48:58.337Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-5d2ce98afcc19ca355761762d00c013d1e600ca0de5c6f7e46a3c1606999472e",
    "firstSeen": "2026-12-17T11:46:38.330Z",
-   "lastSeen": "2026-12-21T13:06:17.746Z"
+   "lastSeen": "2026-12-22T12:48:58.337Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://momo-proof-oaw.vercel.app/momo_proof",
  "name": "MoMo Proof",
- "checkedAt": "2026-12-21T13:00:43.452Z",
+ "checkedAt": "2026-12-22T12:44:11.350Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -78,7 +78,7 @@
   {
    "fingerprint": "sha256-c3babaaa8fe592fa333b662f1e1eebbfce7d3451fc0f829cd05656adbd15273a",
    "firstSeen": "2026-12-21T13:00:43.452Z",
-   "lastSeen": "2026-12-21T13:00:43.452Z"
+   "lastSeen": "2026-12-22T12:44:11.350Z"
   }
  ],
  "changedRecently": true,

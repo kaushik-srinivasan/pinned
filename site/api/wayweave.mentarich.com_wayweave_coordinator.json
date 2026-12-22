@@ -1,24 +1,17 @@
 {
  "networkUrl": "https://wayweave.mentarich.com/wayweave_coordinator",
  "name": "WayWeave",
- "checkedAt": "2026-12-21T13:02:28.710Z",
+ "checkedAt": "2026-12-22T12:45:32.028Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
  "reach": "declared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 16,
+  "passed": 17,
   "of": 17
  },
- "problems": [
-  {
-   "check": "The network has two or more agents",
-   "result": "warn",
-   "detail": "1 agent.",
-   "specSection": "6"
-  }
- ],
+ "problems": [],
  "waysOut": [
   {
    "kind": "network",
@@ -39,22 +32,60 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "network",
+   "agent": "compliance_verifier",
+   "destination": "https://visadesk.mentarich.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "direct_booking_broker",
+   "destination": "https://localstay.mentarich.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "direct_booking_broker",
+   "destination": "https://localtours.mentarich.com",
+   "what": "can hand the request to another site's agents"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://wayweave.mentarich.com",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-dcbe062d191a7c36631e2ae1c878a1c2ac5f59beab1cbcef0fda8ac063fb8e62",
+ "fingerprint": "sha256-1607bce5ab6f557322c190a95a130b0ffecbf2fcb8cf5ca490772013e878cad0",
  "fingerprints": [
   {
    "fingerprint": "sha256-dcbe062d191a7c36631e2ae1c878a1c2ac5f59beab1cbcef0fda8ac063fb8e62",
    "firstSeen": "2026-12-21T13:02:28.710Z",
    "lastSeen": "2026-12-21T13:02:28.710Z"
+  },
+  {
+   "fingerprint": "sha256-1607bce5ab6f557322c190a95a130b0ffecbf2fcb8cf5ca490772013e878cad0",
+   "firstSeen": "2026-12-22T12:45:32.028Z",
+   "lastSeen": "2026-12-22T12:45:32.028Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://wayweave.mentarich.com/wayweave_coordinator",
+   "name": "WayWeave",
+   "at": "2026-12-22T12:45:32.028Z",
+   "from": "dcbe062d191a7c36631e2ae1c878a1c2ac5f59beab1cbcef0fda8ac063fb8e62",
+   "to": "1607bce5ab6f557322c190a95a130b0ffecbf2fcb8cf5ca490772013e878cad0",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: compliance_verifier, direct_booking_broker, receipt_auditor",
+    "agents edited: wayweave_concierge"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/wayweave.mentarich.com_wayweave_coordinator.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

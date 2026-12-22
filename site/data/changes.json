@@ -1,6 +1,323 @@
 {
  "changes": [
   {
+   "networkUrl": "https://molo.shambalink.codewitheugene.top/molo_seed_feed",
+   "name": "Molo Seed and Feed",
+   "at": "2026-12-22T12:50:08.557Z",
+   "from": "7308545e1e549d64dbbfde3400c93030be449796590a8d0e4497143d022b2db3",
+   "to": "6c7dd6844cbacb276dd231a38b1f32239946b39762ed6b5bf7addcdb9a21fd48",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: molo_seed_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kitale.shambalink.codewitheugene.top/kitale_agro",
+   "name": "Kitale Agro Supplies",
+   "at": "2026-12-22T12:50:03.165Z",
+   "from": "19eae26f949c59806c0fcf9488a4393eaa9dd917b161b82ae3c6e7b804d0d52e",
+   "to": "959b35a20dcf1e6d90f88794688d8b6c890b38ccb23edf62a7cc8370f4de2892",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: kitale_agro_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://agentmesh-web-lime.vercel.app/agentmesh",
+   "name": "AgentMesh Web",
+   "at": "2026-12-22T12:48:54.397Z",
+   "from": "7381e517d25d8074cf00c32f0fedd0002d8318593e3c952db77543b9d130a084",
+   "to": "1eb35d04cb6626c0158041b18e3f117f176b85998581267febd2d63bc68ccf27",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: negotiate_task"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://eldoret.shambalink.codewitheugene.top/eldoret_farm_inputs",
+   "name": "Eldoret Farm Inputs",
+   "at": "2026-12-22T12:46:41.019Z",
+   "from": "e96b2e575252e42e9a6f6b581e9c2fa2c77a98b4c44d989cf182d2ae3cd57bea",
+   "to": "f827d6ba1c4f52d8b99a721896eb86b47d8cb6c3e8117d26c5e3d677a46f31be",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: eldoret_farm_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "name": "SciLab 12 — Open Agentic Science Laboratory",
+   "at": "2026-12-22T12:46:11.190Z",
+   "from": "ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3",
+   "to": "ea470d66ff851fff094b307cb4be2dd9572f7e7a8be13a8f20ec111ee8724b73",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "name": "Synthetic Panel",
+   "at": "2026-12-22T12:46:05.199Z",
+   "from": "5d069c8a2f8e6b6d61a84192e2090f9d4fb3a79daa643fae7aab8be624a7d303",
+   "to": "c8db620228800bb5fd08f9ff7132d2d29d19519d74b9fc4203deb4e6707e3b23",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: panel_host, promise_checker, website_get_headlines, website_second_opinion",
+    "agents removed: panel_moderator, persona_alex, persona_priya, persona_jordan, website_get_panel_state, website_set_variants, website_score_reactions",
+    "new ways out: code website_get_headlines (used by website_get_headlines); code website_second_opinion (used by website_second_opinion)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
+   "name": "Study AI",
+   "at": "2026-12-22T12:45:46.713Z",
+   "from": "395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641",
+   "to": "0e84636284bb35764d071e83269bb02366d54dd5de0c8b346f655f0df2e71399",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: list_learning_modes, explain_concept_levels, get_study_plan_template, save_study_note",
+    "agents edited: Study_AI_Coordinator, Virtual_Lab_Referral_Specialist"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+   "name": "A1 NEET Mastery CBT",
+   "at": "2026-12-22T12:45:39.193Z",
+   "from": "20097dce044fa58415f7cbe263022977990110e179c33533e5a3bbe979904061",
+   "to": "3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: NEET_CBT_Coordinator",
+    "agents edited: list_neet_chapters, get_test_modes, calculate_neet_score, bookmark_neet_topic"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://localtours.mentarich.com/local_tours",
+   "name": "LocalTours (WayWeave)",
+   "at": "2026-12-22T12:45:34.337Z",
+   "from": "67e0a65ea36f17e43a9909c804272a580a453efa4144823f511e741e8ddaff77",
+   "to": "f35d18f863bf988ae1eb9241109a2d585e0a67d1e22c6f30ba0a2d06df01a4c9",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: itinerary_bundler_specialist",
+    "agents edited: local_tours_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://localstay.mentarich.com/local_stay",
+   "name": "LocalStay (WayWeave)",
+   "at": "2026-12-22T12:45:33.602Z",
+   "from": "1ef0aaa7bf50cc6a06f5b9fd6f221a136b91678f788a5419fd43759192b3abbe",
+   "to": "d9608c2ecb3dc4daec259ba91222582257d4c7dbbfccd61f269ad56cc21fd522",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: rate_negotiation_specialist",
+    "agents edited: local_stay_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://visadesk.mentarich.com/visa_desk",
+   "name": "VisaDesk (WayWeave)",
+   "at": "2026-12-22T12:45:32.841Z",
+   "from": "631eaff6d677629d6d37c1e93e8d3671c24ccef6e43c222a750bfce5228cf273",
+   "to": "29955811bb28a907dac7c91c988ce934abedf2b57d16ec45ab3b37071cbf358e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: document_checklist_specialist",
+    "agents edited: visa_desk_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://wayweave.mentarich.com/wayweave_coordinator",
+   "name": "WayWeave",
+   "at": "2026-12-22T12:45:32.028Z",
+   "from": "dcbe062d191a7c36631e2ae1c878a1c2ac5f59beab1cbcef0fda8ac063fb8e62",
+   "to": "1607bce5ab6f557322c190a95a130b0ffecbf2fcb8cf5ca490772013e878cad0",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: compliance_verifier, direct_booking_broker, receipt_auditor",
+    "agents edited: wayweave_concierge"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://windbell-grand.pages.dev/windbell_vault",
+   "name": "Windbell Grand Hotel (Blanc)",
+   "at": "2026-12-22T12:45:27.953Z",
+   "from": "1fe0facdea6335bf95524c21086f8d442ce707616f65c20a905cedc865dd3c6e",
+   "to": "476bdb88125e9ce5ef62b321c101e1ea9f0366865459d17481c0790c57d66e04",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: windbell_vault_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://larkspur-air.pages.dev/larkspur_vault",
+   "name": "Larkspur Air (Blanc)",
+   "at": "2026-12-22T12:45:27.320Z",
+   "from": "51775e2eccf2795820539ead4de65010fe1640e1ff7f4976316587bf5b6fee4a",
+   "to": "8f8aa982d365e082f7cb1befdb0fd8fe2f372bd3bac1089aa8c55b1d308d2b3b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: larkspur_vault_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://alderfield-airport.pages.dev/alderfield_vault",
+   "name": "Alderfield Airport (Blanc)",
+   "at": "2026-12-22T12:45:26.703Z",
+   "from": "8e6ab2e6dca4f06e809d6d7af33fdabe59a4d5c602356b1c9d896fdd963462c7",
+   "to": "effc7dd0cbc148b265660189a0bb0e8cf68544c7d30f8902ffe3ba2cec66526b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: alderfield_vault_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://northbeam-electronics.pages.dev/northbeam_electronics",
+   "name": "Northbeam Electronics (Firm Offer)",
+   "at": "2026-12-22T12:45:20.086Z",
+   "from": "9a0c484a0793b20a0dcdf3fcb5d287fed401e51c94d5143c2d3f2f433f96f14a",
+   "to": "9b4839af4bb2e450a5b244e2360616227d29de821fb29ec8fca1fd6b6d2e5d59",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: northbeam_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://voltaudio-shop.pages.dev/volta_audio",
+   "name": "Volta Audio (Firm Offer)",
+   "at": "2026-12-22T12:45:19.577Z",
+   "from": "54bbba4d078f01d3e9cc6610282881101ff897136615e8dae073f42e2589900a",
+   "to": "a5674f228afb2886e402e3071887bc0030d1b54ed70a5b5ed5bb75ba07453f7d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: volta_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "at": "2026-12-22T12:45:00.127Z",
+   "from": "ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3",
+   "to": "ea470d66ff851fff094b307cb4be2dd9572f7e7a8be13a8f20ec111ee8724b73",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://shambalink.codewitheugene.top/shambalink",
+   "name": "ShambaLink",
+   "at": "2026-12-22T12:44:59.224Z",
+   "from": "3faa6f0241868a7accae203d2690cf9aa93f87cf37216b90fae4fca921b34c52",
+   "to": "610e9c39c01c126455788733568ae454ea39a12001178f63922afe2d351618d3",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_record_maize_price",
+    "agents edited: shamba_agent",
+    "new ways out: network https://mzigo-oracle.pages.dev (used by shamba_agent); code website_record_maize_price (used by website_record_maize_price)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "at": "2026-12-22T12:44:50.590Z",
+   "from": "b3d23441ebe7e7f06b4438a44df8a1877cda478e1b038d2ef83c16bb7ebff902",
+   "to": "6f0389ff36d1564cf4f3de79f64c6440e8cbb5a1e251051f5a1f161726d0f3b0",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: repair_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "name": "Fresh Catch",
+   "at": "2026-12-22T12:44:22.656Z",
+   "from": "fb1013d5f86684018cdbc3d1311924832af8004e2683a1c686521a70e0c79003",
+   "to": "811049f3b058e57961d2b74af81c1a37b09fbc06280170258dfa75c798ccde35",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: fishmonger",
+    "new ways out: network https://kevin9327.github.io (used by fishmonger); network https://muratbhh222-hub.github.io (used by fishmonger)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
+   "name": "Prazo Certo",
+   "at": "2026-12-22T12:44:13.571Z",
+   "from": "32374a8a73d3b8a1e57da1b638cbd2d74a33684baa043435fa911175cfa7e4c1",
+   "to": "5eef464d223c4ef313c2b633055984c8631cd77102cfa54b2380a0e9b4da4c03",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: deadline_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-22T12:43:14.921Z",
+   "from": "7bd34c1cba3fad758c7f4e360f3cef99cd548781731f67151ddb728ac0e6c945",
+   "to": "129a7d19f7c43ad123c97f7ec4823f76637ff5f09f757a77ad2dbbcc4156c523",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-22T12:43:00.014Z",
+   "from": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "to": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk"
+   ],
+   "opened": false
+  },
+  {
    "networkUrl": "https://sally-gaohuang.github.io/hanzi-tutor/hanzi_laoshi",
    "name": "Hanzi Tutor Assistant",
    "at": "2026-12-21T13:04:18.169Z",

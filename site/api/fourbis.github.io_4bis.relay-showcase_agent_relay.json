@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://fourbis.github.io/4bis.relay-showcase/agent/relay",
+ "name": "FourBis Relay",
+ "checkedAt": "2026-12-22T12:48:49.125Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_relay_overview",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_relay_overview.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "mcp",
+   "agent": "relay_code_consultant",
+   "destination": "https://relay-demo.4bis.cl",
+   "what": "can send tool arguments to this MCP service"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_relay_overview",
+   "destination": "website_get_relay_overview",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://fourbis.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-b66134b4e21e52256b2f52c0d66ba4f3aa8cef81fad017cb68a169aaf5c87a2c",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-b66134b4e21e52256b2f52c0d66ba4f3aa8cef81fad017cb68a169aaf5c87a2c",
+   "firstSeen": "2026-12-22T12:48:49.125Z",
+   "lastSeen": "2026-12-22T12:48:49.125Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/fourbis.github.io_4bis.relay-showcase_agent_relay.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

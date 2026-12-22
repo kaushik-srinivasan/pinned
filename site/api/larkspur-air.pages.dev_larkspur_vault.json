@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://larkspur-air.pages.dev/larkspur_vault",
  "name": "Larkspur Air (Blanc)",
- "checkedAt": "2026-12-21T13:02:37.443Z",
+ "checkedAt": "2026-12-22T12:45:27.320Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -63,16 +63,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-51775e2eccf2795820539ead4de65010fe1640e1ff7f4976316587bf5b6fee4a",
+ "fingerprint": "sha256-8f8aa982d365e082f7cb1befdb0fd8fe2f372bd3bac1089aa8c55b1d308d2b3b",
  "fingerprints": [
   {
    "fingerprint": "sha256-51775e2eccf2795820539ead4de65010fe1640e1ff7f4976316587bf5b6fee4a",
    "firstSeen": "2026-12-21T13:02:37.443Z",
    "lastSeen": "2026-12-21T13:02:37.443Z"
+  },
+  {
+   "fingerprint": "sha256-8f8aa982d365e082f7cb1befdb0fd8fe2f372bd3bac1089aa8c55b1d308d2b3b",
+   "firstSeen": "2026-12-22T12:45:27.320Z",
+   "lastSeen": "2026-12-22T12:45:27.320Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://larkspur-air.pages.dev/larkspur_vault",
+   "name": "Larkspur Air (Blanc)",
+   "at": "2026-12-22T12:45:27.320Z",
+   "from": "51775e2eccf2795820539ead4de65010fe1640e1ff7f4976316587bf5b6fee4a",
+   "to": "8f8aa982d365e082f7cb1befdb0fd8fe2f372bd3bac1089aa8c55b1d308d2b3b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: larkspur_vault_assistant"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/larkspur-air.pages.dev_larkspur_vault.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

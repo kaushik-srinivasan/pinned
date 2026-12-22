@@ -1,0 +1,84 @@
+{
+ "networkUrl": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
+ "name": "Flight Rights Desk + Second Opinion Lab",
+ "checkedAt": "2026-12-22T12:46:04.471Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_desk_info, website_find_airports, website_compute_entitlements, website_show_on_page, website_second_opinion, website_draft_claim_letter",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_desk_info, website_find_airports, website_compute_entitlements, website_show_on_page, website_second_opinion, website_draft_claim_letter.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_desk_info",
+   "destination": "website_get_desk_info",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_airports",
+   "destination": "website_find_airports",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_compute_entitlements",
+   "destination": "website_compute_entitlements",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_on_page",
+   "destination": "website_show_on_page",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_second_opinion",
+   "destination": "website_second_opinion",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_draft_claim_letter",
+   "destination": "website_draft_claim_letter",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://leesm9840.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-9bf6cb83a1112c12d93b82465c7f936d4c5de675161566b6da42017767c36aa8",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-9bf6cb83a1112c12d93b82465c7f936d4c5de675161566b6da42017767c36aa8",
+   "firstSeen": "2026-12-22T12:46:04.471Z",
+   "lastSeen": "2026-12-22T12:46:04.471Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/leesm9840.github.io_flight-rights-desk_flight_rights_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
  "name": "SciLab 12",
- "checkedAt": "2026-12-21T13:01:41.454Z",
+ "checkedAt": "2026-12-22T12:45:00.127Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -105,7 +105,7 @@
    "what": "runs publisher code instead of published instructions"
   }
  ],
- "fingerprint": "sha256-ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3",
+ "fingerprint": "sha256-ea470d66ff851fff094b307cb4be2dd9572f7e7a8be13a8f20ec111ee8724b73",
  "fingerprints": [
   {
    "fingerprint": "sha256-a4e1500410890ae1788ece1b8130f4fcd661c9629e5288b95150bf7ade7ed49e",
@@ -121,10 +121,26 @@
    "fingerprint": "sha256-ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3",
    "firstSeen": "2026-12-21T13:01:41.454Z",
    "lastSeen": "2026-12-21T13:01:41.454Z"
+  },
+  {
+   "fingerprint": "sha256-ea470d66ff851fff094b307cb4be2dd9572f7e7a8be13a8f20ec111ee8724b73",
+   "firstSeen": "2026-12-22T12:45:00.127Z",
+   "lastSeen": "2026-12-22T12:45:00.127Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "name": "SciLab 12",
+   "at": "2026-12-22T12:45:00.127Z",
+   "from": "ed9d6cdaf80ceab55f7c988ac5d090468594bd974288acbd56c98587332f55c3",
+   "to": "ea470d66ff851fff094b307cb4be2dd9572f7e7a8be13a8f20ec111ee8724b73",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
   {
    "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
    "name": "SciLab 12",
