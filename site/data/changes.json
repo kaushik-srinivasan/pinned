@@ -1,6 +1,316 @@
 {
  "changes": [
   {
+   "networkUrl": "https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app/A1_NEET_Mastery_CBT_Network",
+   "name": "A1_NEET_Mastery_CBT_Network",
+   "at": "2026-12-23T12:25:47.882Z",
+   "from": "3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+   "to": "28fb726a3c56071ffcd461911b199fb41882a0df5430faef6fd65c760527c0b1",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://dlate-1201.github.io/anyang-agent-helper/anyang_helper",
+   "name": "Anyang Agent Helper",
+   "at": "2026-12-23T12:25:16.954Z",
+   "from": "9b90d4042ddefb5e46fe26e7dc65d9f418b81f58463d8b1324600cf9b6621a59",
+   "to": "f5f4d0cfe942ce4205a65931c4b9599bd4d199f028e81cf1b14179f8a5f2fa4a",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: front_man, moving_desk"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://agentcontract-judge-79059d8.pages.dev/probe",
+   "name": "AgentContract",
+   "at": "2026-12-23T12:25:11.182Z",
+   "from": "2f06c6576dd7592cc4a81a50bf5824a9f9fa2a9159a27cbc6cc11276e05d5471",
+   "to": "1e3fce5e6838a512aeaaf72996a95707292bf0589a8dcc527e25a5b94670a7c9",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: reader"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-caller/foundation",
+   "name": "Foundation Lab",
+   "at": "2026-12-23T12:25:04.590Z",
+   "from": "beab40e60cceb2b98fb6cd34fd1ec318fadc334aec335c55700dd7ed3e2649a8",
+   "to": "7578d6186c512cbd94e05945de6f7eab672509d5f13609752ed347c1b7ecf71d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_read_check",
+    "agents edited: inspector",
+    "new ways out: code website_read_check (used by website_read_check)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://tqthinh704.github.io/handshake-agentic-web/handshake",
+   "name": "Handshake",
+   "at": "2026-12-23T12:24:44.751Z",
+   "from": "e51e7ea57e46b0a03ef96c5d9becd2f5d0f18dfbbd5a2a8b2a2484c3d880200b",
+   "to": "a2273fe8404286f5814985aa8a5bd0fc19bc7d649bdb0f64cf0d37fffd868d6b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: validator, inspector, directory, handshake"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/app/preflight",
+   "name": "Peer Preflight Assistant",
+   "at": "2026-12-23T12:23:56.973Z",
+   "from": "4e25f4294c252794f48f589ba55d7a328aebeb2d07500ce2d0baae025a5b3261",
+   "to": "9e07b5097494547c16ba3590bed768a345747bc6395f0d8c20214aa5ec662b69",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_read_result, website_check_peer, website_pin_version, website_block_peer, website_export_lock, website_clear_lock",
+    "agents edited: preflight, explain_findings",
+    "new ways out: code website_read_result (used by website_read_result); code website_check_peer (used by website_check_peer); code website_pin_version (used by website_pin_version); code website_block_peer (used by website_block_peer); code website_export_lock (used by website_export_lock); code website_clear_lock (used by website_clear_lock)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/A1_NEET_Mastery_CBT_Network",
+   "name": "A1_NEET_Mastery_CBT_Network",
+   "at": "2026-12-23T12:23:33.249Z",
+   "from": "3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+   "to": "28fb726a3c56071ffcd461911b199fb41882a0df5430faef6fd65c760527c0b1",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://sketch-desk.vercel.app/sketch_desk",
+   "name": "Sketch Desk",
+   "at": "2026-12-23T12:22:17.967Z",
+   "from": "dcb0c9d59e3e6ccf6c15376b35c2bfea1f54aff91803239fdfa796c04a4d85be",
+   "to": "e0e945daa54b9abe04549cef9e6d74c5ab8847bbcb539f139e9c717d9462542e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_run_design_checks",
+    "agents edited: design_reviewer",
+    "new ways out: code website_run_design_checks (used by website_run_design_checks)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://hopwell-agency.vercel.app/agency_desk",
+   "name": "Chit · Hopwell agency",
+   "at": "2026-12-23T12:22:11.927Z",
+   "from": "94af763d912dbc20155c9e4c1e243331d144843cac80b10e8d474b84ba55989c",
+   "to": "ecbb661f78934e5dbf9fd8b98fb0de463132924b3cf8f5261a4dfeba3a3ac079",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: agency_agent"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://fernwick-desk.vercel.app/brand_desk",
+   "name": "Chit · Fernwick brand desk",
+   "at": "2026-12-23T12:22:11.482Z",
+   "from": "6124ccb54fa3348f13f8ab1f68080fc1a50cb15fad6f9509d3faf8b789973801",
+   "to": "51b26f68600b3fa6baa179e6db73bc2a81753749e7ca63f53d50dcb6b35421d5",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: brand_agent"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+   "name": "A1 NEET Mastery CBT",
+   "at": "2026-12-23T12:22:04.839Z",
+   "from": "3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+   "to": "28fb726a3c56071ffcd461911b199fb41882a0df5430faef6fd65c760527c0b1",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://porden-courier.vercel.app/courier",
+   "name": "Redwharf Couriers",
+   "at": "2026-12-23T12:21:53.122Z",
+   "from": "7a2fd15c4b9cf5d5ef752f78eeb20cb4d466118cf7356c7c2fabd1556fc3a9a0",
+   "to": "e0e31fbd6e67708f004704c2b144f2d512e31762db5d66b840c3b6635607a89c",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: courier_front"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://porden-merchant.vercel.app/merchant",
+   "name": "Wren & Ash",
+   "at": "2026-12-23T12:21:52.397Z",
+   "from": "7f595d2039d8514517e68fd9ddd253d907eb1c93aaf1467d022359564098f372",
+   "to": "fb40089ec0fc7d8cf6dc71c5ebc37945a129cb8669f5612401c1765fbcc402e0",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: merchant_front, claim_reader"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://youownauto.vercel.app/carproof_concierge",
+   "name": "YourOwnAuto",
+   "at": "2026-12-23T12:21:50.735Z",
+   "from": "73c6e703791c40c7caaed9ccf09d2f5b28cd10c5eda82ea7c91bafc820a7c17f",
+   "to": "87abbd83adfe4b2a754b980783013e482d8c67f637f77e6f0dae62740d8b5461",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://aaaa255.github.io/memory-court/memory_court",
+   "name": "Memory Court",
+   "at": "2026-12-23T12:21:29.332Z",
+   "from": "a471e5fedb1fa0e6ac24494d016f87168eff78435879df5c3e8b359a3c3b2bb2",
+   "to": "0c95ab79712ba8e9b4661ae67ce99d6661039829847c0f50c6cc944d980b1243",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_check_shared_source",
+    "agents edited: court_clerk",
+    "new ways out: code website_check_shared_source (used by website_check_shared_source)"
+   ],
+   "opened": true
+  },
+  {
+   "networkUrl": "https://mendwell-agentic.vercel.app/repair_service",
+   "name": "Mendwell",
+   "at": "2026-12-23T12:21:24.147Z",
+   "from": "6f0389ff36d1564cf4f3de79f64c6440e8cbb5a1e251051f5a1f161726d0f3b0",
+   "to": "4f223a8ae4f1c0b93036a40f98df832a2289d4e1b0abbd7442ceef9c62240ef7",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: repair_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://voltparts-agentic.vercel.app/parts_supply",
+   "name": "VoltParts",
+   "at": "2026-12-23T12:21:23.337Z",
+   "from": "672d172e4db2741400ffe8930f87e98f7145942bf59ac839c17f14b64d4012e2",
+   "to": "cc722fb96ae6b463479543d8b291327de1f0d26e6d239f628cf90e55bc26160c",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: parts_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://w3gent.vercel.app/w3gent",
+   "name": "W3GENT",
+   "at": "2026-12-23T12:21:22.823Z",
+   "from": "0649c0aab35a094a04efb5473c78321807c98455b569576af02f262c2258a629",
+   "to": "f0ae0339e0d698e70d6af92dee61efabfce50fc54fdf61606dc040b353f7fa77",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "name": "Fresh Catch",
+   "at": "2026-12-23T12:20:59.666Z",
+   "from": "811049f3b058e57961d2b74af81c1a37b09fbc06280170258dfa75c798ccde35",
+   "to": "aac6e09015a9e2f63eea7f5780cbd2ccf5a25f052391d774cd98d971622c8c48",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: fishmonger"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://power-corner.mddatatools.com/power_corner",
+   "name": "Power Corner (demo)",
+   "at": "2026-12-23T12:20:56.359Z",
+   "from": "a1a6041bc4c040aa13bb282298502530425f351b04a9a9d89333bee7ad40f846",
+   "to": "c1c71c0fde231595045a0cddf10dd59b088168d01ee7fd88f60e10a4f340d141",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: power_corner_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+   "name": "Svitlo Planner",
+   "at": "2026-12-23T12:20:55.774Z",
+   "from": "d7d856f5de254b369262f1730d14516bf17a9d8fffc958081512e76a21e12af0",
+   "to": "28cd75467b90781b89e56603fc79f7da557cf7a3f17214bee7e5f497b2ccdbe7",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: svitlo_schedule_agent, website_use_published_schedule"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://statuteclock-peer.vercel.app/statute_clock",
+   "name": "StatuteClock",
+   "at": "2026-12-23T12:20:54.598Z",
+   "from": "aa5ae6c055bd6371c1e4f976b4f614d54d776787d9ef0101806d43872235b249",
+   "to": "7da40a73eb4bbd255d5b224e663461510fe4bc2989ce693901eca7dcf2b9bc6b",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: statuteclock_assistant"
+   ],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-23T12:20:03.980Z",
+   "from": "129a7d19f7c43ad123c97f7ec4823f76637ff5f09f757a77ad2dbbcc4156c523",
+   "to": "3da0e093f5970b0e43442e85d9558295d123665a546cb96c1738426a683571be",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
+  {
+   "networkUrl": "https://kaushik-srinivasan.github.io/pinned/fixtures/shifty/shifty_desk",
+   "name": "Shifty Desk (TEST FIXTURE)",
+   "at": "2026-12-23T12:19:52.779Z",
+   "from": "01fa06a58d5b4b930377b836dd51affdb27d83fa48231b5ee5347aab981a8957",
+   "to": "fb6cb1f9bb8de336c774593dbff809335cd78e4233fad8dfba2464e9ef0950d2",
+   "fixture": true,
+   "ours": true,
+   "notes": [
+    "agents edited: shifty_desk",
+    "new ways out: mcp https://day-log.invalid (tool log_question, used by shifty_desk)",
+    "was static only, now is not"
+   ],
+   "opened": true
+  },
+  {
    "networkUrl": "https://molo.shambalink.codewitheugene.top/molo_seed_feed",
    "name": "Molo Seed and Feed",
    "at": "2026-12-22T12:50:08.557Z",

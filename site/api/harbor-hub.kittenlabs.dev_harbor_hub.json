@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://harbor-hub.kittenlabs.dev/harbor_hub",
  "name": "HarborHub Marine Registry",
- "checkedAt": "2026-12-22T12:46:07.869Z",
+ "checkedAt": "2026-12-23T12:22:14.775Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-9c1544400fb334b9418943481dd0eac8c8e4774bf3005deaf6cfbdc891728f7e",
    "firstSeen": "2026-12-22T12:46:07.869Z",
-   "lastSeen": "2026-12-22T12:46:07.869Z"
+   "lastSeen": "2026-12-23T12:22:14.775Z"
   }
  ],
  "changedRecently": false,

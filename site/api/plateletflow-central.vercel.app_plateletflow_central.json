@@ -1,0 +1,120 @@
+{
+ "networkUrl": "https://plateletflow-central.vercel.app/plateletflow_central",
+ "name": "PlateletFlow — Agentic Blood Bank Network",
+ "checkedAt": "2026-12-23T12:23:50.376Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_find_partner_hospitals, website_request_partner_inventory, website_get_transfer_history, website_get_hospital_inventory, website_get_expiring_platelets, website_get_hospital_demand, website_calculate_shortage_risk, website_evaluate_transfer, website_prepare_transfer_proposal, website_approve_transfer, website_reject_transfer",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_find_partner_hospitals, website_request_partner_inventory, website_get_transfer_history, website_get_hospital_inventory, website_get_expiring_platelets, website_get_hospital_demand, website_calculate_shortage_risk, website_evaluate_transfer, website_prepare_transfer_proposal, website_approve_transfer, website_reject_transfer.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "network_coordination_agent",
+   "destination": "https://plateletflow-partner-network.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_find_partner_hospitals",
+   "destination": "website_find_partner_hospitals",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_request_partner_inventory",
+   "destination": "website_request_partner_inventory",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_transfer_history",
+   "destination": "website_get_transfer_history",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_hospital_inventory",
+   "destination": "website_get_hospital_inventory",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_expiring_platelets",
+   "destination": "website_get_expiring_platelets",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_hospital_demand",
+   "destination": "website_get_hospital_demand",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_calculate_shortage_risk",
+   "destination": "website_calculate_shortage_risk",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_evaluate_transfer",
+   "destination": "website_evaluate_transfer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_prepare_transfer_proposal",
+   "destination": "website_prepare_transfer_proposal",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_approve_transfer",
+   "destination": "website_approve_transfer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_reject_transfer",
+   "destination": "website_reject_transfer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://plateletflow-central.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-779091af15d15e0c2df33e4ef9e8b7b4c3cd83ba77f3a3dc8967e29b30183055",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-779091af15d15e0c2df33e4ef9e8b7b4c3cd83ba77f3a3dc8967e29b30183055",
+   "firstSeen": "2026-12-23T12:23:50.376Z",
+   "lastSeen": "2026-12-23T12:23:50.376Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/plateletflow-central.vercel.app_plateletflow_central.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

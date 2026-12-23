@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T12:51:03.983Z",
- "networks": 572,
+ "generatedAt": "2026-12-23T12:26:24.940Z",
+ "networks": 599,
  "files": {
-  "index.json": "sha256-fc1f734ec97857855186281f931447a37f9a35d862bfb5b32eea3a97b4843a64",
-  "history.json": "sha256-7a2ee6cf4ce02270c6aec0421ead02d10811ffaf29409cfa4949c4322f236d2a",
-  "changes.json": "sha256-a0ee3b2d9d1d0f1c64a6feef7fd5cf678420e832a8a1fd56884c6a13bc8a028e",
-  "agents.lock.json": "sha256-ce5409c7d8588cae3c7becbc8ac5f77758ec2967bd49a584cff1b2498fb723fd"
+  "index.json": "sha256-2c5d83d7d16cc2ffdb3a2644a04792a5bf6a9536919aaa90c4e094c8c8acd2c1",
+  "history.json": "sha256-c493b2a3c8daa385097e573628b7f5c97d691b77762ff53dacd1fb58387818b4",
+  "changes.json": "sha256-56dca7bcb0f1eb6654092a4132580c49303af152706fea79cfa549bdfd141b9f",
+  "agents.lock.json": "sha256-a5f1147e2a30cb0fd7eeea59e425513978839663a2427f3f472057ae0db00dd0"
  },
  "verify": "gh attestation verify agents.lock.json --repo kaushik-srinivasan/pinned"
 }

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://tqthinh704.github.io/trademesh-web/customs/asean_customs",
  "name": "ASEAN Customs Desk Assistant",
- "checkedAt": "2026-12-22T12:46:59.860Z",
+ "checkedAt": "2026-12-23T12:23:15.859Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -62,7 +62,7 @@
   {
    "fingerprint": "sha256-76afdc4d13608d04ffc496fb493090f70594abccdbfd19a9b1031f021917a9c6",
    "firstSeen": "2026-12-19T10:51:32.086Z",
-   "lastSeen": "2026-12-22T12:46:59.860Z"
+   "lastSeen": "2026-12-23T12:23:15.859Z"
   }
  ],
  "changedRecently": false,

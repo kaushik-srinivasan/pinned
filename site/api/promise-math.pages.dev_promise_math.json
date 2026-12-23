@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://promise-math.pages.dev/promise_math",
  "name": "Promise Math",
- "checkedAt": "2026-12-22T12:45:29.099Z",
+ "checkedAt": "2026-12-23T12:21:57.585Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-3eefb0d02e8cc776f4022a857ea498406be1f21af8dbc76c83273a36d999aead",
    "firstSeen": "2026-12-21T13:02:33.832Z",
-   "lastSeen": "2026-12-22T12:45:29.099Z"
+   "lastSeen": "2026-12-23T12:21:57.585Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://visadesk.mentarich.com/visa_desk",
  "name": "VisaDesk (WayWeave)",
- "checkedAt": "2026-12-22T12:45:32.841Z",
+ "checkedAt": "2026-12-23T12:22:00.548Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-29955811bb28a907dac7c91c988ce934abedf2b57d16ec45ab3b37071cbf358e",
    "firstSeen": "2026-12-22T12:45:32.841Z",
-   "lastSeen": "2026-12-22T12:45:32.841Z"
+   "lastSeen": "2026-12-23T12:22:00.548Z"
   }
  ],
  "changedRecently": true,

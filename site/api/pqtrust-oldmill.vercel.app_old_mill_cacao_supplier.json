@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pqtrust-oldmill.vercel.app/old_mill_cacao_supplier",
  "name": "Old Mill Cacao (PQ Agent Trust)",
- "checkedAt": "2026-12-22T12:45:52.056Z",
+ "checkedAt": "2026-12-23T12:22:10.481Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-a90ea87470d822d313ea35bd4a64b01460ee5d338b57d074947fb4c78c775546",
    "firstSeen": "2026-12-22T12:45:52.056Z",
-   "lastSeen": "2026-12-22T12:45:52.056Z"
+   "lastSeen": "2026-12-23T12:22:10.481Z"
   }
  ],
  "changedRecently": false,

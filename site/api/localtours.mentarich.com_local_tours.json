@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://localtours.mentarich.com/local_tours",
  "name": "LocalTours (WayWeave)",
- "checkedAt": "2026-12-22T12:45:34.337Z",
+ "checkedAt": "2026-12-23T12:22:02.052Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-f35d18f863bf988ae1eb9241109a2d585e0a67d1e22c6f30ba0a2d06df01a4c9",
    "firstSeen": "2026-12-22T12:45:34.337Z",
-   "lastSeen": "2026-12-22T12:45:34.337Z"
+   "lastSeen": "2026-12-23T12:22:02.052Z"
   }
  ],
  "changedRecently": true,

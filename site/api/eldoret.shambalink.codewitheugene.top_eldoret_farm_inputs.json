@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://eldoret.shambalink.codewitheugene.top/eldoret_farm_inputs",
  "name": "Eldoret Farm Inputs",
- "checkedAt": "2026-12-22T12:46:41.019Z",
+ "checkedAt": "2026-12-23T12:23:02.403Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-f827d6ba1c4f52d8b99a721896eb86b47d8cb6c3e8117d26c5e3d677a46f31be",
    "firstSeen": "2026-12-22T12:46:41.019Z",
-   "lastSeen": "2026-12-22T12:46:41.019Z"
+   "lastSeen": "2026-12-23T12:23:02.403Z"
   }
  ],
  "changedRecently": true,

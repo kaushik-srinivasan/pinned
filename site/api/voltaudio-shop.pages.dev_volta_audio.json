@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://voltaudio-shop.pages.dev/volta_audio",
  "name": "Volta Audio (Firm Offer)",
- "checkedAt": "2026-12-22T12:45:19.577Z",
+ "checkedAt": "2026-12-23T12:21:49.030Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-a5674f228afb2886e402e3071887bc0030d1b54ed70a5b5ed5bb75ba07453f7d",
    "firstSeen": "2026-12-22T12:45:19.577Z",
-   "lastSeen": "2026-12-22T12:45:19.577Z"
+   "lastSeen": "2026-12-23T12:21:49.030Z"
   }
  ],
  "changedRecently": true,

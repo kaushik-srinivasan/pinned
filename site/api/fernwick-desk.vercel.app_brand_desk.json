@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://fernwick-desk.vercel.app/brand_desk",
  "name": "Chit · Fernwick brand desk",
- "checkedAt": "2026-12-22T12:45:53.489Z",
+ "checkedAt": "2026-12-23T12:22:11.482Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -51,16 +51,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-6124ccb54fa3348f13f8ab1f68080fc1a50cb15fad6f9509d3faf8b789973801",
+ "fingerprint": "sha256-51b26f68600b3fa6baa179e6db73bc2a81753749e7ca63f53d50dcb6b35421d5",
  "fingerprints": [
   {
    "fingerprint": "sha256-6124ccb54fa3348f13f8ab1f68080fc1a50cb15fad6f9509d3faf8b789973801",
    "firstSeen": "2026-12-22T12:45:53.489Z",
    "lastSeen": "2026-12-22T12:45:53.489Z"
+  },
+  {
+   "fingerprint": "sha256-51b26f68600b3fa6baa179e6db73bc2a81753749e7ca63f53d50dcb6b35421d5",
+   "firstSeen": "2026-12-23T12:22:11.482Z",
+   "lastSeen": "2026-12-23T12:22:11.482Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://fernwick-desk.vercel.app/brand_desk",
+   "name": "Chit · Fernwick brand desk",
+   "at": "2026-12-23T12:22:11.482Z",
+   "from": "6124ccb54fa3348f13f8ab1f68080fc1a50cb15fad6f9509d3faf8b789973801",
+   "to": "51b26f68600b3fa6baa179e6db73bc2a81753749e7ca63f53d50dcb6b35421d5",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: brand_agent"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/fernwick-desk.vercel.app_brand_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

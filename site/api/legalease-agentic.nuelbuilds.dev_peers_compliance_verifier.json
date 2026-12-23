@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://legalease-agentic.nuelbuilds.dev/peers/compliance_verifier",
  "name": "LegalEase Peer Compliance Verifier",
- "checkedAt": "2026-12-22T12:49:13.773Z",
+ "checkedAt": "2026-12-23T12:24:54.348Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -18,7 +18,7 @@
   {
    "fingerprint": "sha256-8922e3f2a4e4bb804dd20f9257f2fdf0cf4c6dbe8191394134fdcfb91d11de0d",
    "firstSeen": "2026-12-18T11:25:06.765Z",
-   "lastSeen": "2026-12-22T12:49:13.773Z"
+   "lastSeen": "2026-12-23T12:24:54.348Z"
   }
  ],
  "changedRecently": false,

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://youownauto.vercel.app/carproof_concierge",
  "name": "YourOwnAuto",
- "checkedAt": "2026-12-22T12:45:21.123Z",
+ "checkedAt": "2026-12-23T12:21:50.735Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -111,16 +111,33 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-73c6e703791c40c7caaed9ccf09d2f5b28cd10c5eda82ea7c91bafc820a7c17f",
+ "fingerprint": "sha256-87abbd83adfe4b2a754b980783013e482d8c67f637f77e6f0dae62740d8b5461",
  "fingerprints": [
   {
    "fingerprint": "sha256-73c6e703791c40c7caaed9ccf09d2f5b28cd10c5eda82ea7c91bafc820a7c17f",
    "firstSeen": "2026-12-21T13:02:03.916Z",
    "lastSeen": "2026-12-22T12:45:21.123Z"
+  },
+  {
+   "fingerprint": "sha256-87abbd83adfe4b2a754b980783013e482d8c67f637f77e6f0dae62740d8b5461",
+   "firstSeen": "2026-12-23T12:21:50.735Z",
+   "lastSeen": "2026-12-23T12:21:50.735Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://youownauto.vercel.app/carproof_concierge",
+   "name": "YourOwnAuto",
+   "at": "2026-12-23T12:21:50.735Z",
+   "from": "73c6e703791c40c7caaed9ccf09d2f5b28cd10c5eda82ea7c91bafc820a7c17f",
+   "to": "87abbd83adfe4b2a754b980783013e482d8c67f637f77e6f0dae62740d8b5461",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/youownauto.vercel.app_carproof_concierge.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

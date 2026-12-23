@@ -1,0 +1,47 @@
+{
+ "networkUrl": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle",
+ "name": "Mzigo Price Oracle MCP",
+ "checkedAt": "2026-12-23T12:26:14.430Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
+ "fileChecks": {
+  "passed": 3,
+  "of": 7
+ },
+ "problems": [
+  {
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "The manifest has no complete entry named mzigo_oracle.",
+   "specSection": "3.2"
+  },
+  {
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "No definition URL.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "The manifest declares an LLM router",
+   "result": "fail",
+   "detail": "No llm_router.base_url.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
+  }
+ ],
+ "waysOut": [],
+ "fingerprint": null,
+ "fingerprints": [],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/mzigo-oracle-mcp.pnzamuwe.workers.dev_mzigo_oracle.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

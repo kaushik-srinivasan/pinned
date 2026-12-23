@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://steward-home.pages.dev/steward",
  "name": "Steward",
- "checkedAt": "2026-12-22T12:44:09.553Z",
+ "checkedAt": "2026-12-23T12:20:48.795Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -158,7 +158,7 @@
   {
    "fingerprint": "sha256-b2084153d610faf474368ff52f644036ad6e050c6dc7568a492eaf74d1d81b2e",
    "firstSeen": "2026-12-13T20:01:19.610Z",
-   "lastSeen": "2026-12-22T12:44:09.553Z"
+   "lastSeen": "2026-12-23T12:20:48.795Z"
   }
  ],
  "changedRecently": false,

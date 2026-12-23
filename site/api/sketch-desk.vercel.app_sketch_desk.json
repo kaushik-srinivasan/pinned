@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://sketch-desk.vercel.app/sketch_desk",
  "name": "Sketch Desk",
- "checkedAt": "2026-12-22T12:46:02.082Z",
+ "checkedAt": "2026-12-23T12:22:17.967Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -15,13 +15,13 @@
   {
    "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "website_get_board, website_apply_board_changes, website_auto_layout, website_set_review_notes, website_get_share_link, website_render_diagram, website_new_board",
+   "detail": "website_get_board, website_apply_board_changes, website_auto_layout, website_set_review_notes, website_get_share_link, website_render_diagram, website_new_board, website_run_design_checks",
    "specSection": "2.1"
   },
   {
    "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "Runs publisher code: website_get_board, website_apply_board_changes, website_auto_layout, website_set_review_notes, website_get_share_link, website_render_diagram, website_new_board.",
+   "detail": "Runs publisher code: website_get_board, website_apply_board_changes, website_auto_layout, website_set_review_notes, website_get_share_link, website_render_diagram, website_new_board, website_run_design_checks.",
    "specSection": "2.2"
   }
  ],
@@ -69,22 +69,49 @@
    "what": "runs publisher code instead of published instructions"
   },
   {
+   "kind": "code",
+   "agent": "website_run_design_checks",
+   "destination": "website_run_design_checks",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://sketch-desk.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-dcb0c9d59e3e6ccf6c15376b35c2bfea1f54aff91803239fdfa796c04a4d85be",
+ "fingerprint": "sha256-e0e945daa54b9abe04549cef9e6d74c5ab8847bbcb539f139e9c717d9462542e",
  "fingerprints": [
   {
    "fingerprint": "sha256-dcb0c9d59e3e6ccf6c15376b35c2bfea1f54aff91803239fdfa796c04a4d85be",
    "firstSeen": "2026-12-22T12:46:02.082Z",
    "lastSeen": "2026-12-22T12:46:02.082Z"
+  },
+  {
+   "fingerprint": "sha256-e0e945daa54b9abe04549cef9e6d74c5ab8847bbcb539f139e9c717d9462542e",
+   "firstSeen": "2026-12-23T12:22:17.967Z",
+   "lastSeen": "2026-12-23T12:22:17.967Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://sketch-desk.vercel.app/sketch_desk",
+   "name": "Sketch Desk",
+   "at": "2026-12-23T12:22:17.967Z",
+   "from": "dcb0c9d59e3e6ccf6c15376b35c2bfea1f54aff91803239fdfa796c04a4d85be",
+   "to": "e0e945daa54b9abe04549cef9e6d74c5ab8847bbcb539f139e9c717d9462542e",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_run_design_checks",
+    "agents edited: design_reviewer",
+    "new ways out: code website_run_design_checks (used by website_run_design_checks)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/sketch-desk.vercel.app_sketch_desk.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

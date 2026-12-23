@@ -1,23 +1,17 @@
 {
  "networkUrl": "https://porden-merchant.vercel.app/merchant",
  "name": "Wren & Ash",
- "checkedAt": "2026-12-22T12:45:23.214Z",
+ "checkedAt": "2026-12-23T12:21:52.397Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
  "reach": "own",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 15,
+  "passed": 16,
   "of": 17
  },
  "problems": [
-  {
-   "check": "Every agent a tool list names exists",
-   "result": "warn",
-   "detail": "merchant_front names courier",
-   "specSection": "3.1"
-  },
   {
    "check": "Every outside origin the agents name is allowed by the peer policy",
    "result": "warn",
@@ -27,28 +21,41 @@
  ],
  "waysOut": [
   {
-   "kind": "unknown",
-   "agent": "merchant_front",
-   "destination": "courier",
-   "what": "names a tool or link that is not an agent in this network"
-  },
-  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://porden-merchant.vercel.app",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-7f595d2039d8514517e68fd9ddd253d907eb1c93aaf1467d022359564098f372",
+ "fingerprint": "sha256-fb40089ec0fc7d8cf6dc71c5ebc37945a129cb8669f5612401c1765fbcc402e0",
  "fingerprints": [
   {
    "fingerprint": "sha256-7f595d2039d8514517e68fd9ddd253d907eb1c93aaf1467d022359564098f372",
    "firstSeen": "2026-12-21T13:02:10.986Z",
    "lastSeen": "2026-12-22T12:45:23.214Z"
+  },
+  {
+   "fingerprint": "sha256-fb40089ec0fc7d8cf6dc71c5ebc37945a129cb8669f5612401c1765fbcc402e0",
+   "firstSeen": "2026-12-23T12:21:52.397Z",
+   "lastSeen": "2026-12-23T12:21:52.397Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://porden-merchant.vercel.app/merchant",
+   "name": "Wren & Ash",
+   "at": "2026-12-23T12:21:52.397Z",
+   "from": "7f595d2039d8514517e68fd9ddd253d907eb1c93aaf1467d022359564098f372",
+   "to": "fb40089ec0fc7d8cf6dc71c5ebc37945a129cb8669f5612401c1765fbcc402e0",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: merchant_front, claim_reader"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/porden-merchant.vercel.app_merchant.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

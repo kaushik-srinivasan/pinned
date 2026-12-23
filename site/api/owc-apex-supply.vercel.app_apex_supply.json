@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://owc-apex-supply.vercel.app/apex_supply",
  "name": "Apex Supply",
- "checkedAt": "2026-12-22T12:45:14.241Z",
+ "checkedAt": "2026-12-23T12:21:43.847Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-05ff3083d3a76a9c70b7b635851d1f25c09e120cb4254b1f6e6d734c3bf03fef",
    "firstSeen": "2026-12-20T10:53:41.587Z",
-   "lastSeen": "2026-12-22T12:45:14.241Z"
+   "lastSeen": "2026-12-23T12:21:43.847Z"
   }
  ],
  "changedRecently": false,

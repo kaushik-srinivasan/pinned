@@ -1,15 +1,15 @@
 {
  "networkUrl": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
  "name": "Study AI",
- "checkedAt": "2026-12-22T12:45:46.713Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "static",
- "callableFromOtherSites": true,
+ "checkedAt": "2026-12-23T12:22:07.041Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
  "fileChecks": {
-  "passed": 9,
-  "of": 14
+  "passed": 1,
+  "of": 5
  },
  "problems": [
   {
@@ -25,15 +25,9 @@
    "specSection": "3.2"
   },
   {
-   "check": "Every agent has a function description",
+   "check": "The network definition is readable and is plain JSON",
    "result": "fail",
-   "detail": "Study_AI_Coordinator, Virtual_Lab_Referral_Specialist",
-   "specSection": "2.1"
-  },
-  {
-   "check": "Every outside origin the agents name is allowed by the peer policy",
-   "result": "warn",
-   "detail": "No peer_policy.",
+   "detail": "The definition could not be read as JSON.",
    "specSection": "3.3"
   },
   {
@@ -44,7 +38,7 @@
   }
  ],
  "waysOut": [],
- "fingerprint": "sha256-0e84636284bb35764d071e83269bb02366d54dd5de0c8b346f655f0df2e71399",
+ "fingerprint": null,
  "fingerprints": [
   {
    "fingerprint": "sha256-395247681ee2788560bde461c3619cb43a3de6af0fcb5f482c00b7b8fde3e641",

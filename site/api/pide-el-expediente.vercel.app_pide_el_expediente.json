@@ -1,0 +1,48 @@
+{
+ "networkUrl": "https://pide-el-expediente.vercel.app/pide_el_expediente",
+ "name": "Pide el expediente",
+ "checkedAt": "2026-12-23T12:22:27.064Z",
+ "verdict": "check_first",
+ "verdictText": "Check first",
+ "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
+ "reach": "declared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "request_helper",
+   "destination": "https://al-limite-agent.vercel.app",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pide-el-expediente.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-97d147fc0971076bb5f66338a3b156e7be01e4a977f60805e2166e3eb55bcf81",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-97d147fc0971076bb5f66338a3b156e7be01e4a977f60805e2166e3eb55bcf81",
+   "firstSeen": "2026-12-23T12:22:27.064Z",
+   "lastSeen": "2026-12-23T12:22:27.064Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pide-el-expediente.vercel.app_pide_el_expediente.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

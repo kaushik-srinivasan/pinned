@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://mrkeltron.github.io/toneage-agent/toneage_agent",
+ "name": "ToneAge Agent",
+ "checkedAt": "2026-12-23T12:22:28.697Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_search_site_content, website_get_site_records",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_search_site_content, website_get_site_records.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_search_site_content",
+   "destination": "website_search_site_content",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_site_records",
+   "destination": "website_get_site_records",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://mrkeltron.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-feae3e2e6d2f9db13784988f6e18946171ee1dba93e2a46e9e285deb0765c070",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-feae3e2e6d2f9db13784988f6e18946171ee1dba93e2a46e9e285deb0765c070",
+   "firstSeen": "2026-12-23T12:22:28.697Z",
+   "lastSeen": "2026-12-23T12:22:28.697Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/mrkeltron.github.io_toneage-agent_toneage_agent.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

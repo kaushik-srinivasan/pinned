@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://singularity713.github.io/agentguard/agentguard",
  "name": "AgentGuard Safety Gate",
- "checkedAt": "2026-12-22T12:47:21.729Z",
+ "checkedAt": "2026-12-23T12:23:29.194Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -73,7 +73,7 @@
   {
    "fingerprint": "sha256-0b543c4340e2e8c1169474f4f7837013d32ea4f4b59b80a87f92e6d5818279ea",
    "firstSeen": "2026-12-20T10:55:13.876Z",
-   "lastSeen": "2026-12-22T12:47:21.729Z"
+   "lastSeen": "2026-12-23T12:23:29.194Z"
   }
  ],
  "changedRecently": true,

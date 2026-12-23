@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://porden-courier.vercel.app/courier",
  "name": "Redwharf Couriers",
- "checkedAt": "2026-12-22T12:45:24.032Z",
+ "checkedAt": "2026-12-23T12:21:53.122Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -33,16 +33,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-7a2fd15c4b9cf5d5ef752f78eeb20cb4d466118cf7356c7c2fabd1556fc3a9a0",
+ "fingerprint": "sha256-e0e31fbd6e67708f004704c2b144f2d512e31762db5d66b840c3b6635607a89c",
  "fingerprints": [
   {
    "fingerprint": "sha256-7a2fd15c4b9cf5d5ef752f78eeb20cb4d466118cf7356c7c2fabd1556fc3a9a0",
    "firstSeen": "2026-12-21T13:02:12.447Z",
    "lastSeen": "2026-12-22T12:45:24.032Z"
+  },
+  {
+   "fingerprint": "sha256-e0e31fbd6e67708f004704c2b144f2d512e31762db5d66b840c3b6635607a89c",
+   "firstSeen": "2026-12-23T12:21:53.122Z",
+   "lastSeen": "2026-12-23T12:21:53.122Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://porden-courier.vercel.app/courier",
+   "name": "Redwharf Couriers",
+   "at": "2026-12-23T12:21:53.122Z",
+   "from": "7a2fd15c4b9cf5d5ef752f78eeb20cb4d466118cf7356c7c2fabd1556fc3a9a0",
+   "to": "e0e31fbd6e67708f004704c2b144f2d512e31762db5d66b840c3b6635607a89c",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: courier_front"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/porden-courier.vercel.app_courier.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

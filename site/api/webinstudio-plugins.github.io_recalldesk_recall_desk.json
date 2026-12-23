@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
  "name": "RecallDesk",
- "checkedAt": "2026-12-22T12:43:37.145Z",
+ "checkedAt": "2026-12-23T12:20:24.021Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",

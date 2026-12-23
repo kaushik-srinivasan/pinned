@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://northbeam-electronics.pages.dev/northbeam_electronics",
  "name": "Northbeam Electronics (Firm Offer)",
- "checkedAt": "2026-12-22T12:45:20.086Z",
+ "checkedAt": "2026-12-23T12:21:49.621Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-9b4839af4bb2e450a5b244e2360616227d29de821fb29ec8fca1fd6b6d2e5d59",
    "firstSeen": "2026-12-22T12:45:20.086Z",
-   "lastSeen": "2026-12-22T12:45:20.086Z"
+   "lastSeen": "2026-12-23T12:21:49.621Z"
   }
  ],
  "changedRecently": true,

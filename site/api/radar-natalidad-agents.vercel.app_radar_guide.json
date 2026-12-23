@@ -1,0 +1,96 @@
+{
+ "networkUrl": "https://radar-natalidad-agents.vercel.app/radar_guide",
+ "name": "Radar de natalidad agents",
+ "checkedAt": "2026-12-23T12:22:25.488Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_find_forecast, website_get_region_outlook, website_rank_changes, website_count_classrooms, website_show_on_page, website_get_track_record, website_get_method, website_check_answer",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_find_forecast, website_get_region_outlook, website_rank_changes, website_count_classrooms, website_show_on_page, website_get_track_record, website_get_method, website_check_answer.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_find_forecast",
+   "destination": "website_find_forecast",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_region_outlook",
+   "destination": "website_get_region_outlook",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_rank_changes",
+   "destination": "website_rank_changes",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_count_classrooms",
+   "destination": "website_count_classrooms",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_show_on_page",
+   "destination": "website_show_on_page",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_track_record",
+   "destination": "website_get_track_record",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_method",
+   "destination": "website_get_method",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_answer",
+   "destination": "website_check_answer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://radar-natalidad-agents.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a65fe705feae8f955b51ea702cc9ccdaded740b321d56831ca1c23d1234b8cc3",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a65fe705feae8f955b51ea702cc9ccdaded740b321d56831ca1c23d1234b8cc3",
+   "firstSeen": "2026-12-23T12:22:25.488Z",
+   "lastSeen": "2026-12-23T12:22:25.488Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/radar-natalidad-agents.vercel.app_radar_guide.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

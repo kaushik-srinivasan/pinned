@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://korea.archives.ai.kr/archive_agent",
  "name": "KOREA ARCHIVE 기록 도우미",
- "checkedAt": "2026-12-22T12:46:35.230Z",
+ "checkedAt": "2026-12-23T12:22:58.032Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-7d4cdc3205a4115ac025c1a19f40829e8a66b094a3f65b8320e9e0a4e9f7ffd5",
    "firstSeen": "2026-12-16T01:14:38.553Z",
-   "lastSeen": "2026-12-22T12:46:35.230Z"
+   "lastSeen": "2026-12-23T12:22:58.032Z"
   }
  ],
  "changedRecently": false,

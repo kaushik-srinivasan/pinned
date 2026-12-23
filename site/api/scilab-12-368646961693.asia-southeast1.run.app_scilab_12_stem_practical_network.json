@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
  "name": "SciLab 12 — Open Agentic Science Laboratory",
- "checkedAt": "2026-12-22T12:46:11.190Z",
+ "checkedAt": "2026-12-23T12:22:40.699Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -107,7 +107,7 @@
   {
    "fingerprint": "sha256-ea470d66ff851fff094b307cb4be2dd9572f7e7a8be13a8f20ec111ee8724b73",
    "firstSeen": "2026-12-22T12:46:11.190Z",
-   "lastSeen": "2026-12-22T12:46:11.190Z"
+   "lastSeen": "2026-12-23T12:22:40.699Z"
   }
  ],
  "changedRecently": true,

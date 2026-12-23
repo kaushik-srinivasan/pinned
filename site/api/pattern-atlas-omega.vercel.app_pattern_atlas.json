@@ -1,0 +1,54 @@
+{
+ "networkUrl": "https://pattern-atlas-omega.vercel.app/pattern_atlas",
+ "name": "Pattern Atlas",
+ "checkedAt": "2026-12-23T12:22:28.122Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_list_patterns",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_list_patterns.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_list_patterns",
+   "destination": "website_list_patterns",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://pattern-atlas-omega.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-654bd4fdd547ff8bed4402d98925d1f5aa8e2744df3f05cb4c73cd0c5a3a3536",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-654bd4fdd547ff8bed4402d98925d1f5aa8e2744df3f05cb4c73cd0c5a3a3536",
+   "firstSeen": "2026-12-23T12:22:28.122Z",
+   "lastSeen": "2026-12-23T12:22:28.122Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/pattern-atlas-omega.vercel.app_pattern_atlas.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

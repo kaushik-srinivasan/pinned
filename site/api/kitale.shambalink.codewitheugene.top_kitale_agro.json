@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kitale.shambalink.codewitheugene.top/kitale_agro",
  "name": "Kitale Agro Supplies",
- "checkedAt": "2026-12-22T12:50:03.165Z",
+ "checkedAt": "2026-12-23T12:25:30.159Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -61,7 +61,7 @@
   {
    "fingerprint": "sha256-959b35a20dcf1e6d90f88794688d8b6c890b38ccb23edf62a7cc8370f4de2892",
    "firstSeen": "2026-12-22T12:50:03.165Z",
-   "lastSeen": "2026-12-22T12:50:03.165Z"
+   "lastSeen": "2026-12-23T12:25:30.159Z"
   }
  ],
  "changedRecently": true,

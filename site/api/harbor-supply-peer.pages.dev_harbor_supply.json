@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://harbor-supply-peer.pages.dev/harbor_supply",
  "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
- "checkedAt": "2026-12-22T12:45:17.675Z",
+ "checkedAt": "2026-12-23T12:21:47.302Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-583397b2531f4d33426232da16b6f6ef7b109afc99e850b78373b688a25a32a7",
    "firstSeen": "2026-12-20T10:53:37.823Z",
-   "lastSeen": "2026-12-22T12:45:17.675Z"
+   "lastSeen": "2026-12-23T12:21:47.302Z"
   }
  ],
  "changedRecently": false,

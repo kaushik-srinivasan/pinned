@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
  "name": "Svitlo Planner",
- "checkedAt": "2026-12-22T12:44:17.275Z",
+ "checkedAt": "2026-12-23T12:20:55.774Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -75,16 +75,35 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-d7d856f5de254b369262f1730d14516bf17a9d8fffc958081512e76a21e12af0",
+ "fingerprint": "sha256-28cd75467b90781b89e56603fc79f7da557cf7a3f17214bee7e5f497b2ccdbe7",
  "fingerprints": [
   {
    "fingerprint": "sha256-d7d856f5de254b369262f1730d14516bf17a9d8fffc958081512e76a21e12af0",
    "firstSeen": "2026-12-14T22:42:02.167Z",
    "lastSeen": "2026-12-22T12:44:17.275Z"
+  },
+  {
+   "fingerprint": "sha256-28cd75467b90781b89e56603fc79f7da557cf7a3f17214bee7e5f497b2ccdbe7",
+   "firstSeen": "2026-12-23T12:20:55.774Z",
+   "lastSeen": "2026-12-23T12:20:55.774Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+   "name": "Svitlo Planner",
+   "at": "2026-12-23T12:20:55.774Z",
+   "from": "d7d856f5de254b369262f1730d14516bf17a9d8fffc958081512e76a21e12af0",
+   "to": "28cd75467b90781b89e56603fc79f7da557cf7a3f17214bee7e5f497b2ccdbe7",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents edited: svitlo_schedule_agent, website_use_published_schedule"
+   ],
+   "opened": false
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/kolesnichenko575-boop.github.io_svitlo-planner_svitlo_planner.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

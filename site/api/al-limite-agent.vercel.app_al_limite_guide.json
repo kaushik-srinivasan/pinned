@@ -1,0 +1,35 @@
+{
+ "networkUrl": "https://al-limite-agent.vercel.app/al_limite_guide",
+ "name": "Al límite agents",
+ "checkedAt": "2026-12-23T12:22:26.530Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 17,
+  "of": 17
+ },
+ "problems": [],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://al-limite-agent.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-dc56471d27e8e03a09a33b4c22d51e35353183759e3b24689c7ebe9a99be90cc",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-dc56471d27e8e03a09a33b4c22d51e35353183759e3b24689c7ebe9a99be90cc",
+   "firstSeen": "2026-12-23T12:22:26.530Z",
+   "lastSeen": "2026-12-23T12:22:26.530Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/al-limite-agent.vercel.app_al_limite_guide.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

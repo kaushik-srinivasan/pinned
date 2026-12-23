@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rogue-vendor-peer.pages.dev/rogue_vendor_testbed",
  "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
- "checkedAt": "2026-12-22T12:45:18.357Z",
+ "checkedAt": "2026-12-23T12:21:47.899Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-0d5cb6cdc8bf72bc871694a26eff5a87f475dc421fe6d62f7b070df4bcd0285e",
    "firstSeen": "2026-12-20T10:53:38.411Z",
-   "lastSeen": "2026-12-22T12:45:18.357Z"
+   "lastSeen": "2026-12-23T12:21:47.899Z"
   }
  ],
  "changedRecently": false,

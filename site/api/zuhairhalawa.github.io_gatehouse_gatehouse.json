@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
  "name": "Gatehouse",
- "checkedAt": "2026-12-22T12:43:14.921Z",
+ "checkedAt": "2026-12-23T12:20:03.980Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -33,7 +33,7 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-129a7d19f7c43ad123c97f7ec4823f76637ff5f09f757a77ad2dbbcc4156c523",
+ "fingerprint": "sha256-3da0e093f5970b0e43442e85d9558295d123665a546cb96c1738426a683571be",
  "fingerprints": [
   {
    "fingerprint": "sha256-a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
@@ -139,10 +139,26 @@
    "fingerprint": "sha256-129a7d19f7c43ad123c97f7ec4823f76637ff5f09f757a77ad2dbbcc4156c523",
    "firstSeen": "2026-12-22T12:43:14.921Z",
    "lastSeen": "2026-12-22T12:43:14.921Z"
+  },
+  {
+   "fingerprint": "sha256-3da0e093f5970b0e43442e85d9558295d123665a546cb96c1738426a683571be",
+   "firstSeen": "2026-12-23T12:20:03.980Z",
+   "lastSeen": "2026-12-23T12:20:03.980Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "name": "Gatehouse",
+   "at": "2026-12-23T12:20:03.980Z",
+   "from": "129a7d19f7c43ad123c97f7ec4823f76637ff5f09f757a77ad2dbbcc4156c523",
+   "to": "3da0e093f5970b0e43442e85d9558295d123665a546cb96c1738426a683571be",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
   {
    "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
    "name": "Gatehouse",
@@ -350,17 +366,6 @@
    "at": "2026-12-03T05:02:55.676Z",
    "from": "5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
    "to": "07dcdfcd9947f1828115606d25c18b257aa5ab6229e00a38815ebb775b6c2424",
-   "fixture": false,
-   "ours": false,
-   "notes": [],
-   "opened": false
-  },
-  {
-   "networkUrl": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
-   "name": "Gatehouse",
-   "at": "2026-12-01T23:53:52.258Z",
-   "from": "a47f7d49ba85e53af98cfcf8560d046e36ddede84f66943b26ac50bd4bfecfbd",
-   "to": "5edca0af4337af966038612c781817ed62b4889f3a8ddb48d7812b3f00823076",
    "fixture": false,
    "ours": false,
    "notes": [],

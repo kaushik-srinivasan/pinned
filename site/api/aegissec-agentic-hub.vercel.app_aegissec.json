@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://aegissec-agentic-hub.vercel.app/aegissec",
  "name": "AegisSec Security Assistant",
- "checkedAt": "2026-12-22T12:48:47.530Z",
+ "checkedAt": "2026-12-23T12:24:35.138Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -98,7 +98,7 @@
   {
    "fingerprint": "sha256-7aa527106297398fcf924d877a9b6bfda4330b5fe77bab1d69d706bb8ccccf4e",
    "firstSeen": "2026-12-22T12:48:47.530Z",
-   "lastSeen": "2026-12-22T12:48:47.530Z"
+   "lastSeen": "2026-12-23T12:24:35.138Z"
   }
  ],
  "changedRecently": false,

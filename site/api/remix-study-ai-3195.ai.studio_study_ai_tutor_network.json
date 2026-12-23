@@ -1,39 +1,44 @@
 {
  "networkUrl": "https://remix-study-ai-3195.ai.studio/Study_AI_Tutor_Network",
  "name": "Study_AI_Tutor_Network",
- "checkedAt": "2026-12-22T12:49:34.641Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "own",
- "callableFromOtherSites": true,
+ "checkedAt": "2026-12-23T12:25:19.262Z",
+ "verdict": "cannot_call",
+ "verdictText": "Can't be called",
+ "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
+ "reach": "unknown",
+ "callableFromOtherSites": false,
  "fileChecks": {
-  "passed": 15,
-  "of": 17
+  "passed": 1,
+  "of": 5
  },
  "problems": [
   {
-   "check": "Every agent has a function description",
+   "check": "agent-manifest.json is readable at the site base",
    "result": "fail",
-   "detail": "Study_AI_Coordinator, Virtual_Lab_Referral_Specialist",
-   "specSection": "2.1"
+   "detail": "No readable manifest at https://remix-study-ai-3195.ai.studio/agent-manifest.json.",
+   "specSection": "3.3"
   },
   {
-   "check": "The front agent declares an input schema",
-   "result": "warn",
-   "detail": "The front agent has no function.parameters.",
-   "specSection": "2.1"
-  }
- ],
- "waysOut": [
+   "check": "The manifest lists this exact network name with front_man and hocon",
+   "result": "fail",
+   "detail": "No manifest.",
+   "specSection": "3.2"
+  },
   {
-   "kind": "bridge",
-   "agent": "*",
-   "destination": "https://remix-study-ai-3195.ai.studio",
-   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+   "check": "The network definition is readable and is plain JSON",
+   "result": "fail",
+   "detail": "No definition URL.",
+   "specSection": "3.3"
+  },
+  {
+   "check": "links.json is published",
+   "result": "warn",
+   "detail": "No readable links.json.",
+   "specSection": "3.3"
   }
  ],
- "fingerprint": "sha256-0e84636284bb35764d071e83269bb02366d54dd5de0c8b346f655f0df2e71399",
+ "waysOut": [],
+ "fingerprint": null,
  "fingerprints": [
   {
    "fingerprint": "sha256-0e84636284bb35764d071e83269bb02366d54dd5de0c8b346f655f0df2e71399",

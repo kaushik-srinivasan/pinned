@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://promptbiblejp.github.io/hitokoto/hitokoto",
  "name": "Hitokoto",
- "checkedAt": "2026-12-22T12:44:57.005Z",
+ "checkedAt": "2026-12-23T12:21:28.845Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-e18ef8f6b9664a0a271e4a629987514e8fe81ad87926d692a8244dfac7290724",
    "firstSeen": "2026-12-18T11:21:47.543Z",
-   "lastSeen": "2026-12-22T12:44:57.005Z"
+   "lastSeen": "2026-12-23T12:21:28.845Z"
   }
  ],
  "changedRecently": false,

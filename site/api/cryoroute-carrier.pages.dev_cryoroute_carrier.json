@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
  "name": "CryoRoute Carrier Assistant",
- "checkedAt": "2026-12-22T12:46:40.358Z",
+ "checkedAt": "2026-12-23T12:23:01.916Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -42,10 +42,10 @@
   {
    "fingerprint": "sha256-aab6783ce2eac3b6cb5b921c938759f8a0bf4e6460745892a87b4979308c8470",
    "firstSeen": "2026-12-16T01:14:54.246Z",
-   "lastSeen": "2026-12-22T12:46:40.358Z"
+   "lastSeen": "2026-12-23T12:23:01.916Z"
   }
  ],
- "changedRecently": true,
+ "changedRecently": false,
  "changes": [
   {
    "networkUrl": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",

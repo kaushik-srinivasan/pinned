@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://enque.live/enque",
  "name": "Enque",
- "checkedAt": "2026-12-22T12:45:25.586Z",
+ "checkedAt": "2026-12-23T12:21:54.379Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -110,7 +110,7 @@
   {
    "fingerprint": "sha256-d5517c64917b7d034ff61088165e87fdab408218b003827318a1392d38ad8d5a",
    "firstSeen": "2026-12-21T13:02:14.350Z",
-   "lastSeen": "2026-12-22T12:45:25.586Z"
+   "lastSeen": "2026-12-23T12:21:54.379Z"
   }
  ],
  "changedRecently": false,

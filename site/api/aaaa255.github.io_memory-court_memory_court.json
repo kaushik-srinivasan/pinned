@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://aaaa255.github.io/memory-court/memory_court",
  "name": "Memory Court",
- "checkedAt": "2026-12-22T12:44:57.746Z",
+ "checkedAt": "2026-12-23T12:21:29.332Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -15,13 +15,13 @@
   {
    "check": "Every agent has a function description",
    "result": "fail",
-   "detail": "website_get_court_state, website_read_case, website_open_case, website_set_replay, website_what_if, website_reset_what_ifs, website_show_page, website_weigh_evidence",
+   "detail": "website_get_court_state, website_read_case, website_check_shared_source, website_open_case, website_set_replay, website_what_if, website_reset_what_ifs, website_show_page, website_weigh_evidence",
    "specSection": "2.1"
   },
   {
    "check": "No agent is defined by publisher code",
    "result": "warn",
-   "detail": "Runs publisher code: website_get_court_state, website_read_case, website_open_case, website_set_replay, website_what_if, website_reset_what_ifs, website_show_page, website_weigh_evidence.",
+   "detail": "Runs publisher code: website_get_court_state, website_read_case, website_check_shared_source, website_open_case, website_set_replay, website_what_if, website_reset_what_ifs, website_show_page, website_weigh_evidence.",
    "specSection": "2.2"
   }
  ],
@@ -48,6 +48,12 @@
    "kind": "code",
    "agent": "website_read_case",
    "destination": "website_read_case",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_shared_source",
+   "destination": "website_check_shared_source",
    "what": "runs publisher code instead of published instructions"
   },
   {
@@ -93,16 +99,37 @@
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-a471e5fedb1fa0e6ac24494d016f87168eff78435879df5c3e8b359a3c3b2bb2",
+ "fingerprint": "sha256-0c95ab79712ba8e9b4661ae67ce99d6661039829847c0f50c6cc944d980b1243",
  "fingerprints": [
   {
    "fingerprint": "sha256-a471e5fedb1fa0e6ac24494d016f87168eff78435879df5c3e8b359a3c3b2bb2",
    "firstSeen": "2026-12-18T11:21:49.076Z",
    "lastSeen": "2026-12-22T12:44:57.746Z"
+  },
+  {
+   "fingerprint": "sha256-0c95ab79712ba8e9b4661ae67ce99d6661039829847c0f50c6cc944d980b1243",
+   "firstSeen": "2026-12-23T12:21:29.332Z",
+   "lastSeen": "2026-12-23T12:21:29.332Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://aaaa255.github.io/memory-court/memory_court",
+   "name": "Memory Court",
+   "at": "2026-12-23T12:21:29.332Z",
+   "from": "a471e5fedb1fa0e6ac24494d016f87168eff78435879df5c3e8b359a3c3b2bb2",
+   "to": "0c95ab79712ba8e9b4661ae67ce99d6661039829847c0f50c6cc944d980b1243",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_check_shared_source",
+    "agents edited: court_clerk",
+    "new ways out: code website_check_shared_source (used by website_check_shared_source)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/aaaa255.github.io_memory-court_memory_court.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

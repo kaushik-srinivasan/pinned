@@ -1,0 +1,72 @@
+{
+ "networkUrl": "https://upidrop-agentic.pages.dev/upidrop_settlement",
+ "name": "UpiDrop Agentic Settlement",
+ "checkedAt": "2026-12-23T12:22:29.998Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_settlement_catalog, website_quote_upi_settlement, website_prepare_settlement_draft, website_confirm_settlement_quote",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_settlement_catalog, website_quote_upi_settlement, website_prepare_settlement_draft, website_confirm_settlement_quote.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_settlement_catalog",
+   "destination": "website_get_settlement_catalog",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_quote_upi_settlement",
+   "destination": "website_quote_upi_settlement",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_prepare_settlement_draft",
+   "destination": "website_prepare_settlement_draft",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_confirm_settlement_quote",
+   "destination": "website_confirm_settlement_quote",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://upidrop-agentic.pages.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-f99ddfa6dff56a7121794a528044d3354b36db5b5eccad77f86b5f1bbf726b21",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-f99ddfa6dff56a7121794a528044d3354b36db5b5eccad77f86b5f1bbf726b21",
+   "firstSeen": "2026-12-23T12:22:29.998Z",
+   "lastSeen": "2026-12-23T12:22:29.998Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/upidrop-agentic.pages.dev_upidrop_settlement.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
  "name": "A1 NEET Mastery CBT",
- "checkedAt": "2026-12-22T12:45:39.193Z",
+ "checkedAt": "2026-12-23T12:22:04.839Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -44,7 +44,7 @@
   }
  ],
  "waysOut": [],
- "fingerprint": "sha256-3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+ "fingerprint": "sha256-28fb726a3c56071ffcd461911b199fb41882a0df5430faef6fd65c760527c0b1",
  "fingerprints": [
   {
    "fingerprint": "sha256-20097dce044fa58415f7cbe263022977990110e179c33533e5a3bbe979904061",
@@ -55,10 +55,26 @@
    "fingerprint": "sha256-3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
    "firstSeen": "2026-12-22T12:45:39.193Z",
    "lastSeen": "2026-12-22T12:45:39.193Z"
+  },
+  {
+   "fingerprint": "sha256-28fb726a3c56071ffcd461911b199fb41882a0df5430faef6fd65c760527c0b1",
+   "firstSeen": "2026-12-23T12:22:04.839Z",
+   "lastSeen": "2026-12-23T12:22:04.839Z"
   }
  ],
  "changedRecently": true,
  "changes": [
+  {
+   "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+   "name": "A1 NEET Mastery CBT",
+   "at": "2026-12-23T12:22:04.839Z",
+   "from": "3530b34d90b6aba708687b15449c005bd272bfd64101a66e68b62840da1ef44c",
+   "to": "28fb726a3c56071ffcd461911b199fb41882a0df5430faef6fd65c760527c0b1",
+   "fixture": false,
+   "ours": false,
+   "notes": [],
+   "opened": false
+  },
   {
    "networkUrl": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
    "name": "A1 NEET Mastery CBT",

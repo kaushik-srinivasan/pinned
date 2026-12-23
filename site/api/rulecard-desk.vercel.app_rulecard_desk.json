@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",
  "name": "Rulecard",
- "checkedAt": "2026-12-22T12:43:57.569Z",
+ "checkedAt": "2026-12-23T12:20:40.236Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -89,10 +89,10 @@
   {
    "fingerprint": "sha256-a656d434fb96f94804cf443f69be959d522f3eeeffb85fcc53637d354690f4af",
    "firstSeen": "2026-12-16T01:13:07.585Z",
-   "lastSeen": "2026-12-22T12:43:57.569Z"
+   "lastSeen": "2026-12-23T12:20:40.236Z"
   }
  ],
- "changedRecently": true,
+ "changedRecently": false,
  "changes": [
   {
    "networkUrl": "https://rulecard-desk.vercel.app/rulecard_desk",

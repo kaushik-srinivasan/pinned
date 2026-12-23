@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://shambalink.codewitheugene.top/shambalink",
  "name": "ShambaLink",
- "checkedAt": "2026-12-22T12:44:59.224Z",
+ "checkedAt": "2026-12-23T12:21:30.480Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -127,7 +127,7 @@
   {
    "fingerprint": "sha256-610e9c39c01c126455788733568ae454ea39a12001178f63922afe2d351618d3",
    "firstSeen": "2026-12-22T12:44:59.224Z",
-   "lastSeen": "2026-12-22T12:44:59.224Z"
+   "lastSeen": "2026-12-23T12:21:30.480Z"
   }
  ],
  "changedRecently": true,

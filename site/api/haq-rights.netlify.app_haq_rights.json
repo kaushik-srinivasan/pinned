@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://haq-rights.netlify.app/haq_rights",
  "name": "Haq",
- "checkedAt": "2026-12-22T12:45:49.474Z",
+ "checkedAt": "2026-12-23T12:22:08.176Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -68,7 +68,7 @@
   {
    "fingerprint": "sha256-94a6c3cb2acc63985e6751af99b767b8348fa17ad13cad583c55f3f5fbc2611b",
    "firstSeen": "2026-12-22T12:45:49.474Z",
-   "lastSeen": "2026-12-22T12:45:49.474Z"
+   "lastSeen": "2026-12-23T12:22:08.176Z"
   }
  ],
  "changedRecently": false,

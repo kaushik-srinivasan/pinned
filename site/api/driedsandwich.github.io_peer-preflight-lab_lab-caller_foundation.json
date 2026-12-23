@@ -1,17 +1,29 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-caller/foundation",
  "name": "Foundation Lab",
- "checkedAt": "2026-12-22T12:48:22.191Z",
+ "checkedAt": "2026-12-23T12:25:04.590Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
  "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 16,
+  "passed": 14,
   "of": 17
  },
  "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_read_check",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_read_check.",
+   "specSection": "2.2"
+  },
   {
    "check": "Every outside origin the agents name is allowed by the peer policy",
    "result": "warn",
@@ -87,22 +99,49 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "code",
+   "agent": "website_read_check",
+   "destination": "website_read_check",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://driedsandwich.github.io",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-beab40e60cceb2b98fb6cd34fd1ec318fadc334aec335c55700dd7ed3e2649a8",
+ "fingerprint": "sha256-7578d6186c512cbd94e05945de6f7eab672509d5f13609752ed347c1b7ecf71d",
  "fingerprints": [
   {
    "fingerprint": "sha256-beab40e60cceb2b98fb6cd34fd1ec318fadc334aec335c55700dd7ed3e2649a8",
    "firstSeen": "2026-11-30T16:29:30.111Z",
    "lastSeen": "2026-12-22T12:48:22.191Z"
+  },
+  {
+   "fingerprint": "sha256-7578d6186c512cbd94e05945de6f7eab672509d5f13609752ed347c1b7ecf71d",
+   "firstSeen": "2026-12-23T12:25:04.590Z",
+   "lastSeen": "2026-12-23T12:25:04.590Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/lab-caller/foundation",
+   "name": "Foundation Lab",
+   "at": "2026-12-23T12:25:04.590Z",
+   "from": "beab40e60cceb2b98fb6cd34fd1ec318fadc334aec335c55700dd7ed3e2649a8",
+   "to": "7578d6186c512cbd94e05945de6f7eab672509d5f13609752ed347c1b7ecf71d",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_read_check",
+    "agents edited: inspector",
+    "new ways out: code website_read_check (used by website_read_check)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/driedsandwich.github.io_peer-preflight-lab_lab-caller_foundation.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

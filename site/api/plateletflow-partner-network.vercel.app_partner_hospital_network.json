@@ -1,0 +1,60 @@
+{
+ "networkUrl": "https://plateletflow-partner-network.vercel.app/partner_hospital_network",
+ "name": "Partner Hospital Blood Bank Network (CARE & Yashoda)",
+ "checkedAt": "2026-12-23T12:24:09.394Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_partner_inventory, website_get_partner_demand_risk",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_partner_inventory, website_get_partner_demand_risk.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_get_partner_inventory",
+   "destination": "website_get_partner_inventory",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_partner_demand_risk",
+   "destination": "website_get_partner_demand_risk",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://plateletflow-partner-network.vercel.app",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-61607a332550f817320ffa1c3d46e76b6c6b45b2b9bc08c32a8e34df62aaa691",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-61607a332550f817320ffa1c3d46e76b6c6b45b2b9bc08c32a8e34df62aaa691",
+   "firstSeen": "2026-12-23T12:24:09.394Z",
+   "lastSeen": "2026-12-23T12:24:09.394Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/plateletflow-partner-network.vercel.app_partner_hospital_network.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

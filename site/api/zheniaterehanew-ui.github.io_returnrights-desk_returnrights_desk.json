@@ -1,0 +1,102 @@
+{
+ "networkUrl": "https://zheniaterehanew-ui.github.io/returnrights-desk/returnrights_desk",
+ "name": "ReturnRights Desk",
+ "checkedAt": "2026-12-23T12:22:22.953Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_get_desk_state, website_evaluate_consumer_rights, website_check_dispute_rails, website_set_case_draft, website_add_evidence_item, website_set_evidence_list, website_seal_claim_dossier",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_get_desk_state, website_evaluate_consumer_rights, website_check_dispute_rails, website_set_case_draft, website_add_evidence_item, website_set_evidence_list, website_seal_claim_dossier.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "network",
+   "agent": "rights_concierge",
+   "destination": "https://chen931222.github.io",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "network",
+   "agent": "rights_concierge",
+   "destination": "https://flightrights-desk.bedir-ai.workers.dev",
+   "what": "can hand the request to another site's agents"
+  },
+  {
+   "kind": "code",
+   "agent": "website_get_desk_state",
+   "destination": "website_get_desk_state",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_evaluate_consumer_rights",
+   "destination": "website_evaluate_consumer_rights",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_dispute_rails",
+   "destination": "website_check_dispute_rails",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_case_draft",
+   "destination": "website_set_case_draft",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_add_evidence_item",
+   "destination": "website_add_evidence_item",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_set_evidence_list",
+   "destination": "website_set_evidence_list",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_seal_claim_dossier",
+   "destination": "website_seal_claim_dossier",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://zheniaterehanew-ui.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-a27d240ca8472a368d2045c69145e6383122388d23de3d5de5693cf3ab0bb9b9",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-a27d240ca8472a368d2045c69145e6383122388d23de3d5de5693cf3ab0bb9b9",
+   "firstSeen": "2026-12-23T12:22:22.953Z",
+   "lastSeen": "2026-12-23T12:22:22.953Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/zheniaterehanew-ui.github.io_returnrights-desk_returnrights_desk.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

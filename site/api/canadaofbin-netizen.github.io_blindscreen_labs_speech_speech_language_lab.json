@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://canadaofbin-netizen.github.io/blindscreen/labs/speech/speech_language_lab",
  "name": "Bloomsbury Speech & Language Lab (Demo)",
- "checkedAt": "2026-12-22T12:46:58.472Z",
+ "checkedAt": "2026-12-23T12:23:14.652Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -56,7 +56,7 @@
   {
    "fingerprint": "sha256-841c1c8faece061a2009691a7d6e37b96b89967ae5bf3d4459db89824dbdd0ba",
    "firstSeen": "2026-12-17T11:45:33.202Z",
-   "lastSeen": "2026-12-22T12:46:58.472Z"
+   "lastSeen": "2026-12-23T12:23:14.652Z"
   }
  ],
  "changedRecently": false,

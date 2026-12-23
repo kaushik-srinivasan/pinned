@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://canadaofbin-netizen.github.io/blindscreen/blindscreen_desk",
  "name": "BlindScreen Participant Desk",
- "checkedAt": "2026-12-22T12:47:08.213Z",
+ "checkedAt": "2026-12-23T12:23:21.107Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-f25e119b2589d7d245e2da11eb02473d44b6f57632d819c5014868839fd4d8f4",
    "firstSeen": "2026-12-17T11:45:37.894Z",
-   "lastSeen": "2026-12-22T12:47:08.213Z"
+   "lastSeen": "2026-12-23T12:23:21.107Z"
   }
  ],
  "changedRecently": false,

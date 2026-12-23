@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pawarvinod1967.github.io/grant-desk/grant_desk",
  "name": "GrantDesk India Assistant",
- "checkedAt": "2026-12-22T12:47:55.732Z",
+ "checkedAt": "2026-12-23T12:23:59.127Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -80,7 +80,7 @@
   {
    "fingerprint": "sha256-988a0aae10c1241938e113fbbe57c9e609a35ec56643684fd5e7777ab9cfb2ec",
    "firstSeen": "2026-12-22T12:47:55.732Z",
-   "lastSeen": "2026-12-22T12:47:55.732Z"
+   "lastSeen": "2026-12-23T12:23:59.127Z"
   }
  ],
  "changedRecently": false,

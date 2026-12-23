@@ -1,0 +1,42 @@
+{
+ "networkUrl": "https://labcommons-stockroom.rajathgadagkar.workers.dev/vanguard_biosafety_stockroom",
+ "name": "Vanguard BioStock & EHS (LabCommons)",
+ "checkedAt": "2026-12-23T12:22:32.090Z",
+ "verdict": "safe_to_call",
+ "verdictText": "Passes checks",
+ "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
+ "reach": "own",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 16,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "The network has two or more agents",
+   "result": "warn",
+   "detail": "1 agent.",
+   "specSection": "6"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://labcommons-stockroom.rajathgadagkar.workers.dev",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-19d73e419d9085b276be7830d4da83b45bde24ac43db219003e6c5fba56407db",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-19d73e419d9085b276be7830d4da83b45bde24ac43db219003e6c5fba56407db",
+   "firstSeen": "2026-12-23T12:22:32.090Z",
+   "lastSeen": "2026-12-23T12:22:32.090Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/labcommons-stockroom.rajathgadagkar.workers.dev_vanguard_biosafety_stockroom.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

@@ -1,17 +1,30 @@
 {
  "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/app/preflight",
  "name": "Peer Preflight Assistant",
- "checkedAt": "2026-12-22T12:47:12.105Z",
- "verdict": "check_first",
- "verdictText": "Check first",
- "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
- "reach": "declared",
+ "checkedAt": "2026-12-23T12:23:56.973Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
  "callableFromOtherSites": true,
  "fileChecks": {
-  "passed": 17,
+  "passed": 15,
   "of": 17
  },
- "problems": [],
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_read_result, website_check_peer, website_pin_version, website_block_peer, website_export_lock, website_clear_lock",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_read_result, website_check_peer, website_pin_version, website_block_peer, website_export_lock, website_clear_lock.",
+   "specSection": "2.2"
+  }
+ ],
  "waysOut": [
   {
    "kind": "network",
@@ -74,22 +87,79 @@
    "what": "can hand the request to another site's agents"
   },
   {
+   "kind": "code",
+   "agent": "website_read_result",
+   "destination": "website_read_result",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_peer",
+   "destination": "website_check_peer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_pin_version",
+   "destination": "website_pin_version",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_block_peer",
+   "destination": "website_block_peer",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_export_lock",
+   "destination": "website_export_lock",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_clear_lock",
+   "destination": "website_clear_lock",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
    "kind": "bridge",
    "agent": "*",
    "destination": "https://driedsandwich.github.io",
    "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
   }
  ],
- "fingerprint": "sha256-4e25f4294c252794f48f589ba55d7a328aebeb2d07500ce2d0baae025a5b3261",
+ "fingerprint": "sha256-9e07b5097494547c16ba3590bed768a345747bc6395f0d8c20214aa5ec662b69",
  "fingerprints": [
   {
    "fingerprint": "sha256-4e25f4294c252794f48f589ba55d7a328aebeb2d07500ce2d0baae025a5b3261",
    "firstSeen": "2026-11-30T16:29:05.368Z",
    "lastSeen": "2026-12-22T12:47:12.105Z"
+  },
+  {
+   "fingerprint": "sha256-9e07b5097494547c16ba3590bed768a345747bc6395f0d8c20214aa5ec662b69",
+   "firstSeen": "2026-12-23T12:23:56.973Z",
+   "lastSeen": "2026-12-23T12:23:56.973Z"
   }
  ],
- "changedRecently": false,
- "changes": [],
+ "changedRecently": true,
+ "changes": [
+  {
+   "networkUrl": "https://driedsandwich.github.io/peer-preflight-lab/app/preflight",
+   "name": "Peer Preflight Assistant",
+   "at": "2026-12-23T12:23:56.973Z",
+   "from": "4e25f4294c252794f48f589ba55d7a328aebeb2d07500ce2d0baae025a5b3261",
+   "to": "9e07b5097494547c16ba3590bed768a345747bc6395f0d8c20214aa5ec662b69",
+   "fixture": false,
+   "ours": false,
+   "notes": [
+    "agents added: website_read_result, website_check_peer, website_pin_version, website_block_peer, website_export_lock, website_clear_lock",
+    "agents edited: preflight, explain_findings",
+    "new ways out: code website_read_result (used by website_read_result); code website_check_peer (used by website_check_peer); code website_pin_version (used by website_pin_version); code website_block_peer (used by website_block_peer); code website_export_lock (used by website_export_lock); code website_clear_lock (used by website_clear_lock)"
+   ],
+   "opened": true
+  }
+ ],
  "badge": "https://kaushik-srinivasan.github.io/pinned/badge/driedsandwich.github.io_peer-preflight-lab_app_preflight.svg",
  "page": "https://kaushik-srinivasan.github.io/pinned/"
 }

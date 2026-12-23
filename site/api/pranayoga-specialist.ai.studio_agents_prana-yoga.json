@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
  "name": "PranaYoga Specialist",
- "checkedAt": "2026-12-22T12:46:00.220Z",
+ "checkedAt": "2026-12-23T12:22:20.767Z",
  "verdict": "cannot_call",
  "verdictText": "Can't be called",
  "verdictMeaning": "Another site's browser cannot load it: its files are unreadable, or not readable from another origin.",
@@ -49,7 +49,7 @@
   {
    "fingerprint": "sha256-8ee2b888a651b0ce42c199a3e54c87fe44683a30dae1775f85a16e1f1094ae3f",
    "firstSeen": "2026-12-22T12:46:00.220Z",
-   "lastSeen": "2026-12-22T12:46:00.220Z"
+   "lastSeen": "2026-12-23T12:22:20.767Z"
   }
  ],
  "changedRecently": false,

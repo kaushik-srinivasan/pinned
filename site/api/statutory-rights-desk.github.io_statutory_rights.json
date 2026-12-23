@@ -1,0 +1,66 @@
+{
+ "networkUrl": "https://statutory-rights-desk.github.io/statutory_rights",
+ "name": "StatutoryRights Desk",
+ "checkedAt": "2026-12-23T12:22:24.845Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_list_jurisdictions, website_lookup_statutory_rights, website_check_appeal_deadline",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_list_jurisdictions, website_lookup_statutory_rights, website_check_appeal_deadline.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_list_jurisdictions",
+   "destination": "website_list_jurisdictions",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_lookup_statutory_rights",
+   "destination": "website_lookup_statutory_rights",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_check_appeal_deadline",
+   "destination": "website_check_appeal_deadline",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://statutory-rights-desk.github.io",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-fd57059346e4cfef13552b328c67c6767699a5e14f112a6e342aa35b1fd0d540",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-fd57059346e4cfef13552b328c67c6767699a5e14f112a6e342aa35b1fd0d540",
+   "firstSeen": "2026-12-23T12:22:24.845Z",
+   "lastSeen": "2026-12-23T12:22:24.845Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/statutory-rights-desk.github.io_statutory_rights.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

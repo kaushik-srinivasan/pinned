@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://charry99.github.io/hackathon-scout/hackathon_scout",
  "name": "Hackathon Scout Assistant",
- "checkedAt": "2026-12-22T12:47:09.054Z",
+ "checkedAt": "2026-12-23T12:23:21.715Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -25,7 +25,7 @@
   {
    "fingerprint": "sha256-41d47cc205becd0d0f6b2dd5eb014eb32182278e07e477fcd9d4db631fd57f0c",
    "firstSeen": "2026-12-16T01:15:11.763Z",
-   "lastSeen": "2026-12-22T12:47:09.054Z"
+   "lastSeen": "2026-12-23T12:23:21.715Z"
   }
  ],
  "changedRecently": false,

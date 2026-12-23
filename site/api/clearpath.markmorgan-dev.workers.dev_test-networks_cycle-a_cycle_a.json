@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://clearpath.markmorgan-dev.workers.dev/test-networks/cycle-a/cycle_a",
  "name": "ClearPath conformance: cycle-a",
- "checkedAt": "2026-12-22T12:49:37.737Z",
+ "checkedAt": "2026-12-23T12:25:11.573Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -44,7 +44,7 @@
   {
    "fingerprint": "sha256-42c7e266bf75e84c245801c05b131dc6c671c5c81e402809c2982458a6177462",
    "firstSeen": "2026-12-16T01:16:48.593Z",
-   "lastSeen": "2026-12-22T12:49:37.737Z"
+   "lastSeen": "2026-12-23T12:25:11.573Z"
   }
  ],
  "changedRecently": false,

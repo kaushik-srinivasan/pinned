@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://localstay.mentarich.com/local_stay",
  "name": "LocalStay (WayWeave)",
- "checkedAt": "2026-12-22T12:45:33.602Z",
+ "checkedAt": "2026-12-23T12:22:01.271Z",
  "verdict": "safe_to_call",
  "verdictText": "Passes checks",
  "verdictMeaning": "Its published files give a request no way past its publisher's own site, and none of the file checks failed. A reading of files, not a guarantee about the network.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-d9608c2ecb3dc4daec259ba91222582257d4c7dbbfccd61f269ad56cc21fd522",
    "firstSeen": "2026-12-22T12:45:33.602Z",
-   "lastSeen": "2026-12-22T12:45:33.602Z"
+   "lastSeen": "2026-12-23T12:22:01.271Z"
   }
  ],
  "changedRecently": true,

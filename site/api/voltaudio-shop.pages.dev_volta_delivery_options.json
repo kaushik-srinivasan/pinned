@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://voltaudio-shop.pages.dev/volta_delivery_options",
  "name": "Volta Audio Assistant",
- "checkedAt": "2026-12-22T12:50:15.573Z",
+ "checkedAt": "2026-12-23T12:25:42.329Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -50,7 +50,7 @@
   {
    "fingerprint": "sha256-4e503b6d6edb94707abf0f3909f37484d674a5faf9e828817ad48676245c5f3f",
    "firstSeen": "2026-12-22T12:50:15.573Z",
-   "lastSeen": "2026-12-22T12:50:15.573Z"
+   "lastSeen": "2026-12-23T12:25:42.329Z"
   }
  ],
  "changedRecently": false,

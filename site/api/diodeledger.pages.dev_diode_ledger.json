@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://diodeledger.pages.dev/diode_ledger",
  "name": "DiodeLedger + KeyDiode",
- "checkedAt": "2026-12-22T12:45:16.808Z",
+ "checkedAt": "2026-12-23T12:21:46.721Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-4d0df2174737d39a1435836e870ee73c46cb896b24fd32a039138aea8a24fdf6",
    "firstSeen": "2026-12-20T10:53:37.180Z",
-   "lastSeen": "2026-12-22T12:45:16.808Z"
+   "lastSeen": "2026-12-23T12:21:46.721Z"
   }
  ],
  "changedRecently": false,

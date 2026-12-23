@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://ask-the-sender.github.io/ask_the_sender",
  "name": "Ask the Sender",
- "checkedAt": "2026-12-22T12:45:04.325Z",
+ "checkedAt": "2026-12-23T12:21:35.274Z",
  "verdict": "check_first",
  "verdictText": "Check first",
  "verdictMeaning": "It names other origins that its peer policy lists, or a file check failed. Read the report before you link it.",
@@ -37,7 +37,7 @@
   {
    "fingerprint": "sha256-c978cc514e67bc248fc4e3b0f2f2bb8903965d2ce751e9a24473a6cd003ed4e9",
    "firstSeen": "2026-12-20T10:53:29.049Z",
-   "lastSeen": "2026-12-22T12:45:04.325Z"
+   "lastSeen": "2026-12-23T12:21:35.274Z"
   }
  ],
  "changedRecently": false,

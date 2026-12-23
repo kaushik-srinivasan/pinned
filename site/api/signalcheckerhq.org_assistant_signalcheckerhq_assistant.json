@@ -1,0 +1,90 @@
+{
+ "networkUrl": "https://signalcheckerhq.org/assistant/signalcheckerhq_assistant",
+ "name": "SignalCheckerHQ Assistant",
+ "checkedAt": "2026-12-23T12:22:23.696Z",
+ "verdict": "dont_call",
+ "verdictText": "Don't call",
+ "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
+ "reach": "undeclared",
+ "callableFromOtherSites": true,
+ "fileChecks": {
+  "passed": 15,
+  "of": 17
+ },
+ "problems": [
+  {
+   "check": "Every agent has a function description",
+   "result": "fail",
+   "detail": "website_check_signal_call, website_site_links, website_liquidation_price, website_position_size, website_leverage_survival, website_leverage_ceiling, website_crash_check",
+   "specSection": "2.1"
+  },
+  {
+   "check": "No agent is defined by publisher code",
+   "result": "warn",
+   "detail": "Runs publisher code: website_check_signal_call, website_site_links, website_liquidation_price, website_position_size, website_leverage_survival, website_leverage_ceiling, website_crash_check.",
+   "specSection": "2.2"
+  }
+ ],
+ "waysOut": [
+  {
+   "kind": "code",
+   "agent": "website_check_signal_call",
+   "destination": "website_check_signal_call",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_site_links",
+   "destination": "website_site_links",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_liquidation_price",
+   "destination": "website_liquidation_price",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_position_size",
+   "destination": "website_position_size",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_leverage_survival",
+   "destination": "website_leverage_survival",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_leverage_ceiling",
+   "destination": "website_leverage_ceiling",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "code",
+   "agent": "website_crash_check",
+   "destination": "website_crash_check",
+   "what": "runs publisher code instead of published instructions"
+  },
+  {
+   "kind": "bridge",
+   "agent": "*",
+   "destination": "https://signalcheckerhq.org",
+   "what": "loads the publisher's own page code in a hidden frame; its agents can pass text to that code"
+  }
+ ],
+ "fingerprint": "sha256-ba48ac750e20b922d2edd69cca9ad9921e9542d7448d60b5ca4950171e0a4447",
+ "fingerprints": [
+  {
+   "fingerprint": "sha256-ba48ac750e20b922d2edd69cca9ad9921e9542d7448d60b5ca4950171e0a4447",
+   "firstSeen": "2026-12-23T12:22:23.696Z",
+   "lastSeen": "2026-12-23T12:22:23.696Z"
+  }
+ ],
+ "changedRecently": false,
+ "changes": [],
+ "badge": "https://kaushik-srinivasan.github.io/pinned/badge/signalcheckerhq.org_assistant_signalcheckerhq_assistant.svg",
+ "page": "https://kaushik-srinivasan.github.io/pinned/"
+}

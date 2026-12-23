@@ -1,7 +1,7 @@
 {
  "networkUrl": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
  "name": "Flight Rights Desk + Second Opinion Lab",
- "checkedAt": "2026-12-22T12:46:04.471Z",
+ "checkedAt": "2026-12-23T12:22:16.909Z",
  "verdict": "dont_call",
  "verdictText": "Don't call",
  "verdictMeaning": "It can pass a request to somewhere its own policy does not account for.",
@@ -74,7 +74,7 @@
   {
    "fingerprint": "sha256-9bf6cb83a1112c12d93b82465c7f936d4c5de675161566b6da42017767c36aa8",
    "firstSeen": "2026-12-22T12:46:04.471Z",
-   "lastSeen": "2026-12-22T12:46:04.471Z"
+   "lastSeen": "2026-12-23T12:22:16.909Z"
   }
  ],
  "changedRecently": false,
